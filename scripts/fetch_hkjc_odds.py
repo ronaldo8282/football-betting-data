@@ -1,0 +1,476 @@
+#!/usr/bin/env python3
+"""
+Fetch live HKJC football odds (HDC, HAD, HHA, HIL) and overwrite-upload CSVs
+to the pinned Google Drive folder HKJC_Odds.
+
+The GraphQL endpoint is unofficial and may change. HTTP and GraphQL errors
+fail clearly after the same retry policy as the source scraper.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import os
+import sys
+import time
+from datetime import datetime, timezone, timedelta
+from io import BytesIO
+from pathlib import Path
+from typing import Any
+
+import requests
+from google.oauth2 import service_account
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaIoBaseUpload
+
+HKJC_GRAPHQL_URL = "https://info.cld.hkjc.com/graphql/base/"
+HKT = timezone(timedelta(hours=8))
+DRIVE_FOLDER_ID = "1oDNN5N8gYEUZeQLIRqjHPwScGzF60EFM"
+DRIVE_FOLDER_NAME = "HKJC_Odds"
+DRIVE_SCOPES = ("https://www.googleapis.com/auth/drive",)
+SECRET_NEEDLES = (
+    "access_token",
+    "refresh_token",
+    "client_secret",
+    "private_key",
+    "Authorization",
+    "GOOGLE_SERVICE_ACCOUNT_JSON",
+)
+
+DEFAULT_HEADERS = {
+    "Content-Type": "application/json",
+    "Accept": "*/*",
+    "Accept-Language": "zh-HK,zh-TW;q=0.9,zh;q=0.8,en-US;q=0.7,en;q=0.6",
+    "Origin": "https://bet.hkjc.com",
+    "Referer": "https://bet.hkjc.com/",
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/140.0.0.0 Safari/537.36"
+    ),
+    "sec-fetch-dest": "empty",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-site": "same-site",
+}
+
+MATCH_LIST_QUERY = """
+query matchList(
+  $startIndex: Int,
+  $endIndex: Int,
+  $startDate: String,
+  $endDate: String,
+  $matchIds: [String],
+  $tournIds: [String],
+  $fbOddsTypes: [FBOddsType]!,
+  $fbOddsTypesM: [FBOddsType]!,
+  $inplayOnly: Boolean,
+  $featuredMatchesOnly: Boolean,
+  $frontEndIds: [String],
+  $earlySettlementOnly: Boolean,
+  $showAllMatch: Boolean
+) {
+  matches(
+    startIndex: $startIndex
+    endIndex: $endIndex
+    startDate: $startDate
+    endDate: $endDate
+    matchIds: $matchIds
+    tournIds: $tournIds
+    fbOddsTypes: $fbOddsTypes
+    fbOddsTypesM: $fbOddsTypesM
+    inplayOnly: $inplayOnly
+    featuredMatchesOnly: $featuredMatchesOnly
+    frontEndIds: $frontEndIds
+    earlySettlementOnly: $earlySettlementOnly
+    showAllMatch: $showAllMatch
+  ) {
+    id
+    frontEndId
+    matchDate
+    kickOffTime
+    status
+    inplay
+    tournament {
+      id
+      code
+      name_en
+      name_ch
+    }
+    homeTeam {
+      id
+      name_en
+      name_ch
+    }
+    awayTeam {
+      id
+      name_en
+      name_ch
+    }
+    foPools(fbOddsTypes: $fbOddsTypes, fbOddsTypesM: $fbOddsTypesM) {
+      id
+      oddsType
+      name_ch
+      inplay
+      status
+      updateAt
+      lines {
+        lineId
+        condition
+        combinations {
+          str
+          currentOdds
+          status
+          offerEarlySettlement
+          selections {
+            selId
+            str
+            name_ch
+            name_en
+          }
+        }
+      }
+    }
+  }
+}
+""".strip()
+
+
+def log(msg: str) -> None:
+    print(msg, flush=True)
+
+
+def redact(err: str) -> str:
+    lower = err.lower()
+    if any(needle.lower() in lower for needle in SECRET_NEEDLES):
+        return "[redacted error]"
+    return err
+
+
+def fetch_hkjc_matches(
+    odds_types: list[str],
+    start_date: str | None = None,
+    end_date: str | None = None,
+    featured_only: bool = False,
+    inplay_only: bool = False,
+    start_index: int = 1,
+    end_index: int = 100,
+    timeout: int = 20,
+) -> list[dict[str, Any]]:
+    """Send OPTIONS preflight + GraphQL POST request to HKJC."""
+    session = requests.Session()
+    session.headers.update(DEFAULT_HEADERS)
+
+    # Simulate browser CORS preflight check
+    try:
+        session.options(
+            HKJC_GRAPHQL_URL,
+            headers={
+                "Access-Control-Request-Method": "POST",
+                "Access-Control-Request-Headers": "content-type",
+            },
+            timeout=timeout,
+        )
+    except requests.RequestException:
+        pass
+
+    variables = {
+        "startIndex": start_index,
+        "endIndex": end_index,
+        "startDate": start_date,
+        "endDate": end_date,
+        "matchIds": None,
+        "tournIds": None,
+        "fbOddsTypes": odds_types,
+        "fbOddsTypesM": odds_types,
+        "inplayOnly": inplay_only,
+        "featuredMatchesOnly": featured_only,
+        "frontEndIds": None,
+        "earlySettlementOnly": False,
+        "showAllMatch": False,
+    }
+
+    payload = {
+        "operationName": "matchList",
+        "query": MATCH_LIST_QUERY,
+        "variables": variables,
+    }
+
+    resp = session.post(HKJC_GRAPHQL_URL, json=payload, timeout=timeout)
+    resp.raise_for_status()
+    data = resp.json()
+
+    if "errors" in data and data["errors"]:
+        raise RuntimeError(f"HKJC GraphQL returned errors: {json.dumps(data['errors'], ensure_ascii=False)}")
+
+    matches = data.get("data", {}).get("matches")
+    if matches is None:
+        return []
+    return matches
+
+
+def flatten_odds_rows(matches: list[dict[str, Any]], fetched_at_hkt: str) -> list[dict[str, Any]]:
+    """Flatten nested matches -> foPools -> lines -> combinations -> selections into CSV rows."""
+    rows: list[dict[str, Any]] = []
+    for m in matches:
+        match_id = m.get("id", "")
+        front_end_id = m.get("frontEndId", "")
+        match_date = m.get("matchDate", "")
+        kick_off = m.get("kickOffTime", "")
+        match_status = m.get("status", "")
+
+        tourn = m.get("tournament") or {}
+        tourn_code = tourn.get("code", "")
+        tourn_ch = tourn.get("name_ch", "")
+        tourn_en = tourn.get("name_en", "")
+
+        home = m.get("homeTeam") or {}
+        away = m.get("awayTeam") or {}
+        home_ch = home.get("name_ch", "")
+        home_en = home.get("name_en", "")
+        away_ch = away.get("name_ch", "")
+        away_en = away.get("name_en", "")
+
+        pools = m.get("foPools") or []
+        for pool in pools:
+            odds_type = pool.get("oddsType", "")
+            odds_type_ch = pool.get("name_ch", "")
+            pool_inplay = pool.get("inplay", False)
+            pool_status = pool.get("status", "")
+            update_at = pool.get("updateAt", "")
+
+            for line in pool.get("lines") or []:
+                condition = line.get("condition", "")
+                for comb in line.get("combinations") or []:
+                    comb_str = comb.get("str", "")
+                    current_odds = comb.get("currentOdds", "")
+                    comb_status = comb.get("status", "")
+                    early_settle = comb.get("offerEarlySettlement", False)
+
+                    selections = comb.get("selections") or [{}]
+                    for sel in selections:
+                        rows.append(
+                            {
+                                "fetched_at_hkt": fetched_at_hkt,
+                                "match_id": match_id,
+                                "front_end_id": front_end_id,
+                                "match_date": match_date,
+                                "kick_off_time": kick_off,
+                                "match_status": match_status,
+                                "tournament_code": tourn_code,
+                                "tournament_ch": tourn_ch,
+                                "tournament_en": tourn_en,
+                                "home_team_ch": home_ch,
+                                "home_team_en": home_en,
+                                "away_team_ch": away_ch,
+                                "away_team_en": away_en,
+                                "odds_type": odds_type,
+                                "odds_type_ch": odds_type_ch,
+                                "inplay": pool_inplay,
+                                "condition": condition,
+                                "selection_ch": sel.get("name_ch", ""),
+                                "selection_en": sel.get("name_en", ""),
+                                "comb_str": comb_str,
+                                "current_odds": current_odds,
+                                "comb_status": comb_status,
+                                "offer_early_settlement": early_settle,
+                                "pool_status": pool_status,
+                                "pool_update_at": update_at,
+                            }
+                        )
+    return rows
+
+
+def write_csv(rows: list[dict[str, Any]], output_path: Path) -> None:
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    fieldnames = [
+        "fetched_at_hkt",
+        "match_id",
+        "front_end_id",
+        "match_date",
+        "kick_off_time",
+        "match_status",
+        "tournament_code",
+        "tournament_ch",
+        "tournament_en",
+        "home_team_ch",
+        "home_team_en",
+        "away_team_ch",
+        "away_team_en",
+        "odds_type",
+        "odds_type_ch",
+        "inplay",
+        "condition",
+        "selection_ch",
+        "selection_en",
+        "comb_str",
+        "current_odds",
+        "comb_status",
+        "offer_early_settlement",
+        "pool_status",
+        "pool_update_at",
+    ]
+    with output_path.open("w", newline="", encoding="utf-8-sig") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def drive_service():
+    raw = os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON", "").strip()
+    if not raw:
+        raise RuntimeError("GOOGLE_SERVICE_ACCOUNT_JSON is missing")
+    try:
+        info = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        raise RuntimeError("GOOGLE_SERVICE_ACCOUNT_JSON is not valid JSON") from exc
+    creds = service_account.Credentials.from_service_account_info(info, scopes=DRIVE_SCOPES)
+    return build("drive", "v3", credentials=creds, cache_discovery=False)
+
+
+def find_file_id(service, folder_id: str, name: str) -> str | None:
+    safe_name = name.replace("\\", "\\\\").replace("'", r"\'")
+    query = f"name = '{safe_name}' and '{folder_id}' in parents and trashed = false"
+    result = (
+        service.files()
+        .list(
+            q=query,
+            spaces="drive",
+            fields="files(id, name)",
+            pageSize=10,
+            supportsAllDrives=True,
+            includeItemsFromAllDrives=True,
+            corpora="allDrives",
+        )
+        .execute()
+    )
+    files = result.get("files") or []
+    if not files:
+        return None
+    return files[0]["id"]
+
+
+def upload_csv(service, folder_id: str, path: Path) -> None:
+    data = path.read_bytes()
+    media = MediaIoBaseUpload(BytesIO(data), mimetype="text/csv", resumable=False)
+    file_id = find_file_id(service, folder_id, path.name)
+    if file_id:
+        service.files().update(
+            fileId=file_id,
+            media_body=media,
+            supportsAllDrives=True,
+            fields="id",
+        ).execute()
+        log(f"[UPLOAD] updated {path.name} -> {DRIVE_FOLDER_NAME}")
+    else:
+        service.files().create(
+            body={"name": path.name, "parents": [folder_id], "mimeType": "text/csv"},
+            media_body=media,
+            supportsAllDrives=True,
+            fields="id",
+        ).execute()
+        log(f"[UPLOAD] created {path.name} -> {DRIVE_FOLDER_NAME}")
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Fetch HKJC football odds (HDC, HAD, HHA, HIL) via GraphQL and upload CSV to Drive."
+    )
+    parser.add_argument(
+        "--odds-types",
+        nargs="+",
+        default=["HDC", "HAD", "HHA", "HIL"],
+        help="HKJC bet type codes to fetch (default: HDC HAD HHA HIL).",
+    )
+    parser.add_argument("--start-date", default=None, help="Optional YYYY-MM-DD start date.")
+    parser.add_argument("--end-date", default=None, help="Optional YYYY-MM-DD end date.")
+    parser.add_argument("--featured-only", action="store_true", help="Fetch featured matches only.")
+    parser.add_argument("--inplay-only", action="store_true", help="Fetch in-play matches only.")
+    parser.add_argument(
+        "--out-dir",
+        default="./hkjc_odds_output",
+        help="Directory to write CSV files (default: ./hkjc_odds_output).",
+    )
+    parser.add_argument(
+        "--latest-name",
+        default="hkjc_latest_odds.csv",
+        help="Filename for the overwritten latest snapshot CSV (default: hkjc_latest_odds.csv).",
+    )
+    parser.add_argument("--retries", type=int, default=3, help="Number of retries on request error.")
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+    now_hkt = datetime.now(HKT)
+    fetched_at_str = now_hkt.strftime("%Y-%m-%d %H:%M:%S+08:00")
+    stamp = now_hkt.strftime("%Y%m%d_%H%M")
+
+    last_err: Exception | None = None
+    matches: list[dict[str, Any]] = []
+    for attempt in range(1, args.retries + 1):
+        try:
+            matches = fetch_hkjc_matches(
+                odds_types=args.odds_types,
+                start_date=args.start_date,
+                end_date=args.end_date,
+                featured_only=args.featured_only,
+                inplay_only=args.inplay_only,
+            )
+            last_err = None
+            break
+        except Exception as exc:
+            last_err = exc
+            log(f"[Attempt {attempt}/{args.retries}] Error: {redact(str(exc))}")
+            if attempt < args.retries:
+                time.sleep(2 * attempt)
+
+    if last_err is not None:
+        log(f"[ABORT] Failed to fetch HKJC odds after {args.retries} attempts: {redact(str(last_err))}")
+        return 1
+
+    rows = flatten_odds_rows(matches, fetched_at_str)
+    out_dir = Path(args.out_dir)
+    archive_path = out_dir / f"hkjc_odds_{stamp}.csv"
+    latest_path = out_dir / args.latest_name
+    try:
+        write_csv(rows, archive_path)
+        write_csv(rows, latest_path)
+    except Exception as exc:
+        log(f"[ABORT] Failed to write CSVs: {redact(str(exc))}")
+        return 2
+
+    if not archive_path.is_file() or not latest_path.is_file():
+        log("[ABORT] CSV files were not written")
+        return 2
+
+    log(
+        f"[{fetched_at_str}] Fetched {len(matches)} matches, {len(rows)} odds rows -> "
+        f"{latest_path.name} (archived: {archive_path.name})"
+    )
+
+    try:
+        service = drive_service()
+    except Exception as exc:
+        log(f"[ABORT] Drive auth failed: {redact(str(exc))}")
+        return 2
+
+    uploaded = 0
+    for path in (archive_path, latest_path):
+        try:
+            upload_csv(service, DRIVE_FOLDER_ID, path)
+            uploaded += 1
+            log(f"[SYNC SUCCESS] {path.name}")
+        except Exception as exc:
+            log(f"[SYNC ERROR] {path.name}: {redact(str(exc))}")
+
+    if uploaded != 2:
+        log(f"[ABORT] uploaded {uploaded}/2 files")
+        return 2
+
+    log(f"[SYNC SUCCESS] {fetched_at_str} matches={len(matches)} rows={len(rows)} uploaded=2/2")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
