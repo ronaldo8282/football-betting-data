@@ -31,6 +31,18 @@ This workflow is **manual only** (`workflow_dispatch`). It has no schedule until
 
 The HKJC endpoint is unofficial and may change; a fetch or upload failure exits non-zero.
 
+## Sync Club Elo (manual only)
+
+A third workflow, **Sync Club Elo**, downloads [Club Elo](http://api.clubelo.com/) ratings for today's date in HKT (`http://api.clubelo.com/YYYY-MM-DD`) and overwrite-uploads a single UTF-8 file `club_elo_latest.csv` to [`Club_Elo`](https://drive.google.com/drive/folders/1Jv2XnNSKNH6lVGSg9Nsm9ljCwG38FbgE).
+
+This workflow is **manual only** (`workflow_dispatch`). The intended schedule is daily 13:00 HKT (`cron: "0 5 * * *"` in UTC) after a successful proof run. The football-data.co.uk Monday/Thursday 14:00 HKT schedule and the manual-only HKJC odds workflow are unchanged. It reuses the same repository secret `GOOGLE_SERVICE_ACCOUNT_JSON`.
+
+### Manual run
+
+1. Confirm the repository secret `GOOGLE_SERVICE_ACCOUNT_JSON` is set (never commit this file).
+2. Open [Actions](https://github.com/ronaldo8282/football-betting-data/actions/workflows/club-elo.yml) and run **Sync Club Elo**.
+3. Check the log for the HKT date, club count, and whether the file was updated or created. Do not expect tokens in the log.
+
 ## Out of scope for now
 
 - UEFA competitions (no Asian-handicap CSVs on football-data.co.uk)
