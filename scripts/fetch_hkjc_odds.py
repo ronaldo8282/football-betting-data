@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Fetch live HKJC football odds (HDC, HAD, HHA, HIL) and overwrite-upload CSVs
-to the pinned Google Drive folder HKJC_Odds.
+Fetch live HKJC football odds (HDC, HAD, HHA, HIL) and append the rows
+to the existing Google Sheet HKJC_Odds_History.
 
 The GraphQL endpoint is unofficial, schema-whitelisted, and may change.
 HTTP and GraphQL errors fail clearly after retries.
@@ -15,7 +15,6 @@ import os
 import sys
 import time
 from datetime import datetime, timezone, timedelta
-from io import BytesIO
 from pathlib import Path
 from typing import Any
 
@@ -23,9 +22,36 @@ import requests
 
 HKJC_GRAPHQL_URL = "https://info.cld.hkjc.com/graphql/base/"
 HKT = timezone(timedelta(hours=8))
-DRIVE_FOLDER_ID = "1oDNN5N8gYEUZeQLIRqjHPwScGzF60EFM"
-DRIVE_FOLDER_NAME = "HKJC_Odds"
-DRIVE_SCOPES = ("https://www.googleapis.com/auth/drive",)
+SHEETS_SPREADSHEET_ID = "1ib79ZHnA9IdrGVpCtTQ0YV2HKsYjJesjxCg9ZyADKvU"
+SHEETS_TAB = "HKJC_Odds_History"
+SHEETS_SCOPES = ("https://www.googleapis.com/auth/spreadsheets",)
+CSV_FIELDS = (
+    "fetched_at_hkt",
+    "match_id",
+    "front_end_id",
+    "match_date",
+    "kick_off_time",
+    "match_status",
+    "tournament_code",
+    "tournament_ch",
+    "tournament_en",
+    "home_team_ch",
+    "home_team_en",
+    "away_team_ch",
+    "away_team_en",
+    "odds_type",
+    "odds_type_ch",
+    "inplay",
+    "condition",
+    "selection_ch",
+    "selection_en",
+    "comb_str",
+    "current_odds",
+    "comb_status",
+    "offer_early_settlement",
+    "pool_status",
+    "pool_update_at",
+)
 SECRET_NEEDLES = (
     "access_token",
     "refresh_token",
@@ -428,40 +454,21 @@ def flatten_odds_rows(matches: list[dict[str, Any]], fetched_at_hkt: str) -> lis
 
 def write_csv(rows: list[dict[str, Any]], output_path: Path) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    fieldnames = [
-        "fetched_at_hkt",
-        "match_id",
-        "front_end_id",
-        "match_date",
-        "kick_off_time",
-        "match_status",
-        "tournament_code",
-        "tournament_ch",
-        "tournament_en",
-        "home_team_ch",
-        "home_team_en",
-        "away_team_ch",
-        "away_team_en",
-        "odds_type",
-        "odds_type_ch",
-        "inplay",
-        "condition",
-        "selection_ch",
-        "selection_en",
-        "comb_str",
-        "current_odds",
-        "comb_status",
-        "offer_early_settlement",
-        "pool_status",
-        "pool_update_at",
-    ]
     with output_path.open("w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer = csv.DictWriter(f, fieldnames=list(CSV_FIELDS))
         writer.writeheader()
         writer.writerows(rows)
 
 
-def drive_service():
+def sheet_cell(value: Any) -> str:
+    if value is None:
+        return ""
+    if isinstance(value, bool):
+        return "TRUE" if value else "FALSE"
+    return str(value)
+
+
+def sheets_service():
     from google.oauth2 import service_account
     from googleapiclient.discovery import build
 
@@ -472,59 +479,89 @@ def drive_service():
         info = json.loads(raw)
     except json.JSONDecodeError as exc:
         raise RuntimeError("GOOGLE_SERVICE_ACCOUNT_JSON is not valid JSON") from exc
-    creds = service_account.Credentials.from_service_account_info(info, scopes=DRIVE_SCOPES)
-    return build("drive", "v3", credentials=creds, cache_discovery=False)
+    creds = service_account.Credentials.from_service_account_info(info, scopes=SHEETS_SCOPES)
+    return build("sheets", "v4", credentials=creds, cache_discovery=False)
 
 
-def find_file_id(service, folder_id: str, name: str) -> str | None:
-    safe_name = name.replace("\\", "\\\\").replace("'", r"\'")
-    query = f"name = '{safe_name}' and '{folder_id}' in parents and trashed = false"
-    result = (
-        service.files()
-        .list(
-            q=query,
-            spaces="drive",
-            fields="files(id, name)",
-            pageSize=10,
-            supportsAllDrives=True,
-            includeItemsFromAllDrives=True,
-            corpora="allDrives",
+def normalize_header(values: list[Any]) -> list[str]:
+    cells = [str(c).strip() for c in values]
+    while cells and cells[-1] == "":
+        cells.pop()
+    return cells
+
+
+def append_rows_to_sheet(service, rows: list[dict[str, Any]]) -> int:
+    try:
+        meta = (
+            service.spreadsheets()
+            .get(
+                spreadsheetId=SHEETS_SPREADSHEET_ID,
+                fields="spreadsheetId,properties.title,sheets.properties(title)",
+            )
+            .execute()
         )
-        .execute()
-    )
-    files = result.get("files") or []
-    if not files:
-        return None
-    return files[0]["id"]
+    except Exception as exc:
+        raise RuntimeError(
+            f"HKJC_Odds_History sheet is missing or inaccessible: {redact(str(exc))}"
+        ) from exc
 
+    titles = [sheet.get("properties", {}).get("title") for sheet in (meta.get("sheets") or [])]
+    if SHEETS_TAB not in titles:
+        raise RuntimeError(f"Tab {SHEETS_TAB!r} is missing from HKJC_Odds_History")
 
-def upload_csv(service, folder_id: str, path: Path) -> None:
-    from googleapiclient.http import MediaIoBaseUpload
+    tab_range = f"'{SHEETS_TAB}'!A1:Y1"
+    try:
+        existing = (
+            service.spreadsheets()
+            .values()
+            .get(spreadsheetId=SHEETS_SPREADSHEET_ID, range=tab_range)
+            .execute()
+        )
+    except Exception as exc:
+        raise RuntimeError(f"Failed to read HKJC_Odds_History header: {redact(str(exc))}") from exc
 
-    data = path.read_bytes()
-    media = MediaIoBaseUpload(BytesIO(data), mimetype="text/csv", resumable=False)
-    file_id = find_file_id(service, folder_id, path.name)
-    if file_id:
-        service.files().update(
-            fileId=file_id,
-            media_body=media,
-            supportsAllDrives=True,
-            fields="id",
-        ).execute()
-        log(f"[UPLOAD] updated {path.name} -> {DRIVE_FOLDER_NAME}")
-    else:
-        service.files().create(
-            body={"name": path.name, "parents": [folder_id], "mimeType": "text/csv"},
-            media_body=media,
-            supportsAllDrives=True,
-            fields="id",
-        ).execute()
-        log(f"[UPLOAD] created {path.name} -> {DRIVE_FOLDER_NAME}")
+    first = (existing.get("values") or [[]])[0] if existing.get("values") else []
+    header = list(CSV_FIELDS)
+    payload: list[list[str]] = []
+    if not normalize_header(first):
+        payload.append(header)
+    elif normalize_header(first) != header:
+        raise RuntimeError(
+            "HKJC_Odds_History header does not match the expected odds columns"
+        )
+
+    for row in rows:
+        payload.append([sheet_cell(row.get(col, "")) for col in CSV_FIELDS])
+
+    if not payload:
+        log("[APPEND] sheet reachable; no new rows to append")
+        return 0
+
+    try:
+        result = (
+            service.spreadsheets()
+            .values()
+            .append(
+                spreadsheetId=SHEETS_SPREADSHEET_ID,
+                range=f"'{SHEETS_TAB}'!A1",
+                valueInputOption="RAW",
+                insertDataOption="INSERT_ROWS",
+                body={"values": payload},
+            )
+            .execute()
+        )
+    except Exception as exc:
+        raise RuntimeError(f"Failed to append rows to HKJC_Odds_History: {redact(str(exc))}") from exc
+
+    updated = int((result.get("updates") or {}).get("updatedRows") or 0)
+    updated_range = (result.get("updates") or {}).get("updatedRange", "")
+    log(f"[APPEND] rows={updated} range={updated_range} -> {SHEETS_TAB}")
+    return updated
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Fetch HKJC football odds (HDC, HAD, HHA, HIL) via GraphQL and upload CSV to Drive."
+        description="Fetch HKJC football odds (HDC, HAD, HHA, HIL) via GraphQL and append rows to the history Sheet."
     )
     parser.add_argument(
         "--odds-types",
@@ -550,7 +587,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--skip-upload",
         action="store_true",
-        help="Write CSVs only; skip Google Drive upload (for local proof).",
+        help="Write local CSVs only; skip appending to the history Sheet (for local proof).",
     )
     return parser.parse_args()
 
@@ -607,29 +644,20 @@ def main() -> int:
     )
 
     if args.skip_upload:
-        log("[SKIP] Drive upload skipped")
+        log("[SKIP] Sheet append skipped")
         return 0
 
     try:
-        service = drive_service()
+        service = sheets_service()
+        appended = append_rows_to_sheet(service, rows)
     except Exception as exc:
-        log(f"[ABORT] Drive auth failed: {redact(str(exc))}")
+        log(f"[ABORT] {redact(str(exc))}")
         return 2
 
-    uploaded = 0
-    for path in (archive_path, latest_path):
-        try:
-            upload_csv(service, DRIVE_FOLDER_ID, path)
-            uploaded += 1
-            log(f"[SYNC SUCCESS] {path.name}")
-        except Exception as exc:
-            log(f"[SYNC ERROR] {path.name}: {redact(str(exc))}")
-
-    if uploaded != 2:
-        log(f"[ABORT] uploaded {uploaded}/2 files")
-        return 2
-
-    log(f"[SYNC SUCCESS] {fetched_at_str} matches={len(matches)} rows={len(rows)} uploaded=2/2")
+    log(
+        f"[SYNC SUCCESS] {fetched_at_str} matches={len(matches)} "
+        f"rows={len(rows)} appended={appended}"
+    )
     return 0
 
 

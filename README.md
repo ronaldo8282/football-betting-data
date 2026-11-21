@@ -16,10 +16,7 @@ This workflow covers six domestic leagues (E0, E1, SP1, D1, I1, F1) and the last
 
 ## Sync HKJC odds (manual only)
 
-A second workflow, **Sync HKJC odds**, fetches live HKJC football odds (HDC, HAD, HHA, HIL) from the unofficial GraphQL endpoint `https://info.cld.hkjc.com/graphql/base/` and overwrite-uploads two UTF-8-SIG CSVs to [`HKJC_Odds`](https://drive.google.com/drive/folders/1oDNN5N8gYEUZeQLIRqjHPwScGzF60EFM):
-
-- `hkjc_odds_{YYYYMMDD_HHMM}.csv` — dated archive (kept)
-- `hkjc_latest_odds.csv` — latest snapshot, overwritten by name
+A second workflow, **Sync HKJC odds**, fetches live HKJC football odds (HDC, HAD, HHA, HIL) from the unofficial GraphQL endpoint `https://info.cld.hkjc.com/graphql/base/` and **appends** those rows to the history spreadsheet [`HKJC_Odds_History`](https://docs.google.com/spreadsheets/d/1ib79ZHnA9IdrGVpCtTQ0YV2HKsYjJesjxCg9ZyADKvU/edit) in [`HKJC_Odds`](https://drive.google.com/drive/folders/1oDNN5N8gYEUZeQLIRqjHPwScGzF60EFM). Each run adds a new snapshot (with `fetched_at_hkt`); previous rows are kept. The job does not upload or create Drive CSV files.
 
 This workflow is **manual only** (`workflow_dispatch`). It has no schedule until a successful proof run. The football-data.co.uk Monday/Thursday 14:00 HKT schedule is unchanged. It reuses the same repository secret `GOOGLE_SERVICE_ACCOUNT_JSON`.
 
@@ -27,9 +24,9 @@ This workflow is **manual only** (`workflow_dispatch`). It has no schedule until
 
 1. Confirm the repository secret `GOOGLE_SERVICE_ACCOUNT_JSON` is set (never commit this file).
 2. Open [Actions](https://github.com/ronaldo8282/football-betting-data/actions/workflows/hkjc-odds.yml) and run **Sync HKJC odds**.
-3. Check the log for match and row counts, and that both uploads succeeded. Do not expect tokens in the log.
+3. Check the log for match and row counts, and that the Sheet append succeeded. Then confirm new rows in [`HKJC_Odds_History`](https://docs.google.com/spreadsheets/d/1ib79ZHnA9IdrGVpCtTQ0YV2HKsYjJesjxCg9ZyADKvU/edit). Do not expect tokens in the log.
 
-The HKJC endpoint is unofficial and may change; a fetch or upload failure exits non-zero.
+The HKJC endpoint is unofficial and may change; a fetch or append failure exits non-zero.
 
 ## Sync Club Elo (manual only)
 
