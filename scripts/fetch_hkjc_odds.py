@@ -3,8 +3,8 @@
 Fetch live HKJC football odds (HDC, HAD, HHA, HIL) and overwrite-upload CSVs
 to the pinned Google Drive folder HKJC_Odds.
 
-The GraphQL endpoint is unofficial and may change. HTTP and GraphQL errors
-fail clearly after the same retry policy as the source scraper.
+The GraphQL endpoint is unofficial, schema-whitelisted, and may change.
+HTTP and GraphQL errors fail clearly after retries.
 """
 from __future__ import annotations
 
@@ -20,9 +20,6 @@ from pathlib import Path
 from typing import Any
 
 import requests
-from google.oauth2 import service_account
-from googleapiclient.discovery import build
-from googleapiclient.http import MediaIoBaseUpload
 
 HKJC_GRAPHQL_URL = "https://info.cld.hkjc.com/graphql/base/"
 HKT = timezone(timedelta(hours=8))
@@ -37,6 +34,133 @@ SECRET_NEEDLES = (
     "Authorization",
     "GOOGLE_SERVICE_ACCOUNT_JSON",
 )
+
+# Official matchList query used by the current HKJC frontend / hkjc-api
+# footballMatchesQuery. The endpoint whitelists query text; do not reformat.
+# Source: https://github.com/alextsang1991-debug/hkjc-api/blob/master/src/query/footballMatchesQuery.ts
+MATCH_LIST_QUERY = """\
+
+query matchList($startIndex: Int, $endIndex: Int,$startDate: String, $endDate: String, $matchIds: [String], $tournIds: [String], $fbOddsTypes: [FBOddsType]!, $fbOddsTypesM: [FBOddsType]!, $inplayOnly: Boolean, $featuredMatchesOnly: Boolean, $frontEndIds: [String], $earlySettlementOnly: Boolean, $showAllMatch: Boolean) {
+    matches(startIndex: $startIndex,endIndex: $endIndex, startDate: $startDate, endDate: $endDate, matchIds: $matchIds, tournIds: $tournIds, fbOddsTypes: $fbOddsTypesM, inplayOnly: $inplayOnly, featuredMatchesOnly: $featuredMatchesOnly, frontEndIds: $frontEndIds, earlySettlementOnly: $earlySettlementOnly, showAllMatch: $showAllMatch) {
+      id
+      frontEndId
+      matchDate
+      kickOffTime
+      status
+      updateAt
+      sequence
+      esIndicatorEnabled
+      homeTeam {
+        id
+        name_en
+        name_ch
+      }
+      awayTeam {
+        id
+        name_en
+        name_ch
+      }
+      tournament {
+        id
+        frontEndId
+        nameProfileId
+        isInteractiveServiceAvailable
+        code
+        name_en
+        name_ch
+      }
+      isInteractiveServiceAvailable
+      inplayDelay
+      venue {
+        code
+        name_en
+        name_ch
+      }
+      tvChannels {
+        code
+        name_en
+        name_ch
+      }
+      liveEvents {
+        id
+        code
+      }
+      featureStartTime
+      featureMatchSequence
+      poolInfo {
+        normalPools
+        inplayPools
+        sellingPools
+        ntsInfo
+        entInfo
+        definedPools
+      }
+      runningResult {
+        homeScore
+        awayScore
+        corner
+        homeCorner
+        awayCorner
+      }
+      runningResultExtra {
+        homeScore
+        awayScore
+        corner
+        homeCorner
+        awayCorner
+      }
+      adminOperation {
+        remark {
+          typ
+        }
+      }
+      foPools(fbOddsTypes: $fbOddsTypes) {
+        id
+        status
+        oddsType
+        instNo
+        inplay
+        name_ch
+        name_en
+        updateAt
+        expectedSuspendDateTime
+        lines {
+          lineId
+          status
+          condition
+          main
+          combinations {
+            combId
+            str
+            status
+            offerEarlySettlement
+            currentOdds
+            selections {
+              selId
+              str
+              name_ch
+              name_en
+            }
+          }
+        }
+      }
+    }
+  }
+"""
+
+# Valid per-page odds-type lists the endpoint accepts (bet.hkjc.com page switch).
+# A custom mix such as HDC+HAD+HHA+HIL is rejected with
+# "Invalid queration arguments".
+ODDS_TYPE_PAGES: dict[str, tuple[str, ...]] = {
+    "HAD": ("HAD", "EHA"),
+    "EHA": ("HAD", "EHA"),
+    "HDC": ("HDC", "EDC"),
+    "EDC": ("HDC", "EDC"),
+    "HHA": ("HHA", "EHH"),
+    "EHH": ("HHA", "EHH"),
+    "HIL": ("HIL", "EHL"),
+    "EHL": ("HIL", "EHL"),
+}
 
 DEFAULT_HEADERS = {
     "Content-Type": "application/json",
@@ -54,87 +178,6 @@ DEFAULT_HEADERS = {
     "sec-fetch-site": "same-site",
 }
 
-MATCH_LIST_QUERY = """
-query matchList(
-  $startIndex: Int,
-  $endIndex: Int,
-  $startDate: String,
-  $endDate: String,
-  $matchIds: [String],
-  $tournIds: [String],
-  $fbOddsTypes: [FBOddsType]!,
-  $fbOddsTypesM: [FBOddsType]!,
-  $inplayOnly: Boolean,
-  $featuredMatchesOnly: Boolean,
-  $frontEndIds: [String],
-  $earlySettlementOnly: Boolean,
-  $showAllMatch: Boolean
-) {
-  matches(
-    startIndex: $startIndex
-    endIndex: $endIndex
-    startDate: $startDate
-    endDate: $endDate
-    matchIds: $matchIds
-    tournIds: $tournIds
-    fbOddsTypes: $fbOddsTypes
-    fbOddsTypesM: $fbOddsTypesM
-    inplayOnly: $inplayOnly
-    featuredMatchesOnly: $featuredMatchesOnly
-    frontEndIds: $frontEndIds
-    earlySettlementOnly: $earlySettlementOnly
-    showAllMatch: $showAllMatch
-  ) {
-    id
-    frontEndId
-    matchDate
-    kickOffTime
-    status
-    inplay
-    tournament {
-      id
-      code
-      name_en
-      name_ch
-    }
-    homeTeam {
-      id
-      name_en
-      name_ch
-    }
-    awayTeam {
-      id
-      name_en
-      name_ch
-    }
-    foPools(fbOddsTypes: $fbOddsTypes, fbOddsTypesM: $fbOddsTypesM) {
-      id
-      oddsType
-      name_ch
-      inplay
-      status
-      updateAt
-      lines {
-        lineId
-        condition
-        combinations {
-          str
-          currentOdds
-          status
-          offerEarlySettlement
-          selections {
-            selId
-            str
-            name_ch
-            name_en
-          }
-        }
-      }
-    }
-  }
-}
-""".strip()
-
 
 def log(msg: str) -> None:
     print(msg, flush=True)
@@ -147,6 +190,47 @@ def redact(err: str) -> str:
     return err
 
 
+def normalize_date(value: str | None) -> str | None:
+    """Accept YYYY-MM-DD or YYYYMMDD; send the YYYYMMDD form the endpoint expects."""
+    if not value:
+        return None
+    compact = value.strip().replace("-", "")
+    if len(compact) != 8 or not compact.isdigit():
+        raise ValueError(f"invalid date {value!r}; use YYYY-MM-DD or YYYYMMDD")
+    return compact
+
+
+def page_groups_for(odds_types: list[str]) -> list[tuple[str, ...]]:
+    groups: list[tuple[str, ...]] = []
+    seen: set[tuple[str, ...]] = set()
+    for typ in odds_types:
+        key = typ.strip().upper()
+        if not key:
+            continue
+        group = ODDS_TYPE_PAGES.get(key)
+        if group is None:
+            raise RuntimeError(
+                f"No known HKJC page combination for odds type {key}. "
+                "The endpoint only accepts specific per-page lists "
+                f"(for example HAD+EHA, HDC+EDC, HHA+EHH, HIL+EHL)."
+            )
+        if group not in seen:
+            seen.add(group)
+            groups.append(group)
+    if not groups:
+        raise RuntimeError("No odds types requested")
+    return groups
+
+
+def raise_for_hkjc_response(resp: requests.Response) -> None:
+    if resp.status_code == 200:
+        return
+    body = (resp.text or "").strip().replace("\n", " ")
+    if len(body) > 500:
+        body = body[:500] + "..."
+    raise RuntimeError(f"HKJC GraphQL HTTP {resp.status_code}: {redact(body)}")
+
+
 def fetch_hkjc_matches(
     odds_types: list[str],
     start_date: str | None = None,
@@ -157,11 +241,10 @@ def fetch_hkjc_matches(
     end_index: int = 100,
     timeout: int = 20,
 ) -> list[dict[str, Any]]:
-    """Send OPTIONS preflight + GraphQL POST request to HKJC."""
+    """POST one whitelist-valid matchList request for a single page combination."""
     session = requests.Session()
     session.headers.update(DEFAULT_HEADERS)
 
-    # Simulate browser CORS preflight check
     try:
         session.options(
             HKJC_GRAPHQL_URL,
@@ -197,16 +280,78 @@ def fetch_hkjc_matches(
     }
 
     resp = session.post(HKJC_GRAPHQL_URL, json=payload, timeout=timeout)
-    resp.raise_for_status()
-    data = resp.json()
+    raise_for_hkjc_response(resp)
+    try:
+        data = resp.json()
+    except json.JSONDecodeError as exc:
+        raise RuntimeError("HKJC GraphQL returned non-JSON body") from exc
 
     if "errors" in data and data["errors"]:
-        raise RuntimeError(f"HKJC GraphQL returned errors: {json.dumps(data['errors'], ensure_ascii=False)}")
+        raise RuntimeError(
+            f"HKJC GraphQL returned errors: {json.dumps(data['errors'], ensure_ascii=False)}"
+        )
 
     matches = data.get("data", {}).get("matches")
     if matches is None:
         return []
     return matches
+
+
+def fetch_all_odds_pages(
+    requested_types: list[str],
+    start_date: str | None = None,
+    end_date: str | None = None,
+    featured_only: bool = False,
+    inplay_only: bool = False,
+    retries: int = 3,
+    page_pause: float = 2.0,
+) -> list[dict[str, Any]]:
+    """Fetch each required page combination and merge foPools by match id."""
+    groups = page_groups_for(requested_types)
+    merged: dict[str, dict[str, Any]] = {}
+    for i, group in enumerate(groups):
+        if i and page_pause > 0:
+            time.sleep(page_pause)
+        last_err: Exception | None = None
+        matches: list[dict[str, Any]] = []
+        for attempt in range(1, retries + 1):
+            try:
+                matches = fetch_hkjc_matches(
+                    odds_types=list(group),
+                    start_date=start_date,
+                    end_date=end_date,
+                    featured_only=featured_only,
+                    inplay_only=inplay_only,
+                )
+                last_err = None
+                break
+            except Exception as exc:
+                last_err = exc
+                log(f"[Attempt {attempt}/{retries}] { '+'.join(group) }: {redact(str(exc))}")
+                if attempt < retries:
+                    time.sleep(2 * attempt)
+        if last_err is not None:
+            raise RuntimeError(
+                f"Failed to fetch HKJC odds for { '+'.join(group) } "
+                f"after {retries} attempts: {redact(str(last_err))}"
+            ) from last_err
+        log(f"[OK] page {'+'.join(group)} matches={len(matches)}")
+        for match in matches:
+            mid = str(match.get("id") or "")
+            if not mid:
+                continue
+            if mid not in merged:
+                merged[mid] = match
+                continue
+            existing_pools = list(merged[mid].get("foPools") or [])
+            seen_ids = {pool.get("id") for pool in existing_pools}
+            for pool in match.get("foPools") or []:
+                if pool.get("id") in seen_ids:
+                    continue
+                existing_pools.append(pool)
+                seen_ids.add(pool.get("id"))
+            merged[mid]["foPools"] = existing_pools
+    return list(merged.values())
 
 
 def flatten_odds_rows(matches: list[dict[str, Any]], fetched_at_hkt: str) -> list[dict[str, Any]]:
@@ -317,6 +462,9 @@ def write_csv(rows: list[dict[str, Any]], output_path: Path) -> None:
 
 
 def drive_service():
+    from google.oauth2 import service_account
+    from googleapiclient.discovery import build
+
     raw = os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON", "").strip()
     if not raw:
         raise RuntimeError("GOOGLE_SERVICE_ACCOUNT_JSON is missing")
@@ -351,6 +499,8 @@ def find_file_id(service, folder_id: str, name: str) -> str | None:
 
 
 def upload_csv(service, folder_id: str, path: Path) -> None:
+    from googleapiclient.http import MediaIoBaseUpload
+
     data = path.read_bytes()
     media = MediaIoBaseUpload(BytesIO(data), mimetype="text/csv", resumable=False)
     file_id = find_file_id(service, folder_id, path.name)
@@ -397,6 +547,11 @@ def parse_args() -> argparse.Namespace:
         help="Filename for the overwritten latest snapshot CSV (default: hkjc_latest_odds.csv).",
     )
     parser.add_argument("--retries", type=int, default=3, help="Number of retries on request error.")
+    parser.add_argument(
+        "--skip-upload",
+        action="store_true",
+        help="Write CSVs only; skip Google Drive upload (for local proof).",
+    )
     return parser.parse_args()
 
 
@@ -406,27 +561,24 @@ def main() -> int:
     fetched_at_str = now_hkt.strftime("%Y-%m-%d %H:%M:%S+08:00")
     stamp = now_hkt.strftime("%Y%m%d_%H%M")
 
-    last_err: Exception | None = None
-    matches: list[dict[str, Any]] = []
-    for attempt in range(1, args.retries + 1):
-        try:
-            matches = fetch_hkjc_matches(
-                odds_types=args.odds_types,
-                start_date=args.start_date,
-                end_date=args.end_date,
-                featured_only=args.featured_only,
-                inplay_only=args.inplay_only,
-            )
-            last_err = None
-            break
-        except Exception as exc:
-            last_err = exc
-            log(f"[Attempt {attempt}/{args.retries}] Error: {redact(str(exc))}")
-            if attempt < args.retries:
-                time.sleep(2 * attempt)
+    try:
+        start_date = normalize_date(args.start_date)
+        end_date = normalize_date(args.end_date)
+    except ValueError as exc:
+        log(f"[ABORT] {exc}")
+        return 2
 
-    if last_err is not None:
-        log(f"[ABORT] Failed to fetch HKJC odds after {args.retries} attempts: {redact(str(last_err))}")
+    try:
+        matches = fetch_all_odds_pages(
+            requested_types=args.odds_types,
+            start_date=start_date,
+            end_date=end_date,
+            featured_only=args.featured_only,
+            inplay_only=args.inplay_only,
+            retries=args.retries,
+        )
+    except Exception as exc:
+        log(f"[ABORT] {redact(str(exc))}")
         return 1
 
     rows = flatten_odds_rows(matches, fetched_at_str)
@@ -444,10 +596,19 @@ def main() -> int:
         log("[ABORT] CSV files were not written")
         return 2
 
+    type_counts: dict[str, int] = {}
+    for row in rows:
+        typ = row.get("odds_type") or "?"
+        type_counts[typ] = type_counts.get(typ, 0) + 1
     log(
-        f"[{fetched_at_str}] Fetched {len(matches)} matches, {len(rows)} odds rows -> "
+        f"[{fetched_at_str}] Fetched {len(matches)} matches, {len(rows)} odds rows "
+        f"by_type={dict(sorted(type_counts.items()))} -> "
         f"{latest_path.name} (archived: {archive_path.name})"
     )
+
+    if args.skip_upload:
+        log("[SKIP] Drive upload skipped")
+        return 0
 
     try:
         service = drive_service()
