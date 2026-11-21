@@ -2,6 +2,7 @@ name: Sync HKJC odds
 
 on:
   schedule:
+    # Re-registered 2026-11-21 23:37 HKT to force GitHub to pick up the cron.
     # Weekend peak: Sat 19:00–Sun 06:30 and Sun 19:00–Mon 06:30 HKT
     - cron: "*/30 11-22 * * 6,0"
     # Midweek UCL/UEL: Wed, Thu, Fri 01:00–06:30 HKT
