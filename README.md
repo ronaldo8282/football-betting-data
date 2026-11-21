@@ -18,6 +18,8 @@ This workflow covers six domestic leagues (E0, E1, SP1, D1, I1, F1) and the last
 
 A second workflow, **Sync HKJC odds**, fetches live HKJC football odds (HDC, HAD, HHA, HIL) from the unofficial GraphQL endpoint `https://info.cld.hkjc.com/graphql/base/` and **appends** those rows to the history spreadsheet [`HKJC_Odds_History`](https://docs.google.com/spreadsheets/d/1ib79ZHnA9IdrGVpCtTQ0YV2HKsYjJesjxCg9ZyADKvU/edit) in [`HKJC_Odds`](https://drive.google.com/drive/folders/1oDNN5N8gYEUZeQLIRqjHPwScGzF60EFM). Each run adds a new snapshot (with `fetched_at_hkt`); previous rows are kept. The job does not upload or create Drive CSV files.
 
+Only odds from the five major leagues (EPL, SFL, GSL, ISA, FFL) plus UEFA Champions League and UEFA Europa League are kept. The job still fetches the full HKJC pages, then filters before writing local CSVs and appending to the Sheet. English Championship, other divisions, and UEFA Europa Conference League are excluded. If a run has no allow-list matches, it exits successfully without appending.
+
 This workflow is **manual only** (`workflow_dispatch`). It has no schedule until a successful proof run. The football-data.co.uk Monday/Thursday 14:00 HKT schedule is unchanged. It reuses the same repository secret `GOOGLE_SERVICE_ACCOUNT_JSON`.
 
 ### Manual run

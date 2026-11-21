@@ -14,6 +14,7 @@ import json
 import os
 import sys
 import time
+from collections import Counter
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import Any
@@ -60,6 +61,75 @@ SECRET_NEEDLES = (
     "Authorization",
     "GOOGLE_SERVICE_ACCOUNT_JSON",
 )
+
+# Allow-list: five major domestic leagues plus UCL/UEL when those matches are offered.
+# Codes EPL/SFL/GSL/ISA/FFL are from live 2026-11-21 HKJC snapshots.
+# UCL and UEC are the official HKJC leagueShortName values in the same codebook
+# (wululoo/hkjc-odds-crawler 2019 notebook: UCL="UE Champions", UEC="UE Cup").
+# UCL/UEL fixtures were absent from the Saturday snapshot, so name matching is
+# also used and must not treat English/Australian Championship or Conference as hits.
+ALLOWED_TOURNAMENT_CODES = frozenset(
+    {
+        "EPL",  # English Premier League / 英格蘭超級聯賽
+        "SFL",  # Spanish Division 1 / La Liga / 西班牙甲組聯賽
+        "GSL",  # German Division 1 / Bundesliga / 德國甲組聯賽
+        "ISA",  # Italian Division 1 / Serie A / 意大利甲組聯賽
+        "FFL",  # French Division 1 / Ligue 1 / 法國甲組聯賽
+        "UCL",  # UEFA Champions League
+        "UEC",  # UEFA Cup / Europa League
+    }
+)
+
+
+def _norm_en(value: str) -> str:
+    return " ".join((value or "").casefold().split())
+
+
+def is_allowed_tournament(code: str, name_en: str, name_ch: str) -> bool:
+    code_u = (code or "").strip().upper()
+    if code_u in ALLOWED_TOURNAMENT_CODES:
+        return True
+    en = _norm_en(name_en)
+    ch = (name_ch or "").strip()
+    if "conference" in en or "歐協" in ch or "歐洲協會" in ch:
+        return False
+    if "女子" in ch and ("歐洲聯賽冠軍" in ch or "歐冠" in ch or "歐霸" in ch or "歐羅巴" in ch):
+        return False
+    if "women" in en and ("champions league" in en or "europa league" in en):
+        return False
+    if "asian champions" in en or "afc champions" in en or "亞冠" in ch or "亞洲冠軍" in ch:
+        return False
+    if "champions league" in en or "歐洲聯賽冠軍盃" in ch or "歐冠" in ch:
+        return True
+    if "europa league" in en or "歐霸盃" in ch or "歐羅巴聯賽" in ch or "歐霸" in ch:
+        return True
+    return False
+
+
+def filter_allowed_rows(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    kept: list[dict[str, Any]] = []
+    seen: Counter[str] = Counter()
+    kept_counts: Counter[str] = Counter()
+    dropped_counts: Counter[str] = Counter()
+    name_only: set[tuple[str, str, str]] = set()
+    for row in rows:
+        code = (row.get("tournament_code") or "").strip() or "?"
+        en = row.get("tournament_en") or ""
+        ch = row.get("tournament_ch") or ""
+        seen[code] += 1
+        if is_allowed_tournament(code, en, ch):
+            kept.append(row)
+            kept_counts[code] += 1
+            if code.upper() not in ALLOWED_TOURNAMENT_CODES:
+                name_only.add((code, en, ch))
+        else:
+            dropped_counts[code] += 1
+    log(f"[FILTER] seen={len(rows)} by_code={dict(sorted(seen.items()))}")
+    log(f"[FILTER] kept={len(kept)} by_code={dict(sorted(kept_counts.items()))}")
+    log(f"[FILTER] dropped={sum(dropped_counts.values())} by_code={dict(sorted(dropped_counts.items()))}")
+    if name_only:
+        log(f"[FILTER] kept by name (code not in allow-list): {sorted(name_only)}")
+    return kept
 
 # Official matchList query used by the current HKJC frontend / hkjc-api
 # footballMatchesQuery. The endpoint whitelists query text; do not reformat.
@@ -618,7 +688,8 @@ def main() -> int:
         log(f"[ABORT] {redact(str(exc))}")
         return 1
 
-    rows = flatten_odds_rows(matches, fetched_at_str)
+    fetched_rows = flatten_odds_rows(matches, fetched_at_str)
+    rows = filter_allowed_rows(fetched_rows)
     out_dir = Path(args.out_dir)
     archive_path = out_dir / f"hkjc_odds_{stamp}.csv"
     latest_path = out_dir / args.latest_name
@@ -638,13 +709,18 @@ def main() -> int:
         typ = row.get("odds_type") or "?"
         type_counts[typ] = type_counts.get(typ, 0) + 1
     log(
-        f"[{fetched_at_str}] Fetched {len(matches)} matches, {len(rows)} odds rows "
+        f"[{fetched_at_str}] Fetched {len(matches)} matches, "
+        f"{len(fetched_rows)} odds rows, kept {len(rows)} allow-list rows "
         f"by_type={dict(sorted(type_counts.items()))} -> "
         f"{latest_path.name} (archived: {archive_path.name})"
     )
 
     if args.skip_upload:
         log("[SKIP] Sheet append skipped")
+        return 0
+
+    if not rows:
+        log("[SYNC SUCCESS] no allow-list rows; Sheet append skipped")
         return 0
 
     try:
@@ -656,7 +732,7 @@ def main() -> int:
 
     log(
         f"[SYNC SUCCESS] {fetched_at_str} matches={len(matches)} "
-        f"rows={len(rows)} appended={appended}"
+        f"fetched_rows={len(fetched_rows)} kept={len(rows)} appended={appended}"
     )
     return 0
 
