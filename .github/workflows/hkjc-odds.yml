@@ -1,7 +1,18 @@
 name: Sync HKJC odds
 
 on:
+  schedule:
+    # Weekend peak: Sat 19:00–Sun 06:30 and Sun 19:00–Mon 06:30 HKT
+    - cron: "*/30 11-22 * * 6,0"
+    # Midweek UCL/UEL: Wed, Thu, Fri 01:00–06:30 HKT
+    - cron: "*/30 17-22 * * 2,3,4"
+    # Weekday opening checks: Mon–Fri 12:00 and 18:00 HKT
+    - cron: "0 4,10 * * 1-5"
   workflow_dispatch:
+
+concurrency:
+  group: sync-hkjc-odds
+  cancel-in-progress: false
 
 permissions:
   contents: read
