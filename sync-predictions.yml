@@ -1,0 +1,61 @@
+name: Sync predictions.json
+
+# Regenerates web/predictions.json from the Google Sheets betting tracker
+# and commits it when it changed, so the Cloudflare Pages site always
+# shows fresh data without manual work. The Worker serves this file via
+# https://match-prediction-api.ronaldo8282.workers.dev/predictions.json
+# (15-min edge cache).
+#
+# Schedule mirrors Sync HKJC odds: matches settle in the evenings, so
+# check every 30 minutes 19:00-06:30 HKT on weekends, 01:00-06:30 HKT
+# Wed/Thu/Fri, plus 12:00 and 18:00 HKT on weekdays for new picks.
+# (~400 runs/month, well inside the free Actions minutes for a private repo.)
+
+on:
+  schedule:
+    # Weekend: Sat 19:00-Sun 06:30 and Sun 19:00-Mon 06:30 HKT
+    - cron: "*/30 11-22 * * 6,0"
+    # Midweek: Wed, Thu, Fri 01:00-06:30 HKT
+    - cron: "*/30 17-22 * * 2,3,4"
+    # Weekday checks: Mon-Fri 12:00 and 18:00 HKT
+    - cron: "0 4,10 * * 1-5"
+  workflow_dispatch:
+
+concurrency:
+  group: sync-predictions
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Regenerate predictions.json from tracker
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: python scripts/sync_predictions.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add web/predictions.json
+          if git diff --cached --quiet; then
+            echo "No changes to predictions.json"
+          else
+            git commit -m "Sync predictions.json from betting tracker"
+            git push
+          fi
