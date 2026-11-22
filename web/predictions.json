@@ -3,33 +3,33 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-23 00:09 HKT",
+  "last_updated": "2026-11-23 03:03 HKT",
   "date_range": "2026-11-17 to 2026-11-24",
   "month": "2026-11",
   "stats": {
     "total_bets": 20,
-    "settled": 16,
-    "pending": 4,
+    "settled": 17,
+    "pending": 3,
     "wins": 11,
     "pushes": 0,
-    "losses": 5,
-    "hit_rate_pct": 68.75,
+    "losses": 6,
+    "hit_rate_pct": 64.71,
     "total_stake_units": 24.5,
-    "settled_stake_units": 19.5,
-    "pending_stake_units": 5.0,
-    "net_profit_units": 6.3575,
-    "roi_all_pct": 25.95,
-    "roi_settled_pct": 32.6,
+    "settled_stake_units": 21.0,
+    "pending_stake_units": 3.5,
+    "net_profit_units": 4.8575,
+    "roi_all_pct": 19.83,
+    "roi_settled_pct": 23.13,
     "by_confidence": {
       "4_star": {
         "bets": 9,
-        "settled": 7,
+        "settled": 8,
         "wins": 5,
-        "hit_rate_pct": 71.43,
+        "hit_rate_pct": 62.5,
         "stake_units": 13.5,
-        "settled_stake_units": 10.5,
-        "net_profit_units": 3.9675,
-        "roi_settled_pct": 37.79
+        "settled_stake_units": 12.0,
+        "net_profit_units": 2.4675,
+        "roi_settled_pct": 20.56
       },
       "3_star": {
         "bets": 11,
@@ -52,10 +52,10 @@
       },
       "英格蘭超級聯賽": {
         "bets": 7,
-        "settled": 5,
+        "settled": 6,
         "wins": 4,
         "stake_units": 9.0,
-        "net_profit_units": 3.735
+        "net_profit_units": 2.235
       },
       "西班牙甲組聯賽": {
         "bets": 3,
@@ -122,10 +122,10 @@
       {
         "date": "2026-11-23",
         "bets": 2,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 2.5,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 6.3575
+        "net_profit_units": -1.5,
+        "cumulative_profit_units": 4.8575
       },
       {
         "date": "2026-11-24",
@@ -133,7 +133,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 6.3575
+        "cumulative_profit_units": 4.8575
       }
     ]
   },
@@ -608,14 +608,14 @@
       "confidence": "4星",
       "confidence_stars": 4,
       "stake_units": 1.5,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "4-0",
+      "result": "輸",
+      "profit_units": -1.5,
+      "status": "settled",
       "reasoning": "【70/30泊松＋新帥效應修正】泊松算出兩隊總預期入球僅2.72球，3.25球以下機率達71.0%；曼聯新帥普捷天奴(Mauricio Pochettino)作客晏菲路首戰料先求穩守，且缺班捷文·施斯高(Benjamin Šeško)、馬克斯·拉舒福特(Marcus Rashford)及卡路士·巴利巴(Carlos Baleba)。【賽前33分鐘首發覆核 23:56 HKT】官方Starting XI公佈：利物浦維吉爾·雲迪克(Virgil van Dijk)及多米尼克·蘇保斯拉爾(Dominik Szoboszlai)正選，但賴恩·格拉芬貝治(Ryan Gravenberch)與高迪·加普(Cody Gakpo)缺陣，起用小將里奧·恩古莫哈(Rio Ngumoha)；曼聯新帥普捷天奴果斷將哈利·馬古尼(Harry Maguire)貶為後備，改派馬泰斯·迪歷特(Matthijs de Ligt)拍利辛度·馬天尼斯(Lisandro Martínez)及萊尼·約羅(Leny Yoro)，並起用柏德烈·多古(Patrick Dorgu)增強機動性與回防紀律。馬會3.0/3.5細盤維持1.85（主勝1.62升至1.66，23:41 HKT），完全符合穩守預期，維持原推薦。",
       "reasoning_display": "【根據預測模型】根據預測模型算出兩隊總預期入球僅2.72球，3.25球以下機率達71.0%；曼聯新帥普捷天奴(Mauricio Pochettino)作客晏菲路首戰料先求穩守，且缺班捷文·施斯高(Benjamin Šeško)、馬克斯·拉舒福特(Marcus Rashford)及卡路士·巴利巴(Carlos Baleba)。【賽前33分鐘首發覆核 23:56 HKT】官方Starting XI公佈：利物浦維吉爾·雲迪克(Virgil van Dijk)及多米尼克·蘇保斯拉爾(Dominik Szoboszlai)正選，但賴恩·格拉芬貝治(Ryan Gravenberch)與高迪·加普(Cody Gakpo)缺陣，起用小將里奧·恩古莫哈(Rio Ngumoha)；曼聯新帥普捷天奴果斷將哈利·馬古尼(Harry Maguire)貶為後備，改派馬泰斯·迪歷特(Matthijs de Ligt)拍利辛度·馬天尼斯(Lisandro Martínez)及萊尼·約羅(Leny Yoro)，並起用柏德烈·多古(Patrick Dorgu)增強機動性與回防紀律。3.0/3.5細盤維持1.85（主勝1.62升至1.66，23:41 HKT），完全符合穩守預期，維持原推薦。",
-      "settlement_note": null,
-      "updated_at": "2026-11-22 23:56 HKT",
+      "settlement_note": "利物浦主場4-0大勝曼聯（蘇保斯拿爾10分鐘、獲斯13分鐘、尼干莫夏66分鐘、文奴斯82分鐘；約羅8分鐘紅牌），全場4球，細3.0/3.5全輸（-1.5單位）。",
+      "updated_at": "2026-11-23 03:03 HKT",
       "model": "Gemini"
     },
     {
@@ -756,7 +756,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 2 of 16 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 3 of 17 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
