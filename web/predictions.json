@@ -3,33 +3,33 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-23 03:03 HKT",
+  "last_updated": "2026-11-23 04:00 HKT",
   "date_range": "2026-11-17 to 2026-11-24",
   "month": "2026-11",
   "stats": {
     "total_bets": 20,
-    "settled": 17,
-    "pending": 3,
+    "settled": 18,
+    "pending": 2,
     "wins": 11,
     "pushes": 0,
-    "losses": 6,
-    "hit_rate_pct": 64.71,
+    "losses": 7,
+    "hit_rate_pct": 61.11,
     "total_stake_units": 24.5,
-    "settled_stake_units": 21.0,
-    "pending_stake_units": 3.5,
-    "net_profit_units": 4.8575,
-    "roi_all_pct": 19.83,
-    "roi_settled_pct": 23.13,
+    "settled_stake_units": 22.5,
+    "pending_stake_units": 2.0,
+    "net_profit_units": 3.3575,
+    "roi_all_pct": 13.7,
+    "roi_settled_pct": 14.92,
     "by_confidence": {
       "4_star": {
         "bets": 9,
-        "settled": 8,
+        "settled": 9,
         "wins": 5,
-        "hit_rate_pct": 62.5,
+        "hit_rate_pct": 55.56,
         "stake_units": 13.5,
-        "settled_stake_units": 12.0,
-        "net_profit_units": 2.4675,
-        "roi_settled_pct": 20.56
+        "settled_stake_units": 13.5,
+        "net_profit_units": 0.9675,
+        "roi_settled_pct": 7.17
       },
       "3_star": {
         "bets": 11,
@@ -66,10 +66,10 @@
       },
       "德國甲組聯賽": {
         "bets": 3,
-        "settled": 2,
+        "settled": 3,
         "wins": 1,
         "stake_units": 4.0,
-        "net_profit_units": -0.59
+        "net_profit_units": -2.09
       },
       "法國甲組聯賽": {
         "bets": 1,
@@ -114,10 +114,10 @@
       {
         "date": "2026-11-22",
         "bets": 6,
-        "settled": 5,
+        "settled": 6,
         "stake_units": 7.5,
-        "net_profit_units": 5.025,
-        "cumulative_profit_units": 6.3575
+        "net_profit_units": 3.525,
+        "cumulative_profit_units": 4.8575
       },
       {
         "date": "2026-11-23",
@@ -125,7 +125,7 @@
         "settled": 1,
         "stake_units": 2.5,
         "net_profit_units": -1.5,
-        "cumulative_profit_units": 4.8575
+        "cumulative_profit_units": 3.3575
       },
       {
         "date": "2026-11-24",
@@ -133,7 +133,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 4.8575
+        "cumulative_profit_units": 3.3575
       }
     ]
   },
@@ -698,14 +698,14 @@
       "confidence": "4星",
       "confidence_stars": 4,
       "stake_units": 1.5,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "3-1",
+      "result": "輸",
+      "profit_units": -1.5,
+      "status": "settled",
       "reasoning": "【70/30泊松＋盤口降溫資金流向】馬會平手盤緬恩斯由1.82跌至1.78；泊松算出λ=(1.38, 2.68)，EV高達+32.9%；奧格斯堡近7輪德甲不勝（主場4輪不勝），緬恩斯作客4戰3勝入11球（作客ATS 3贏1輸）且近5次對奧格斯堡4勝1和不敗。【賽前37分鐘首發覆核 21:52 HKT】官方Starting XI公佈：奧格斯堡防線隊長謝菲·高達利奧(Jeffrey Gouweleeuw)最終缺陣大名單，起用小將添·施尼澤(Tim Schnitzer)首次正選；緬恩斯史提芬·普斯(Stefan Posch)正選鎮守防線，前線由謝拉度·碧加(Sheraldo Becker)拍菲利普·迪亞茨(Phillip Tietz)雙箭頭強陣出擊。馬會緬恩斯平手盤0水位進一步跌至1.76（客勝2.20跌至2.06，21:41 HKT），維持原推薦。",
       "reasoning_display": "【根據預測模型】平手盤緬恩斯由1.82跌至1.78；根據預測模型算出期望值高達+32.9%；奧格斯堡近7輪德甲不勝（主場4輪不勝），緬恩斯作客4戰3勝入11球（作客讓球往績 3贏1輸）且近5次對奧格斯堡4勝1和不敗。【賽前37分鐘首發覆核 21:52 HKT】官方Starting XI公佈：奧格斯堡防線隊長謝菲·高達利奧(Jeffrey Gouweleeuw)最終缺陣大名單，起用小將添·施尼澤(Tim Schnitzer)首次正選；緬恩斯史提芬·普斯(Stefan Posch)正選鎮守防線，前線由謝拉度·碧加(Sheraldo Becker)拍菲利普·迪亞茨(Phillip Tietz)雙箭頭強陣出擊。緬恩斯平手盤0水位進一步跌至1.76（客勝2.20跌至2.06，21:41 HKT），維持原推薦。",
-      "settlement_note": null,
-      "updated_at": "2026-11-22 21:52 HKT",
+      "settlement_note": "奧格斯堡主場3-1擊敗緬恩斯（基哥列治19、48分鐘梅開二度，巴亞36分鐘；京士多化51分鐘追一球；奧格斯堡主帥鮑姆43分鐘紅牌），緬恩斯讓0全輸（-1.5單位）。",
+      "updated_at": "2026-11-23 04:00 HKT",
       "model": "Meta AI"
     },
     {
@@ -732,10 +732,10 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【70/30泊松＋傷停落差】馬會國米-1由1.92跌至1.89；泊松算出λ=(1.27, 2.72)，EV +10.5%；阿特蘭大希恩(Isak Hien)、科蘇努(Odilon Kossounou)、貝拉諾瓦(Raoul Bellanova)、哥拉辛歷(Sead Kolašinac)及史卡馬卡(Gianluca Scamacca)多人傷缺，近5輪失12球；國米近15次意甲對賽不敗（9勝6和）。",
-      "reasoning_display": "【根據預測模型】國米-1由1.92跌至1.89；根據預測模型算出期望值 +10.5%；阿特蘭大希恩(Isak Hien)、科蘇努(Odilon Kossounou)、貝拉諾瓦(Raoul Bellanova)、哥拉辛歷(Sead Kolašinac)及史卡馬卡(Gianluca Scamacca)多人傷缺，近5輪失12球；國米近15次意甲對賽不敗（9勝6和）。",
+      "reasoning": "【70/30泊松＋傷停落差】馬會國米-1由1.92跌至1.89；泊松算出λ=(1.27, 2.72)，EV +10.5%；阿特蘭大希恩(Isak Hien)、科蘇努(Odilon Kossounou)、貝拉諾瓦(Raoul Bellanova)、哥拉辛歷(Sead Kolašinac)及史卡馬卡(Gianluca Scamacca)多人傷缺，近5輪失12球；國米近15次意甲對賽不敗（9勝6和）。【賽前45分鐘首發覆核 03:02 HKT】官方Starting XI公佈：阿特蘭大主力中堅伊薩克·希恩(Isak Hien)及奧迪隆·高斯奴(Odilon Kossounou)確認傷缺，高拉辛拿斯(Sead Kolašinac)客串中堅，防線仍受傷兵困擾；國際米蘭馬古斯·杜林(Marcus Thuram)與艾斯波西圖(Pio Esposito)正選攻堅，拿達路·馬天尼斯(Lautaro Martínez)先列後備待命。馬會國米-1水位進一步跌至1.80（客勝低至1.39，02:41 HKT），維持原推薦。",
+      "reasoning_display": "【根據預測模型】國米-1由1.92跌至1.89；根據預測模型算出期望值 +10.5%；阿特蘭大希恩(Isak Hien)、科蘇努(Odilon Kossounou)、貝拉諾瓦(Raoul Bellanova)、哥拉辛歷(Sead Kolašinac)及史卡馬卡(Gianluca Scamacca)多人傷缺，近5輪失12球；國米近15次意甲對賽不敗（9勝6和）。【賽前45分鐘首發覆核 03:02 HKT】官方Starting XI公佈：阿特蘭大主力中堅伊薩克·希恩(Isak Hien)及奧迪隆·高斯奴(Odilon Kossounou)確認傷缺，高拉辛拿斯(Sead Kolašinac)客串中堅，防線仍受傷兵困擾；國際米蘭馬古斯·杜林(Marcus Thuram)與艾斯波西圖(Pio Esposito)正選攻堅，拿達路·馬天尼斯(Lautaro Martínez)先列後備待命。國米-1水位進一步跌至1.80（客勝低至1.39，02:41 HKT），維持原推薦。",
       "settlement_note": null,
-      "updated_at": null,
+      "updated_at": "2026-11-23 03:02 HKT",
       "model": "Gemini"
     }
   ],
@@ -756,7 +756,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 3 of 17 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 4 of 18 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
