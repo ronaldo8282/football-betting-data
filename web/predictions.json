@@ -3,33 +3,33 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-22 23:56 HKT",
+  "last_updated": "2026-11-23 00:09 HKT",
   "date_range": "2026-11-17 to 2026-11-24",
   "month": "2026-11",
   "stats": {
     "total_bets": 20,
-    "settled": 15,
-    "pending": 5,
-    "wins": 10,
+    "settled": 16,
+    "pending": 4,
+    "wins": 11,
     "pushes": 0,
     "losses": 5,
-    "hit_rate_pct": 66.67,
+    "hit_rate_pct": 68.75,
     "total_stake_units": 24.5,
-    "settled_stake_units": 18.0,
-    "pending_stake_units": 6.5,
-    "net_profit_units": 5.2025,
-    "roi_all_pct": 21.23,
-    "roi_settled_pct": 28.9,
+    "settled_stake_units": 19.5,
+    "pending_stake_units": 5.0,
+    "net_profit_units": 6.3575,
+    "roi_all_pct": 25.95,
+    "roi_settled_pct": 32.6,
     "by_confidence": {
       "4_star": {
         "bets": 9,
-        "settled": 6,
-        "wins": 4,
-        "hit_rate_pct": 66.67,
+        "settled": 7,
+        "wins": 5,
+        "hit_rate_pct": 71.43,
         "stake_units": 13.5,
-        "settled_stake_units": 9.0,
-        "net_profit_units": 2.8125,
-        "roi_settled_pct": 31.25
+        "settled_stake_units": 10.5,
+        "net_profit_units": 3.9675,
+        "roi_settled_pct": 37.79
       },
       "3_star": {
         "bets": 11,
@@ -52,10 +52,10 @@
       },
       "英格蘭超級聯賽": {
         "bets": 7,
-        "settled": 4,
-        "wins": 3,
+        "settled": 5,
+        "wins": 4,
         "stake_units": 9.0,
-        "net_profit_units": 2.58
+        "net_profit_units": 3.735
       },
       "西班牙甲組聯賽": {
         "bets": 3,
@@ -114,10 +114,10 @@
       {
         "date": "2026-11-22",
         "bets": 6,
-        "settled": 4,
+        "settled": 5,
         "stake_units": 7.5,
-        "net_profit_units": 3.87,
-        "cumulative_profit_units": 5.2025
+        "net_profit_units": 5.025,
+        "cumulative_profit_units": 6.3575
       },
       {
         "date": "2026-11-23",
@@ -125,7 +125,7 @@
         "settled": 0,
         "stake_units": 2.5,
         "net_profit_units": 0,
-        "cumulative_profit_units": 5.2025
+        "cumulative_profit_units": 6.3575
       },
       {
         "date": "2026-11-24",
@@ -133,7 +133,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 5.2025
+        "cumulative_profit_units": 6.3575
       }
     ]
   },
@@ -578,14 +578,14 @@
       "confidence": "4星",
       "confidence_stars": 4,
       "stake_units": 1.5,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-0",
+      "result": "贏",
+      "profit_units": 1.155,
+      "status": "settled",
       "reasoning": "【100/0泊松(升班馬)＋主場ATS 4贏1贏半0輸】泊松算出侯城+1.25全贏43.7%+贏半24.1%（合計67.8%不全輸，EV +10.68%）；侯城迎回莫哈末·貝路美(Mohamed Belloumi)及諾貝爾·文迪(Nobel Mendy)，白禮頓缺三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)。【賽前35分鐘首發覆核 21:25 HKT】官方Starting XI公佈：侯城關鍵核心莫哈末·貝路美(Mohamed Belloumi)及諾貝爾·文迪(Nobel Mendy)均正選上陣，馬特·克魯克斯(Matt Crooks)亦復出；白禮頓續缺三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)，前線由佐真尼奧·魯達(Georginio Rutter)掛帥。馬會侯城+1/+1.5水位微升至1.81、和局由4.30跌至4.00（21:11 HKT），維持原推薦。",
       "reasoning_display": "【根據預測模型】根據預測模型算出侯城+1.25全贏43.7%+贏半24.1%（合計67.8%不全輸，期望值 +10.68%）；侯城迎回莫哈末·貝路美(Mohamed Belloumi)及諾貝爾·文迪(Nobel Mendy)，白禮頓缺三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)。【賽前35分鐘首發覆核 21:25 HKT】官方Starting XI公佈：侯城關鍵核心莫哈末·貝路美(Mohamed Belloumi)及諾貝爾·文迪(Nobel Mendy)均正選上陣，馬特·克魯克斯(Matt Crooks)亦復出；白禮頓續缺三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)，前線由佐真尼奧·魯達(Georginio Rutter)掛帥。侯城+1/+1.5水位微升至1.81、和局由4.30跌至4.00（21:11 HKT），維持原推薦。",
-      "settlement_note": null,
-      "updated_at": "2026-11-22 21:25 HKT",
+      "settlement_note": "侯城主場2-0擊敗白禮頓（麥般尼補時92、95連入兩球），受讓+1/+1.5全贏（+1.155單位）。",
+      "updated_at": "2026-11-23 00:09 HKT",
       "model": "Meta AI"
     },
     {
@@ -756,7 +756,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 1 of 15 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 2 of 16 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
