@@ -3,23 +3,23 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-22 07:45 HKT",
+  "last_updated": "2026-11-22 23:56 HKT",
   "date_range": "2026-11-17 to 2026-11-24",
   "month": "2026-11",
   "stats": {
     "total_bets": 20,
-    "settled": 14,
-    "pending": 6,
-    "wins": 9,
+    "settled": 15,
+    "pending": 5,
+    "wins": 10,
     "pushes": 0,
     "losses": 5,
-    "hit_rate_pct": 64.29,
+    "hit_rate_pct": 66.67,
     "total_stake_units": 24.5,
-    "settled_stake_units": 17.0,
-    "pending_stake_units": 7.5,
-    "net_profit_units": 4.4225,
-    "roi_all_pct": 18.05,
-    "roi_settled_pct": 26.01,
+    "settled_stake_units": 18.0,
+    "pending_stake_units": 6.5,
+    "net_profit_units": 5.2025,
+    "roi_all_pct": 21.23,
+    "roi_settled_pct": 28.9,
     "by_confidence": {
       "4_star": {
         "bets": 9,
@@ -33,13 +33,13 @@
       },
       "3_star": {
         "bets": 11,
-        "settled": 8,
-        "wins": 5,
-        "hit_rate_pct": 62.5,
+        "settled": 9,
+        "wins": 6,
+        "hit_rate_pct": 66.67,
         "stake_units": 11.0,
-        "settled_stake_units": 8.0,
-        "net_profit_units": 1.61,
-        "roi_settled_pct": 20.12
+        "settled_stake_units": 9.0,
+        "net_profit_units": 2.39,
+        "roi_settled_pct": 26.56
       }
     },
     "by_league": {
@@ -59,10 +59,10 @@
       },
       "西班牙甲組聯賽": {
         "bets": 3,
-        "settled": 2,
-        "wins": 1,
+        "settled": 3,
+        "wins": 2,
         "stake_units": 3.0,
-        "net_profit_units": -0.12
+        "net_profit_units": 0.66
       },
       "德國甲組聯賽": {
         "bets": 3,
@@ -114,10 +114,10 @@
       {
         "date": "2026-11-22",
         "bets": 6,
-        "settled": 3,
+        "settled": 4,
         "stake_units": 7.5,
-        "net_profit_units": 3.09,
-        "cumulative_profit_units": 4.4225
+        "net_profit_units": 3.87,
+        "cumulative_profit_units": 5.2025
       },
       {
         "date": "2026-11-23",
@@ -125,7 +125,7 @@
         "settled": 0,
         "stake_units": 2.5,
         "net_profit_units": 0,
-        "cumulative_profit_units": 4.4225
+        "cumulative_profit_units": 5.2025
       },
       {
         "date": "2026-11-24",
@@ -133,7 +133,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 4.4225
+        "cumulative_profit_units": 5.2025
       }
     ]
   },
@@ -166,7 +166,7 @@
       "reasoning_display": "冰島主場3-0完勝（上半場2-0領先），淨勝3球輕鬆全贏-1.5/-2深盤並鎖定首名升班。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-17-03",
@@ -196,7 +196,7 @@
       "reasoning_display": "希臘主場僅以1-0小勝塞爾維亞（69分鐘入球），受上輪大敗影響攻勢收斂，讓一球/球半輸半。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-17-04",
@@ -226,7 +226,7 @@
       "reasoning_display": "荷蘭缺迪莊中場失控，德國下半場18分鐘連入4球5-0大勝，讓半/一高水輕鬆全贏。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-18-07",
@@ -256,7 +256,7 @@
       "reasoning_display": "丹麥主場14分鐘領先2-0下遭挪威連追3球（夏蘭特96分鐘十二碼絕殺）2-3逆轉，平手盤全輸。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-18-08",
@@ -286,7 +286,7 @@
       "reasoning_display": "瑞典作客控球62%及射門13比9佔優下1-1賽和波蘭，受讓平/半贏半（+0.668單位）並鎖定不敗首名。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-21-09",
@@ -316,7 +316,7 @@
       "reasoning_display": "富咸作客16分鐘由洛迪高·梅尼斯先開紀錄，曼城下半場57分鐘扳平後無法反超，全場1-1賽和，富咸受讓+1/+1.5全贏（+1.5單位）。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-22-10",
@@ -346,7 +346,7 @@
       "reasoning_display": "【根據預測模型】阿仙奴今季作客5戰真實開盤（讓0.25至1球）盤路2贏2走1輸（淨賺0.91注）；紐卡素主場受讓時硬朗（首輪受讓0.5逼和利物浦2-2贏盤），但主讓0.25時4戰1輸半3輸。阿仙奴今仗缺沙卡、蘇比文迪傷疑且賴斯國際賽疲勞，紐卡素主場受讓1球具備走盤保護。【賽果結算】主場2-2逼和阿仙奴，受讓+1全贏（+1.26單位）。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-21-11",
@@ -376,7 +376,7 @@
       "reasoning_display": "高雲地利主場3-2力克缺主力射手馬迪達且防線不穩的水晶宮，平手盤0全贏（+0.82單位）。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-21-12",
@@ -406,7 +406,7 @@
       "reasoning_display": "維拉主場攻堅乏力與新特蘭0-0悶和（印證根據預測模型對維拉主場主場預期入球偏低的預警），讓半/一全輸（-1.0單位）。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-21-13",
@@ -436,7 +436,7 @@
       "reasoning_display": "拉科魯尼亞半場逼平1-1後，下半場62及90分鐘連失兩球以1-3落敗，受讓平/半全輸（-1單位）。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-21-14",
@@ -466,7 +466,7 @@
       "reasoning_display": "柏林聯半場1-1賽和，下半場防線崩盤連失4球以1-5大敗，受讓1球全輸（-1.5單位）。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-21-15",
@@ -496,7 +496,7 @@
       "reasoning_display": "弗賴堡作客控球防反紀律嚴明，憑伊戈爾·馬塔諾維奇68分鐘入球1-0力克艾華斯堡，客讓半球全贏（+0.91單位）。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-22-16",
@@ -570,8 +570,8 @@
       "fixture": "侯城 vs 白禮頓",
       "pick": "侯城",
       "market": "asian_handicap",
-      "handicap": "+1.25",
-      "handicap_raw": "0.6666666667",
+      "handicap": "+1/+1.5",
+      "handicap_raw": "+1/+1.5",
       "odds": 1.77,
       "implied_probability_pct": 53.5,
       "assessed_probability_pct": 67.8,
@@ -582,11 +582,11 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【100/0泊松(升班馬)＋主場ATS 4贏1贏半0輸】泊松算出侯城+1.25全贏43.7%+贏半24.1%（合計67.8%不全輸，EV +10.68%）；侯城迎回莫哈末·貝路美(Mohamed Belloumi)及諾貝爾·文迪(Nobel Mendy)，白禮頓缺三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)。",
-      "reasoning_display": "【根據預測模型】根據預測模型算出侯城+1.25全贏43.7%+贏半24.1%（合計67.8%不全輸，期望值 +10.68%）；侯城迎回莫哈末·貝路美(Mohamed Belloumi)及諾貝爾·文迪(Nobel Mendy)，白禮頓缺三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)。",
+      "reasoning": "【100/0泊松(升班馬)＋主場ATS 4贏1贏半0輸】泊松算出侯城+1.25全贏43.7%+贏半24.1%（合計67.8%不全輸，EV +10.68%）；侯城迎回莫哈末·貝路美(Mohamed Belloumi)及諾貝爾·文迪(Nobel Mendy)，白禮頓缺三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)。【賽前35分鐘首發覆核 21:25 HKT】官方Starting XI公佈：侯城關鍵核心莫哈末·貝路美(Mohamed Belloumi)及諾貝爾·文迪(Nobel Mendy)均正選上陣，馬特·克魯克斯(Matt Crooks)亦復出；白禮頓續缺三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)，前線由佐真尼奧·魯達(Georginio Rutter)掛帥。馬會侯城+1/+1.5水位微升至1.81、和局由4.30跌至4.00（21:11 HKT），維持原推薦。",
+      "reasoning_display": "【根據預測模型】根據預測模型算出侯城+1.25全贏43.7%+贏半24.1%（合計67.8%不全輸，期望值 +10.68%）；侯城迎回莫哈末·貝路美(Mohamed Belloumi)及諾貝爾·文迪(Nobel Mendy)，白禮頓缺三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)。【賽前35分鐘首發覆核 21:25 HKT】官方Starting XI公佈：侯城關鍵核心莫哈末·貝路美(Mohamed Belloumi)及諾貝爾·文迪(Nobel Mendy)均正選上陣，馬特·克魯克斯(Matt Crooks)亦復出；白禮頓續缺三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)，前線由佐真尼奧·魯達(Georginio Rutter)掛帥。侯城+1/+1.5水位微升至1.81、和局由4.30跌至4.00（21:11 HKT），維持原推薦。",
       "settlement_note": null,
-      "updated_at": null,
-      "model": null
+      "updated_at": "2026-11-22 21:25 HKT",
+      "model": "Meta AI"
     },
     {
       "id": "2026-11-23-19",
@@ -612,11 +612,11 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【70/30泊松＋新帥效應修正】泊松算出兩隊總預期入球僅2.72球，3.25球以下機率達71.0%；曼聯新帥普捷天奴(Mauricio Pochettino)作客晏菲路首戰料先求穩守，且缺班捷文·施斯高(Benjamin Šeško)、馬克斯·拉舒福特(Marcus Rashford)及卡路士·巴利巴(Carlos Baleba)。",
-      "reasoning_display": "【根據預測模型】根據預測模型算出兩隊總預期入球僅2.72球，3.25球以下機率達71.0%；曼聯新帥普捷天奴(Mauricio Pochettino)作客晏菲路首戰料先求穩守，且缺班捷文·施斯高(Benjamin Šeško)、馬克斯·拉舒福特(Marcus Rashford)及卡路士·巴利巴(Carlos Baleba)。",
+      "reasoning": "【70/30泊松＋新帥效應修正】泊松算出兩隊總預期入球僅2.72球，3.25球以下機率達71.0%；曼聯新帥普捷天奴(Mauricio Pochettino)作客晏菲路首戰料先求穩守，且缺班捷文·施斯高(Benjamin Šeško)、馬克斯·拉舒福特(Marcus Rashford)及卡路士·巴利巴(Carlos Baleba)。【賽前33分鐘首發覆核 23:56 HKT】官方Starting XI公佈：利物浦維吉爾·雲迪克(Virgil van Dijk)及多米尼克·蘇保斯拉爾(Dominik Szoboszlai)正選，但賴恩·格拉芬貝治(Ryan Gravenberch)與高迪·加普(Cody Gakpo)缺陣，起用小將里奧·恩古莫哈(Rio Ngumoha)；曼聯新帥普捷天奴果斷將哈利·馬古尼(Harry Maguire)貶為後備，改派馬泰斯·迪歷特(Matthijs de Ligt)拍利辛度·馬天尼斯(Lisandro Martínez)及萊尼·約羅(Leny Yoro)，並起用柏德烈·多古(Patrick Dorgu)增強機動性與回防紀律。馬會3.0/3.5細盤維持1.85（主勝1.62升至1.66，23:41 HKT），完全符合穩守預期，維持原推薦。",
+      "reasoning_display": "【根據預測模型】根據預測模型算出兩隊總預期入球僅2.72球，3.25球以下機率達71.0%；曼聯新帥普捷天奴(Mauricio Pochettino)作客晏菲路首戰料先求穩守，且缺班捷文·施斯高(Benjamin Šeško)、馬克斯·拉舒福特(Marcus Rashford)及卡路士·巴利巴(Carlos Baleba)。【賽前33分鐘首發覆核 23:56 HKT】官方Starting XI公佈：利物浦維吉爾·雲迪克(Virgil van Dijk)及多米尼克·蘇保斯拉爾(Dominik Szoboszlai)正選，但賴恩·格拉芬貝治(Ryan Gravenberch)與高迪·加普(Cody Gakpo)缺陣，起用小將里奧·恩古莫哈(Rio Ngumoha)；曼聯新帥普捷天奴果斷將哈利·馬古尼(Harry Maguire)貶為後備，改派馬泰斯·迪歷特(Matthijs de Ligt)拍利辛度·馬天尼斯(Lisandro Martínez)及萊尼·約羅(Leny Yoro)，並起用柏德烈·多古(Patrick Dorgu)增強機動性與回防紀律。3.0/3.5細盤維持1.85（主勝1.62升至1.66，23:41 HKT），完全符合穩守預期，維持原推薦。",
       "settlement_note": null,
-      "updated_at": null,
-      "model": null
+      "updated_at": "2026-11-22 23:56 HKT",
+      "model": "Gemini"
     },
     {
       "id": "2026-11-24-20",
@@ -646,7 +646,7 @@
       "reasoning_display": "【根據預測模型】賓福特主力射手伊戈爾·泰亞高(Igor Thiago)紅牌停賽，艾朗·希基(Aaron Hickey)及彌敦·哥連斯(Nathan Collins)國際賽傷缺；外圍愛華頓客勝由3.60跌至3.30，傷停修正後根據預測模型算出愛華頓+0.25不敗覆蓋率60.8%（期望值 +7.67%）。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     },
     {
       "id": "2026-11-22-21",
@@ -668,15 +668,15 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "3-2",
+      "result": "贏",
+      "profit_units": 0.78,
+      "status": "settled",
       "reasoning": "【70/30泊松＋傷停賽程修正】泊松算出λ=(2.47, 1.19)，維拉利爾受讓+2.25理論EV達+26.4%；巴塞缺中場洛迪(Rodri)及基斯甸臣(Andreas Christensen)，拉明·耶馬爾(Lamine Yamal)膝傷剛退隊且緊接歐聯；維拉利爾今季作客ATS 4贏2輸且近5次作客魯營贏3次。【賽前45分鐘首發覆核 20:21 HKT】官方Starting XI公佈：拉明·耶馬爾(Lamine Yamal)正選，但丹尼·奧莫(Dani Olmo)、儒勒·古迪(Jules Koundé)及保·古巴斯(Pau Cubarsí)均列後備，法蘭基·迪莊(Frenkie de Jong)客串中堅；馬會維拉利爾+2/+2.5水位由1.78升至1.94（20:16 HKT），受讓價值更佳，維持原推薦。",
       "reasoning_display": "【根據預測模型】根據預測模型算出維拉利爾受讓+2.25理論期望值達+26.4%；巴塞缺中場洛迪(Rodri)及基斯甸臣(Andreas Christensen)，拉明·耶馬爾(Lamine Yamal)膝傷剛退隊且緊接歐聯；維拉利爾今季作客讓球往績 4贏2輸且近5次作客魯營贏3次。【賽前45分鐘首發覆核 20:21 HKT】官方Starting XI公佈：拉明·耶馬爾(Lamine Yamal)正選，但丹尼·奧莫(Dani Olmo)、儒勒·古迪(Jules Koundé)及保·古巴斯(Pau Cubarsí)均列後備，法蘭基·迪莊(Frenkie de Jong)客串中堅；維拉利爾+2/+2.5水位由1.78升至1.94（20:16 HKT），受讓價值更佳，維持原推薦。",
-      "settlement_note": null,
-      "updated_at": "2026-11-22 20:21 HKT",
-      "model": null
+      "settlement_note": "巴塞隆拿主場3-2反勝維拉利爾（半場0-2落後，下半場連入3球），僅淨勝1球，維拉利爾受讓+2/+2.5全贏（+0.78單位）。",
+      "updated_at": "2026-11-22 23:42 HKT",
+      "model": "Meta AI"
     },
     {
       "id": "2026-11-22-22",
@@ -702,11 +702,11 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【70/30泊松＋盤口降溫資金流向】馬會平手盤緬恩斯由1.82跌至1.78；泊松算出λ=(1.38, 2.68)，EV高達+32.9%；奧格斯堡近7輪德甲不勝（主場4輪不勝），緬恩斯作客4戰3勝入11球（作客ATS 3贏1輸）且近5次對奧格斯堡4勝1和不敗。",
-      "reasoning_display": "【根據預測模型】平手盤緬恩斯由1.82跌至1.78；根據預測模型算出期望值高達+32.9%；奧格斯堡近7輪德甲不勝（主場4輪不勝），緬恩斯作客4戰3勝入11球（作客讓球往績 3贏1輸）且近5次對奧格斯堡4勝1和不敗。",
+      "reasoning": "【70/30泊松＋盤口降溫資金流向】馬會平手盤緬恩斯由1.82跌至1.78；泊松算出λ=(1.38, 2.68)，EV高達+32.9%；奧格斯堡近7輪德甲不勝（主場4輪不勝），緬恩斯作客4戰3勝入11球（作客ATS 3贏1輸）且近5次對奧格斯堡4勝1和不敗。【賽前37分鐘首發覆核 21:52 HKT】官方Starting XI公佈：奧格斯堡防線隊長謝菲·高達利奧(Jeffrey Gouweleeuw)最終缺陣大名單，起用小將添·施尼澤(Tim Schnitzer)首次正選；緬恩斯史提芬·普斯(Stefan Posch)正選鎮守防線，前線由謝拉度·碧加(Sheraldo Becker)拍菲利普·迪亞茨(Phillip Tietz)雙箭頭強陣出擊。馬會緬恩斯平手盤0水位進一步跌至1.76（客勝2.20跌至2.06，21:41 HKT），維持原推薦。",
+      "reasoning_display": "【根據預測模型】平手盤緬恩斯由1.82跌至1.78；根據預測模型算出期望值高達+32.9%；奧格斯堡近7輪德甲不勝（主場4輪不勝），緬恩斯作客4戰3勝入11球（作客讓球往績 3贏1輸）且近5次對奧格斯堡4勝1和不敗。【賽前37分鐘首發覆核 21:52 HKT】官方Starting XI公佈：奧格斯堡防線隊長謝菲·高達利奧(Jeffrey Gouweleeuw)最終缺陣大名單，起用小將添·施尼澤(Tim Schnitzer)首次正選；緬恩斯史提芬·普斯(Stefan Posch)正選鎮守防線，前線由謝拉度·碧加(Sheraldo Becker)拍菲利普·迪亞茨(Phillip Tietz)雙箭頭強陣出擊。緬恩斯平手盤0水位進一步跌至1.76（客勝2.20跌至2.06，21:41 HKT），維持原推薦。",
       "settlement_note": null,
-      "updated_at": null,
-      "model": null
+      "updated_at": "2026-11-22 21:52 HKT",
+      "model": "Meta AI"
     },
     {
       "id": "2026-11-23-23",
@@ -736,7 +736,7 @@
       "reasoning_display": "【根據預測模型】國米-1由1.92跌至1.89；根據預測模型算出期望值 +10.5%；阿特蘭大希恩(Isak Hien)、科蘇努(Odilon Kossounou)、貝拉諾瓦(Raoul Bellanova)、哥拉辛歷(Sead Kolašinac)及史卡馬卡(Gianluca Scamacca)多人傷缺，近5輪失12球；國米近15次意甲對賽不敗（9勝6和）。",
       "settlement_note": null,
       "updated_at": null,
-      "model": null
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -756,10 +756,8 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement (see 2026-11-22 decision to add column S 賽果結算備註; column S is empty for all 22 rows in this pull). Only Newcastle vs Arsenal (2026-11-22) retains both pre-match reasoning and a 【賽果結算】 note.",
-    "Hull vs Brighton (2026-11-22, sheet row 18): sheet handicap cell is '0.6666666667', not a valid handicap. Display handicap is '+1.25' per the row's own reasoning; the raw sheet value is kept in handicap_raw.",
-    "Barcelona vs Villarreal (sheet row 21) shows updated_at '2026-11-22 20:21 HKT', later than the Performance Summary timestamp '2026-11-22 07:45 HKT' used as last_updated. The summary timestamp is stale relative to that row edit.",
-    "reasoning_display is derived from reasoning by the documented rules in generate_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed). reasoning keeps the tracker verbatim."
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 1 of 15 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
     {
@@ -789,6 +787,7 @@
       "fixture": "侯城 vs 白禮頓",
       "changes": [
         "leading tag '【100/0泊松(升班馬)＋主場ATS 4贏1贏半0輸】' -> 【根據預測模型】",
+        "'馬會' -> ''",
         "'泊松算出' -> '根據預測模型算出'",
         "'EV' -> '期望值'"
       ]
@@ -798,6 +797,7 @@
       "fixture": "利物浦 vs 曼聯",
       "changes": [
         "leading tag '【70/30泊松＋新帥效應修正】' -> 【根據預測模型】",
+        "'馬會' -> ''",
         "'泊松算出' -> '根據預測模型算出'"
       ]
     },
