@@ -3,23 +3,23 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-23 19:26 HKT",
+  "last_updated": "2026-11-24 06:16 HKT",
   "date_range": "2026-11-17 to 2026-11-25",
   "month": "2026-11",
   "stats": {
     "total_bets": 25,
-    "settled": 19,
-    "pending": 6,
+    "settled": 20,
+    "pending": 5,
     "wins": 11,
     "pushes": 0,
-    "losses": 8,
-    "hit_rate_pct": 57.89,
+    "losses": 9,
+    "hit_rate_pct": 55.0,
     "total_stake_units": 29.5,
-    "settled_stake_units": 23.5,
-    "pending_stake_units": 6.0,
-    "net_profit_units": 2.3575,
-    "roi_all_pct": 7.99,
-    "roi_settled_pct": 10.03,
+    "settled_stake_units": 24.5,
+    "pending_stake_units": 5.0,
+    "net_profit_units": 1.3575,
+    "roi_all_pct": 4.6,
+    "roi_settled_pct": 5.54,
     "by_confidence": {
       "4_star": {
         "bets": 9,
@@ -33,13 +33,13 @@
       },
       "3_star": {
         "bets": 16,
-        "settled": 10,
+        "settled": 11,
         "wins": 6,
-        "hit_rate_pct": 60.0,
+        "hit_rate_pct": 54.55,
         "stake_units": 16.0,
-        "settled_stake_units": 10.0,
-        "net_profit_units": 1.39,
-        "roi_settled_pct": 13.9
+        "settled_stake_units": 11.0,
+        "net_profit_units": 0.39,
+        "roi_settled_pct": 3.55
       }
     },
     "by_league": {
@@ -52,10 +52,10 @@
       },
       "英格蘭超級聯賽": {
         "bets": 7,
-        "settled": 6,
+        "settled": 7,
         "wins": 4,
         "stake_units": 9.0,
-        "net_profit_units": 2.235
+        "net_profit_units": 1.235
       },
       "西班牙甲組聯賽": {
         "bets": 3,
@@ -137,10 +137,10 @@
       {
         "date": "2026-11-24",
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 2.3575
+        "net_profit_units": -1.0,
+        "cumulative_profit_units": 1.3575
       },
       {
         "date": "2026-11-25",
@@ -148,7 +148,7 @@
         "settled": 0,
         "stake_units": 5.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 2.3575
+        "cumulative_profit_units": 1.3575
       }
     ]
   },
@@ -653,14 +653,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
-      "reasoning": "【核心傷停修正＋外圍資金流向】賓福特主力射手伊戈爾·泰亞高(Igor Thiago)紅牌停賽，艾朗·希基(Aaron Hickey)及彌敦·哥連斯(Nathan Collins)國際賽傷缺；外圍愛華頓客勝由3.60跌至3.30，傷停修正後泊松算出愛華頓+0.25不敗覆蓋率60.8%（EV +7.67%）。",
-      "reasoning_display": "【根據預測模型】賓福特主力射手伊戈爾·泰亞高(Igor Thiago)紅牌停賽，艾朗·希基(Aaron Hickey)及彌敦·哥連斯(Nathan Collins)國際賽傷缺；外圍愛華頓客勝由3.60跌至3.30，傷停修正後根據預測模型算出愛華頓+0.25不敗覆蓋率60.8%（期望值 +7.67%）。",
-      "settlement_note": null,
-      "updated_at": null,
+      "score": "4-0",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
+      "reasoning": "【核心傷停修正＋外圍資金流向】賓福特主力射手伊戈爾·泰亞高(Igor Thiago)紅牌停賽，艾朗·希基(Aaron Hickey)及彌敦·哥連斯(Nathan Collins)國際賽傷缺；外圍愛華頓客勝由3.60跌至3.30，傷停修正後泊松算出愛華頓+0.25不敗覆蓋率60.8%（EV +7.67%）。【賽前30分鐘首發覆核 03:30 HKT】官方Starting XI公佈：賓福特由卡林·威爾遜(Callum Wilson)頂替停賽的泰亞高，希基與哥連斯如期傷缺，左閘由翼鋒李維士-樸達(Keane Lewis-Potter)客串；愛華頓正選陣容完整，泰亞奴·巴利掛帥，基亞利殊(Jack Grealish)傷癒列後備。馬會愛華頓 0/+0.5 水位由初盤 1.98 跌至 1.81（客勝 3.15 跌至 2.85，主勝 1.95 升至 2.21），初盤已鎖定高CLV繼續持有，臨場 1.81 仍具正期望值（去水隱含約52.4% < 模型60.8%不敗率），維持原推薦。",
+      "reasoning_display": "【根據預測模型】賓福特主力射手伊戈爾·泰亞高(Igor Thiago)紅牌停賽，艾朗·希基(Aaron Hickey)及彌敦·哥連斯(Nathan Collins)國際賽傷缺；外圍愛華頓客勝由3.60跌至3.30，傷停修正後根據預測模型算出愛華頓+0.25不敗覆蓋率60.8%（期望值 +7.67%）。【賽前30分鐘首發覆核 03:30 HKT】官方Starting XI公佈：賓福特由卡林·威爾遜(Callum Wilson)頂替停賽的泰亞高，希基與哥連斯如期傷缺，左閘由翼鋒李維士-樸達(Keane Lewis-Potter)客串；愛華頓正選陣容完整，泰亞奴·巴利掛帥，基亞利殊(Jack Grealish)傷癒列後備。愛華頓 0/+0.5 水位由初盤 1.98 跌至 1.81（客勝 3.15 跌至 2.85，主勝 1.95 升至 2.21），初盤已鎖定高CLV繼續持有，臨場 1.81 仍具正期望值（去水隱含約52.4% < 根據預測模型60.8%不敗率），維持原推薦。",
+      "settlement_note": "賓福特主場4-0大勝十人應戰的愛華頓（李維士-樸達23、26分鐘梅開二度，達哥夫斯基40分鐘VAR直紅被逐，贊拿特67分鐘、卡華路補時建功），愛華頓受讓0/+0.5全輸（-1.0單位）。",
+      "updated_at": "2026-11-24 06:16 HKT",
       "model": "Gemini"
     },
     {
@@ -1012,7 +1012,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 5 of 19 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 6 of 20 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
@@ -1062,8 +1062,10 @@
       "fixture": "賓福特 vs 愛華頓",
       "changes": [
         "leading tag '【核心傷停修正＋外圍資金流向】' -> 【根據預測模型】",
+        "'馬會' -> ''",
         "'泊松算出' -> '根據預測模型算出'",
-        "'EV' -> '期望值'"
+        "'EV' -> '期望值'",
+        "bare 模型 -> 根據預測模型"
       ]
     },
     {
