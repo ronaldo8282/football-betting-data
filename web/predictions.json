@@ -3,23 +3,23 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-24 06:16 HKT",
+  "last_updated": "2026-11-25 06:57 HKT",
   "date_range": "2026-11-17 to 2026-11-25",
   "month": "2026-11",
   "stats": {
     "total_bets": 25,
-    "settled": 20,
-    "pending": 5,
-    "wins": 11,
+    "settled": 25,
+    "pending": 0,
+    "wins": 12,
     "pushes": 0,
-    "losses": 9,
-    "hit_rate_pct": 55.0,
+    "losses": 13,
+    "hit_rate_pct": 48.0,
     "total_stake_units": 29.5,
-    "settled_stake_units": 24.5,
-    "pending_stake_units": 5.0,
-    "net_profit_units": 1.3575,
-    "roi_all_pct": 4.6,
-    "roi_settled_pct": 5.54,
+    "settled_stake_units": 29.5,
+    "pending_stake_units": 0,
+    "net_profit_units": -0.8725,
+    "roi_all_pct": -2.96,
+    "roi_settled_pct": -2.96,
     "by_confidence": {
       "4_star": {
         "bets": 9,
@@ -33,13 +33,13 @@
       },
       "3_star": {
         "bets": 16,
-        "settled": 11,
-        "wins": 6,
-        "hit_rate_pct": 54.55,
+        "settled": 16,
+        "wins": 7,
+        "hit_rate_pct": 43.75,
         "stake_units": 16.0,
-        "settled_stake_units": 11.0,
-        "net_profit_units": 0.39,
-        "roi_settled_pct": 3.55
+        "settled_stake_units": 16.0,
+        "net_profit_units": -1.84,
+        "roi_settled_pct": -11.5
       }
     },
     "by_league": {
@@ -87,10 +87,10 @@
       },
       "歐聯": {
         "bets": 5,
-        "settled": 0,
-        "wins": 0,
+        "settled": 5,
+        "wins": 1,
         "stake_units": 5.0,
-        "net_profit_units": 0.0
+        "net_profit_units": -2.23
       }
     },
     "daily": [
@@ -145,10 +145,10 @@
       {
         "date": "2026-11-25",
         "bets": 5,
-        "settled": 0,
+        "settled": 5,
         "stake_units": 5.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 1.3575
+        "net_profit_units": -2.23,
+        "cumulative_profit_units": -0.8725
       }
     ]
   },
@@ -773,14 +773,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
-      "reasoning": "博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。",
-      "reasoning_display": "博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。",
-      "settlement_note": null,
-      "updated_at": "2026-11-23 19:26 HKT",
+      "score": "1-0",
+      "result": "輸半",
+      "profit_units": -0.5,
+      "status": "settled",
+      "reasoning": "博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。【01:40正選陣容核實：主隊正選如預期，艾夫延膝傷缺陣；寧斯貝洛缺陣，迪班高任左翼衛；陣容無意外，推介維持。】",
+      "reasoning_display": "博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。【01:40正選陣容核實：主隊正選如預期，艾夫延膝傷缺陣；寧斯貝洛缺陣，迪班高任左翼衛；陣容無意外，推介維持。】",
+      "settlement_note": "博德閃耀 1-0 寧斯，90+2' 烏龍球絕殺；讓一球／球半只贏一球，輸半 -0.5 單位。",
+      "updated_at": "2026-11-25 06:57 HKT",
       "model": "Muse"
     },
     {
@@ -803,14 +803,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
-      "reasoning": "阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。",
-      "reasoning_display": "阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。",
-      "settlement_note": null,
-      "updated_at": "2026-11-23 19:26 HKT",
+      "score": "1-1",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
+      "reasoning": "阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。【03:15正選陣容核實：正選如預期，Kepa 把關，Saka、Zubimendi 缺陣，Guirassy 後備未正選；Tzolis 正選、Guimarães 後備屬輪換，無重大意外，推介維持。馬會即時賠率阿仙奴 -1/-1.5 由 1.77 升至 2.04，變動較大，留意。】",
+      "reasoning_display": "阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。【03:15正選陣容核實：正選如預期，Kepa 把關，Saka、Zubimendi 缺陣，Guirassy 後備未正選；Tzolis 正選、Guimarães 後備屬輪換，無重大意外，推介維持。即時賠率阿仙奴 -1/-1.5 由 1.77 升至 2.04，變動較大，留意。】",
+      "settlement_note": "阿仙奴 1-1 多蒙特（基奧基尼斯 10'，比亞 55'）；讓一球／球半打和，全輸 -1.0 單位。",
+      "updated_at": "2026-11-25 06:57 HKT",
       "model": "Muse"
     },
     {
@@ -833,14 +833,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
-      "reasoning": "平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。",
-      "reasoning_display": "平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。",
-      "settlement_note": null,
-      "updated_at": "2026-11-23 19:26 HKT",
+      "score": "0-1",
+      "result": "贏",
+      "profit_units": 0.77,
+      "status": "settled",
+      "reasoning": "平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。【03:15正選陣容核實：飛燕諾傷疑的 Hadj Moussa 正選復出，Kastenmeier 把關，Watanabe 後備；波圖薩姆及 Borja Sainz 後備，Giménez、Pietuszewski 正選，與預期有出入，對推介輕微不利，但防線及 Veiga 等主力不變，推介維持。馬會盤口由波圖 0 變為 0/-0.5，賠率 1.77 降至 1.73，變動輕微。】",
+      "reasoning_display": "平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。【03:15正選陣容核實：飛燕諾傷疑的 Hadj Moussa 正選復出，Kastenmeier 把關，Watanabe 後備；波圖薩姆及 Borja Sainz 後備，Giménez、Pietuszewski 正選，與預期有出入，對推介輕微不利，但防線及 Veiga 等主力不變，推介維持。盤口由波圖 0 變為 0/-0.5，賠率 1.77 降至 1.73，變動輕微。】",
+      "settlement_note": "飛燕諾 0-1 波圖（泰加連尼 2' 烏龍）；平手盤波圖勝，全贏 +0.77 單位。",
+      "updated_at": "2026-11-25 06:57 HKT",
       "model": "Muse"
     },
     {
@@ -863,14 +863,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
-      "reasoning": "讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。",
-      "reasoning_display": "讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。",
-      "settlement_note": null,
-      "updated_at": "2026-11-23 19:26 HKT",
+      "score": "5-1",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
+      "reasoning": "讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。【03:15正選陣容核實：皇馬 Mbappé、Vinícius 正選，Bellingham、Camavinga 後備輪換；PSV Perisic、Til、Van Bommel 正選，Pepi 後備，無重大意外，推介維持。馬會盤口由燕豪芬 +2/+2.5 變為 +2.5/+3，賠率 1.86 降至 1.81，對受讓方有利。】",
+      "reasoning_display": "讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。【03:15正選陣容核實：皇馬 Mbappé、Vinícius 正選，Bellingham、Camavinga 後備輪換；PSV Perisic、Til、Van Bommel 正選，Pepi 後備，無重大意外，推介維持。盤口由燕豪芬 +2/+2.5 變為 +2.5/+3，賠率 1.86 降至 1.81，對受讓方有利。】",
+      "settlement_note": "皇家馬德里 5-1 PSV（佩列錫 32' 十二碼；華維迪 50'、比寧咸 60'、麥巴比 64' 84'、雲尼斯奧斯 87'）；受讓 +2/+2.5 輸四球，全輸 -1.0 單位。",
+      "updated_at": "2026-11-25 06:57 HKT",
       "model": "Muse"
     },
     {
@@ -893,14 +893,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
-      "reasoning": "讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。",
-      "reasoning_display": "讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。",
-      "settlement_note": null,
-      "updated_at": "2026-11-23 19:26 HKT",
+      "score": "0-2",
+      "result": "輸半",
+      "profit_units": -0.5,
+      "status": "settled",
+      "reasoning": "讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。【03:15正選陣容核實：貝迪斯 Antony、Isco、Cucho Hernández 正選，Ceballos 缺陣如預期；斯洛雲正選如預期，無重大意外，推介維持。馬會盤口 +1.5/+2 不變，賠率 1.84 升至 1.90，變動輕微。】",
+      "reasoning_display": "讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。【03:15正選陣容核實：貝迪斯 Antony、Isco、Cucho Hernández 正選，Ceballos 缺陣如預期；斯洛雲正選如預期，無重大意外，推介維持。盤口 +1.5/+2 不變，賠率 1.84 升至 1.90，變動輕微。】",
+      "settlement_note": "斯洛雲 0-2 貝迪斯（靴南迪斯 43' 57'）；受讓 +1.5/+2 輸兩球，輸半 -0.5 單位。",
+      "updated_at": "2026-11-25 06:57 HKT",
       "model": "Muse"
     }
   ],
@@ -1012,7 +1012,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 6 of 20 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 11 of 25 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
@@ -1101,6 +1101,34 @@
         "'馬會' -> ''",
         "'泊松算出' -> '根據預測模型算出'",
         "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-11-25-26",
+      "fixture": "阿仙奴 vs 多蒙特",
+      "changes": [
+        "'馬會' -> ''"
+      ]
+    },
+    {
+      "id": "2026-11-25-28",
+      "fixture": "飛燕諾 vs 波圖",
+      "changes": [
+        "'馬會' -> ''"
+      ]
+    },
+    {
+      "id": "2026-11-25-31",
+      "fixture": "皇家馬德里 vs PSV燕豪芬",
+      "changes": [
+        "'馬會' -> ''"
+      ]
+    },
+    {
+      "id": "2026-11-25-32",
+      "fixture": "斯洛雲 vs 皇家貝迪斯",
+      "changes": [
+        "'馬會' -> ''"
       ]
     }
   ]
