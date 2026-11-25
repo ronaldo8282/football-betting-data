@@ -146,7 +146,7 @@ DISPLAY_RULES = [
     ("ATS", "讓球往績"),
 ]
 LEADING_TAG = re.compile(r"^【[^】]*】")
-LAMBDA = re.compile(r"λ=\([^)]*\)，?")
+LAMBDA = re.compile(r"λ\s*=\s*(?:\(([^)]+)\)|([0-9]+(?:\.[0-9]+)?))，?")
 BARE_MODEL = re.compile(r"(?<!根據預測)模型")
 
 
@@ -157,10 +157,16 @@ def display_reasoning(text, row_id):
     if m and "根據預測模型" not in m.group(0):
         out = "【根據預測模型】" + out[m.end():]
         changes.append(f"leading tag {m.group(0)!r} -> 【根據預測模型】")
-    out2 = LAMBDA.sub("", out)
+    def _lambda_repl(m):
+        val = m.group(1) or m.group(2)
+        return f"預期入球總數={val}"
+    out2 = LAMBDA.sub(_lambda_repl, out)
     if out2 != out:
-        changes.append("removed λ=(...) clause")
+        changes.append("λ=... -> 預期入球總數=...")
         out = out2
+    if "λ" in out:
+        out = out.replace("λ", "預期入球總數")
+        changes.append("λ -> 預期入球總數")
     for old, new in DISPLAY_RULES:
         if old in out:
             out = out.replace(old, new)
