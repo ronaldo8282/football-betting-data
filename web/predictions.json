@@ -3,43 +3,43 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-26 05:57 HKT",
+  "last_updated": "2026-11-26 06:00 HKT",
   "date_range": "2026-11-17 to 2026-11-27",
   "month": "2026-11",
   "stats": {
     "total_bets": 31,
-    "settled": 26,
-    "pending": 5,
-    "wins": 13,
-    "pushes": 0,
+    "settled": 29,
+    "pending": 2,
+    "wins": 15,
+    "pushes": 1,
     "losses": 13,
-    "hit_rate_pct": 50.0,
+    "hit_rate_pct": 51.72,
     "total_stake_units": 36.0,
-    "settled_stake_units": 30.5,
-    "pending_stake_units": 5.5,
-    "net_profit_units": 0.1375,
-    "roi_all_pct": 0.38,
-    "roi_settled_pct": 0.45,
+    "settled_stake_units": 34.0,
+    "pending_stake_units": 2.0,
+    "net_profit_units": 2.3175,
+    "roi_all_pct": 6.44,
+    "roi_settled_pct": 6.82,
     "by_confidence": {
       "4_star": {
         "bets": 10,
-        "settled": 9,
-        "wins": 5,
-        "hit_rate_pct": 55.56,
+        "settled": 10,
+        "wins": 6,
+        "hit_rate_pct": 60.0,
         "stake_units": 15.0,
-        "settled_stake_units": 13.5,
-        "net_profit_units": 0.9675,
-        "roi_settled_pct": 7.17
+        "settled_stake_units": 15.0,
+        "net_profit_units": 2.3175,
+        "roi_settled_pct": 15.45
       },
       "3_star": {
         "bets": 21,
-        "settled": 17,
-        "wins": 8,
-        "hit_rate_pct": 47.06,
+        "settled": 19,
+        "wins": 9,
+        "hit_rate_pct": 47.37,
         "stake_units": 21.0,
-        "settled_stake_units": 17.0,
-        "net_profit_units": -0.83,
-        "roi_settled_pct": -4.88
+        "settled_stake_units": 19.0,
+        "net_profit_units": 0.0,
+        "roi_settled_pct": 0.0
       }
     },
     "by_league": {
@@ -94,24 +94,24 @@
       },
       "歐聯第5輪 (FB9467)": {
         "bets": 1,
-        "settled": 0,
-        "wins": 0,
+        "settled": 1,
+        "wins": 1,
         "stake_units": 1.5,
-        "net_profit_units": 0.0
+        "net_profit_units": 1.35
       },
       "歐聯第5輪 (FB9470)": {
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "wins": 0,
         "stake_units": 1.0,
         "net_profit_units": 0.0
       },
       "歐聯第5輪 (FB9465)": {
         "bets": 1,
-        "settled": 0,
-        "wins": 0,
+        "settled": 1,
+        "wins": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0.0
+        "net_profit_units": 0.83
       },
       "歐聯第5輪 (FB9463)": {
         "bets": 1,
@@ -195,10 +195,10 @@
       {
         "date": "2026-11-26",
         "bets": 5,
-        "settled": 1,
+        "settled": 4,
         "stake_units": 5.5,
-        "net_profit_units": 1.01,
-        "cumulative_profit_units": 0.1375
+        "net_profit_units": 3.19,
+        "cumulative_profit_units": 2.3175
       },
       {
         "date": "2026-11-27",
@@ -206,7 +206,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 0.1375
+        "cumulative_profit_units": 2.3175
       }
     ]
   },
@@ -981,14 +981,14 @@
       "confidence": "4星",
       "confidence_stars": 4,
       "stake_units": 1.5,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-2",
+      "result": "贏",
+      "profit_units": 1.35,
+      "status": "settled",
       "reasoning": "ClubElo(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，Elo勝率64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(泊松32.9%)。羅馬意甲作客GF/G 3.17、ATS 5-1-0且近20場全覆蓋+1.5；PSG主場ATS 1-3。馬會2.00→1.90順水，EV +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(λ=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(EV +23.6%)，維持原4星1.5單位持有不減倉。",
       "reasoning_display": "ClubElo(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，Elo勝率64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(根據預測模型32.9%)。羅馬意甲作客GF/G 3.17、讓球往績 5-1-0且近20場全覆蓋+1.5；PSG主場讓球往績 1-3。2.00→1.90順水，期望值 +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(預期入球總數=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(期望值 +23.6%)，維持原4星1.5單位持有不減倉。",
-      "settlement_note": null,
-      "updated_at": "2026-11-26 04:02 HKT",
+      "settlement_note": "全場 2-2，羅馬+1/+1.5 全贏；入球：靴莫素 5分鐘、薩巴尼 31分鐘、丹比利 62分鐘（十二碼）、馬倫 78分鐘（十二碼）。",
+      "updated_at": "2026-11-26 05:58 HKT",
       "model": "Gemini"
     },
     {
@@ -1011,14 +1011,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-2",
+      "result": "走",
+      "profit_units": 0.0,
+      "status": "settled",
       "reasoning": "ClubElo(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，Elo 1X2 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(泊松29.9%)。曼聯英超作客GA/G 2.00、ATS 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，EV +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
       "reasoning_display": "ClubElo(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，Elo 1X2 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(根據預測模型29.9%)。曼聯英超作客GA/G 2.00、讓球往績 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，期望值 +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
-      "settlement_note": null,
-      "updated_at": "2026-11-26 04:08 HKT",
+      "settlement_note": "2-2 和局，平手盤 0 走盤，淨盈虧 0 單位。蘇亞雷斯（Luís Suárez）33' 十二碼、80' 入球；般奴·費南迪斯（Bruno Fernandes）48' 十二碼、50' 入球；泰利文斯（Youri Tielemans）90+4' 兩黃一紅。",
+      "updated_at": "2026-11-26 05:58 HKT",
       "model": "Gemini"
     },
     {
@@ -1041,14 +1041,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-1",
+      "result": "贏",
+      "profit_units": 0.83,
+      "status": "settled",
       "reasoning": "ClubElo(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，Elo 1X2 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正泊松26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。EV +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
       "reasoning_display": "ClubElo(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，Elo 1X2 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正根據預測模型26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。期望值 +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
-      "settlement_note": null,
-      "updated_at": "2026-11-26 04:08 HKT",
+      "settlement_note": "全場 2-1，里爾反勝；入球：烏柏美卡奴（Dayot Upamecano）15分鐘、阿耶·上田（Ayase Ueda）62分鐘、帕夫洛維奇（Aleksandar Pavlovic）65分鐘（烏龍球）。里爾讓球+1全贏，淨盈虧 +0.83 單位。",
+      "updated_at": "2026-11-26 06:00 HKT",
       "model": "Gemini"
     },
     {
@@ -1348,7 +1348,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 12 of 26 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 15 of 29 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
