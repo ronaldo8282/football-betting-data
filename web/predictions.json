@@ -3,23 +3,23 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-26 06:00 HKT",
+  "last_updated": "2026-11-26 06:02 HKT",
   "date_range": "2026-11-17 to 2026-11-27",
   "month": "2026-11",
   "stats": {
     "total_bets": 31,
-    "settled": 29,
-    "pending": 2,
+    "settled": 30,
+    "pending": 1,
     "wins": 15,
     "pushes": 1,
-    "losses": 13,
-    "hit_rate_pct": 51.72,
+    "losses": 14,
+    "hit_rate_pct": 50.0,
     "total_stake_units": 36.0,
-    "settled_stake_units": 34.0,
-    "pending_stake_units": 2.0,
-    "net_profit_units": 2.3175,
-    "roi_all_pct": 6.44,
-    "roi_settled_pct": 6.82,
+    "settled_stake_units": 35.0,
+    "pending_stake_units": 1.0,
+    "net_profit_units": 1.3175,
+    "roi_all_pct": 3.66,
+    "roi_settled_pct": 3.76,
     "by_confidence": {
       "4_star": {
         "bets": 10,
@@ -33,13 +33,13 @@
       },
       "3_star": {
         "bets": 21,
-        "settled": 19,
+        "settled": 20,
         "wins": 9,
-        "hit_rate_pct": 47.37,
+        "hit_rate_pct": 45.0,
         "stake_units": 21.0,
-        "settled_stake_units": 19.0,
-        "net_profit_units": 0.0,
-        "roi_settled_pct": 0.0
+        "settled_stake_units": 20.0,
+        "net_profit_units": -1.0,
+        "roi_settled_pct": -5.0
       }
     },
     "by_league": {
@@ -115,10 +115,10 @@
       },
       "歐聯第5輪 (FB9463)": {
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "wins": 0,
         "stake_units": 1.0,
-        "net_profit_units": 0.0
+        "net_profit_units": -1.0
       },
       "歐聯第5輪 (FB9464)": {
         "bets": 1,
@@ -195,10 +195,10 @@
       {
         "date": "2026-11-26",
         "bets": 5,
-        "settled": 4,
+        "settled": 5,
         "stake_units": 5.5,
-        "net_profit_units": 3.19,
-        "cumulative_profit_units": 2.3175
+        "net_profit_units": 2.19,
+        "cumulative_profit_units": 1.3175
       },
       {
         "date": "2026-11-27",
@@ -206,7 +206,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 2.3175
+        "cumulative_profit_units": 1.3175
       }
     ]
   },
@@ -1071,14 +1071,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "0-3",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "ClubElo(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，Elo 1X2 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(泊松23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。EV +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
       "reasoning_display": "ClubElo(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，Elo 1X2 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(根據預測模型23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。期望值 +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
-      "settlement_note": null,
-      "updated_at": "2026-11-26 04:08 HKT",
+      "settlement_note": "布魯日 0-3 利物浦，全輸：利物浦伊薩克 13'、82' 及韋特斯 79' 入球，布魯日 +1 讓球輸 2 球，淨盈虧 -1.0 單位。",
+      "updated_at": "2026-11-26 06:02 HKT",
       "model": "Gemini"
     },
     {
@@ -1348,7 +1348,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 15 of 29 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 16 of 30 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
