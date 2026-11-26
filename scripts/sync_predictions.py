@@ -11,6 +11,7 @@ Display rules (mandatory, per Daniel):
   - Frontend uses reasoning_display only, never raw reasoning.
   - Every method/tool reference in display text becomes the exact phrase
     "根據預測模型" — no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms remain.
+  - "ClubElo" / "Club Elo" becomes "球會評分"; "Elo勝率" becomes "勝率模型".
   - "馬會" is removed from reasoning_display; raw value stays in `reasoning`.
   - Watch-only / No Bet rows are excluded from `bets`.
   - Hull vs Brighton: sheet handicap cell "0.6666666667" is not a valid
@@ -131,6 +132,9 @@ def fmt_hkt(dt: datetime) -> str:
 
 # ------------------------------------------------------- display sanitisation
 DISPLAY_RULES = [
+    ("Elo勝率", "勝率模型"),
+    ("ClubElo", "球會評分"),
+    ("Club Elo", "球會評分"),
     ("馬會", ""),
     ("【Football-Data實盤回測】", "【根據預測模型】"),
     ("70/30泊松模型", "根據預測模型"),
@@ -147,7 +151,7 @@ DISPLAY_RULES = [
 ]
 LEADING_TAG = re.compile(r"^【[^】]*】")
 LAMBDA = re.compile(r"λ\s*=\s*(?:\(([^)]+)\)|([0-9]+(?:\.[0-9]+)?))，?")
-BARE_MODEL = re.compile(r"(?<!根據預測)模型")
+BARE_MODEL = re.compile(r"(?<!根據預測)(?<!勝率)模型")
 
 
 def display_reasoning(text, row_id):
@@ -181,7 +185,7 @@ def display_reasoning(text, row_id):
 
 BANNED_DISPLAY = ["泊松", "Poisson", "poisson", "HxG", "xG", "λ", "70/30",
                   "100/0", "馬會", "Opta", "Understat", "FBref", "SofaScore",
-                  "Pinnacle", "Gemini"]
+                  "Pinnacle", "Gemini", "ClubElo", "Club Elo", "Elo勝率"]
 
 
 def check_display(disp, row_id):
@@ -189,9 +193,10 @@ def check_display(disp, row_id):
         assert term not in disp, f"{row_id}: banned term {term!r} in display text"
     assert re.search(r"\bEV\b", disp) is None, f"{row_id}: banned term 'EV'"
     assert re.search(r"\bATS\b", disp) is None, f"{row_id}: banned term 'ATS'"
-    assert "模型" not in disp.replace("根據預測模型", ""), \
-        f"{row_id}: bare 模型 outside 根據預測模型"
-    assert "根據模型" not in disp.replace("根據預測模型", ""), \
+    cleaned = disp.replace("根據預測模型", "").replace("勝率模型", "")
+    assert "模型" not in cleaned, \
+        f"{row_id}: bare 模型 outside 根據預測模型 / 勝率模型"
+    assert "根據模型" not in cleaned, \
         f"{row_id}: old phrase 根據模型 survives"
 
 
@@ -337,7 +342,8 @@ def build_data(log, perf):
         "reasoning_display is derived from reasoning by the documented rules "
         "in scripts/sync_predictions.py (every method/tool reference -> the "
         "exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 "
-        "terms; '馬會' removed). reasoning keeps the tracker verbatim.",
+        "terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率 -> "
+        "勝率模型). reasoning keeps the tracker verbatim.",
     ]
     if hull_note:
         notes.append(
