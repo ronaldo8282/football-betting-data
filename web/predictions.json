@@ -3,40 +3,40 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-26 06:02 HKT",
-  "date_range": "2026-11-17 to 2026-11-27",
+  "last_updated": "2026-11-26 18:55 HKT",
+  "date_range": "2026-11-17 to 2026-11-28",
   "month": "2026-11",
   "stats": {
-    "total_bets": 31,
+    "total_bets": 36,
     "settled": 30,
-    "pending": 1,
+    "pending": 6,
     "wins": 15,
     "pushes": 1,
     "losses": 14,
     "hit_rate_pct": 50.0,
-    "total_stake_units": 36.0,
+    "total_stake_units": 41.5,
     "settled_stake_units": 35.0,
-    "pending_stake_units": 1.0,
+    "pending_stake_units": 6.5,
     "net_profit_units": 1.3175,
-    "roi_all_pct": 3.66,
+    "roi_all_pct": 3.17,
     "roi_settled_pct": 3.76,
     "by_confidence": {
       "4_star": {
-        "bets": 10,
+        "bets": 11,
         "settled": 10,
         "wins": 6,
         "hit_rate_pct": 60.0,
-        "stake_units": 15.0,
+        "stake_units": 16.5,
         "settled_stake_units": 15.0,
         "net_profit_units": 2.3175,
         "roi_settled_pct": 15.45
       },
       "3_star": {
-        "bets": 21,
+        "bets": 25,
         "settled": 20,
         "wins": 9,
         "hit_rate_pct": 45.0,
-        "stake_units": 21.0,
+        "stake_units": 25.0,
         "settled_stake_units": 20.0,
         "net_profit_units": -1.0,
         "roi_settled_pct": -5.0
@@ -51,17 +51,17 @@
         "net_profit_units": 1.6025
       },
       "英格蘭超級聯賽": {
-        "bets": 7,
+        "bets": 8,
         "settled": 7,
         "wins": 4,
-        "stake_units": 9.0,
+        "stake_units": 10.0,
         "net_profit_units": 1.235
       },
       "西班牙甲組聯賽": {
-        "bets": 3,
+        "bets": 4,
         "settled": 3,
         "wins": 2,
-        "stake_units": 3.0,
+        "stake_units": 4.0,
         "net_profit_units": 0.66
       },
       "德國甲組聯賽": {
@@ -79,10 +79,10 @@
         "net_profit_units": 0.95
       },
       "意大利甲組聯賽": {
-        "bets": 1,
+        "bets": 2,
         "settled": 1,
         "wins": 0,
-        "stake_units": 1.0,
+        "stake_units": 2.0,
         "net_profit_units": -1.0
       },
       "歐聯": {
@@ -132,6 +132,13 @@
         "settled": 0,
         "wins": 0,
         "stake_units": 1.0,
+        "net_profit_units": 0.0
+      },
+      "歐霸": {
+        "bets": 2,
+        "settled": 0,
+        "wins": 0,
+        "stake_units": 2.5,
         "net_profit_units": 0.0
       }
     },
@@ -202,9 +209,17 @@
       },
       {
         "date": "2026-11-27",
-        "bets": 1,
+        "bets": 3,
         "settled": 0,
-        "stake_units": 1.0,
+        "stake_units": 3.5,
+        "net_profit_units": 0,
+        "cumulative_profit_units": 1.3175
+      },
+      {
+        "date": "2026-11-28",
+        "bets": 3,
+        "settled": 0,
+        "stake_units": 3.0,
         "net_profit_units": 0,
         "cumulative_profit_units": 1.3175
       }
@@ -1140,6 +1155,156 @@
       "settlement_note": null,
       "updated_at": "2026-11-25 18:38 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-11-27-62",
+      "sheet_row": 62,
+      "date": "2026-11-27",
+      "kickoff_hkt": "04:00",
+      "league": "歐霸 第5輪 (FB9529)",
+      "league_group": "歐霸",
+      "home": "新特蘭",
+      "away": "積基朗尼亞",
+      "fixture": "新特蘭 vs 積基朗尼亞",
+      "pick": "積基朗尼亞",
+      "market": "asian_handicap",
+      "handicap": "+1.5/+2.0",
+      "handicap_raw": "+1.5/+2.0",
+      "odds": 1.98,
+      "implied_probability_pct": 47.8,
+      "assessed_probability_pct": 62.5,
+      "confidence": "4星",
+      "confidence_stars": 4,
+      "stake_units": 1.5,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【ClubElo錨定泊松+核心傷停】雙方Elo: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；Elo隱含1X2為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。Elo錨定泊松λ=(2.26, 0.89)，受讓+1.5/+2.0理論EV達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 xG)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。",
+      "reasoning_display": "【根據預測模型】雙方勝率模型: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；勝率模型隱含為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。勝率模型錨定根據預測模型預期入球總數=2.26, 0.89受讓+1.5/+2.0理論期望值達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 預期入球)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。",
+      "settlement_note": null,
+      "updated_at": "2026-11-26 18:55 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-11-27-63",
+      "sheet_row": 63,
+      "date": "2026-11-27",
+      "kickoff_hkt": "04:00",
+      "league": "歐霸 第5輪 (FB9538)",
+      "league_group": "歐霸",
+      "home": "祖雲達斯",
+      "away": "奧摩尼亞",
+      "fixture": "祖雲達斯 vs 奧摩尼亞",
+      "pick": "奧摩尼亞",
+      "market": "asian_handicap",
+      "handicap": "+2.0",
+      "handicap_raw": "+2.0",
+      "odds": 2.0,
+      "implied_probability_pct": 47.2,
+      "assessed_probability_pct": 58.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【ClubElo錨定泊松+歐霸輪換】雙方Elo: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；Elo隱含1X2為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。Elo錨定泊松λ=(2.48, 0.77)，奧摩尼亞+2.0理論EV +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。",
+      "reasoning_display": "【根據預測模型】雙方勝率模型: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；勝率模型隱含為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。勝率模型錨定根據預測模型預期入球總數=2.48, 0.77奧摩尼亞+2.0理論期望值 +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。",
+      "settlement_note": null,
+      "updated_at": "2026-11-26 18:55 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-11-28-64",
+      "sheet_row": 64,
+      "date": "2026-11-28",
+      "kickoff_hkt": "03:45",
+      "league": "意大利甲組聯賽 第13輪 (FB9591)",
+      "league_group": "意大利甲組聯賽",
+      "home": "威尼斯",
+      "away": "博洛尼亞",
+      "fixture": "威尼斯 vs 博洛尼亞",
+      "pick": "博洛尼亞",
+      "market": "asian_handicap",
+      "handicap": "0/-0.5",
+      "handicap_raw": "0/-0.5",
+      "odds": 1.89,
+      "implied_probability_pct": 49.7,
+      "assessed_probability_pct": 60.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【70/30泊松+主客分拆ATS】70/30 xG泊松λ=(1.09, 2.81)原始EV +45.7%，觸發極端EV煞車制(威尼斯100/0新升班且近3主場曾勝拿玻里及烏甸尼斯)，折讓回調後λ=(1.10, 2.05)仍具約+14%正EV。博洛尼亞新帥柏拉甸奴(Raffaele Palladino)近8輪搶17分，今季作客ATS 4贏2輸(xGF 1.82、xGA 1.10)；威尼斯主場xGA達2.22且缺托馬·巴錫(Toma Basic)等6將(來源: sportsmole.co.uk)。【出手時機】初盤直接落注。",
+      "reasoning_display": "【根據預測模型】根據預測模型 預期入球根據預測模型預期入球總數=1.09, 2.81原始期望值 +45.7%，觸發極端期望值煞車制(威尼斯根據預測模型新升班且近3主場曾勝拿玻里及烏甸尼斯)，折讓回調後預期入球總數=1.10, 2.05仍具約+14%正期望值。博洛尼亞新帥柏拉甸奴(Raffaele Palladino)近8輪搶17分，今季作客讓球往績 4贏2輸(預期入球F 1.82、預期入球A 1.10)；威尼斯主場預期入球A達2.22且缺托馬·巴錫(Toma Basic)等6將(來源: sportsmole.co.uk)。【出手時機】初盤直接落注。",
+      "settlement_note": null,
+      "updated_at": "2026-11-26 18:55 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-11-28-65",
+      "sheet_row": 65,
+      "date": "2026-11-28",
+      "kickoff_hkt": "04:00",
+      "league": "英格蘭超級聯賽 第12輪 (FB9587)",
+      "league_group": "英格蘭超級聯賽",
+      "home": "諾定咸森林",
+      "away": "車路士",
+      "fixture": "諾定咸森林 vs 車路士",
+      "pick": "細 (Under)",
+      "market": "over_under",
+      "handicap": "2.5",
+      "handicap_raw": "2.5",
+      "odds": 2.0,
+      "implied_probability_pct": 46.2,
+      "assessed_probability_pct": 60.0,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【70/30泊松+細盤封頂3星】70/30 xG泊松λ=(1.03, 1.05)總預期入球僅2.08球，Under 2.5機率65.5%(原始EV +31.1%，觸發極端EV煞車制，回調至λ=2.30仍具+19.2% EV)。森林11輪僅入9球(6場食白果)，主場場均入0.60球(HxG 0.93)；車路士缺祖奧·柏度(Joao Pedro)、列斯·占士(Reece James)、夏圖(Jorrel Hato)、拉確斯(Maxence Lacroix)及摩西斯·卡些度(Moises Caicedo)傷疑(來源: sportsmole.co.uk)。細盤封頂3星。【出手時機】初盤直接落注。",
+      "reasoning_display": "【根據預測模型】根據預測模型 預期入球根據預測模型預期入球總數=1.03, 1.05總預期入球僅2.08球，Under 2.5機率65.5%(原始期望值 +31.1%，觸發極端期望值煞車制，回調至預期入球總數=2.30仍具+19.2% 期望值)。森林11輪僅入9球(6場食白果)，主場場均入0.60球(主場預期入球 0.93)；車路士缺祖奧·柏度(Joao Pedro)、列斯·占士(Reece James)、夏圖(Jorrel Hato)、拉確斯(Maxence Lacroix)及摩西斯·卡些度(Moises Caicedo)傷疑(來源: sportsmole.co.uk)。細盤封頂3星。【出手時機】初盤直接落注。",
+      "settlement_note": null,
+      "updated_at": "2026-11-26 18:55 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-11-28-66",
+      "sheet_row": 66,
+      "date": "2026-11-28",
+      "kickoff_hkt": "04:00",
+      "league": "西班牙甲組聯賽 第14輪 (FB9594)",
+      "league_group": "西班牙甲組聯賽",
+      "home": "利雲特",
+      "away": "桑坦德",
+      "fixture": "利雲特 vs 桑坦德",
+      "pick": "大 (Over)",
+      "market": "asian_handicap",
+      "handicap": "3.0/3.5",
+      "handicap_raw": "3.0/3.5",
+      "odds": 1.92,
+      "implied_probability_pct": 48.1,
+      "assessed_probability_pct": 62.0,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【70/30泊松+攻強守弱對碰】70/30 xG泊松λ=(3.41, 1.63)原始EV +49.1%，觸發極端EV煞車制(桑坦德100/0新升班近兩客場全勝)，回調後預期總入球仍達3.65-3.85球(EV約+18%)。利雲特主場5戰場均入2.60失2.40(HxG 2.10/HxGA 1.93)；桑坦德作客6戰場均失3.17球(AxGA 2.89)，上輪3-2挫皇蘇進攻銳利(來源: onefootball.com)。【出手時機】初盤直接落注。",
+      "reasoning_display": "【根據預測模型】根據預測模型 預期入球根據預測模型預期入球總數=3.41, 1.63原始期望值 +49.1%，觸發極端期望值煞車制(桑坦德根據預測模型新升班近兩客場全勝)，回調後預期總入球仍達3.65-3.85球(期望值約+18%)。利雲特主場5戰場均入2.60失2.40(主場預期入球 2.10/主場預期入球A 1.93)；桑坦德作客6戰場均失3.17球(A預期入球A 2.89)，上輪3-2挫皇蘇進攻銳利(來源: onefootball.com)。【出手時機】初盤直接落注。",
+      "settlement_note": null,
+      "updated_at": "2026-11-26 18:55 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -1345,6 +1510,69 @@
       "league": "歐霸第5輪 (FB9534)",
       "sheet_row": 61,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-27",
+      "fixture": "切爾達 vs 般尼茅夫",
+      "league": "歐霸 第5輪 (FB9542)",
+      "sheet_row": 67,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-27",
+      "fixture": "薩格勒布戴拿模 vs 利華古遜",
+      "league": "歐霸 第5輪 (FB9539)",
+      "sheet_row": 68,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-27",
+      "fixture": "奧林比亞高斯 vs AC米蘭",
+      "league": "歐霸 第5輪 (FB9528)",
+      "sheet_row": 69,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-27",
+      "fixture": "聖基萊斯聯 vs 列治普斯納",
+      "league": "歐霸 第5輪 (FB9553)",
+      "sheet_row": 70,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-27",
+      "fixture": "柏辛域陀尼亞 vs 賓菲加",
+      "league": "歐霸 第5輪 (FB9527)",
+      "sheet_row": 71,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-27",
+      "fixture": "里昂 vs 利尼史特朗",
+      "league": "歐霸 第5輪 (FB9537)",
+      "sheet_row": 72,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-27",
+      "fixture": "奈梅亨 vs 雷恩",
+      "league": "歐霸 第5輪 (FB9540)",
+      "sheet_row": 73,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-27",
+      "fixture": "杜連斯 vs 些路迪",
+      "league": "歐霸 第5輪 (FB9534)",
+      "sheet_row": 74,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-28",
+      "fixture": "雲達不來梅 vs 慕遜加柏",
+      "league": "德國甲組聯賽 第11輪 (FB9588)",
+      "sheet_row": 75,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
@@ -1528,6 +1756,72 @@
         "'ClubElo' -> '球會評分'",
         "'Elo' -> '勝率模型'",
         "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-11-27-62",
+      "fixture": "新特蘭 vs 積基朗尼亞",
+      "changes": [
+        "leading tag '【ClubElo錨定泊松+核心傷停】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'1X2' -> ''",
+        "'泊松' -> '根據預測模型'",
+        "'xG' -> '預期入球'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-11-27-63",
+      "fixture": "祖雲達斯 vs 奧摩尼亞",
+      "changes": [
+        "leading tag '【ClubElo錨定泊松+歐霸輪換】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'1X2' -> ''",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-11-28-64",
+      "fixture": "威尼斯 vs 博洛尼亞",
+      "changes": [
+        "leading tag '【70/30泊松+主客分拆ATS】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'70/30' -> '根據預測模型'",
+        "'100/0' -> '根據預測模型'",
+        "'xG' -> '預期入球'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2026-11-28-65",
+      "fixture": "諾定咸森林 vs 車路士",
+      "changes": [
+        "leading tag '【70/30泊松+細盤封頂3星】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'70/30' -> '根據預測模型'",
+        "'HxG' -> '主場預期入球'",
+        "'xG' -> '預期入球'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-11-28-66",
+      "fixture": "利雲特 vs 桑坦德",
+      "changes": [
+        "leading tag '【70/30泊松+攻強守弱對碰】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'70/30' -> '根據預測模型'",
+        "'100/0' -> '根據預測模型'",
+        "'HxG' -> '主場預期入球'",
+        "'xG' -> '預期入球'",
         "'EV' -> '期望值'"
       ]
     }
