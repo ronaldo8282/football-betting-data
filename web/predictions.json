@@ -986,7 +986,7 @@
       "profit_units": 1.35,
       "status": "settled",
       "reasoning": "ClubElo(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，Elo勝率64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(泊松32.9%)。羅馬意甲作客GF/G 3.17、ATS 5-1-0且近20場全覆蓋+1.5；PSG主場ATS 1-3。馬會2.00→1.90順水，EV +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(λ=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(EV +23.6%)，維持原4星1.5單位持有不減倉。",
-      "reasoning_display": "ClubElo(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，Elo勝率64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(根據預測模型32.9%)。羅馬意甲作客GF/G 3.17、讓球往績 5-1-0且近20場全覆蓋+1.5；PSG主場讓球往績 1-3。2.00→1.90順水，期望值 +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(預期入球總數=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(期望值 +23.6%)，維持原4星1.5單位持有不減倉。",
+      "reasoning_display": "球會評分(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，勝率模型64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(根據預測模型32.9%)。羅馬意甲作客GF/G 3.17、讓球往績 5-1-0且近20場全覆蓋+1.5；PSG主場讓球往績 1-3。2.00→1.90順水，期望值 +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(預期入球總數=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(期望值 +23.6%)，維持原4星1.5單位持有不減倉。",
       "settlement_note": "羅馬作客2-2賽和PSG（靴莫素5'、薩巴爾尼31'、丹比利62'十二碼、馬倫78'十二碼；無紅牌），受讓+1/+1.5全贏（+1.35單位）。",
       "updated_at": "2026-11-26 05:58 HKT",
       "model": "Gemini"
@@ -1016,7 +1016,7 @@
       "profit_units": 0.0,
       "status": "settled",
       "reasoning": "ClubElo(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，Elo 1X2 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(泊松29.9%)。曼聯英超作客GA/G 2.00、ATS 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，EV +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
-      "reasoning_display": "ClubElo(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，Elo 1X2 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(根據預測模型29.9%)。曼聯英超作客GA/G 2.00、讓球往績 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，期望值 +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
+      "reasoning_display": "球會評分(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，Elo 1X2 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(根據預測模型29.9%)。曼聯英超作客GA/G 2.00、讓球往績 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，期望值 +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
       "settlement_note": "士砵亭主場2-2賽和曼聯（蘇亞雷斯33'十二碼、80'；般奴48'十二碼、50'；曼聯82'門將烏龍球經VAR推翻；泰利文斯90+3'兩黃一紅），平手盤0走盤（0.00單位）。",
       "updated_at": "2026-11-26 05:58 HKT",
       "model": "Gemini"
@@ -1046,7 +1046,7 @@
       "profit_units": 0.83,
       "status": "settled",
       "reasoning": "ClubElo(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，Elo 1X2 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正泊松26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。EV +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
-      "reasoning_display": "ClubElo(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，Elo 1X2 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正根據預測模型26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。期望值 +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
+      "reasoning_display": "球會評分(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，Elo 1X2 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正根據預測模型26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。期望值 +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
       "settlement_note": "里爾主場2-1反勝拜仁（烏柏美簡奴15'、上田綺世63'、柏夫洛域66'烏龍球；無紅牌），受讓+1全贏（+0.83單位）。",
       "updated_at": "2026-11-26 06:00 HKT",
       "model": "Gemini"
@@ -1076,7 +1076,7 @@
       "profit_units": -1.0,
       "status": "settled",
       "reasoning": "ClubElo(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，Elo 1X2 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(泊松23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。EV +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
-      "reasoning_display": "ClubElo(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，Elo 1X2 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(根據預測模型23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。期望值 +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
+      "reasoning_display": "球會評分(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，Elo 1X2 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(根據預測模型23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。期望值 +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
       "settlement_note": "布魯日主場0-3負利物浦（伊薩克13'、82'、韋特斯79'；無紅牌），受讓+1全輸（-1.00單位）。",
       "updated_at": "2026-11-26 06:02 HKT",
       "model": "Gemini"
@@ -1106,7 +1106,7 @@
       "profit_units": 1.01,
       "status": "settled",
       "reasoning": "ClubElo(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，Elo 1X2 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(λ=3.15)，細盤封頂3星，EV +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
-      "reasoning_display": "ClubElo(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，Elo 1X2 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(預期入球總數=3.15)，細盤封頂3星，期望值 +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
+      "reasoning_display": "球會評分(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，Elo 1X2 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(預期入球總數=3.15)，細盤封頂3星，期望值 +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
       "settlement_note": "國米主場2-0勝史特加（蘇錫57'十二碼、拿達路·馬天尼斯74'；無紅牌），全場2球，細3.5/4.0全贏（+1.01單位）。",
       "updated_at": "2026-11-26 05:57 HKT",
       "model": "Gemini"
@@ -1136,7 +1136,7 @@
       "profit_units": null,
       "status": "pending",
       "reasoning": "ClubElo(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，Elo接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(泊松19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。EV +13.3%。",
-      "reasoning_display": "ClubElo(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，Elo接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(根據預測模型19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。期望值 +13.3%。",
+      "reasoning_display": "球會評分(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，Elo接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(根據預測模型19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。期望值 +13.3%。",
       "settlement_note": null,
       "updated_at": "2026-11-25 18:38 HKT",
       "model": "Gemini"
@@ -1349,7 +1349,7 @@
   ],
   "data_quality_notes": [
     "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 16 of 30 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
-    "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed). reasoning keeps the tracker verbatim."
+    "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率 -> 勝率模型). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
     {
@@ -1472,6 +1472,8 @@
       "fixture": "巴黎聖日耳門 vs 羅馬",
       "changes": [
         "λ=... -> 預期入球總數=...",
+        "'Elo勝率' -> '勝率模型'",
+        "'ClubElo' -> '球會評分'",
         "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'",
@@ -1482,6 +1484,7 @@
       "id": "2026-11-26-43",
       "fixture": "士砵亭 vs 曼聯",
       "changes": [
+        "'ClubElo' -> '球會評分'",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'",
         "'ATS' -> '讓球往績'"
@@ -1491,6 +1494,7 @@
       "id": "2026-11-26-44",
       "fixture": "里爾 vs 拜仁慕尼黑",
       "changes": [
+        "'ClubElo' -> '球會評分'",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
@@ -1499,6 +1503,7 @@
       "id": "2026-11-26-45",
       "fixture": "布魯日 vs 利物浦",
       "changes": [
+        "'ClubElo' -> '球會評分'",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
@@ -1508,6 +1513,7 @@
       "fixture": "國際米蘭 vs 史特加",
       "changes": [
         "λ=... -> 預期入球總數=...",
+        "'ClubElo' -> '球會評分'",
         "'EV' -> '期望值'"
       ]
     },
@@ -1515,6 +1521,7 @@
       "id": "2026-11-27-47",
       "fixture": "水晶宮 vs 皇家蘇斯達",
       "changes": [
+        "'ClubElo' -> '球會評分'",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
