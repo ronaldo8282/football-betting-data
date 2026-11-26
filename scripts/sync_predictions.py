@@ -11,7 +11,7 @@ Display rules (mandatory, per Daniel):
   - Frontend uses reasoning_display only, never raw reasoning.
   - Every method/tool reference in display text becomes the exact phrase
     "根據預測模型" — no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms remain.
-  - "ClubElo" / "Club Elo" becomes "球會評分"; "Elo勝率" and leftover "Elo" become "勝率模型".
+  - "ClubElo" / "Club Elo" becomes "球會評分"; "Elo勝率", "Elo 1X2", and leftover "Elo" become "勝率模型" (the "1X2" market code is dropped).
   - "馬會" is removed from reasoning_display; raw value stays in `reasoning`.
   - Watch-only / No Bet rows are excluded from `bets`.
   - Hull vs Brighton: sheet handicap cell "0.6666666667" is not a valid
@@ -135,6 +135,8 @@ DISPLAY_RULES = [
     ("Elo勝率", "勝率模型"),
     ("ClubElo", "球會評分"),
     ("Club Elo", "球會評分"),
+    ("Elo 1X2", "勝率模型"),
+    ("Elo1X2", "勝率模型"),
     ("Elo", "勝率模型"),
     ("馬會", ""),
     ("【Football-Data實盤回測】", "【根據預測模型】"),
@@ -186,7 +188,8 @@ def display_reasoning(text, row_id):
 
 BANNED_DISPLAY = ["泊松", "Poisson", "poisson", "HxG", "xG", "λ", "70/30",
                   "100/0", "馬會", "Opta", "Understat", "FBref", "SofaScore",
-                  "Pinnacle", "Gemini", "ClubElo", "Club Elo", "Elo勝率", "Elo"]
+                  "Pinnacle", "Gemini", "ClubElo", "Club Elo", "Elo勝率", "Elo",
+                  "1X2"]
 
 
 def check_display(disp, row_id):
@@ -343,8 +346,9 @@ def build_data(log, perf):
         "reasoning_display is derived from reasoning by the documented rules "
         "in scripts/sync_predictions.py (every method/tool reference -> the "
         "exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 "
-        "terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率 and leftover "
-        "Elo -> 勝率模型). reasoning keeps the tracker verbatim.",
+        "terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, "
+        "and leftover Elo -> 勝率模型, with the 1X2 market code dropped). "
+        "reasoning keeps the tracker verbatim.",
     ]
     if hull_note:
         notes.append(
