@@ -138,6 +138,7 @@ DISPLAY_RULES = [
     ("Elo 1X2", "勝率模型"),
     ("Elo1X2", "勝率模型"),
     ("Elo", "勝率模型"),
+    ("1X2", ""),  # drop leftover 1X2 market code, e.g. "Elo隱含1X2" -> "勝率模型隱含"
     ("馬會", ""),
     ("【Football-Data實盤回測】", "【根據預測模型】"),
     ("70/30泊松模型", "根據預測模型"),
