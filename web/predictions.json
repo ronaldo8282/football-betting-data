@@ -3,40 +3,40 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-27 09:02 HKT",
-  "date_range": "2026-11-17 to 2026-11-28",
+  "last_updated": "2026-11-27 18:15 HKT",
+  "date_range": "2026-11-17 to 2026-11-29",
   "month": "2026-11",
   "stats": {
-    "total_bets": 36,
+    "total_bets": 42,
     "settled": 33,
-    "pending": 3,
+    "pending": 9,
     "wins": 16,
     "pushes": 1,
     "losses": 16,
     "hit_rate_pct": 48.48,
-    "total_stake_units": 41.5,
+    "total_stake_units": 48.0,
     "settled_stake_units": 38.5,
-    "pending_stake_units": 3.0,
+    "pending_stake_units": 9.5,
     "net_profit_units": 0.7875,
-    "roi_all_pct": 1.9,
+    "roi_all_pct": 1.64,
     "roi_settled_pct": 2.05,
     "by_confidence": {
       "4_star": {
-        "bets": 11,
+        "bets": 12,
         "settled": 11,
         "wins": 7,
         "hit_rate_pct": 63.64,
-        "stake_units": 16.5,
+        "stake_units": 18.0,
         "settled_stake_units": 16.5,
         "net_profit_units": 3.7875,
         "roi_settled_pct": 22.95
       },
       "3_star": {
-        "bets": 25,
+        "bets": 30,
         "settled": 22,
         "wins": 9,
         "hit_rate_pct": 40.91,
-        "stake_units": 25.0,
+        "stake_units": 30.0,
         "settled_stake_units": 22.0,
         "net_profit_units": -3.0,
         "roi_settled_pct": -13.64
@@ -51,10 +51,10 @@
         "net_profit_units": 1.6025
       },
       "英格蘭超級聯賽": {
-        "bets": 8,
+        "bets": 9,
         "settled": 7,
         "wins": 4,
-        "stake_units": 10.0,
+        "stake_units": 11.0,
         "net_profit_units": 1.235
       },
       "西班牙甲組聯賽": {
@@ -65,17 +65,17 @@
         "net_profit_units": 0.66
       },
       "德國甲組聯賽": {
-        "bets": 3,
+        "bets": 6,
         "settled": 3,
         "wins": 1,
-        "stake_units": 4.0,
+        "stake_units": 7.0,
         "net_profit_units": -2.09
       },
       "法國甲組聯賽": {
-        "bets": 1,
+        "bets": 3,
         "settled": 1,
         "wins": 1,
-        "stake_units": 1.0,
+        "stake_units": 3.5,
         "net_profit_units": 0.95
       },
       "意大利甲組聯賽": {
@@ -217,9 +217,17 @@
       },
       {
         "date": "2026-11-28",
+        "bets": 6,
+        "settled": 0,
+        "stake_units": 6.0,
+        "net_profit_units": 0,
+        "cumulative_profit_units": 0.7875
+      },
+      {
+        "date": "2026-11-29",
         "bets": 3,
         "settled": 0,
-        "stake_units": 3.0,
+        "stake_units": 3.5,
         "net_profit_units": 0,
         "cumulative_profit_units": 0.7875
       }
@@ -1305,6 +1313,186 @@
       "settlement_note": null,
       "updated_at": "2026-11-26 18:55 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-11-28-68",
+      "sheet_row": 68,
+      "date": "2026-11-28",
+      "kickoff_hkt": "22:30",
+      "league": "德國甲組聯賽 第11輪 (FB9629)",
+      "league_group": "德國甲組聯賽",
+      "home": "漢堡",
+      "away": "拜仁慕尼黑",
+      "fixture": "漢堡 vs 拜仁慕尼黑",
+      "pick": "漢堡",
+      "market": "asian_handicap",
+      "handicap": "+2",
+      "handicap_raw": "+2",
+      "odds": 1.79,
+      "implied_probability_pct": 52.9,
+      "assessed_probability_pct": 58.2,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【受讓+2.0深盤＋拜仁雙核傷缺＋歐聯疲勞】拜仁首席射手哈里·簡尼(Harry Kane)左踝韌帶撕裂休戰數月，奧利塞(Michael Olise)亦傷缺，且剛踢完歐聯作客里爾；拜仁今季德甲作客ATS僅1贏4輸。漢堡雖缺梅海姆(Miro Muheim)等5人故取3星，惟主場韌性足。修正泊松λ=(0.85,2.55)，+2.0折算勝率58.2%(EV +6.4%)。分注60%初盤+40%首發覆核。",
+      "reasoning_display": "【根據預測模型】拜仁首席射手哈里·簡尼(Harry Kane)左踝韌帶撕裂休戰數月，奧利塞(Michael Olise)亦傷缺，且剛踢完歐聯作客里爾；拜仁今季德甲作客讓球往績僅1贏4輸。漢堡雖缺梅海姆(Miro Muheim)等5人故取3星，惟主場韌性足。修正根據預測模型預期入球總數=0.85,2.55+2.0折算勝率58.2%(期望值 +6.4%)。分注60%初盤+40%首發覆核。",
+      "settlement_note": null,
+      "updated_at": "2026-11-27 18:15 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-11-28-69",
+      "sheet_row": 69,
+      "date": "2026-11-28",
+      "kickoff_hkt": "22:30",
+      "league": "德國甲組聯賽 第11輪 (FB9630)",
+      "league_group": "德國甲組聯賽",
+      "home": "科隆",
+      "away": "艾華斯堡",
+      "fixture": "科隆 vs 艾華斯堡",
+      "pick": "細 (Under)",
+      "market": "over_under",
+      "handicap": "2.5/3.0",
+      "handicap_raw": "2.5/3.0",
+      "odds": 1.95,
+      "implied_probability_pct": 47.5,
+      "assessed_probability_pct": 61.0,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【70/30泊松＋傷停修正＋細盤封頂3星】科隆缺主力中鋒達連加(Thijs Dallinga)且艾捷(Ragnar Ache)上陣成疑，近5輪總入球全數≤3球(上輪1-1和拜仁)；艾華斯堡近7場多為1球小負且達維治(Noah Darvich)疑陣。修正泊松λ=(1.45,1.00)，細2.75過關率61.0%(EV +19.1%)，按規則封頂3星1.0注。初盤直接落注。",
+      "reasoning_display": "【根據預測模型】科隆缺主力中鋒達連加(Thijs Dallinga)且艾捷(Ragnar Ache)上陣成疑，近5輪總入球全數≤3球(上輪1-1和拜仁)；艾華斯堡近7場多為1球小負且達維治(Noah Darvich)疑陣。修正根據預測模型預期入球總數=1.45,1.00細2.75過關率61.0%(期望值 +19.1%)，按規則封頂3星1.0注。初盤直接落注。",
+      "settlement_note": null,
+      "updated_at": "2026-11-27 18:15 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-11-28-70",
+      "sheet_row": 70,
+      "date": "2026-11-28",
+      "kickoff_hkt": "23:00",
+      "league": "英格蘭超級聯賽 第12輪 (FB9618)",
+      "league_group": "英格蘭超級聯賽",
+      "home": "曼聯",
+      "away": "賓福特",
+      "fixture": "曼聯 vs 賓福特",
+      "pick": "曼聯",
+      "market": "asian_handicap",
+      "handicap": "0/-0.5",
+      "handicap_raw": "0/-0.5",
+      "odds": 1.88,
+      "implied_probability_pct": 50.0,
+      "assessed_probability_pct": 57.0,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【賓福特極端傷停＋曼聯迎回古亞】賓福特首席射手伊戈爾·堤亞高(Igor Thiago)停賽，防線三大主力希基(Aaron Hickey)、哥連斯(Nathan Collins)、亨利(Rico Henry)齊傷缺；曼聯新帥普捷天奴(Mauricio Pochettino)迎回停賽復出的古亞(Matheus Cunha)。修正泊松λ=(1.95,1.35)，曼聯-0.25折算勝率57.0%(EV +7.8%)。等賽前45分鐘官方首發。",
+      "reasoning_display": "【根據預測模型】賓福特首席射手伊戈爾·堤亞高(Igor Thiago)停賽，防線三大主力希基(Aaron Hickey)、哥連斯(Nathan Collins)、亨利(Rico Henry)齊傷缺；曼聯新帥普捷天奴(Mauricio Pochettino)迎回停賽復出的古亞(Matheus Cunha)。修正根據預測模型預期入球總數=1.95,1.35曼聯-0.25折算勝率57.0%(期望值 +7.8%)。等賽前45分鐘官方首發。",
+      "settlement_note": null,
+      "updated_at": "2026-11-27 18:15 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-11-29-71",
+      "sheet_row": 71,
+      "date": "2026-11-29",
+      "kickoff_hkt": "01:30",
+      "league": "德國甲組聯賽 第11輪 (FB9627)",
+      "league_group": "德國甲組聯賽",
+      "home": "史特加",
+      "away": "法蘭克福",
+      "fixture": "史特加 vs 法蘭克福",
+      "pick": "法蘭克福",
+      "market": "asian_handicap",
+      "handicap": "+0.5/+1",
+      "handicap_raw": "+0.5/+1",
+      "odds": 1.88,
+      "implied_probability_pct": 50.0,
+      "assessed_probability_pct": 58.2,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【70/30泊松＋歐聯疲勞修正】史特加剛於週中歐聯作客國米體能消耗大，近5輪德甲僅2勝；法蘭克福近5輪3勝1和1負且烏辛(Can Uzun)有望復出，積分領先主隊。修正泊松λ=(1.85,1.45)，法蘭克福+0.75折算勝率58.2%(EV +10.0%)。等賽前45分鐘官方首發。",
+      "reasoning_display": "【根據預測模型】史特加剛於週中歐聯作客國米體能消耗大，近5輪德甲僅2勝；法蘭克福近5輪3勝1和1負且烏辛(Can Uzun)有望復出，積分領先主隊。修正根據預測模型預期入球總數=1.85,1.45法蘭克福+0.75折算勝率58.2%(期望值 +10.0%)。等賽前45分鐘官方首發。",
+      "settlement_note": null,
+      "updated_at": "2026-11-27 18:15 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-11-29-72",
+      "sheet_row": 72,
+      "date": "2026-11-29",
+      "kickoff_hkt": "03:45",
+      "league": "法國甲組聯賽 第12輪 (FB9641)",
+      "league_group": "法國甲組聯賽",
+      "home": "巴黎聖日耳門",
+      "away": "羅連安特",
+      "fixture": "巴黎聖日耳門 vs 羅連安特",
+      "pick": "羅連安特",
+      "market": "asian_handicap",
+      "handicap": "+2",
+      "handicap_raw": "+2",
+      "odds": 1.79,
+      "implied_probability_pct": 52.9,
+      "assessed_probability_pct": 66.4,
+      "confidence": "4星",
+      "confidence_stars": 4,
+      "stake_units": 1.5,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【受讓+2.0深盤＋PSG雙星ACL重傷＋歐聯疲勞】PSG雙星基華拉斯基利亞(Khvicha Kvaratskhelia)及杜伊(Désiré Doué)ACL重傷長休，週中歐聯2-2和羅馬，主場ATS僅1贏3輸；羅連安特作客5戰僅失2球(xGA 0.89)。修正泊松λ=(1.95,0.55)，+2.0折算勝率66.4%(EV +21.2%)，符合4星門檻。分注60%初盤+40%首發覆核。",
+      "reasoning_display": "【根據預測模型】PSG雙星基華拉斯基利亞(Khvicha Kvaratskhelia)及杜伊(Désiré Doué)ACL重傷長休，週中歐聯2-2和羅馬，主場讓球往績僅1贏3輸；羅連安特作客5戰僅失2球(預期入球A 0.89)。修正根據預測模型預期入球總數=1.95,0.55+2.0折算勝率66.4%(期望值 +21.2%)，符合4星門檻。分注60%初盤+40%首發覆核。",
+      "settlement_note": null,
+      "updated_at": "2026-11-27 18:15 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-11-29-73",
+      "sheet_row": 73,
+      "date": "2026-11-29",
+      "kickoff_hkt": "03:45",
+      "league": "法國甲組聯賽 第12輪 (FB9638)",
+      "league_group": "法國甲組聯賽",
+      "home": "尼斯",
+      "away": "特魯瓦",
+      "fixture": "尼斯 vs 特魯瓦",
+      "pick": "細 (Under)",
+      "market": "over_under",
+      "handicap": "2.5/3.0",
+      "handicap_raw": "2.5/3.0",
+      "odds": 1.93,
+      "implied_probability_pct": 48.2,
+      "assessed_probability_pct": 63.4,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【對手實力校準＋細盤封頂3星】特魯瓦作客極度務實(作客PSG僅負0-1、圖盧茲0-0)，尼斯缺中堅邦比圖(Moïse Bombito)料較謹慎。修正泊松λ=(1.45,0.90)，細2.75過關率63.4%(EV +22.8%)，按規則封頂3星1.0注。初盤直接落注。",
+      "reasoning_display": "【根據預測模型】特魯瓦作客極度務實(作客PSG僅負0-1、圖盧茲0-0)，尼斯缺中堅邦比圖(Moïse Bombito)料較謹慎。修正根據預測模型預期入球總數=1.45,0.90細2.75過關率63.4%(期望值 +22.8%)，按規則封頂3星1.0注。初盤直接落注。",
+      "settlement_note": null,
+      "updated_at": "2026-11-27 18:15 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -1516,6 +1704,97 @@
       "fixture": "雲達不來梅 vs 慕遜加柏",
       "league": "德國甲組聯賽 第11輪 (FB9588)",
       "sheet_row": 67,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-28",
+      "fixture": "比斯特 vs 巴黎FC",
+      "league": "法國甲組聯賽 第12輪 (FB9592)",
+      "sheet_row": 74,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-28",
+      "fixture": "貝迪斯 vs 華歷簡奴",
+      "league": "西班牙甲組聯賽 第14輪 (FB9700)",
+      "sheet_row": 75,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-28",
+      "fixture": "費辛隆尼 vs 帕爾馬",
+      "league": "意大利甲組聯賽 第13輪 (FB9632)",
+      "sheet_row": 76,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-28",
+      "fixture": "柏達邦 vs 史浩克04",
+      "league": "德國甲組聯賽 第11輪 (FB9626)",
+      "sheet_row": 77,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-28",
+      "fixture": "緬恩斯 vs 柏林聯",
+      "league": "德國甲組聯賽 第11輪 (FB9628)",
+      "sheet_row": 78,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-28",
+      "fixture": "列斯聯 vs 高雲地利",
+      "league": "英格蘭超級聯賽 第12輪 (FB9619)",
+      "sheet_row": 79,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-28",
+      "fixture": "馬拉加 vs 畢爾包",
+      "league": "西班牙甲組聯賽 第14輪 (FB9648)",
+      "sheet_row": 80,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "昂熱 vs 朗斯",
+      "league": "法國甲組聯賽 第12輪 (FB9639)",
+      "sheet_row": 81,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "拖連奴 vs 拉素",
+      "league": "意大利甲組聯賽 第13輪 (FB9636)",
+      "sheet_row": 82,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "葉士域治 vs 阿士東維拉",
+      "league": "英格蘭超級聯賽 第12輪 (FB9620)",
+      "sheet_row": 83,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "艾爾切 vs 馬德里體育會",
+      "league": "西班牙甲組聯賽 第14輪 (FB9647)",
+      "sheet_row": 84,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "國際米蘭 vs 熱拿亞",
+      "league": "意大利甲組聯賽 第13輪 (FB9635)",
+      "sheet_row": 85,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "皇家馬德里 vs 艾拉維斯",
+      "league": "西班牙甲組聯賽 第14輪 (FB9650)",
+      "sheet_row": 86,
       "status": "觀望不計"
     }
   ],
@@ -1769,6 +2048,69 @@
         "'100/0' -> '根據預測模型'",
         "'HxG' -> '主場預期入球'",
         "'xG' -> '預期入球'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-11-28-68",
+      "fixture": "漢堡 vs 拜仁慕尼黑",
+      "changes": [
+        "leading tag '【受讓+2.0深盤＋拜仁雙核傷缺＋歐聯疲勞】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2026-11-28-69",
+      "fixture": "科隆 vs 艾華斯堡",
+      "changes": [
+        "leading tag '【70/30泊松＋傷停修正＋細盤封頂3星】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-11-28-70",
+      "fixture": "曼聯 vs 賓福特",
+      "changes": [
+        "leading tag '【賓福特極端傷停＋曼聯迎回古亞】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-11-29-71",
+      "fixture": "史特加 vs 法蘭克福",
+      "changes": [
+        "leading tag '【70/30泊松＋歐聯疲勞修正】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-11-29-72",
+      "fixture": "巴黎聖日耳門 vs 羅連安特",
+      "changes": [
+        "leading tag '【受讓+2.0深盤＋PSG雙星ACL重傷＋歐聯疲勞】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'xG' -> '預期入球'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2026-11-29-73",
+      "fixture": "尼斯 vs 特魯瓦",
+      "changes": [
+        "leading tag '【對手實力校準＋細盤封頂3星】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
     }
