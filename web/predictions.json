@@ -3,43 +3,43 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-27 06:05 HKT",
+  "last_updated": "2026-11-27 09:02 HKT",
   "date_range": "2026-11-17 to 2026-11-28",
   "month": "2026-11",
   "stats": {
     "total_bets": 36,
-    "settled": 31,
-    "pending": 5,
-    "wins": 15,
+    "settled": 33,
+    "pending": 3,
+    "wins": 16,
     "pushes": 1,
-    "losses": 15,
-    "hit_rate_pct": 48.39,
+    "losses": 16,
+    "hit_rate_pct": 48.48,
     "total_stake_units": 41.5,
-    "settled_stake_units": 36.0,
-    "pending_stake_units": 5.5,
-    "net_profit_units": 0.3175,
-    "roi_all_pct": 0.77,
-    "roi_settled_pct": 0.88,
+    "settled_stake_units": 38.5,
+    "pending_stake_units": 3.0,
+    "net_profit_units": 0.7875,
+    "roi_all_pct": 1.9,
+    "roi_settled_pct": 2.05,
     "by_confidence": {
       "4_star": {
         "bets": 11,
-        "settled": 10,
-        "wins": 6,
-        "hit_rate_pct": 60.0,
+        "settled": 11,
+        "wins": 7,
+        "hit_rate_pct": 63.64,
         "stake_units": 16.5,
-        "settled_stake_units": 15.0,
-        "net_profit_units": 2.3175,
-        "roi_settled_pct": 15.45
+        "settled_stake_units": 16.5,
+        "net_profit_units": 3.7875,
+        "roi_settled_pct": 22.95
       },
       "3_star": {
         "bets": 25,
-        "settled": 21,
+        "settled": 22,
         "wins": 9,
-        "hit_rate_pct": 42.86,
+        "hit_rate_pct": 40.91,
         "stake_units": 25.0,
-        "settled_stake_units": 21.0,
-        "net_profit_units": -2.0,
-        "roi_settled_pct": -9.52
+        "settled_stake_units": 22.0,
+        "net_profit_units": -3.0,
+        "roi_settled_pct": -13.64
       }
     },
     "by_league": {
@@ -136,10 +136,10 @@
       },
       "歐霸": {
         "bets": 2,
-        "settled": 0,
-        "wins": 0,
+        "settled": 2,
+        "wins": 1,
         "stake_units": 2.5,
-        "net_profit_units": 0.0
+        "net_profit_units": 0.47
       }
     },
     "daily": [
@@ -210,10 +210,10 @@
       {
         "date": "2026-11-27",
         "bets": 3,
-        "settled": 1,
+        "settled": 3,
         "stake_units": 3.5,
-        "net_profit_units": -1.0,
-        "cumulative_profit_units": 0.3175
+        "net_profit_units": -0.53,
+        "cumulative_profit_units": 0.7875
       },
       {
         "date": "2026-11-28",
@@ -221,7 +221,7 @@
         "settled": 0,
         "stake_units": 3.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 0.3175
+        "cumulative_profit_units": 0.7875
       }
     ]
   },
@@ -1176,14 +1176,14 @@
       "confidence": "4星",
       "confidence_stars": 4,
       "stake_units": 1.5,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "1-1",
+      "result": "贏",
+      "profit_units": 1.47,
+      "status": "settled",
       "reasoning": "【ClubElo錨定泊松+核心傷停】雙方Elo: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；Elo隱含1X2為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。Elo錨定泊松λ=(2.26, 0.89)，受讓+1.5/+2.0理論EV達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 xG)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：新特蘭加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)如期全數缺陣，由亞賀卡(Jules Ahoka)、沙迪基(Noah Sadiki)及伊西多(Wilson Isidor)正選；積基朗尼亞強陣出擊，伊馬斯(Jesús Imaz)、羅曼丘克(Taras Romanczuk)、蘇奧(Ousmane Sow)及普雷萊茨(Nik Prelec)悉數正選。馬會積基朗尼亞+1.5/+2.0由1.98跌至1.84(02:41 HKT，重算EV仍達+10.3%)，初盤鎖定高CLV，維持持有(分注法可於1.84補齊餘下30%注碼)。",
       "reasoning_display": "【根據預測模型】雙方勝率模型: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；勝率模型隱含為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。勝率模型錨定根據預測模型預期入球總數=2.26, 0.89受讓+1.5/+2.0理論期望值達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 預期入球)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：新特蘭加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)如期全數缺陣，由亞賀卡(Jules Ahoka)、沙迪基(Noah Sadiki)及伊西多(Wilson Isidor)正選；積基朗尼亞強陣出擊，伊馬斯(Jesús Imaz)、羅曼丘克(Taras Romanczuk)、蘇奧(Ousmane Sow)及普雷萊茨(Nik Prelec)悉數正選。積基朗尼亞+1.5/+2.0由1.98跌至1.84(02:41 HKT，重算期望值仍達+10.3%)，初盤鎖定高CLV，維持持有(分注法可於1.84補齊餘下30%注碼)。",
-      "settlement_note": null,
-      "updated_at": "2026-11-27 03:08 HKT",
+      "settlement_note": "新特蘭主場1-1賽和積基朗尼亞（圖蒂羅夫47分鐘先開紀錄，連尼度回傳失誤令祖斯維亞克52分鐘扳平）；積基朗尼亞受讓+1.5/+2.0輕鬆全贏（+1.47單位）。",
+      "updated_at": "2026-11-27 09:02 HKT",
       "model": "Gemini"
     },
     {
@@ -1206,14 +1206,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "4-1",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "【ClubElo錨定泊松+歐霸輪換】雙方Elo: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；Elo隱含1X2為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。Elo錨定泊松λ=(2.48, 0.77)，奧摩尼亞+2.0理論EV +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：祖雲達斯大幅輪換！維卡里奧(Guglielmo Vicario)、比雷默(Bremer)、古普美拿斯(Teun Koopmeiners)、禾特馬德(Nick Woltemade)及高路·梅安尼(Randal Kolo Muani)全數列後備，由尼圖(Neto)把關及小將謝夫·伊哈托(Jeff Ekhator)單箭頭；奧摩尼亞卡明斯基(Thomas Kaminski)、達拿斯(Florin Tănase)及卡古利斯(Andronikos Kakoullis)正選。馬會奧摩尼亞+2.0由2.00跌至1.88(02:41 HKT，重算EV仍達+9.9%)，完全符合輪換預期，維持持有(分注法可於1.88補齊餘下50%注碼)。",
       "reasoning_display": "【根據預測模型】雙方勝率模型: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；勝率模型隱含為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。勝率模型錨定根據預測模型預期入球總數=2.48, 0.77奧摩尼亞+2.0理論期望值 +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：祖雲達斯大幅輪換！維卡里奧(Guglielmo Vicario)、比雷默(Bremer)、古普美拿斯(Teun Koopmeiners)、禾特馬德(Nick Woltemade)及高路·梅安尼(Randal Kolo Muani)全數列後備，由尼圖(Neto)把關及小將謝夫·伊哈托(Jeff Ekhator)單箭頭；奧摩尼亞卡明斯基(Thomas Kaminski)、達拿斯(Florin Tănase)及卡古利斯(Andronikos Kakoullis)正選。奧摩尼亞+2.0由2.00跌至1.88(02:41 HKT，重算期望值仍達+9.9%)，完全符合輪換預期，維持持有(分注法可於1.88補齊餘下50%注碼)。",
-      "settlement_note": null,
-      "updated_at": "2026-11-27 03:08 HKT",
+      "settlement_note": "祖雲達斯主場4-1反勝奧摩尼亞（沙特卡15分鐘先拔頭籌，甘比亞素37分鐘、伊哈托43分鐘、干斯卡奧68分鐘、保加73分鐘連入四球）；奧摩尼亞受讓+2.0輸三球，全輸（-1.0單位）。",
+      "updated_at": "2026-11-27 09:02 HKT",
       "model": "Gemini"
     },
     {
@@ -1520,7 +1520,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 17 of 31 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 19 of 33 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
