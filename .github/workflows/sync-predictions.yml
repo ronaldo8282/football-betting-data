@@ -7,14 +7,14 @@ name: Sync predictions.json
 # (15-min edge cache).
 #
 # Schedule mirrors Sync HKJC odds: matches settle in the evenings, so
-# check every 30 minutes 19:00-06:30 HKT on weekends, 01:00-06:30 HKT
+# check every 30 minutes 19:00-06:30 HKT Fri/Sat/Sun, 01:00-06:30 HKT
 # Wed/Thu/Fri, plus 12:00 and 18:00 HKT on weekdays for new picks.
 # (~400 runs/month, well inside the free Actions minutes for a private repo.)
 
 on:
   schedule:
-    # Weekend: Sat 19:00-Sun 06:30 and Sun 19:00-Mon 06:30 HKT
-    - cron: "*/30 11-22 * * 6,0"
+    # Weekend: Fri 19:00-Sat 06:30, Sat 19:00-Sun 06:30 and Sun 19:00-Mon 06:30 HKT
+    - cron: "*/30 11-22 * * 5,6,0"
     # Midweek: Wed, Thu, Fri 01:00-06:30 HKT
     - cron: "*/30 17-22 * * 2,3,4"
     # Weekday checks: Mon-Fri 12:00 and 18:00 HKT
