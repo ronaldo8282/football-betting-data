@@ -3,43 +3,43 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-29 03:02 HKT",
+  "last_updated": "2026-11-29 06:53 HKT",
   "date_range": "2026-11-17 to 2026-11-30",
   "month": "2026-11",
   "stats": {
     "total_bets": 43,
-    "settled": 38,
-    "pending": 5,
-    "wins": 18,
-    "pushes": 1,
-    "losses": 18,
-    "hit_rate_pct": 47.37,
+    "settled": 41,
+    "pending": 2,
+    "wins": 19,
+    "pushes": 2,
+    "losses": 19,
+    "hit_rate_pct": 46.34,
     "total_stake_units": 49.0,
-    "settled_stake_units": 43.5,
-    "pending_stake_units": 5.5,
-    "net_profit_units": 0.7975,
-    "roi_all_pct": 1.63,
-    "roi_settled_pct": 1.83,
+    "settled_stake_units": 47.0,
+    "pending_stake_units": 2.0,
+    "net_profit_units": 0.6775,
+    "roi_all_pct": 1.38,
+    "roi_settled_pct": 1.44,
     "by_confidence": {
       "4_star": {
         "bets": 12,
-        "settled": 11,
+        "settled": 12,
         "wins": 7,
-        "hit_rate_pct": 63.64,
+        "hit_rate_pct": 58.33,
         "stake_units": 18.0,
-        "settled_stake_units": 16.5,
+        "settled_stake_units": 18.0,
         "net_profit_units": 3.7875,
-        "roi_settled_pct": 22.95
+        "roi_settled_pct": 21.04
       },
       "3_star": {
         "bets": 31,
-        "settled": 27,
-        "wins": 11,
-        "hit_rate_pct": 40.74,
+        "settled": 29,
+        "wins": 12,
+        "hit_rate_pct": 41.38,
         "stake_units": 31.0,
-        "settled_stake_units": 27.0,
-        "net_profit_units": -2.99,
-        "roi_settled_pct": -11.07
+        "settled_stake_units": 29.0,
+        "net_profit_units": -3.11,
+        "roi_settled_pct": -10.72
       }
     },
     "by_league": {
@@ -66,17 +66,17 @@
       },
       "德國甲組聯賽": {
         "bets": 6,
-        "settled": 5,
-        "wins": 2,
+        "settled": 6,
+        "wins": 3,
         "stake_units": 7.0,
-        "net_profit_units": -1.5
+        "net_profit_units": -0.62
       },
       "法國甲組聯賽": {
         "bets": 3,
-        "settled": 1,
+        "settled": 3,
         "wins": 1,
         "stake_units": 3.5,
-        "net_profit_units": 0.95
+        "net_profit_units": -0.05
       },
       "意大利甲組聯賽": {
         "bets": 2,
@@ -226,10 +226,10 @@
       {
         "date": "2026-11-29",
         "bets": 4,
-        "settled": 0,
+        "settled": 3,
         "stake_units": 4.5,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 0.7975
+        "net_profit_units": -0.12,
+        "cumulative_profit_units": 0.6775
       },
       {
         "date": "2026-11-30",
@@ -237,7 +237,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 0.7975
+        "cumulative_profit_units": 0.6775
       }
     ]
   },
@@ -1402,14 +1402,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-2",
+      "result": "贏",
+      "profit_units": 0.88,
+      "status": "settled",
       "reasoning": "【70/30泊松＋歐聯疲勞修正】史特加剛於週中歐聯作客國米體能消耗大，近5輪德甲僅2勝；法蘭克福近5輪3勝1和1負且烏辛(Can Uzun)有望復出，積分領先主隊。修正泊松λ=(1.85,1.45)，法蘭克福+0.75折算勝率58.2%(EV +10.0%)。等賽前45分鐘官方首發。\n\n💲💲💲【臨場首發覆核 2026-11-29 00:43 HKT】官方XI：史特加(3-5-2)塞門/雅克茲、查博特、亨德里克斯/李華靈、拿迪、普羅梅爾、卡拉索爾、米特爾施塔特/安達夫、德米羅維奇（中場核心史迪拿傷缺）；法蘭克福(4-4-2)阿圖博盧/克瑙夫、科赫、布拉西爾、鮑姆/堂安律、奧涅迪卡、葛斯、查伊比/埃布努塔利布、貝卡特（烏辛缺陣但葛斯傷癒正選）。外圍法蘭克福+0.75報1.80-2.00水位平穩，維持原推薦3星1.0注出擊。",
       "reasoning_display": "【根據預測模型】史特加剛於週中歐聯作客國米體能消耗大，近5輪德甲僅2勝；法蘭克福近5輪3勝1和1負且烏辛(Can Uzun)有望復出，積分領先主隊。修正根據預測模型預期入球總數=1.85,1.45法蘭克福+0.75折算勝率58.2%(期望值 +10.0%)。等賽前45分鐘官方首發。 💲💲💲【臨場首發覆核 2026-11-29 00:43 HKT】官方XI：史特加(3-5-2)塞門/雅克茲、查博特、亨德里克斯/李華靈、拿迪、普羅梅爾、卡拉索爾、米特爾施塔特/安達夫、德米羅維奇（中場核心史迪拿傷缺）；法蘭克福(4-4-2)阿圖博盧/克瑙夫、科赫、布拉西爾、鮑姆/堂安律、奧涅迪卡、葛斯、查伊比/埃布努塔利布、貝卡特（烏辛缺陣但葛斯傷癒正選）。外圍法蘭克福+0.75報1.80-2.00水位平穩，維持原推薦3星1.0注出擊。",
-      "settlement_note": null,
-      "updated_at": "2026-11-29 00:43 HKT",
+      "settlement_note": "法蘭克福作客兩度落後下兩度扳平2-2賽和史特加（普羅梅爾、雅克茲建功；克瑙夫、埃布努塔利布追平），受讓+0.5/+1全贏（+0.88單位）。",
+      "updated_at": "2026-11-29 06:53 HKT",
       "model": "Gemini"
     },
     {
@@ -1432,14 +1432,14 @@
       "confidence": "4星",
       "confidence_stars": 4,
       "stake_units": 1.5,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-0",
+      "result": "走",
+      "profit_units": 0.0,
+      "status": "settled",
       "reasoning": "【受讓+2.0深盤＋PSG雙星ACL重傷＋歐聯疲勞】PSG雙星基華拉斯基利亞(Khvicha Kvaratskhelia)及杜伊(Désiré Doué)ACL重傷長休，週中歐聯2-2和羅馬，主場ATS僅1贏3輸；羅連安特作客5戰僅失2球(xGA 0.89)。修正泊松λ=(1.95,0.55)，+2.0折算勝率66.4%(EV +21.2%)，符合4星門檻。分注60%初盤+40%首發覆核。\n\n💲💲💲【臨場首發覆核 2026-11-29 03:02 HKT】首發名單：PSG(4-3-3)薩福諾夫/哈基米、扎巴尼、柏祖、靴南迪斯/尼維斯、域天拿、法比安路易斯/阿克利烏什、丹比利、馬尤盧（基華拉斯基利亞、杜伊傷缺，馬昆奴斯、紐奴文迪斯及費蘭托利斯休戰/後備）；羅連安特(3-4-2-1)姆沃戈/阿傑伊、塔爾比、奧巴雷廷/西拉、卡迪奧、阿沃姆、誇西/馬肯戈、貝爾納多、艾耶古恩。外圍羅連安特+2.0報1.86-1.88水位更佳，維持投注4星1.5注（可補齊餘下40%注碼）。",
       "reasoning_display": "【根據預測模型】PSG雙星基華拉斯基利亞(Khvicha Kvaratskhelia)及杜伊(Désiré Doué)ACL重傷長休，週中歐聯2-2和羅馬，主場讓球往績僅1贏3輸；羅連安特作客5戰僅失2球(預期入球A 0.89)。修正根據預測模型預期入球總數=1.95,0.55+2.0折算勝率66.4%(期望值 +21.2%)，符合4星門檻。分注60%初盤+40%首發覆核。 💲💲💲【臨場首發覆核 2026-11-29 03:02 HKT】首發名單：PSG(4-3-3)薩福諾夫/哈基米、扎巴尼、柏祖、靴南迪斯/尼維斯、域天拿、法比安路易斯/阿克利烏什、丹比利、馬尤盧（基華拉斯基利亞、杜伊傷缺，馬昆奴斯、紐奴文迪斯及費蘭托利斯休戰/後備）；羅連安特(3-4-2-1)姆沃戈/阿傑伊、塔爾比、奧巴雷廷/西拉、卡迪奧、阿沃姆、誇西/馬肯戈、貝爾納多、艾耶古恩。外圍羅連安特+2.0報1.86-1.88水位更佳，維持投注4星1.5注（可補齊餘下40%注碼）。",
-      "settlement_note": null,
-      "updated_at": "2026-11-29 03:02 HKT",
+      "settlement_note": "PSG主場僅以2-0小勝羅連安特（丹比利破門擴大領先），羅連安特受讓+2.0整數盤走盤退還本金（0單位）。",
+      "updated_at": "2026-11-29 06:53 HKT",
       "model": "Gemini"
     },
     {
@@ -1462,14 +1462,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "4-1",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "【對手實力校準＋細盤封頂3星】特魯瓦作客極度務實(作客PSG僅負0-1、圖盧茲0-0)，尼斯缺中堅邦比圖(Moïse Bombito)料較謹慎。修正泊松λ=(1.45,0.90)，細2.75過關率63.4%(EV +22.8%)，按規則封頂3星1.0注。初盤直接落注。\n\n💲💲💲【臨場首發覆核 2026-11-29 03:02 HKT】官方XI：尼斯(3-4-2-1)迪奧夫/恩達伊希米耶、阿卜杜勒莫內姆(復出)、塞杜/韋素、哥斯、布達維、恩孔庫/迪奧普、阿穆拉、華希；特魯瓦(4-1-4-1)科納特/奧澤納吉、蒙弗雷、布拉、馬羅尼耶/卡里姆/伊夫納維、迪奧普、米爾、迪亞瓦拉/勒杜阿龍（里帕特列後備）。市場Under 2.5報2.00（Over 2.5報1.77未跌穿1.68），客軍單箭頭死守，維持投注3星1.0注。",
       "reasoning_display": "【根據預測模型】特魯瓦作客極度務實(作客PSG僅負0-1、圖盧茲0-0)，尼斯缺中堅邦比圖(Moïse Bombito)料較謹慎。修正根據預測模型預期入球總數=1.45,0.90細2.75過關率63.4%(期望值 +22.8%)，按規則封頂3星1.0注。初盤直接落注。 💲💲💲【臨場首發覆核 2026-11-29 03:02 HKT】官方XI：尼斯(3-4-2-1)迪奧夫/恩達伊希米耶、阿卜杜勒莫內姆(復出)、塞杜/韋素、哥斯、布達維、恩孔庫/迪奧普、阿穆拉、華希；特魯瓦(4-1-4-1)科納特/奧澤納吉、蒙弗雷、布拉、馬羅尼耶/卡里姆/伊夫納維、迪奧普、米爾、迪亞瓦拉/勒杜阿龍（里帕特列後備）。市場Under 2.5報2.00（Over 2.5報1.77未跌穿1.68），客軍單箭頭死守，維持投注3星1.0注。",
-      "settlement_note": null,
-      "updated_at": "2026-11-29 03:02 HKT",
+      "settlement_note": "尼斯主場4-1大勝特魯瓦（華希上演帽子戲法、恩達伊希米耶建功；尼斯2.35 xG超額轉化4球），全場5球，細2.5/3.0全輸（-1.0單位）。",
+      "updated_at": "2026-11-29 06:53 HKT",
       "model": "Gemini"
     },
     {
@@ -1907,7 +1907,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 24 of 38 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 27 of 41 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
