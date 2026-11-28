@@ -3,23 +3,23 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-29 00:48 HKT",
+  "last_updated": "2026-11-29 02:18 HKT",
   "date_range": "2026-11-17 to 2026-11-30",
   "month": "2026-11",
   "stats": {
     "total_bets": 43,
-    "settled": 37,
-    "pending": 6,
-    "wins": 17,
+    "settled": 38,
+    "pending": 5,
+    "wins": 18,
     "pushes": 1,
     "losses": 18,
-    "hit_rate_pct": 45.95,
+    "hit_rate_pct": 47.37,
     "total_stake_units": 49.0,
-    "settled_stake_units": 42.5,
-    "pending_stake_units": 6.5,
-    "net_profit_units": 0.0075,
-    "roi_all_pct": 0.02,
-    "roi_settled_pct": 0.02,
+    "settled_stake_units": 43.5,
+    "pending_stake_units": 5.5,
+    "net_profit_units": 0.7975,
+    "roi_all_pct": 1.63,
+    "roi_settled_pct": 1.83,
     "by_confidence": {
       "4_star": {
         "bets": 12,
@@ -33,13 +33,13 @@
       },
       "3_star": {
         "bets": 31,
-        "settled": 26,
-        "wins": 10,
-        "hit_rate_pct": 38.46,
+        "settled": 27,
+        "wins": 11,
+        "hit_rate_pct": 40.74,
         "stake_units": 31.0,
-        "settled_stake_units": 26.0,
-        "net_profit_units": -3.78,
-        "roi_settled_pct": -14.54
+        "settled_stake_units": 27.0,
+        "net_profit_units": -2.99,
+        "roi_settled_pct": -11.07
       }
     },
     "by_league": {
@@ -66,10 +66,10 @@
       },
       "德國甲組聯賽": {
         "bets": 6,
-        "settled": 4,
-        "wins": 1,
+        "settled": 5,
+        "wins": 2,
         "stake_units": 7.0,
-        "net_profit_units": -2.29
+        "net_profit_units": -1.5
       },
       "法國甲組聯賽": {
         "bets": 3,
@@ -218,10 +218,10 @@
       {
         "date": "2026-11-28",
         "bets": 5,
-        "settled": 4,
+        "settled": 5,
         "stake_units": 5.0,
-        "net_profit_units": -0.78,
-        "cumulative_profit_units": 0.0075
+        "net_profit_units": 0.01,
+        "cumulative_profit_units": 0.7975
       },
       {
         "date": "2026-11-29",
@@ -229,7 +229,7 @@
         "settled": 0,
         "stake_units": 4.5,
         "net_profit_units": 0,
-        "cumulative_profit_units": 0.0075
+        "cumulative_profit_units": 0.7975
       },
       {
         "date": "2026-11-30",
@@ -237,7 +237,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 0.0075
+        "cumulative_profit_units": 0.7975
       }
     ]
   },
@@ -1342,14 +1342,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "0-0",
+      "result": "贏",
+      "profit_units": 0.79,
+      "status": "settled",
       "reasoning": "【受讓+2.0深盤＋拜仁雙核傷缺＋歐聯疲勞】拜仁首席射手哈里·簡尼(Harry Kane)左踝韌帶撕裂休戰數月，奧利塞(Michael Olise)亦傷缺，且剛踢完歐聯作客里爾；拜仁今季德甲作客ATS僅1贏4輸。漢堡雖缺梅海姆(Miro Muheim)等5人故取3星，惟主場韌性足。修正泊松λ=(0.85,2.55)，+2.0折算勝率58.2%(EV +6.4%)。分注60%初盤+40%首發覆核。\n【臨場首發覆核 2026-11-28 22:05 HKT】官方XI：漢堡(3-5-2)海爾費南迪斯/博爾瑙、胡斯高域、奧馬里/達卡、羅辛；拜仁(4-2-3-1)烏爾比希/泰、金玟哉/甘美治、柏夫洛域/卡爾、比朔夫、恩迪亞耶、科喬-埃沃拉（簡尼、奧利塞、穆西亞拉傷缺，迪亞斯、烏柏美簡奴、萊默爾亦退居後備）。外圍受讓+1.75至+2.25水位平穩，維持持有3星1.0注（可補齊餘下40%注碼）。",
       "reasoning_display": "【根據預測模型】拜仁首席射手哈里·簡尼(Harry Kane)左踝韌帶撕裂休戰數月，奧利塞(Michael Olise)亦傷缺，且剛踢完歐聯作客里爾；拜仁今季德甲作客讓球往績僅1贏4輸。漢堡雖缺梅海姆(Miro Muheim)等5人故取3星，惟主場韌性足。修正根據預測模型預期入球總數=0.85,2.55+2.0折算勝率58.2%(期望值 +6.4%)。分注60%初盤+40%首發覆核。\n【臨場首發覆核 2026-11-28 22:05 HKT】官方XI：漢堡(3-5-2)海爾費南迪斯/博爾瑙、胡斯高域、奧馬里/達卡、羅辛；拜仁(4-2-3-1)烏爾比希/泰、金玟哉/甘美治、柏夫洛域/卡爾、比朔夫、恩迪亞耶、科喬-埃沃拉（簡尼、奧利塞、穆西亞拉傷缺，迪亞斯、烏柏美簡奴、萊默爾亦退居後備）。外圍受讓+1.75至+2.25水位平穩，維持持有3星1.0注（可補齊餘下40%注碼）。",
-      "settlement_note": null,
-      "updated_at": "2026-11-28 22:05 HKT",
+      "settlement_note": "漢堡主場0-0逼和十人拜仁（甘美治紅牌被逐；拜仁缺簡尼、奧利塞及輪換前線攻堅乏力），受讓+2.0輕鬆全贏（+0.79單位）。",
+      "updated_at": "2026-11-29 02:18 HKT",
       "model": "Gemini"
     },
     {
@@ -1907,7 +1907,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 23 of 37 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 24 of 38 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
