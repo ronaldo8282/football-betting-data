@@ -6,17 +6,19 @@ name: Sync predictions.json
 # https://match-prediction-api.ronaldo8282.workers.dev/predictions.json
 # (15-min edge cache).
 #
-# Schedule mirrors Sync HKJC odds: matches settle in the evenings, so
-# check every 30 minutes 19:00-06:30 HKT Fri/Sat/Sun, 01:00-06:30 HKT
-# Wed/Thu/Fri, plus 12:00 and 18:00 HKT every day for new picks.
-# (~400 runs/month, well inside the free Actions minutes for a private repo.)
+# Weekend nights: hourly 19:10-05:10 HKT Fri/Sat/Sun, plus 06:40 HKT;
+# weekday nights: 03:10 and 06:40 HKT Mon-Fri;
+# plus 12:00 and 18:00 HKT every day for new picks.
+# (~260 runs/month, well inside the free Actions minutes for a private repo.)
 
 on:
   schedule:
-    # Weekend: Fri 19:00-Sat 06:30, Sat 19:00-Sun 06:30 and Sun 19:00-Mon 06:30 HKT
-    - cron: "*/30 11-22 * * 5,6,0"
-    # Midweek: Wed, Thu, Fri 01:00-06:30 HKT
-    - cron: "*/30 17-22 * * 2,3,4"
+    # Weekend nights: Fri/Sat/Sun 19:10-05:10 HKT, hourly
+    - cron: "10 11-21 * * 5,6,0"
+    # Weekday early mornings: Mon-Fri 03:10 HKT
+    - cron: "10 19 * * 0,1,2,3,4"
+    # Daily early-morning catch-up: 06:40 HKT
+    - cron: "40 22 * * *"
     # Daily checks: 12:00 and 18:00 HKT
     - cron: "0 4,10 * * *"
   workflow_dispatch:
@@ -34,20 +36,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
       - name: Install dependencies
         run: pip install -r requirements.txt
-
       - name: Regenerate predictions.json from tracker
         env:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: python scripts/sync_predictions.py
-
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
