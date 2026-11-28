@@ -3,22 +3,22 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-28 12:25 HKT",
-  "date_range": "2026-11-17 to 2026-11-29",
+  "last_updated": "2026-11-28 18:35 HKT",
+  "date_range": "2026-11-17 to 2026-11-30",
   "month": "2026-11",
   "stats": {
-    "total_bets": 42,
+    "total_bets": 44,
     "settled": 36,
-    "pending": 6,
+    "pending": 8,
     "wins": 17,
     "pushes": 1,
     "losses": 18,
     "hit_rate_pct": 47.22,
-    "total_stake_units": 48.0,
+    "total_stake_units": 50.0,
     "settled_stake_units": 41.5,
-    "pending_stake_units": 6.5,
+    "pending_stake_units": 8.5,
     "net_profit_units": 0.2075,
-    "roi_all_pct": 0.43,
+    "roi_all_pct": 0.41,
     "roi_settled_pct": 0.5,
     "by_confidence": {
       "4_star": {
@@ -32,11 +32,11 @@
         "roi_settled_pct": 22.95
       },
       "3_star": {
-        "bets": 30,
+        "bets": 32,
         "settled": 25,
         "wins": 10,
         "hit_rate_pct": 40.0,
-        "stake_units": 30.0,
+        "stake_units": 32.0,
         "settled_stake_units": 25.0,
         "net_profit_units": -3.58,
         "roi_settled_pct": -14.32
@@ -51,17 +51,17 @@
         "net_profit_units": 1.6025
       },
       "英格蘭超級聯賽": {
-        "bets": 9,
+        "bets": 10,
         "settled": 8,
         "wins": 4,
-        "stake_units": 11.0,
+        "stake_units": 12.0,
         "net_profit_units": 0.235
       },
       "西班牙甲組聯賽": {
-        "bets": 4,
+        "bets": 5,
         "settled": 4,
         "wins": 3,
-        "stake_units": 4.0,
+        "stake_units": 5.0,
         "net_profit_units": 1.58
       },
       "德國甲組聯賽": {
@@ -225,9 +225,17 @@
       },
       {
         "date": "2026-11-29",
-        "bets": 3,
+        "bets": 4,
         "settled": 0,
-        "stake_units": 3.5,
+        "stake_units": 4.5,
+        "net_profit_units": 0,
+        "cumulative_profit_units": 0.2075
+      },
+      {
+        "date": "2026-11-30",
+        "bets": 1,
+        "settled": 0,
+        "stake_units": 1.0,
         "net_profit_units": 0,
         "cumulative_profit_units": 0.2075
       }
@@ -1493,6 +1501,66 @@
       "settlement_note": null,
       "updated_at": "2026-11-27 18:15 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-11-29-87",
+      "sheet_row": 87,
+      "date": "2026-11-29",
+      "kickoff_hkt": "23:15",
+      "league": "西班牙甲組聯賽 第14輪 (FB9649)",
+      "league_group": "西班牙甲組聯賽",
+      "home": "拉科魯尼亞",
+      "away": "巴塞隆拿",
+      "fixture": "拉科魯尼亞 vs 巴塞隆拿",
+      "pick": "拉科魯尼亞",
+      "market": "asian_handicap",
+      "handicap": "+2/+2.5",
+      "handicap_raw": "+2/+2.5",
+      "odds": 1.75,
+      "implied_probability_pct": 53.6,
+      "assessed_probability_pct": 68.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【受讓+2/+2.5深盤＋極端EV煞車制】拉科魯尼亞主場6戰場均僅失1.00球(ATS 3贏1輸半2輸，主場未曾淨負3球以上)；巴塞雖攻力強惟客場曾僅2-1勝馬體會、主場3-2險勝維拉利爾(-2.0輸盤)。經對手實力調整及煞車制修正後泊松λ=(0.90,2.35)，+2.25折算勝率68.5%(EV +21.2%)，按新升班100/0煞車制保守取3星1.0注。分注60%初盤+40%首發覆核。",
+      "reasoning_display": "【根據預測模型】拉科魯尼亞主場6戰場均僅失1.00球(讓球往績 3贏1輸半2輸，主場未曾淨負3球以上)；巴塞雖攻力強惟客場曾僅2-1勝馬體會、主場3-2險勝維拉利爾(-2.0輸盤)。經對手實力調整及煞車制修正後根據預測模型預期入球總數=0.90,2.35+2.25折算勝率68.5%(期望值 +21.2%)，按新升班根據預測模型煞車制保守取3星1.0注。分注60%初盤+40%首發覆核。",
+      "settlement_note": null,
+      "updated_at": "2026-11-28 18:35 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-11-30-88",
+      "sheet_row": 88,
+      "date": "2026-11-30",
+      "kickoff_hkt": "00:30",
+      "league": "英格蘭超級聯賽 第12輪 (FB9501)",
+      "league_group": "英格蘭超級聯賽",
+      "home": "阿仙奴",
+      "away": "曼城",
+      "fixture": "阿仙奴 vs 曼城",
+      "pick": "阿仙奴",
+      "market": "asian_handicap",
+      "handicap": "0/-0.5",
+      "handicap_raw": "0/-0.5",
+      "odds": 1.74,
+      "implied_probability_pct": 54.1,
+      "assessed_probability_pct": 60.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【榜首主場統治力＋曼城近4輪不勝＋傷停對照】阿仙奴Elo#1(2041)領跑英超，主場場均僅失0.40球，拉耶(David Raya)及沙卡(Bukayo Saka)已恢復訓練；曼城近4輪聯賽2和2負不勝且缺塞美尤(Antoine Semenyo)。修正泊松λ=(1.45,0.75)，阿仙奴-0.25折算勝率60.5%(EV +7.0%)。等賽前45分鐘官方首發確認拉耶與沙卡。",
+      "reasoning_display": "【根據預測模型】阿仙奴勝率模型#1(2041)領跑英超，主場場均僅失0.40球，拉耶(David Raya)及沙卡(Bukayo Saka)已恢復訓練；曼城近4輪聯賽2和2負不勝且缺塞美尤(Antoine Semenyo)。修正根據預測模型預期入球總數=1.45,0.75阿仙奴-0.25折算勝率60.5%(期望值 +7.0%)。等賽前45分鐘官方首發確認拉耶與沙卡。",
+      "settlement_note": null,
+      "updated_at": "2026-11-28 18:35 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -1795,6 +1863,69 @@
       "fixture": "皇家馬德里 vs 艾拉維斯",
       "league": "西班牙甲組聯賽 第14輪 (FB9650)",
       "sheet_row": 86,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "烏甸尼斯 vs 費倫天拿",
+      "league": "意大利甲組聯賽 第13輪 (FB9634)",
+      "sheet_row": 89,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "愛華頓 vs 利物浦",
+      "league": "英格蘭超級聯賽 第12輪 (FB9500)",
+      "sheet_row": 90,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "華倫西亞 vs 奧沙辛拿",
+      "league": "西班牙甲組聯賽 第14輪 (FB9651)",
+      "sheet_row": 91,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "薩斯索羅 vs 拿玻里",
+      "league": "意大利甲組聯賽 第13輪 (FB9633)",
+      "sheet_row": 92,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "白禮頓 vs 紐卡素",
+      "league": "英格蘭超級聯賽 第12輪 (FB9716)",
+      "sheet_row": 93,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "水晶宮 vs 侯城",
+      "league": "英格蘭超級聯賽 第12輪 (FB9719)",
+      "sheet_row": 94,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "富咸 vs 般尼茅夫",
+      "league": "英格蘭超級聯賽 第12輪 (FB9718)",
+      "sheet_row": 95,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "新特蘭 vs 熱刺",
+      "league": "英格蘭超級聯賽 第12輪 (FB9717)",
+      "sheet_row": 96,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-11-29",
+      "fixture": "羅馬 vs 蒙沙",
+      "league": "意大利甲組聯賽 第13輪 (FB9637)",
+      "sheet_row": 97,
       "status": "觀望不計"
     }
   ],
@@ -2113,6 +2244,29 @@
       "changes": [
         "leading tag '【對手實力校準＋細盤封頂3星】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-11-29-87",
+      "fixture": "拉科魯尼亞 vs 巴塞隆拿",
+      "changes": [
+        "leading tag '【受讓+2/+2.5深盤＋極端EV煞車制】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'100/0' -> '根據預測模型'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2026-11-30-88",
+      "fixture": "阿仙奴 vs 曼城",
+      "changes": [
+        "leading tag '【榜首主場統治力＋曼城近4輪不勝＋傷停對照】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
