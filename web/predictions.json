@@ -3,23 +3,23 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-28 06:06 HKT",
+  "last_updated": "2026-11-28 12:25 HKT",
   "date_range": "2026-11-17 to 2026-11-29",
   "month": "2026-11",
   "stats": {
     "total_bets": 42,
-    "settled": 34,
-    "pending": 8,
-    "wins": 16,
+    "settled": 36,
+    "pending": 6,
+    "wins": 17,
     "pushes": 1,
-    "losses": 17,
-    "hit_rate_pct": 47.06,
+    "losses": 18,
+    "hit_rate_pct": 47.22,
     "total_stake_units": 48.0,
-    "settled_stake_units": 39.5,
-    "pending_stake_units": 8.5,
-    "net_profit_units": -0.2125,
-    "roi_all_pct": -0.44,
-    "roi_settled_pct": -0.54,
+    "settled_stake_units": 41.5,
+    "pending_stake_units": 6.5,
+    "net_profit_units": 0.2075,
+    "roi_all_pct": 0.43,
+    "roi_settled_pct": 0.5,
     "by_confidence": {
       "4_star": {
         "bets": 12,
@@ -33,13 +33,13 @@
       },
       "3_star": {
         "bets": 30,
-        "settled": 23,
-        "wins": 9,
-        "hit_rate_pct": 39.13,
+        "settled": 25,
+        "wins": 10,
+        "hit_rate_pct": 40.0,
         "stake_units": 30.0,
-        "settled_stake_units": 23.0,
-        "net_profit_units": -4.0,
-        "roi_settled_pct": -17.39
+        "settled_stake_units": 25.0,
+        "net_profit_units": -3.58,
+        "roi_settled_pct": -14.32
       }
     },
     "by_league": {
@@ -59,10 +59,10 @@
       },
       "西班牙甲組聯賽": {
         "bets": 4,
-        "settled": 3,
-        "wins": 2,
+        "settled": 4,
+        "wins": 3,
         "stake_units": 4.0,
-        "net_profit_units": 0.66
+        "net_profit_units": 1.58
       },
       "德國甲組聯賽": {
         "bets": 6,
@@ -80,10 +80,10 @@
       },
       "意大利甲組聯賽": {
         "bets": 2,
-        "settled": 1,
+        "settled": 2,
         "wins": 0,
         "stake_units": 2.0,
-        "net_profit_units": -1.0
+        "net_profit_units": -1.5
       },
       "歐聯": {
         "bets": 5,
@@ -218,10 +218,10 @@
       {
         "date": "2026-11-28",
         "bets": 6,
-        "settled": 1,
+        "settled": 3,
         "stake_units": 6.0,
-        "net_profit_units": -1.0,
-        "cumulative_profit_units": -0.2125
+        "net_profit_units": -0.58,
+        "cumulative_profit_units": 0.2075
       },
       {
         "date": "2026-11-29",
@@ -229,7 +229,7 @@
         "settled": 0,
         "stake_units": 3.5,
         "net_profit_units": 0,
-        "cumulative_profit_units": -0.2125
+        "cumulative_profit_units": 0.2075
       }
     ]
   },
@@ -1244,14 +1244,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "0-0",
+      "result": "輸半",
+      "profit_units": -0.5,
+      "status": "settled",
       "reasoning": "【70/30泊松+主客分拆ATS】70/30 xG泊松λ=(1.09, 2.81)原始EV +45.7%，觸發極端EV煞車制(威尼斯100/0新升班且近3主場曾勝拿玻里及烏甸尼斯)，折讓回調後λ=(1.10, 2.05)仍具約+14%正EV。博洛尼亞新帥柏拉甸奴(Raffaele Palladino)近8輪搶17分，今季作客ATS 4贏2輸(xGF 1.82、xGA 1.10)；威尼斯主場xGA達2.22且缺托馬·巴錫(Toma Basic)等6將(來源: sportsmole.co.uk)。【出手時機】初盤直接落注。【臨場首發覆核 02:48 HKT】官方首發正值賽前1小時公佈階段，預計陣容無重大負面意外（威尼斯托馬·巴錫 Toma Bašić 仍疑陣；博洛尼亞奧蘇連尼 Riccardo Orsolini、費格遜 Lewis Ferguson 等主力在陣）。馬會博洛尼亞 0/-0.5 水位由 1.89 升至 1.96（隱含勝率 49.7%→48.4%），仍具正 EV（+18.6%），決定：維持持有。",
       "reasoning_display": "【根據預測模型】根據預測模型 預期入球根據預測模型預期入球總數=1.09, 2.81原始期望值 +45.7%，觸發極端期望值煞車制(威尼斯根據預測模型新升班且近3主場曾勝拿玻里及烏甸尼斯)，折讓回調後預期入球總數=1.10, 2.05仍具約+14%正期望值。博洛尼亞新帥柏拉甸奴(Raffaele Palladino)近8輪搶17分，今季作客讓球往績 4贏2輸(預期入球F 1.82、預期入球A 1.10)；威尼斯主場預期入球A達2.22且缺托馬·巴錫(Toma Basic)等6將(來源: sportsmole.co.uk)。【出手時機】初盤直接落注。【臨場首發覆核 02:48 HKT】官方首發正值賽前1小時公佈階段，預計陣容無重大負面意外（威尼斯托馬·巴錫 Toma Bašić 仍疑陣；博洛尼亞奧蘇連尼 Riccardo Orsolini、費格遜 Lewis Ferguson 等主力在陣）。博洛尼亞 0/-0.5 水位由 1.89 升至 1.96（隱含勝率 49.7%→48.4%），仍具正 期望值（+18.6%），決定：維持持有。",
-      "settlement_note": null,
-      "updated_at": "2026-11-28 02:48 HKT",
+      "settlement_note": "威尼斯主場0-0賽和博洛尼亞（雙方門將史坦高域及史高立斯基屢救險球，胡安·捷西斯中柱，博洛尼亞錯失3次黃金機會；全場xG 1.28 vs 1.01），博洛尼亞讓平/半輸半（-0.5單位）。",
+      "updated_at": "2026-11-28 12:25 HKT",
       "model": "Gemini"
     },
     {
@@ -1304,14 +1304,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "1-3",
+      "result": "贏",
+      "profit_units": 0.92,
+      "status": "settled",
       "reasoning": "【70/30泊松+攻強守弱對碰】70/30 xG泊松λ=(3.41, 1.63)原始EV +49.1%，觸發極端EV煞車制(桑坦德100/0新升班近兩客場全勝)，回調後預期總入球仍達3.65-3.85球(EV約+18%)。利雲特主場5戰場均入2.60失2.40(HxG 2.10/HxGA 1.93)；桑坦德作客6戰場均失3.17球(AxGA 2.89)，上輪3-2挫皇蘇進攻銳利(來源: onefootball.com)。【出手時機】初盤直接落注。【臨場首發覆核 02:48 HKT】官方首發將於03:00 HKT公佈，預計雙方攻擊主力悉數在陣（利雲特缺托爾揚 Jeremy Toljan、桑坦德缺文迪拿 Álvaro Mantilla 等守將）。馬會大 3.0/3.5 水位由 1.92 跌至 1.83（隱含 48.1%→50.5%，資金同向支持大球），初盤 1.92 鎖定高 CLV，決定：維持持有。",
       "reasoning_display": "【根據預測模型】根據預測模型 預期入球根據預測模型預期入球總數=3.41, 1.63原始期望值 +49.1%，觸發極端期望值煞車制(桑坦德根據預測模型新升班近兩客場全勝)，回調後預期總入球仍達3.65-3.85球(期望值約+18%)。利雲特主場5戰場均入2.60失2.40(主場預期入球 2.10/主場預期入球A 1.93)；桑坦德作客6戰場均失3.17球(A預期入球A 2.89)，上輪3-2挫皇蘇進攻銳利(來源: onefootball.com)。【出手時機】初盤直接落注。【臨場首發覆核 02:48 HKT】官方首發將於03:00 HKT公佈，預計雙方攻擊主力悉數在陣（利雲特缺托爾揚 Jeremy Toljan、桑坦德缺文迪拿 Álvaro Mantilla 等守將）。大 3.0/3.5 水位由 1.92 跌至 1.83（隱含 48.1%→50.5%，資金同向支持大球），初盤 1.92 鎖定高 CLV，決定：維持持有。",
-      "settlement_note": null,
-      "updated_at": "2026-11-28 02:48 HKT",
+      "settlement_note": "利雲特主場1-3不敵桑坦德，全場共入4球（xG 1.38 vs 1.79），大3.0/3.5全贏（+0.92單位）。",
+      "updated_at": "2026-11-28 12:25 HKT",
       "model": "Gemini"
     },
     {
@@ -1799,7 +1799,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 20 of 34 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 22 of 36 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
