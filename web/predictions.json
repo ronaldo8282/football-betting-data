@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-29 06:53 HKT",
+  "last_updated": "2026-11-29 18:52 HKT",
   "date_range": "2026-11-17 to 2026-11-30",
   "month": "2026-11",
   "stats": {
@@ -1903,6 +1903,27 @@
       "fixture": "羅馬 vs 蒙沙",
       "league": "意大利甲組聯賽 第13輪 (FB9637)",
       "sheet_row": 97,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-01",
+      "fixture": "萊切 vs 阿特蘭大",
+      "league": "意大利甲組聯賽 第13輪 (FB9781)",
+      "sheet_row": 98,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-01",
+      "fixture": "卡利亞里 vs AC米蘭",
+      "league": "意大利甲組聯賽 第13輪 (FB9735)",
+      "sheet_row": 99,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-01",
+      "fixture": "愛斯賓奴 vs 基達菲",
+      "league": "西班牙甲組聯賽 第14輪 (FB9743)",
+      "sheet_row": 100,
       "status": "觀望不計"
     }
   ],
