@@ -21,6 +21,9 @@ Display rules (mandatory, per Daniel):
     and the latest row updated_at (the summary timestamp goes stale when
     a row is edited after it, e.g. a Starting XI re-check).
   - date_range / month are derived from the bet dates, not hardcoded.
+  - `months` maps every month present in the tracker to its own bets +
+    per-month stats (month navigation, option A, 2026-11-29); top-level
+    `stats` / `bets` stay all-time so older frontends keep working.
 
 Usage in GitHub Actions: python scripts/sync_predictions.py
 Local test only: --log-json/--perf-json read gws CLI exports
@@ -205,6 +208,78 @@ def check_display(disp, row_id):
         f"{row_id}: old phrase 根據模型 survives"
 
 
+# ------------------------------------------------------------ stats (shared)
+def compute_stats(bs):
+    """Aggregate stats for a list of bets (all-time or one month).
+
+    Same shape as the top-level `stats` block, so the frontend can show
+    per-month stats from the `months` map without recomputing.
+    """
+    settled = [b for b in bs if b["status"] == "settled"]
+    pending = [b for b in bs if b["status"] == "pending"]
+    wins = [b for b in settled if b["result"] in ("贏", "贏半")]
+    losses = [b for b in settled if b["result"] in ("輸", "輸半")]
+    total_stake = round(sum(b["stake_units"] for b in bs), 4)
+    settled_stake = round(sum(b["stake_units"] for b in settled), 4)
+    pending_stake = round(sum(b["stake_units"] for b in pending), 4)
+    net = round(sum(b["profit_units"] for b in settled), 4)
+
+    def by_conf(stars):
+        sbs = [b for b in bs if b["confidence_stars"] == stars]
+        st = [b for b in sbs if b["status"] == "settled"]
+        w = [b for b in st if b["result"] in ("贏", "贏半")]
+        ss = round(sum(b["stake_units"] for b in st), 4)
+        pf = round(sum(b["profit_units"] for b in st), 4)
+        return {"bets": len(sbs), "settled": len(st), "wins": len(w),
+                "hit_rate_pct": round(100 * len(w) / len(st), 2) if st else None,
+                "stake_units": round(sum(b["stake_units"] for b in sbs), 4),
+                "settled_stake_units": ss, "net_profit_units": pf,
+                "roi_settled_pct": round(100 * pf / ss, 2) if ss else None}
+
+    def by_league():
+        out = {}
+        for b in bs:
+            d = out.setdefault(b["league_group"], {"bets": 0, "settled": 0, "wins": 0,
+                                             "stake_units": 0.0, "net_profit_units": 0.0})
+            d["bets"] += 1
+            d["stake_units"] = round(d["stake_units"] + b["stake_units"], 4)
+            if b["status"] == "settled":
+                d["settled"] += 1
+                d["net_profit_units"] = round(d["net_profit_units"] + b["profit_units"], 4)
+                if b["result"] in ("贏", "贏半"):
+                    d["wins"] += 1
+        return out
+
+    daily, cum = [], 0.0
+    for date in sorted({b["date"] for b in bs}):
+        day = [b for b in bs if b["date"] == date]
+        dp = round(sum(b["profit_units"] or 0 for b in day if b["status"] == "settled"), 4)
+        cum = round(cum + dp, 4)
+        daily.append({"date": date, "bets": len(day),
+                      "settled": sum(1 for b in day if b["status"] == "settled"),
+                      "stake_units": round(sum(b["stake_units"] for b in day), 4),
+                      "net_profit_units": dp, "cumulative_profit_units": cum})
+
+    return OrderedDict([
+        ("total_bets", len(bs)),
+        ("settled", len(settled)),
+        ("pending", len(pending)),
+        ("wins", len(wins)),
+        ("pushes", sum(1 for b in settled if b["result"] == "走")),
+        ("losses", len(losses)),
+        ("hit_rate_pct", round(100 * len(wins) / len(settled), 2) if settled else None),
+        ("total_stake_units", total_stake),
+        ("settled_stake_units", settled_stake),
+        ("pending_stake_units", pending_stake),
+        ("net_profit_units", net),
+        ("roi_all_pct", round(100 * net / total_stake, 2) if total_stake else None),
+        ("roi_settled_pct", round(100 * net / settled_stake, 2) if settled_stake else None),
+        ("by_confidence", {"4_star": by_conf(4), "3_star": by_conf(3)}),
+        ("by_league", by_league()),
+        ("daily", daily),
+    ])
+
+
 # ------------------------------------------------------------------- build
 def build_data(log, perf):
     hdr = log[0]
@@ -288,50 +363,19 @@ def build_data(log, perf):
             ("model", None if model == "-" else model),
         ]))
 
-    settled = [b for b in bets if b["status"] == "settled"]
-    pending = [b for b in bets if b["status"] == "pending"]
-    wins = [b for b in settled if b["result"] in ("贏", "贏半")]
-    losses = [b for b in settled if b["result"] in ("輸", "輸半")]
-    total_stake = round(sum(b["stake_units"] for b in bets), 4)
-    settled_stake = round(sum(b["stake_units"] for b in settled), 4)
-    pending_stake = round(sum(b["stake_units"] for b in pending), 4)
-    net = round(sum(b["profit_units"] for b in settled), 4)
-
-    def by_conf(stars):
-        bs = [b for b in bets if b["confidence_stars"] == stars]
-        st = [b for b in bs if b["status"] == "settled"]
-        w = [b for b in st if b["result"] in ("贏", "贏半")]
-        ss = round(sum(b["stake_units"] for b in st), 4)
-        pf = round(sum(b["profit_units"] for b in st), 4)
-        return {"bets": len(bs), "settled": len(st), "wins": len(w),
-                "hit_rate_pct": round(100 * len(w) / len(st), 2) if st else None,
-                "stake_units": round(sum(b["stake_units"] for b in bs), 4),
-                "settled_stake_units": ss, "net_profit_units": pf,
-                "roi_settled_pct": round(100 * pf / ss, 2) if ss else None}
-
-    def by_league():
-        out = {}
-        for b in bets:
-            d = out.setdefault(b["league_group"], {"bets": 0, "settled": 0, "wins": 0,
-                                             "stake_units": 0.0, "net_profit_units": 0.0})
-            d["bets"] += 1
-            d["stake_units"] = round(d["stake_units"] + b["stake_units"], 4)
-            if b["status"] == "settled":
-                d["settled"] += 1
-                d["net_profit_units"] = round(d["net_profit_units"] + b["profit_units"], 4)
-                if b["result"] in ("贏", "贏半"):
-                    d["wins"] += 1
-        return out
-
-    daily, cum = [], 0.0
-    for date in sorted({b["date"] for b in bets}):
-        day = [b for b in bets if b["date"] == date]
-        dp = round(sum(b["profit_units"] or 0 for b in day if b["status"] == "settled"), 4)
-        cum = round(cum + dp, 4)
-        daily.append({"date": date, "bets": len(day),
-                      "settled": sum(1 for b in day if b["status"] == "settled"),
-                      "stake_units": round(sum(b["stake_units"] for b in day), 4),
-                      "net_profit_units": dp, "cumulative_profit_units": cum})
+    # All-time stats + per-month map (month navigation, option A, 2026-11-29):
+    # `months` keeps every month present in the tracker, each with its own
+    # bets + per-month stats, so the frontend can switch months without
+    # dropping older data. Top-level `stats`/`bets` stay all-time.
+    stats = compute_stats(bets)
+    months = []
+    for m in sorted({b["date"][:7] for b in bets}):
+        mb = [b for b in bets if b["date"][:7] == m]
+        months.append(OrderedDict([
+            ("month", m),
+            ("stats", compute_stats(mb)),
+            ("bets", mb),
+        ]))
 
     dates = sorted({b["date"] for b in bets})
     last_updated_dt = max(
@@ -366,24 +410,8 @@ def build_data(log, perf):
         ("last_updated", fmt_hkt(last_updated_dt) if last_updated_dt else None),
         ("date_range", f"{dates[0]} to {dates[-1]}" if dates else None),
         ("month", dates[-1][:7] if dates else None),
-        ("stats", OrderedDict([
-            ("total_bets", len(bets)),
-            ("settled", len(settled)),
-            ("pending", len(pending)),
-            ("wins", len(wins)),
-            ("pushes", sum(1 for b in settled if b["result"] == "走")),
-            ("losses", len(losses)),
-            ("hit_rate_pct", round(100 * len(wins) / len(settled), 2) if settled else None),
-            ("total_stake_units", total_stake),
-            ("settled_stake_units", settled_stake),
-            ("pending_stake_units", pending_stake),
-            ("net_profit_units", net),
-            ("roi_all_pct", round(100 * net / total_stake, 2) if total_stake else None),
-            ("roi_settled_pct", round(100 * net / settled_stake, 2) if settled_stake else None),
-            ("by_confidence", {"4_star": by_conf(4), "3_star": by_conf(3)}),
-            ("by_league", by_league()),
-            ("daily", daily),
-        ])),
+        ("months", months),
+        ("stats", stats),
         ("bets", bets),
         ("excluded_watch_only", excluded),
         ("data_quality_notes", notes),
