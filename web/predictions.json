@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-29 23:34 HKT",
+  "last_updated": "2026-11-30 09:20 HKT",
   "date_range": "2026-11-17 to 2026-11-30",
   "month": "2026-11",
   "months": [
@@ -11,18 +11,18 @@
       "month": "2026-11",
       "stats": {
         "total_bets": 44,
-        "settled": 41,
-        "pending": 3,
-        "wins": 19,
+        "settled": 44,
+        "pending": 0,
+        "wins": 20,
         "pushes": 2,
-        "losses": 19,
-        "hit_rate_pct": 46.34,
+        "losses": 21,
+        "hit_rate_pct": 45.45,
         "total_stake_units": 50.0,
-        "settled_stake_units": 47.0,
-        "pending_stake_units": 3.0,
-        "net_profit_units": 0.6775,
-        "roi_all_pct": 1.35,
-        "roi_settled_pct": 1.44,
+        "settled_stake_units": 50.0,
+        "pending_stake_units": 0,
+        "net_profit_units": -0.0525,
+        "roi_all_pct": -0.1,
+        "roi_settled_pct": -0.1,
         "by_confidence": {
           "4_star": {
             "bets": 12,
@@ -36,13 +36,13 @@
           },
           "3_star": {
             "bets": 32,
-            "settled": 29,
-            "wins": 12,
-            "hit_rate_pct": 41.38,
+            "settled": 32,
+            "wins": 13,
+            "hit_rate_pct": 40.62,
             "stake_units": 32.0,
-            "settled_stake_units": 29.0,
-            "net_profit_units": -3.11,
-            "roi_settled_pct": -10.72
+            "settled_stake_units": 32.0,
+            "net_profit_units": -3.84,
+            "roi_settled_pct": -12.0
           }
         },
         "by_league": {
@@ -55,17 +55,17 @@
           },
           "英格蘭超級聯賽": {
             "bets": 10,
-            "settled": 8,
-            "wins": 4,
+            "settled": 10,
+            "wins": 5,
             "stake_units": 12.0,
-            "net_profit_units": 0.235
+            "net_profit_units": 0.505
           },
           "西班牙甲組聯賽": {
             "bets": 5,
-            "settled": 4,
+            "settled": 5,
             "wins": 3,
             "stake_units": 5.0,
-            "net_profit_units": 1.58
+            "net_profit_units": 0.58
           },
           "德國甲組聯賽": {
             "bets": 6,
@@ -89,60 +89,18 @@
             "net_profit_units": -1.5
           },
           "歐聯": {
-            "bets": 5,
-            "settled": 5,
-            "wins": 1,
-            "stake_units": 5.0,
-            "net_profit_units": -2.23
-          },
-          "歐聯第5輪 (FB9467)": {
-            "bets": 1,
-            "settled": 1,
-            "wins": 1,
-            "stake_units": 1.5,
-            "net_profit_units": 1.35
-          },
-          "歐聯第5輪 (FB9470)": {
-            "bets": 1,
-            "settled": 1,
-            "wins": 0,
-            "stake_units": 1.0,
-            "net_profit_units": 0.0
-          },
-          "歐聯第5輪 (FB9465)": {
-            "bets": 1,
-            "settled": 1,
-            "wins": 1,
-            "stake_units": 1.0,
-            "net_profit_units": 0.83
-          },
-          "歐聯第5輪 (FB9463)": {
-            "bets": 1,
-            "settled": 1,
-            "wins": 0,
-            "stake_units": 1.0,
-            "net_profit_units": -1.0
-          },
-          "歐聯第5輪 (FB9464)": {
-            "bets": 1,
-            "settled": 1,
-            "wins": 1,
-            "stake_units": 1.0,
-            "net_profit_units": 1.01
-          },
-          "歐霸第5輪 (FB9541)": {
-            "bets": 1,
-            "settled": 1,
-            "wins": 0,
-            "stake_units": 1.0,
-            "net_profit_units": -1.0
+            "bets": 10,
+            "settled": 10,
+            "wins": 4,
+            "stake_units": 10.5,
+            "net_profit_units": -0.04
           },
           "歐霸": {
-            "bets": 2,
-            "settled": 2,
+            "bets": 3,
+            "settled": 3,
             "wins": 1,
-            "stake_units": 2.5,
-            "net_profit_units": 0.47
+            "stake_units": 3.5,
+            "net_profit_units": -0.53
           }
         },
         "daily": [
@@ -229,18 +187,18 @@
           {
             "date": "2026-11-29",
             "bets": 5,
-            "settled": 3,
+            "settled": 5,
             "stake_units": 5.5,
-            "net_profit_units": -0.12,
-            "cumulative_profit_units": 0.6775
+            "net_profit_units": -0.35,
+            "cumulative_profit_units": 0.4475
           },
           {
             "date": "2026-11-30",
             "bets": 1,
-            "settled": 0,
+            "settled": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": 0.6775
+            "net_profit_units": -0.5,
+            "cumulative_profit_units": -0.0525
           }
         ]
       },
@@ -850,7 +808,7 @@
           "sheet_row": 24,
           "date": "2026-11-25",
           "kickoff_hkt": "01:45",
-          "league": "歐聯 第5輪",
+          "league": "歐聯",
           "league_group": "歐聯",
           "home": "博德閃耀",
           "away": "寧斯",
@@ -869,8 +827,8 @@
           "result": "輸半",
           "profit_units": -0.5,
           "status": "settled",
-          "reasoning": "博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。【01:40正選陣容核實：主隊正選如預期，艾夫延膝傷缺陣；寧斯貝洛缺陣，迪班高任左翼衛；陣容無意外，推介維持。】",
-          "reasoning_display": "博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。【01:40正選陣容核實：主隊正選如預期，艾夫延膝傷缺陣；寧斯貝洛缺陣，迪班高任左翼衛；陣容無意外，推介維持。】",
+          "reasoning": "[歐聯 第5輪] 博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。【01:40正選陣容核實：主隊正選如預期，艾夫延膝傷缺陣；寧斯貝洛缺陣，迪班高任左翼衛；陣容無意外，推介維持。】",
+          "reasoning_display": "[歐聯 第5輪] 博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。【01:40正選陣容核實：主隊正選如預期，艾夫延膝傷缺陣；寧斯貝洛缺陣，迪班高任左翼衛；陣容無意外，推介維持。】",
           "settlement_note": "博德閃耀 1-0 寧斯，90+2' 烏龍球絕殺；讓一球／球半只贏一球，輸半 -0.5 單位。",
           "updated_at": "2026-11-25 06:57 HKT",
           "model": "Muse"
@@ -880,7 +838,7 @@
           "sheet_row": 26,
           "date": "2026-11-25",
           "kickoff_hkt": "04:00",
-          "league": "歐聯 第5輪",
+          "league": "歐聯",
           "league_group": "歐聯",
           "home": "阿仙奴",
           "away": "多蒙特",
@@ -899,8 +857,8 @@
           "result": "輸",
           "profit_units": -1.0,
           "status": "settled",
-          "reasoning": "阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。【03:15正選陣容核實：正選如預期，Kepa 把關，Saka、Zubimendi 缺陣，Guirassy 後備未正選；Tzolis 正選、Guimarães 後備屬輪換，無重大意外，推介維持。馬會即時賠率阿仙奴 -1/-1.5 由 1.77 升至 2.04，變動較大，留意。】",
-          "reasoning_display": "阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。【03:15正選陣容核實：正選如預期，Kepa 把關，Saka、Zubimendi 缺陣，Guirassy 後備未正選；Tzolis 正選、Guimarães 後備屬輪換，無重大意外，推介維持。即時賠率阿仙奴 -1/-1.5 由 1.77 升至 2.04，變動較大，留意。】",
+          "reasoning": "[歐聯 第5輪] 阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。【03:15正選陣容核實：正選如預期，Kepa 把關，Saka、Zubimendi 缺陣，Guirassy 後備未正選；Tzolis 正選、Guimarães 後備屬輪換，無重大意外，推介維持。馬會即時賠率阿仙奴 -1/-1.5 由 1.77 升至 2.04，變動較大，留意。】",
+          "reasoning_display": "[歐聯 第5輪] 阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。【03:15正選陣容核實：正選如預期，Kepa 把關，Saka、Zubimendi 缺陣，Guirassy 後備未正選；Tzolis 正選、Guimarães 後備屬輪換，無重大意外，推介維持。即時賠率阿仙奴 -1/-1.5 由 1.77 升至 2.04，變動較大，留意。】",
           "settlement_note": "阿仙奴 1-1 多蒙特（基奧基尼斯 10'，比亞 55'）；讓一球／球半打和，全輸 -1.0 單位。",
           "updated_at": "2026-11-25 06:57 HKT",
           "model": "Muse"
@@ -910,7 +868,7 @@
           "sheet_row": 28,
           "date": "2026-11-25",
           "kickoff_hkt": "04:00",
-          "league": "歐聯 第5輪",
+          "league": "歐聯",
           "league_group": "歐聯",
           "home": "飛燕諾",
           "away": "波圖",
@@ -929,8 +887,8 @@
           "result": "贏",
           "profit_units": 0.77,
           "status": "settled",
-          "reasoning": "平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。【03:15正選陣容核實：飛燕諾傷疑的 Hadj Moussa 正選復出，Kastenmeier 把關，Watanabe 後備；波圖薩姆及 Borja Sainz 後備，Giménez、Pietuszewski 正選，與預期有出入，對推介輕微不利，但防線及 Veiga 等主力不變，推介維持。馬會盤口由波圖 0 變為 0/-0.5，賠率 1.77 降至 1.73，變動輕微。】",
-          "reasoning_display": "平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。【03:15正選陣容核實：飛燕諾傷疑的 Hadj Moussa 正選復出，Kastenmeier 把關，Watanabe 後備；波圖薩姆及 Borja Sainz 後備，Giménez、Pietuszewski 正選，與預期有出入，對推介輕微不利，但防線及 Veiga 等主力不變，推介維持。盤口由波圖 0 變為 0/-0.5，賠率 1.77 降至 1.73，變動輕微。】",
+          "reasoning": "[歐聯 第5輪] 平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。【03:15正選陣容核實：飛燕諾傷疑的 Hadj Moussa 正選復出，Kastenmeier 把關，Watanabe 後備；波圖薩姆及 Borja Sainz 後備，Giménez、Pietuszewski 正選，與預期有出入，對推介輕微不利，但防線及 Veiga 等主力不變，推介維持。馬會盤口由波圖 0 變為 0/-0.5，賠率 1.77 降至 1.73，變動輕微。】",
+          "reasoning_display": "[歐聯 第5輪] 平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。【03:15正選陣容核實：飛燕諾傷疑的 Hadj Moussa 正選復出，Kastenmeier 把關，Watanabe 後備；波圖薩姆及 Borja Sainz 後備，Giménez、Pietuszewski 正選，與預期有出入，對推介輕微不利，但防線及 Veiga 等主力不變，推介維持。盤口由波圖 0 變為 0/-0.5，賠率 1.77 降至 1.73，變動輕微。】",
           "settlement_note": "飛燕諾 0-1 波圖（泰加連尼 2' 烏龍）；平手盤波圖勝，全贏 +0.77 單位。",
           "updated_at": "2026-11-25 06:57 HKT",
           "model": "Muse"
@@ -940,7 +898,7 @@
           "sheet_row": 31,
           "date": "2026-11-25",
           "kickoff_hkt": "04:00",
-          "league": "歐聯 第5輪",
+          "league": "歐聯",
           "league_group": "歐聯",
           "home": "皇家馬德里",
           "away": "PSV燕豪芬",
@@ -959,8 +917,8 @@
           "result": "輸",
           "profit_units": -1.0,
           "status": "settled",
-          "reasoning": "讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。【03:15正選陣容核實：皇馬 Mbappé、Vinícius 正選，Bellingham、Camavinga 後備輪換；PSV Perisic、Til、Van Bommel 正選，Pepi 後備，無重大意外，推介維持。馬會盤口由燕豪芬 +2/+2.5 變為 +2.5/+3，賠率 1.86 降至 1.81，對受讓方有利。】",
-          "reasoning_display": "讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。【03:15正選陣容核實：皇馬 Mbappé、Vinícius 正選，Bellingham、Camavinga 後備輪換；PSV Perisic、Til、Van Bommel 正選，Pepi 後備，無重大意外，推介維持。盤口由燕豪芬 +2/+2.5 變為 +2.5/+3，賠率 1.86 降至 1.81，對受讓方有利。】",
+          "reasoning": "[歐聯 第5輪] 讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。【03:15正選陣容核實：皇馬 Mbappé、Vinícius 正選，Bellingham、Camavinga 後備輪換；PSV Perisic、Til、Van Bommel 正選，Pepi 後備，無重大意外，推介維持。馬會盤口由燕豪芬 +2/+2.5 變為 +2.5/+3，賠率 1.86 降至 1.81，對受讓方有利。】",
+          "reasoning_display": "[歐聯 第5輪] 讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。【03:15正選陣容核實：皇馬 Mbappé、Vinícius 正選，Bellingham、Camavinga 後備輪換；PSV Perisic、Til、Van Bommel 正選，Pepi 後備，無重大意外，推介維持。盤口由燕豪芬 +2/+2.5 變為 +2.5/+3，賠率 1.86 降至 1.81，對受讓方有利。】",
           "settlement_note": "皇家馬德里 5-1 PSV（佩列錫 32' 十二碼；華維迪 50'、比寧咸 60'、麥巴比 64' 84'、雲尼斯奧斯 87'）；受讓 +2/+2.5 輸四球，全輸 -1.0 單位。",
           "updated_at": "2026-11-25 06:57 HKT",
           "model": "Muse"
@@ -970,7 +928,7 @@
           "sheet_row": 32,
           "date": "2026-11-25",
           "kickoff_hkt": "04:00",
-          "league": "歐聯 第5輪",
+          "league": "歐聯",
           "league_group": "歐聯",
           "home": "斯洛雲",
           "away": "皇家貝迪斯",
@@ -989,8 +947,8 @@
           "result": "輸半",
           "profit_units": -0.5,
           "status": "settled",
-          "reasoning": "讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。【03:15正選陣容核實：貝迪斯 Antony、Isco、Cucho Hernández 正選，Ceballos 缺陣如預期；斯洛雲正選如預期，無重大意外，推介維持。馬會盤口 +1.5/+2 不變，賠率 1.84 升至 1.90，變動輕微。】",
-          "reasoning_display": "讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。【03:15正選陣容核實：貝迪斯 Antony、Isco、Cucho Hernández 正選，Ceballos 缺陣如預期；斯洛雲正選如預期，無重大意外，推介維持。盤口 +1.5/+2 不變，賠率 1.84 升至 1.90，變動輕微。】",
+          "reasoning": "[歐聯 第5輪] 讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。【03:15正選陣容核實：貝迪斯 Antony、Isco、Cucho Hernández 正選，Ceballos 缺陣如預期；斯洛雲正選如預期，無重大意外，推介維持。馬會盤口 +1.5/+2 不變，賠率 1.84 升至 1.90，變動輕微。】",
+          "reasoning_display": "[歐聯 第5輪] 讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。【03:15正選陣容核實：貝迪斯 Antony、Isco、Cucho Hernández 正選，Ceballos 缺陣如預期；斯洛雲正選如預期，無重大意外，推介維持。盤口 +1.5/+2 不變，賠率 1.84 升至 1.90，變動輕微。】",
           "settlement_note": "斯洛雲 0-2 貝迪斯（靴南迪斯 43' 57'）；受讓 +1.5/+2 輸兩球，輸半 -0.5 單位。",
           "updated_at": "2026-11-25 06:57 HKT",
           "model": "Muse"
@@ -1000,8 +958,8 @@
           "sheet_row": 42,
           "date": "2026-11-26",
           "kickoff_hkt": "04:00",
-          "league": "歐聯第5輪 (FB9467)",
-          "league_group": "歐聯第5輪 (FB9467)",
+          "league": "歐聯",
+          "league_group": "歐聯",
           "home": "巴黎聖日耳門",
           "away": "羅馬",
           "fixture": "巴黎聖日耳門 vs 羅馬",
@@ -1019,8 +977,8 @@
           "result": "贏",
           "profit_units": 1.35,
           "status": "settled",
-          "reasoning": "ClubElo(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，Elo勝率64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(泊松32.9%)。羅馬意甲作客GF/G 3.17、ATS 5-1-0且近20場全覆蓋+1.5；PSG主場ATS 1-3。馬會2.00→1.90順水，EV +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(λ=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(EV +23.6%)，維持原4星1.5單位持有不減倉。",
-          "reasoning_display": "球會評分(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，勝率模型64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(根據預測模型32.9%)。羅馬意甲作客GF/G 3.17、讓球往績 5-1-0且近20場全覆蓋+1.5；PSG主場讓球往績 1-3。2.00→1.90順水，期望值 +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(預期入球總數=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(期望值 +23.6%)，維持原4星1.5單位持有不減倉。",
+          "reasoning": "[歐聯第5輪 (FB9467)] ClubElo(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，Elo勝率64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(泊松32.9%)。羅馬意甲作客GF/G 3.17、ATS 5-1-0且近20場全覆蓋+1.5；PSG主場ATS 1-3。馬會2.00→1.90順水，EV +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(λ=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(EV +23.6%)，維持原4星1.5單位持有不減倉。",
+          "reasoning_display": "[歐聯第5輪 (FB9467)] 球會評分(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，勝率模型64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(根據預測模型32.9%)。羅馬意甲作客GF/G 3.17、讓球往績 5-1-0且近20場全覆蓋+1.5；PSG主場讓球往績 1-3。2.00→1.90順水，期望值 +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(預期入球總數=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(期望值 +23.6%)，維持原4星1.5單位持有不減倉。",
           "settlement_note": "羅馬作客2-2賽和PSG（靴莫素5'、薩巴爾尼31'、丹比利62'十二碼、馬倫78'十二碼；無紅牌），受讓+1/+1.5全贏（+1.35單位）。",
           "updated_at": "2026-11-26 05:58 HKT",
           "model": "Gemini"
@@ -1030,8 +988,8 @@
           "sheet_row": 43,
           "date": "2026-11-26",
           "kickoff_hkt": "04:00",
-          "league": "歐聯第5輪 (FB9470)",
-          "league_group": "歐聯第5輪 (FB9470)",
+          "league": "歐聯",
+          "league_group": "歐聯",
           "home": "士砵亭",
           "away": "曼聯",
           "fixture": "士砵亭 vs 曼聯",
@@ -1049,8 +1007,8 @@
           "result": "走",
           "profit_units": 0.0,
           "status": "settled",
-          "reasoning": "ClubElo(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，Elo 1X2 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(泊松29.9%)。曼聯英超作客GA/G 2.00、ATS 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，EV +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
-          "reasoning_display": "球會評分(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，勝率模型 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(根據預測模型29.9%)。曼聯英超作客GA/G 2.00、讓球往績 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，期望值 +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
+          "reasoning": "[歐聯第5輪 (FB9470)] ClubElo(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，Elo 1X2 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(泊松29.9%)。曼聯英超作客GA/G 2.00、ATS 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，EV +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
+          "reasoning_display": "[歐聯第5輪 (FB9470)] 球會評分(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，勝率模型 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(根據預測模型29.9%)。曼聯英超作客GA/G 2.00、讓球往績 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，期望值 +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
           "settlement_note": "士砵亭主場2-2賽和曼聯（蘇亞雷斯33'十二碼、80'；般奴48'十二碼、50'；曼聯82'門將烏龍球經VAR推翻；泰利文斯90+3'兩黃一紅），平手盤0走盤（0.00單位）。",
           "updated_at": "2026-11-26 05:58 HKT",
           "model": "Gemini"
@@ -1060,8 +1018,8 @@
           "sheet_row": 44,
           "date": "2026-11-26",
           "kickoff_hkt": "04:00",
-          "league": "歐聯第5輪 (FB9465)",
-          "league_group": "歐聯第5輪 (FB9465)",
+          "league": "歐聯",
+          "league_group": "歐聯",
           "home": "里爾",
           "away": "拜仁慕尼黑",
           "fixture": "里爾 vs 拜仁慕尼黑",
@@ -1079,8 +1037,8 @@
           "result": "贏",
           "profit_units": 0.83,
           "status": "settled",
-          "reasoning": "ClubElo(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，Elo 1X2 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正泊松26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。EV +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
-          "reasoning_display": "球會評分(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，勝率模型 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正根據預測模型26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。期望值 +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
+          "reasoning": "[歐聯第5輪 (FB9465)] ClubElo(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，Elo 1X2 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正泊松26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。EV +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
+          "reasoning_display": "[歐聯第5輪 (FB9465)] 球會評分(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，勝率模型 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正根據預測模型26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。期望值 +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
           "settlement_note": "里爾主場2-1反勝拜仁（烏柏美簡奴15'、上田綺世63'、柏夫洛域66'烏龍球；無紅牌），受讓+1全贏（+0.83單位）。",
           "updated_at": "2026-11-26 06:00 HKT",
           "model": "Gemini"
@@ -1090,8 +1048,8 @@
           "sheet_row": 45,
           "date": "2026-11-26",
           "kickoff_hkt": "04:00",
-          "league": "歐聯第5輪 (FB9463)",
-          "league_group": "歐聯第5輪 (FB9463)",
+          "league": "歐聯",
+          "league_group": "歐聯",
           "home": "布魯日",
           "away": "利物浦",
           "fixture": "布魯日 vs 利物浦",
@@ -1109,8 +1067,8 @@
           "result": "輸",
           "profit_units": -1.0,
           "status": "settled",
-          "reasoning": "ClubElo(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，Elo 1X2 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(泊松23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。EV +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
-          "reasoning_display": "球會評分(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，勝率模型 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(根據預測模型23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。期望值 +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
+          "reasoning": "[歐聯第5輪 (FB9463)] ClubElo(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，Elo 1X2 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(泊松23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。EV +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
+          "reasoning_display": "[歐聯第5輪 (FB9463)] 球會評分(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，勝率模型 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(根據預測模型23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。期望值 +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
           "settlement_note": "布魯日主場0-3負利物浦（伊薩克13'、82'、韋特斯79'；無紅牌），受讓+1全輸（-1.00單位）。",
           "updated_at": "2026-11-26 06:02 HKT",
           "model": "Gemini"
@@ -1120,8 +1078,8 @@
           "sheet_row": 46,
           "date": "2026-11-26",
           "kickoff_hkt": "04:00",
-          "league": "歐聯第5輪 (FB9464)",
-          "league_group": "歐聯第5輪 (FB9464)",
+          "league": "歐聯",
+          "league_group": "歐聯",
           "home": "國際米蘭",
           "away": "史特加",
           "fixture": "國際米蘭 vs 史特加",
@@ -1139,8 +1097,8 @@
           "result": "贏",
           "profit_units": 1.01,
           "status": "settled",
-          "reasoning": "ClubElo(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，Elo 1X2 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(λ=3.15)，細盤封頂3星，EV +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
-          "reasoning_display": "球會評分(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，勝率模型 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(預期入球總數=3.15)，細盤封頂3星，期望值 +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
+          "reasoning": "[歐聯第5輪 (FB9464)] ClubElo(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，Elo 1X2 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(λ=3.15)，細盤封頂3星，EV +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
+          "reasoning_display": "[歐聯第5輪 (FB9464)] 球會評分(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，勝率模型 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(預期入球總數=3.15)，細盤封頂3星，期望值 +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
           "settlement_note": "國米主場2-0勝史特加（蘇錫57'十二碼、拿達路·馬天尼斯74'；無紅牌），全場2球，細3.5/4.0全贏（+1.01單位）。",
           "updated_at": "2026-11-26 05:57 HKT",
           "model": "Gemini"
@@ -1150,8 +1108,8 @@
           "sheet_row": 47,
           "date": "2026-11-27",
           "kickoff_hkt": "04:00",
-          "league": "歐霸第5輪 (FB9541)",
-          "league_group": "歐霸第5輪 (FB9541)",
+          "league": "歐霸",
+          "league_group": "歐霸",
           "home": "水晶宮",
           "away": "皇家蘇斯達",
           "fixture": "水晶宮 vs 皇家蘇斯達",
@@ -1169,8 +1127,8 @@
           "result": "輸",
           "profit_units": -1.0,
           "status": "settled",
-          "reasoning": "ClubElo(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，Elo接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(泊松19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。EV +13.3%。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：水晶宮正選迪沙斯(Axel Disasi)、鎌田大地(Daichi Kamada)、馬迪達(Jean-Philippe Mateta)及賓奴(Yéremy Pino)，續缺停賽的阿當·禾頓(Adam Wharton)，明古沙(Óscar Mingueza)列後備；皇蘇奧耶沙巴(Mikel Oyarzabal)及古亞迪斯(Gonçalo Guedes)正選，但久保建英(Takefusa Kubo)、蘇拿(Carlos Soler)及奧斯卡臣(Orri Óskarsson)輪換列後備。馬會皇蘇0/+0.5水位微調至1.86(02:41 HKT，隱含機率僅微升0.8%)，未觸發減倉門檻，維持持有(不建議臨場加注)。【03:23 HKT 臨場急跌覆核】03:11 HKT 馬會皇蘇0/+0.5急升至2.09(水晶宮跌至1.72，主勝由2.05跌至1.85)，去水隱含機率由50.5%急跌5.4個百分點至45.1%(較初盤跌4.6個百分點)。因皇蘇輪換久保建英、蘇拿、奧斯卡臣等5名主力列後備而市場重注主隊，重估客+0.25有效覆蓋率降至約48-50%(原1.89水EV轉負)，決定建議減注至0.5單位／利用提早結算(Cash Out)減倉避險，未買者轉觀望。",
-          "reasoning_display": "球會評分(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，勝率模型接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(根據預測模型19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。期望值 +13.3%。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：水晶宮正選迪沙斯(Axel Disasi)、鎌田大地(Daichi Kamada)、馬迪達(Jean-Philippe Mateta)及賓奴(Yéremy Pino)，續缺停賽的阿當·禾頓(Adam Wharton)，明古沙(Óscar Mingueza)列後備；皇蘇奧耶沙巴(Mikel Oyarzabal)及古亞迪斯(Gonçalo Guedes)正選，但久保建英(Takefusa Kubo)、蘇拿(Carlos Soler)及奧斯卡臣(Orri Óskarsson)輪換列後備。皇蘇0/+0.5水位微調至1.86(02:41 HKT，隱含機率僅微升0.8%)，未觸發減倉門檻，維持持有(不建議臨場加注)。【03:23 HKT 臨場急跌覆核】03:11 HKT 皇蘇0/+0.5急升至2.09(水晶宮跌至1.72，主勝由2.05跌至1.85)，去水隱含機率由50.5%急跌5.4個百分點至45.1%(較初盤跌4.6個百分點)。因皇蘇輪換久保建英、蘇拿、奧斯卡臣等5名主力列後備而市場重注主隊，重估客+0.25有效覆蓋率降至約48-50%(原1.89水期望值轉負)，決定建議減注至0.5單位／利用提早結算(Cash Out)減倉避險，未買者轉觀望。",
+          "reasoning": "[歐霸第5輪 (FB9541)] ClubElo(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，Elo接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(泊松19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。EV +13.3%。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：水晶宮正選迪沙斯(Axel Disasi)、鎌田大地(Daichi Kamada)、馬迪達(Jean-Philippe Mateta)及賓奴(Yéremy Pino)，續缺停賽的阿當·禾頓(Adam Wharton)，明古沙(Óscar Mingueza)列後備；皇蘇奧耶沙巴(Mikel Oyarzabal)及古亞迪斯(Gonçalo Guedes)正選，但久保建英(Takefusa Kubo)、蘇拿(Carlos Soler)及奧斯卡臣(Orri Óskarsson)輪換列後備。馬會皇蘇0/+0.5水位微調至1.86(02:41 HKT，隱含機率僅微升0.8%)，未觸發減倉門檻，維持持有(不建議臨場加注)。【03:23 HKT 臨場急跌覆核】03:11 HKT 馬會皇蘇0/+0.5急升至2.09(水晶宮跌至1.72，主勝由2.05跌至1.85)，去水隱含機率由50.5%急跌5.4個百分點至45.1%(較初盤跌4.6個百分點)。因皇蘇輪換久保建英、蘇拿、奧斯卡臣等5名主力列後備而市場重注主隊，重估客+0.25有效覆蓋率降至約48-50%(原1.89水EV轉負)，決定建議減注至0.5單位／利用提早結算(Cash Out)減倉避險，未買者轉觀望。",
+          "reasoning_display": "[歐霸第5輪 (FB9541)] 球會評分(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，勝率模型接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(根據預測模型19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。期望值 +13.3%。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：水晶宮正選迪沙斯(Axel Disasi)、鎌田大地(Daichi Kamada)、馬迪達(Jean-Philippe Mateta)及賓奴(Yéremy Pino)，續缺停賽的阿當·禾頓(Adam Wharton)，明古沙(Óscar Mingueza)列後備；皇蘇奧耶沙巴(Mikel Oyarzabal)及古亞迪斯(Gonçalo Guedes)正選，但久保建英(Takefusa Kubo)、蘇拿(Carlos Soler)及奧斯卡臣(Orri Óskarsson)輪換列後備。皇蘇0/+0.5水位微調至1.86(02:41 HKT，隱含機率僅微升0.8%)，未觸發減倉門檻，維持持有(不建議臨場加注)。【03:23 HKT 臨場急跌覆核】03:11 HKT 皇蘇0/+0.5急升至2.09(水晶宮跌至1.72，主勝由2.05跌至1.85)，去水隱含機率由50.5%急跌5.4個百分點至45.1%(較初盤跌4.6個百分點)。因皇蘇輪換久保建英、蘇拿、奧斯卡臣等5名主力列後備而市場重注主隊，重估客+0.25有效覆蓋率降至約48-50%(原1.89水期望值轉負)，決定建議減注至0.5單位／利用提早結算(Cash Out)減倉避險，未買者轉觀望。",
           "settlement_note": "水晶宮主場2-1反勝十人皇家蘇斯達（馬馬度·沙亞66分鐘先開紀錄，莊·馬田71分鐘兩黃一紅被逐兼輸十二碼，馬迪達73分鐘十二碼扳平，麥尼爾81分鐘反超，賓奴93分鐘十二碼宴客）；皇蘇受讓0/+0.5全輸（-1.0單位）。",
           "updated_at": "2026-11-27 06:05 HKT",
           "model": "Gemini"
@@ -1180,7 +1138,7 @@
           "sheet_row": 62,
           "date": "2026-11-27",
           "kickoff_hkt": "04:00",
-          "league": "歐霸 第5輪 (FB9529)",
+          "league": "歐霸",
           "league_group": "歐霸",
           "home": "新特蘭",
           "away": "積基朗尼亞",
@@ -1199,8 +1157,8 @@
           "result": "贏",
           "profit_units": 1.47,
           "status": "settled",
-          "reasoning": "【ClubElo錨定泊松+核心傷停】雙方Elo: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；Elo隱含1X2為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。Elo錨定泊松λ=(2.26, 0.89)，受讓+1.5/+2.0理論EV達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 xG)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：新特蘭加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)如期全數缺陣，由亞賀卡(Jules Ahoka)、沙迪基(Noah Sadiki)及伊西多(Wilson Isidor)正選；積基朗尼亞強陣出擊，伊馬斯(Jesús Imaz)、羅曼丘克(Taras Romanczuk)、蘇奧(Ousmane Sow)及普雷萊茨(Nik Prelec)悉數正選。馬會積基朗尼亞+1.5/+2.0由1.98跌至1.84(02:41 HKT，重算EV仍達+10.3%)，初盤鎖定高CLV，維持持有(分注法可於1.84補齊餘下30%注碼)。",
-          "reasoning_display": "【根據預測模型】雙方勝率模型: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；勝率模型隱含為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。勝率模型錨定根據預測模型預期入球總數=2.26, 0.89受讓+1.5/+2.0理論期望值達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 預期入球)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：新特蘭加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)如期全數缺陣，由亞賀卡(Jules Ahoka)、沙迪基(Noah Sadiki)及伊西多(Wilson Isidor)正選；積基朗尼亞強陣出擊，伊馬斯(Jesús Imaz)、羅曼丘克(Taras Romanczuk)、蘇奧(Ousmane Sow)及普雷萊茨(Nik Prelec)悉數正選。積基朗尼亞+1.5/+2.0由1.98跌至1.84(02:41 HKT，重算期望值仍達+10.3%)，初盤鎖定高CLV，維持持有(分注法可於1.84補齊餘下30%注碼)。",
+          "reasoning": "[歐霸 第5輪 (FB9529)] 【ClubElo錨定泊松+核心傷停】雙方Elo: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；Elo隱含1X2為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。Elo錨定泊松λ=(2.26, 0.89)，受讓+1.5/+2.0理論EV達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 xG)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：新特蘭加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)如期全數缺陣，由亞賀卡(Jules Ahoka)、沙迪基(Noah Sadiki)及伊西多(Wilson Isidor)正選；積基朗尼亞強陣出擊，伊馬斯(Jesús Imaz)、羅曼丘克(Taras Romanczuk)、蘇奧(Ousmane Sow)及普雷萊茨(Nik Prelec)悉數正選。馬會積基朗尼亞+1.5/+2.0由1.98跌至1.84(02:41 HKT，重算EV仍達+10.3%)，初盤鎖定高CLV，維持持有(分注法可於1.84補齊餘下30%注碼)。",
+          "reasoning_display": "[歐霸 第5輪 (FB9529)] 【球會評分錨定根據預測模型+核心傷停】雙方勝率模型: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；勝率模型隱含為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。勝率模型錨定根據預測模型預期入球總數=2.26, 0.89受讓+1.5/+2.0理論期望值達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 預期入球)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：新特蘭加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)如期全數缺陣，由亞賀卡(Jules Ahoka)、沙迪基(Noah Sadiki)及伊西多(Wilson Isidor)正選；積基朗尼亞強陣出擊，伊馬斯(Jesús Imaz)、羅曼丘克(Taras Romanczuk)、蘇奧(Ousmane Sow)及普雷萊茨(Nik Prelec)悉數正選。積基朗尼亞+1.5/+2.0由1.98跌至1.84(02:41 HKT，重算期望值仍達+10.3%)，初盤鎖定高CLV，維持持有(分注法可於1.84補齊餘下30%注碼)。",
           "settlement_note": "新特蘭主場1-1賽和積基朗尼亞（圖蒂羅夫47分鐘先開紀錄，連尼度回傳失誤令祖斯維亞克52分鐘扳平）；積基朗尼亞受讓+1.5/+2.0輕鬆全贏（+1.47單位）。",
           "updated_at": "2026-11-27 09:02 HKT",
           "model": "Gemini"
@@ -1210,7 +1168,7 @@
           "sheet_row": 63,
           "date": "2026-11-27",
           "kickoff_hkt": "04:00",
-          "league": "歐霸 第5輪 (FB9538)",
+          "league": "歐霸",
           "league_group": "歐霸",
           "home": "祖雲達斯",
           "away": "奧摩尼亞",
@@ -1229,8 +1187,8 @@
           "result": "輸",
           "profit_units": -1.0,
           "status": "settled",
-          "reasoning": "【ClubElo錨定泊松+歐霸輪換】雙方Elo: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；Elo隱含1X2為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。Elo錨定泊松λ=(2.48, 0.77)，奧摩尼亞+2.0理論EV +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：祖雲達斯大幅輪換！維卡里奧(Guglielmo Vicario)、比雷默(Bremer)、古普美拿斯(Teun Koopmeiners)、禾特馬德(Nick Woltemade)及高路·梅安尼(Randal Kolo Muani)全數列後備，由尼圖(Neto)把關及小將謝夫·伊哈托(Jeff Ekhator)單箭頭；奧摩尼亞卡明斯基(Thomas Kaminski)、達拿斯(Florin Tănase)及卡古利斯(Andronikos Kakoullis)正選。馬會奧摩尼亞+2.0由2.00跌至1.88(02:41 HKT，重算EV仍達+9.9%)，完全符合輪換預期，維持持有(分注法可於1.88補齊餘下50%注碼)。",
-          "reasoning_display": "【根據預測模型】雙方勝率模型: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；勝率模型隱含為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。勝率模型錨定根據預測模型預期入球總數=2.48, 0.77奧摩尼亞+2.0理論期望值 +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：祖雲達斯大幅輪換！維卡里奧(Guglielmo Vicario)、比雷默(Bremer)、古普美拿斯(Teun Koopmeiners)、禾特馬德(Nick Woltemade)及高路·梅安尼(Randal Kolo Muani)全數列後備，由尼圖(Neto)把關及小將謝夫·伊哈托(Jeff Ekhator)單箭頭；奧摩尼亞卡明斯基(Thomas Kaminski)、達拿斯(Florin Tănase)及卡古利斯(Andronikos Kakoullis)正選。奧摩尼亞+2.0由2.00跌至1.88(02:41 HKT，重算期望值仍達+9.9%)，完全符合輪換預期，維持持有(分注法可於1.88補齊餘下50%注碼)。",
+          "reasoning": "[歐霸 第5輪 (FB9538)] 【ClubElo錨定泊松+歐霸輪換】雙方Elo: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；Elo隱含1X2為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。Elo錨定泊松λ=(2.48, 0.77)，奧摩尼亞+2.0理論EV +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：祖雲達斯大幅輪換！維卡里奧(Guglielmo Vicario)、比雷默(Bremer)、古普美拿斯(Teun Koopmeiners)、禾特馬德(Nick Woltemade)及高路·梅安尼(Randal Kolo Muani)全數列後備，由尼圖(Neto)把關及小將謝夫·伊哈托(Jeff Ekhator)單箭頭；奧摩尼亞卡明斯基(Thomas Kaminski)、達拿斯(Florin Tănase)及卡古利斯(Andronikos Kakoullis)正選。馬會奧摩尼亞+2.0由2.00跌至1.88(02:41 HKT，重算EV仍達+9.9%)，完全符合輪換預期，維持持有(分注法可於1.88補齊餘下50%注碼)。",
+          "reasoning_display": "[歐霸 第5輪 (FB9538)] 【球會評分錨定根據預測模型+歐霸輪換】雙方勝率模型: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；勝率模型隱含為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。勝率模型錨定根據預測模型預期入球總數=2.48, 0.77奧摩尼亞+2.0理論期望值 +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：祖雲達斯大幅輪換！維卡里奧(Guglielmo Vicario)、比雷默(Bremer)、古普美拿斯(Teun Koopmeiners)、禾特馬德(Nick Woltemade)及高路·梅安尼(Randal Kolo Muani)全數列後備，由尼圖(Neto)把關及小將謝夫·伊哈托(Jeff Ekhator)單箭頭；奧摩尼亞卡明斯基(Thomas Kaminski)、達拿斯(Florin Tănase)及卡古利斯(Andronikos Kakoullis)正選。奧摩尼亞+2.0由2.00跌至1.88(02:41 HKT，重算期望值仍達+9.9%)，完全符合輪換預期，維持持有(分注法可於1.88補齊餘下50%注碼)。",
           "settlement_note": "祖雲達斯主場4-1反勝奧摩尼亞（沙特卡15分鐘先拔頭籌，甘比亞素37分鐘、伊哈托43分鐘、干斯卡奧68分鐘、保加73分鐘連入四球）；奧摩尼亞受讓+2.0輸三球，全輸（-1.0單位）。",
           "updated_at": "2026-11-27 09:02 HKT",
           "model": "Gemini"
@@ -1495,14 +1453,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "1-5",
+          "result": "輸",
+          "profit_units": -1.0,
+          "status": "settled",
           "reasoning": "【受讓+2/+2.5深盤＋極端EV煞車制】拉科魯尼亞主場6戰場均僅失1.00球(ATS 3贏1輸半2輸，主場未曾淨負3球以上)；巴塞雖攻力強惟客場曾僅2-1勝馬體會、主場3-2險勝維拉利爾(-2.0輸盤)。經對手實力調整及煞車制修正後泊松λ=(0.90,2.35)，+2.25折算勝率68.5%(EV +21.2%)，按新升班100/0煞車制保守取3星1.0注。分注60%初盤+40%首發覆核。\n\n💲💲💲【臨場首發覆核 22:40 HKT】官方Starting XI公佈：拉科魯尼亞排出3-5-2穩守陣式，由荷西·馬利亞·基文尼斯(José María Giménez)鎮守三中堅，倒戈的馬克·卡薩度(Marc Casadó)與奧巴美揚(Pierre-Emerick Aubameyang)正選；巴塞隆拿雖迎回拉明·耶馬爾(Lamine Yamal)、拉芬夏(Raphinha)及柏迪(Pedri)等主力，但儒勒·古迪(Jules Koundé)、基斯甸臣(Andreas Christensen)、洛迪(Rodri)及加維(Gavi)均列後備，費明·盧比斯(Fermín López)停賽、巴爾德(Alejandro Balde)傷缺。馬會盤口由初盤+2/+2.5@1.75縮窄至+2@1.81，初盤已鎖定CLV收盤線價值，維持持有（3星 1.0注）。",
           "reasoning_display": "【根據預測模型】拉科魯尼亞主場6戰場均僅失1.00球(讓球往績 3贏1輸半2輸，主場未曾淨負3球以上)；巴塞雖攻力強惟客場曾僅2-1勝馬體會、主場3-2險勝維拉利爾(-2.0輸盤)。經對手實力調整及煞車制修正後根據預測模型預期入球總數=0.90,2.35+2.25折算勝率68.5%(期望值 +21.2%)，按新升班根據預測模型煞車制保守取3星1.0注。分注60%初盤+40%首發覆核。 💲💲💲【臨場首發覆核 22:40 HKT】官方Starting XI公佈：拉科魯尼亞排出3-5-2穩守陣式，由荷西·馬利亞·基文尼斯(José María Giménez)鎮守三中堅，倒戈的馬克·卡薩度(Marc Casadó)與奧巴美揚(Pierre-Emerick Aubameyang)正選；巴塞隆拿雖迎回拉明·耶馬爾(Lamine Yamal)、拉芬夏(Raphinha)及柏迪(Pedri)等主力，但儒勒·古迪(Jules Koundé)、基斯甸臣(Andreas Christensen)、洛迪(Rodri)及加維(Gavi)均列後備，費明·盧比斯(Fermín López)停賽、巴爾德(Alejandro Balde)傷缺。盤口由初盤+2/+2.5@1.75縮窄至+2@1.81，初盤已鎖定CLV收盤線價值，維持持有（3星 1.0注）。",
-          "settlement_note": null,
-          "updated_at": "2026-11-29 22:40 HKT",
+          "settlement_note": "巴塞隆拿作客5-1大勝拉科魯尼亞（也馬2'、奧巴美揚9'、奧莫20'、拉斐爾·迪亞斯50' 83' 90+1'帽子戲法；無紅牌），拉科魯尼亞受讓+2/+2.5淨負4球全輸（-1.0單位）。",
+          "updated_at": "2026-11-30 09:20 HKT",
           "model": "Gemini"
         },
         {
@@ -1525,14 +1483,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "2-2",
+          "result": "輸半",
+          "profit_units": -0.5,
+          "status": "settled",
           "reasoning": "【榜首主場統治力＋曼城近4輪不勝＋傷停對照】阿仙奴Elo#1(2041)領跑英超，主場場均僅失0.40球，拉耶(David Raya)及沙卡(Bukayo Saka)已恢復訓練；曼城近4輪聯賽2和2負不勝且缺塞美尤(Antoine Semenyo)。修正泊松λ=(1.45,0.75)，阿仙奴-0.25折算勝率60.5%(EV +7.0%)。等賽前45分鐘官方首發確認拉耶與沙卡。\n\n💲💲💲【臨場首發覆核 23:32 HKT】官方Starting XI公佈：阿仙奴迎回門將大衛·拉耶(David Raya)、卡拉科利(Riccardo Calafiori)及夏維斯(Kai Havertz)正選，但迪格蘭·賴斯(Declan Rice)因輕微體能問題意外缺陣（連同蘇比文迪(Martín Zubimendi)及沙卡(Bukayo Saka)續缺），由基馬良斯(Bruno Guimarães)拍美連奴(Mikel Merino)鎮守中場，沙利巴(William Saliba)列後備；曼城方面賴恩·卓基(Rayan Cherki)意外缺陣大名單，菲爾·科頓(Phil Foden)及魯賓·迪亞斯(Rúben Dias)雙雙列後備，中堅起用胡辛諾夫(Abdukodir Khusanov)拍古希(Marc Guéhi)。雙方核心變動互相對沖，馬會阿仙奴0/-0.5水位由1.74微調至1.73無重大漂移，維持持有（3星 1.0注，賴斯缺陣不加注）。",
           "reasoning_display": "【根據預測模型】阿仙奴勝率模型#1(2041)領跑英超，主場場均僅失0.40球，拉耶(David Raya)及沙卡(Bukayo Saka)已恢復訓練；曼城近4輪聯賽2和2負不勝且缺塞美尤(Antoine Semenyo)。修正根據預測模型預期入球總數=1.45,0.75阿仙奴-0.25折算勝率60.5%(期望值 +7.0%)。等賽前45分鐘官方首發確認拉耶與沙卡。 💲💲💲【臨場首發覆核 23:32 HKT】官方Starting XI公佈：阿仙奴迎回門將大衛·拉耶(David Raya)、卡拉科利(Riccardo Calafiori)及夏維斯(Kai Havertz)正選，但迪格蘭·賴斯(Declan Rice)因輕微體能問題意外缺陣（連同蘇比文迪(Martín Zubimendi)及沙卡(Bukayo Saka)續缺），由基馬良斯(Bruno Guimarães)拍美連奴(Mikel Merino)鎮守中場，沙利巴(William Saliba)列後備；曼城方面賴恩·卓基(Rayan Cherki)意外缺陣大名單，菲爾·科頓(Phil Foden)及魯賓·迪亞斯(Rúben Dias)雙雙列後備，中堅起用胡辛諾夫(Abdukodir Khusanov)拍古希(Marc Guéhi)。雙方核心變動互相對沖，阿仙奴0/-0.5水位由1.74微調至1.73無重大漂移，維持持有（3星 1.0注，賴斯缺陣不加注）。",
-          "settlement_note": null,
-          "updated_at": "2026-11-29 23:32 HKT",
+          "settlement_note": "阿仙奴主場2-2賽和曼城（夏蘭特34'、夏維斯40'、安素·費南迪斯48'、添巴83'；無紅牌），阿仙奴讓平/半0/-0.5賽和輸半（-0.5單位）。",
+          "updated_at": "2026-11-30 09:20 HKT",
           "model": "Gemini"
         },
         {
@@ -1555,14 +1513,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "0-1",
+          "result": "贏",
+          "profit_units": 0.77,
+          "status": "settled",
           "reasoning": "白禮頓缺三笘薰(Kaoru Mitoma)、魯達(Georginio Rutter)、費格遜(Evan Ferguson)及兩名停賽球員共5人，讓-1.0折讓後負EV；紐卡素+1面對Elo領先40分主場5戰全勝強隊不推。\n\n🔥【臨場推薦 | 出陣容後 21:03 HKT】馬會盤口由初盤-1升深至-1/-1.5（紐卡素+1/+1.5@1.77，去水隱含53.5%），70/30泊松算出不輸盤率67.8%（EV +10.32%）；官方Starting XI確認白禮頓隊長中堅劉易斯·鄧克(Lewis Dunk)意外缺陣、波斯卡利(Olivier Boscagli)客串右閘，紐卡素迎回左閘路易斯·賀爾(Lewis Hall)正選，升級為臨場推薦（3星 1.0注）。",
           "reasoning_display": "白禮頓缺三笘薰(Kaoru Mitoma)、魯達(Georginio Rutter)、費格遜(Evan Ferguson)及兩名停賽球員共5人，讓-1.0折讓後負期望值；紐卡素+1面對勝率模型領先40分主場5戰全勝強隊不推。 🔥【臨場推薦 | 出陣容後 21:03 HKT】盤口由初盤-1升深至-1/-1.5（紐卡素+1/+1.5@1.77，去水隱含53.5%），根據預測模型根據預測模型算出不輸盤率67.8%（期望值 +10.32%）；官方Starting XI確認白禮頓隊長中堅劉易斯·鄧克(Lewis Dunk)意外缺陣、波斯卡利(Olivier Boscagli)客串右閘，紐卡素迎回左閘路易斯·賀爾(Lewis Hall)正選，升級為臨場推薦（3星 1.0注）。",
-          "settlement_note": null,
-          "updated_at": "2026-11-29 23:34 HKT",
+          "settlement_note": "紐卡素作客1-0力克白禮頓（哈維·班尼斯8'十二碼；無紅牌），受讓+1/+1.5下克上全贏（+0.77單位）。",
+          "updated_at": "2026-11-30 09:20 HKT",
           "model": "Gemini"
         }
       ]
@@ -1570,18 +1528,18 @@
   ],
   "stats": {
     "total_bets": 44,
-    "settled": 41,
-    "pending": 3,
-    "wins": 19,
+    "settled": 44,
+    "pending": 0,
+    "wins": 20,
     "pushes": 2,
-    "losses": 19,
-    "hit_rate_pct": 46.34,
+    "losses": 21,
+    "hit_rate_pct": 45.45,
     "total_stake_units": 50.0,
-    "settled_stake_units": 47.0,
-    "pending_stake_units": 3.0,
-    "net_profit_units": 0.6775,
-    "roi_all_pct": 1.35,
-    "roi_settled_pct": 1.44,
+    "settled_stake_units": 50.0,
+    "pending_stake_units": 0,
+    "net_profit_units": -0.0525,
+    "roi_all_pct": -0.1,
+    "roi_settled_pct": -0.1,
     "by_confidence": {
       "4_star": {
         "bets": 12,
@@ -1595,13 +1553,13 @@
       },
       "3_star": {
         "bets": 32,
-        "settled": 29,
-        "wins": 12,
-        "hit_rate_pct": 41.38,
+        "settled": 32,
+        "wins": 13,
+        "hit_rate_pct": 40.62,
         "stake_units": 32.0,
-        "settled_stake_units": 29.0,
-        "net_profit_units": -3.11,
-        "roi_settled_pct": -10.72
+        "settled_stake_units": 32.0,
+        "net_profit_units": -3.84,
+        "roi_settled_pct": -12.0
       }
     },
     "by_league": {
@@ -1614,17 +1572,17 @@
       },
       "英格蘭超級聯賽": {
         "bets": 10,
-        "settled": 8,
-        "wins": 4,
+        "settled": 10,
+        "wins": 5,
         "stake_units": 12.0,
-        "net_profit_units": 0.235
+        "net_profit_units": 0.505
       },
       "西班牙甲組聯賽": {
         "bets": 5,
-        "settled": 4,
+        "settled": 5,
         "wins": 3,
         "stake_units": 5.0,
-        "net_profit_units": 1.58
+        "net_profit_units": 0.58
       },
       "德國甲組聯賽": {
         "bets": 6,
@@ -1648,60 +1606,18 @@
         "net_profit_units": -1.5
       },
       "歐聯": {
-        "bets": 5,
-        "settled": 5,
-        "wins": 1,
-        "stake_units": 5.0,
-        "net_profit_units": -2.23
-      },
-      "歐聯第5輪 (FB9467)": {
-        "bets": 1,
-        "settled": 1,
-        "wins": 1,
-        "stake_units": 1.5,
-        "net_profit_units": 1.35
-      },
-      "歐聯第5輪 (FB9470)": {
-        "bets": 1,
-        "settled": 1,
-        "wins": 0,
-        "stake_units": 1.0,
-        "net_profit_units": 0.0
-      },
-      "歐聯第5輪 (FB9465)": {
-        "bets": 1,
-        "settled": 1,
-        "wins": 1,
-        "stake_units": 1.0,
-        "net_profit_units": 0.83
-      },
-      "歐聯第5輪 (FB9463)": {
-        "bets": 1,
-        "settled": 1,
-        "wins": 0,
-        "stake_units": 1.0,
-        "net_profit_units": -1.0
-      },
-      "歐聯第5輪 (FB9464)": {
-        "bets": 1,
-        "settled": 1,
-        "wins": 1,
-        "stake_units": 1.0,
-        "net_profit_units": 1.01
-      },
-      "歐霸第5輪 (FB9541)": {
-        "bets": 1,
-        "settled": 1,
-        "wins": 0,
-        "stake_units": 1.0,
-        "net_profit_units": -1.0
+        "bets": 10,
+        "settled": 10,
+        "wins": 4,
+        "stake_units": 10.5,
+        "net_profit_units": -0.04
       },
       "歐霸": {
-        "bets": 2,
-        "settled": 2,
+        "bets": 3,
+        "settled": 3,
         "wins": 1,
-        "stake_units": 2.5,
-        "net_profit_units": 0.47
+        "stake_units": 3.5,
+        "net_profit_units": -0.53
       }
     },
     "daily": [
@@ -1788,18 +1704,18 @@
       {
         "date": "2026-11-29",
         "bets": 5,
-        "settled": 3,
+        "settled": 5,
         "stake_units": 5.5,
-        "net_profit_units": -0.12,
-        "cumulative_profit_units": 0.6775
+        "net_profit_units": -0.35,
+        "cumulative_profit_units": 0.4475
       },
       {
         "date": "2026-11-30",
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 0.6775
+        "net_profit_units": -0.5,
+        "cumulative_profit_units": -0.0525
       }
     ]
   },
@@ -2409,7 +2325,7 @@
       "sheet_row": 24,
       "date": "2026-11-25",
       "kickoff_hkt": "01:45",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "league_group": "歐聯",
       "home": "博德閃耀",
       "away": "寧斯",
@@ -2428,8 +2344,8 @@
       "result": "輸半",
       "profit_units": -0.5,
       "status": "settled",
-      "reasoning": "博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。【01:40正選陣容核實：主隊正選如預期，艾夫延膝傷缺陣；寧斯貝洛缺陣，迪班高任左翼衛；陣容無意外，推介維持。】",
-      "reasoning_display": "博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。【01:40正選陣容核實：主隊正選如預期，艾夫延膝傷缺陣；寧斯貝洛缺陣，迪班高任左翼衛；陣容無意外，推介維持。】",
+      "reasoning": "[歐聯 第5輪] 博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。【01:40正選陣容核實：主隊正選如預期，艾夫延膝傷缺陣；寧斯貝洛缺陣，迪班高任左翼衛；陣容無意外，推介維持。】",
+      "reasoning_display": "[歐聯 第5輪] 博德閃耀讓一球／球半，水位自中午起未變。主隊歐聯4分排第25位，急需搶分保附加賽席位，聯賽主場13戰11勝，人工草主場曾1比0擊敗多蒙特；寧斯6分排第16位，近4場全勝但對手偏弱，作客歐聯3戰失6球。主隊中場哈孔·埃夫延（Hakon Evjen）膝傷缺陣影響有限，寧斯左閘喬治·貝洛（George Bello）缺陣削弱邊路。根據預測模型，主勝約六成，贏兩球或以上約三成七，預期回報約1.09，值博主勝讓球。【01:40正選陣容核實：主隊正選如預期，艾夫延膝傷缺陣；寧斯貝洛缺陣，迪班高任左翼衛；陣容無意外，推介維持。】",
       "settlement_note": "博德閃耀 1-0 寧斯，90+2' 烏龍球絕殺；讓一球／球半只贏一球，輸半 -0.5 單位。",
       "updated_at": "2026-11-25 06:57 HKT",
       "model": "Muse"
@@ -2439,7 +2355,7 @@
       "sheet_row": 26,
       "date": "2026-11-25",
       "kickoff_hkt": "04:00",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "league_group": "歐聯",
       "home": "阿仙奴",
       "away": "多蒙特",
@@ -2458,8 +2374,8 @@
       "result": "輸",
       "profit_units": -1.0,
       "status": "settled",
-      "reasoning": "阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。【03:15正選陣容核實：正選如預期，Kepa 把關，Saka、Zubimendi 缺陣，Guirassy 後備未正選；Tzolis 正選、Guimarães 後備屬輪換，無重大意外，推介維持。馬會即時賠率阿仙奴 -1/-1.5 由 1.77 升至 2.04，變動較大，留意。】",
-      "reasoning_display": "阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。【03:15正選陣容核實：正選如預期，Kepa 把關，Saka、Zubimendi 缺陣，Guirassy 後備未正選；Tzolis 正選、Guimarães 後備屬輪換，無重大意外，推介維持。即時賠率阿仙奴 -1/-1.5 由 1.77 升至 2.04，變動較大，留意。】",
+      "reasoning": "[歐聯 第5輪] 阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。【03:15正選陣容核實：正選如預期，Kepa 把關，Saka、Zubimendi 缺陣，Guirassy 後備未正選；Tzolis 正選、Guimarães 後備屬輪換，無重大意外，推介維持。馬會即時賠率阿仙奴 -1/-1.5 由 1.77 升至 2.04，變動較大，留意。】",
+      "reasoning_display": "[歐聯 第5輪] 阿仙奴讓一球／球半，水位未變。主隊歐聯10分排第3位，主場五連勝，聯賽11戰僅失7球；多蒙特9分排第12位，八場不敗但作客曾0比1負博德閃耀。主隊布卡約·沙卡（Bukayo Saka）及馬丁·蘇比門迪（Martin Zubimendi）缺陣，大衛·拉耶（David Raya）肩傷或由凱帕·阿里薩巴拉加（Kepa Arrizabalaga）把關；客軍首席射手塞爾胡·吉拉西（Serhou Guirassy）缺陣攻力大減。根據預測模型，主勝約六成六，贏兩球或以上約四成，預期回報約1.07，值博主勝讓球。【03:15正選陣容核實：正選如預期，Kepa 把關，Saka、Zubimendi 缺陣，Guirassy 後備未正選；Tzolis 正選、Guimarães 後備屬輪換，無重大意外，推介維持。即時賠率阿仙奴 -1/-1.5 由 1.77 升至 2.04，變動較大，留意。】",
       "settlement_note": "阿仙奴 1-1 多蒙特（基奧基尼斯 10'，比亞 55'）；讓一球／球半打和，全輸 -1.0 單位。",
       "updated_at": "2026-11-25 06:57 HKT",
       "model": "Muse"
@@ -2469,7 +2385,7 @@
       "sheet_row": 28,
       "date": "2026-11-25",
       "kickoff_hkt": "04:00",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "league_group": "歐聯",
       "home": "飛燕諾",
       "away": "波圖",
@@ -2488,8 +2404,8 @@
       "result": "贏",
       "profit_units": 0.77,
       "status": "settled",
-      "reasoning": "平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。【03:15正選陣容核實：飛燕諾傷疑的 Hadj Moussa 正選復出，Kastenmeier 把關，Watanabe 後備；波圖薩姆及 Borja Sainz 後備，Giménez、Pietuszewski 正選，與預期有出入，對推介輕微不利，但防線及 Veiga 等主力不變，推介維持。馬會盤口由波圖 0 變為 0/-0.5，賠率 1.77 降至 1.73，變動輕微。】",
-      "reasoning_display": "平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。【03:15正選陣容核實：飛燕諾傷疑的 Hadj Moussa 正選復出，Kastenmeier 把關，Watanabe 後備；波圖薩姆及 Borja Sainz 後備，Giménez、Pietuszewski 正選，與預期有出入，對推介輕微不利，但防線及 Veiga 等主力不變，推介維持。盤口由波圖 0 變為 0/-0.5，賠率 1.77 降至 1.73，變動輕微。】",
+      "reasoning": "[歐聯 第5輪] 平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。【03:15正選陣容核實：飛燕諾傷疑的 Hadj Moussa 正選復出，Kastenmeier 把關，Watanabe 後備；波圖薩姆及 Borja Sainz 後備，Giménez、Pietuszewski 正選，與預期有出入，對推介輕微不利，但防線及 Veiga 等主力不變，推介維持。馬會盤口由波圖 0 變為 0/-0.5，賠率 1.77 降至 1.73，變動輕微。】",
+      "reasoning_display": "[歐聯 第5輪] 平手盤波圖0賠率1.77，水位自12:11起未動。兩隊同得3分，飛燕諾第32位、波圖第26位，同處淘汰邊緣，今仗屬六分波。飛燕諾近6戰不勝，歐聯4戰失11球，近3戰每場失3球或以上；後防6人缺陣，翼鋒哈治·穆沙（Anis Hadj Moussa）及中堅渡邊剛（Tsuyoshi Watanabe）上陣成疑。波圖葡超11戰全勝，聯賽每場僅失0.76球，歐聯上輪主場4-1大勝拿玻里，加比·維加（Gabri Veiga）及薩姆·奧莫羅迪翁（Samu Omorodion）狀態佳。根據預測模型，波圖勝率約45%，和局退款保障下值博率約5%，值得3星小注。【03:15正選陣容核實：飛燕諾傷疑的 Hadj Moussa 正選復出，Kastenmeier 把關，Watanabe 後備；波圖薩姆及 Borja Sainz 後備，Giménez、Pietuszewski 正選，與預期有出入，對推介輕微不利，但防線及 Veiga 等主力不變，推介維持。盤口由波圖 0 變為 0/-0.5，賠率 1.77 降至 1.73，變動輕微。】",
       "settlement_note": "飛燕諾 0-1 波圖（泰加連尼 2' 烏龍）；平手盤波圖勝，全贏 +0.77 單位。",
       "updated_at": "2026-11-25 06:57 HKT",
       "model": "Muse"
@@ -2499,7 +2415,7 @@
       "sheet_row": 31,
       "date": "2026-11-25",
       "kickoff_hkt": "04:00",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "league_group": "歐聯",
       "home": "皇家馬德里",
       "away": "PSV燕豪芬",
@@ -2518,8 +2434,8 @@
       "result": "輸",
       "profit_units": -1.0,
       "status": "settled",
-      "reasoning": "讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。【03:15正選陣容核實：皇馬 Mbappé、Vinícius 正選，Bellingham、Camavinga 後備輪換；PSV Perisic、Til、Van Bommel 正選，Pepi 後備，無重大意外，推介維持。馬會盤口由燕豪芬 +2/+2.5 變為 +2.5/+3，賠率 1.86 降至 1.81，對受讓方有利。】",
-      "reasoning_display": "讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。【03:15正選陣容核實：皇馬 Mbappé、Vinícius 正選，Bellingham、Camavinga 後備輪換；PSV Perisic、Til、Van Bommel 正選，Pepi 後備，無重大意外，推介維持。盤口由燕豪芬 +2/+2.5 變為 +2.5/+3，賠率 1.86 降至 1.81，對受讓方有利。】",
+      "reasoning": "[歐聯 第5輪] 讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。【03:15正選陣容核實：皇馬 Mbappé、Vinícius 正選，Bellingham、Camavinga 後備輪換；PSV Perisic、Til、Van Bommel 正選，Pepi 後備，無重大意外，推介維持。馬會盤口由燕豪芬 +2/+2.5 變為 +2.5/+3，賠率 1.86 降至 1.81，對受讓方有利。】",
+      "reasoning_display": "[歐聯 第5輪] 讓球燕豪芬+2/+2.5@1.86，水位未變。皇馬歐聯四戰全勝居次席，但燕豪芬歐聯兩敗僅負一球，作客聯賽火力強且急需分數保附加賽席位。根據預測模型皇馬贏波約八成，但贏三球或以上機會僅約三成七，受讓方全贏約45%、贏半約18%，期望值約+9%，惟客隊中場傷兵較多，故3星受讓深盤。【03:15正選陣容核實：皇馬 Mbappé、Vinícius 正選，Bellingham、Camavinga 後備輪換；PSV Perisic、Til、Van Bommel 正選，Pepi 後備，無重大意外，推介維持。盤口由燕豪芬 +2/+2.5 變為 +2.5/+3，賠率 1.86 降至 1.81，對受讓方有利。】",
       "settlement_note": "皇家馬德里 5-1 PSV（佩列錫 32' 十二碼；華維迪 50'、比寧咸 60'、麥巴比 64' 84'、雲尼斯奧斯 87'）；受讓 +2/+2.5 輸四球，全輸 -1.0 單位。",
       "updated_at": "2026-11-25 06:57 HKT",
       "model": "Muse"
@@ -2529,7 +2445,7 @@
       "sheet_row": 32,
       "date": "2026-11-25",
       "kickoff_hkt": "04:00",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "league_group": "歐聯",
       "home": "斯洛雲",
       "away": "皇家貝迪斯",
@@ -2548,8 +2464,8 @@
       "result": "輸半",
       "profit_units": -0.5,
       "status": "settled",
-      "reasoning": "讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。【03:15正選陣容核實：貝迪斯 Antony、Isco、Cucho Hernández 正選，Ceballos 缺陣如預期；斯洛雲正選如預期，無重大意外，推介維持。馬會盤口 +1.5/+2 不變，賠率 1.84 升至 1.90，變動輕微。】",
-      "reasoning_display": "讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。【03:15正選陣容核實：貝迪斯 Antony、Isco、Cucho Hernández 正選，Ceballos 缺陣如預期；斯洛雲正選如預期，無重大意外，推介維持。盤口 +1.5/+2 不變，賠率 1.84 升至 1.90，變動輕微。】",
+      "reasoning": "[歐聯 第5輪] 讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。【03:15正選陣容核實：貝迪斯 Antony、Isco、Cucho Hernández 正選，Ceballos 缺陣如預期；斯洛雲正選如預期，無重大意外，推介維持。馬會盤口 +1.5/+2 不變，賠率 1.84 升至 1.90，變動輕微。】",
+      "reasoning_display": "[歐聯 第5輪] 讓球斯洛雲+1.5/+2.0@1.84，水位未變。貝迪斯歐聯9分排第11位，但三場勝仗全僅贏一球，作客聯賽場均僅入1.29球；斯洛雲四戰全敗失17球僅入1球。根據預測模型主隊輸一球或打和約五成、輸兩球半贏約兩成，貝迪斯贏三球機會不足三成，期望值約+20%，但數字偏高故不升4星，3星受讓。【03:15正選陣容核實：貝迪斯 Antony、Isco、Cucho Hernández 正選，Ceballos 缺陣如預期；斯洛雲正選如預期，無重大意外，推介維持。盤口 +1.5/+2 不變，賠率 1.84 升至 1.90，變動輕微。】",
       "settlement_note": "斯洛雲 0-2 貝迪斯（靴南迪斯 43' 57'）；受讓 +1.5/+2 輸兩球，輸半 -0.5 單位。",
       "updated_at": "2026-11-25 06:57 HKT",
       "model": "Muse"
@@ -2559,8 +2475,8 @@
       "sheet_row": 42,
       "date": "2026-11-26",
       "kickoff_hkt": "04:00",
-      "league": "歐聯第5輪 (FB9467)",
-      "league_group": "歐聯第5輪 (FB9467)",
+      "league": "歐聯",
+      "league_group": "歐聯",
       "home": "巴黎聖日耳門",
       "away": "羅馬",
       "fixture": "巴黎聖日耳門 vs 羅馬",
@@ -2578,8 +2494,8 @@
       "result": "贏",
       "profit_units": 1.35,
       "status": "settled",
-      "reasoning": "ClubElo(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，Elo勝率64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(泊松32.9%)。羅馬意甲作客GF/G 3.17、ATS 5-1-0且近20場全覆蓋+1.5；PSG主場ATS 1-3。馬會2.00→1.90順水，EV +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(λ=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(EV +23.6%)，維持原4星1.5單位持有不減倉。",
-      "reasoning_display": "球會評分(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，勝率模型64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(根據預測模型32.9%)。羅馬意甲作客GF/G 3.17、讓球往績 5-1-0且近20場全覆蓋+1.5；PSG主場讓球往績 1-3。2.00→1.90順水，期望值 +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(預期入球總數=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(期望值 +23.6%)，維持原4星1.5單位持有不減倉。",
+      "reasoning": "[歐聯第5輪 (FB9467)] ClubElo(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，Elo勝率64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(泊松32.9%)。羅馬意甲作客GF/G 3.17、ATS 5-1-0且近20場全覆蓋+1.5；PSG主場ATS 1-3。馬會2.00→1.90順水，EV +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(λ=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(EV +23.6%)，維持原4星1.5單位持有不減倉。",
+      "reasoning_display": "[歐聯第5輪 (FB9467)] 球會評分(2026-11-24): PSG #6(1990) vs 羅馬 #17(1870)，勝率模型64.5%/20.5%/15.0%，PSG贏兩球+約41.0%(根據預測模型32.9%)。羅馬意甲作客GF/G 3.17、讓球往績 5-1-0且近20場全覆蓋+1.5；PSG主場讓球往績 1-3。2.00→1.90順水，期望值 +17.1%。【臨場首發覆核 04:02 HKT】官方 Starting XI 公佈：羅馬前鋒唐耶爾·馬倫(Donyell Malen)及保羅·戴巴拿(Paulo Dybala)齊列後備，改由迪羅恩(Marten de Roon)拍干尼(Manu Koné)雙防中配卡斯圖(Santiago Castro)、蘇萊(Matías Soulé)及皮西利(Niccolò Pisilli)出擊；惟 PSG 同樣收起奧斯曼·丹比利(Ousmane Dembélé)、馬昆賀斯(Marquinhos)及沙伊爾·艾馬利(Warren Zaïre-Emery)列後備。雙方同步輪換降低入球預期(預期入球總數=1.65 vs 0.95)，羅馬+1/+1.5不輸機率升至70.9%(期望值 +23.6%)，維持原4星1.5單位持有不減倉。",
       "settlement_note": "羅馬作客2-2賽和PSG（靴莫素5'、薩巴爾尼31'、丹比利62'十二碼、馬倫78'十二碼；無紅牌），受讓+1/+1.5全贏（+1.35單位）。",
       "updated_at": "2026-11-26 05:58 HKT",
       "model": "Gemini"
@@ -2589,8 +2505,8 @@
       "sheet_row": 43,
       "date": "2026-11-26",
       "kickoff_hkt": "04:00",
-      "league": "歐聯第5輪 (FB9470)",
-      "league_group": "歐聯第5輪 (FB9470)",
+      "league": "歐聯",
+      "league_group": "歐聯",
       "home": "士砵亭",
       "away": "曼聯",
       "fixture": "士砵亭 vs 曼聯",
@@ -2608,8 +2524,8 @@
       "result": "走",
       "profit_units": 0.0,
       "status": "settled",
-      "reasoning": "ClubElo(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，Elo 1X2 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(泊松29.9%)。曼聯英超作客GA/G 2.00、ATS 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，EV +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
-      "reasoning_display": "球會評分(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，勝率模型 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(根據預測模型29.9%)。曼聯英超作客GA/G 2.00、讓球往績 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，期望值 +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
+      "reasoning": "[歐聯第5輪 (FB9470)] ClubElo(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，Elo 1X2 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(泊松29.9%)。曼聯英超作客GA/G 2.00、ATS 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，EV +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
+      "reasoning_display": "[歐聯第5輪 (FB9470)] 球會評分(2026-11-24): 士砵亭 #19(1863) vs 曼聯 #24(1845)，勝率模型 49.9%/27.1%/23.0%(DNB勝率68.5%)，贏兩球+約25.0%(根據預測模型29.9%)。曼聯英超作客GA/G 2.00、讓球往績 0-1-5兼傷停5主力(古亞停賽、施斯高/拉舒福特傷)。平手盤封頂3星，期望值 +28.4%。【臨場首發覆核 04:08 HKT】官方 Starting XI 與預期一致：士砵亭由路易斯·蘇亞雷斯(Luís Suárez)配基尼·卡達莫(Geny Catamo)攻堅；曼聯5主力確定缺陣(古亞停賽，施斯高、拉舒福特、巴勒巴、烏加特傷缺)，由舒克斯(Joshua Zirkzee)頂上。維持原3星1.0單位持有。",
       "settlement_note": "士砵亭主場2-2賽和曼聯（蘇亞雷斯33'十二碼、80'；般奴48'十二碼、50'；曼聯82'門將烏龍球經VAR推翻；泰利文斯90+3'兩黃一紅），平手盤0走盤（0.00單位）。",
       "updated_at": "2026-11-26 05:58 HKT",
       "model": "Gemini"
@@ -2619,8 +2535,8 @@
       "sheet_row": 44,
       "date": "2026-11-26",
       "kickoff_hkt": "04:00",
-      "league": "歐聯第5輪 (FB9465)",
-      "league_group": "歐聯第5輪 (FB9465)",
+      "league": "歐聯",
+      "league_group": "歐聯",
       "home": "里爾",
       "away": "拜仁慕尼黑",
       "fixture": "里爾 vs 拜仁慕尼黑",
@@ -2638,8 +2554,8 @@
       "result": "贏",
       "profit_units": 0.83,
       "status": "settled",
-      "reasoning": "ClubElo(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，Elo 1X2 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正泊松26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。EV +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
-      "reasoning_display": "球會評分(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，勝率模型 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正根據預測模型26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。期望值 +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
+      "reasoning": "[歐聯第5輪 (FB9465)] ClubElo(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，Elo 1X2 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正泊松26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。EV +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
+      "reasoning_display": "[歐聯第5輪 (FB9465)] 球會評分(2026-11-24): 里爾 #56(1774) vs 拜仁 #1(2041)，勝率模型 13.4%/21.8%/64.8%，拜仁贏兩球+約42.5%(傷停修正根據預測模型26.3%)。拜仁缺簡尼/紐亞/戴維斯/基拿比，奧利塞及迪亞斯疑陣；里爾主場GA/G僅0.67。期望值 +15.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI 確認拜仁殘陣程度更甚預期：哈里·簡尼(Harry Kane)、奧利塞(Michael Olise)、紐亞(Manuel Neuer)、戴維斯(Alphonso Davies)及基拿比(Serge Gnabry)全數缺陣，正選起用連納·卡爾(Lennart Karl)及湯姆·比索夫(Tom Bischof)。里爾全主力出擊，維持原3星1.0單位持有。",
       "settlement_note": "里爾主場2-1反勝拜仁（烏柏美簡奴15'、上田綺世63'、柏夫洛域66'烏龍球；無紅牌），受讓+1全贏（+0.83單位）。",
       "updated_at": "2026-11-26 06:00 HKT",
       "model": "Gemini"
@@ -2649,8 +2565,8 @@
       "sheet_row": 45,
       "date": "2026-11-26",
       "kickoff_hkt": "04:00",
-      "league": "歐聯第5輪 (FB9463)",
-      "league_group": "歐聯第5輪 (FB9463)",
+      "league": "歐聯",
+      "league_group": "歐聯",
       "home": "布魯日",
       "away": "利物浦",
       "fixture": "布魯日 vs 利物浦",
@@ -2668,8 +2584,8 @@
       "result": "輸",
       "profit_units": -1.0,
       "status": "settled",
-      "reasoning": "ClubElo(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，Elo 1X2 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(泊松23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。EV +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
-      "reasoning_display": "球會評分(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，勝率模型 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(根據預測模型23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。期望值 +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
+      "reasoning": "[歐聯第5輪 (FB9463)] ClubElo(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，Elo 1X2 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(泊松23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。EV +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
+      "reasoning_display": "[歐聯第5輪 (FB9463)] 球會評分(2026-11-24): 布魯日 #27(1842) vs 利物浦 #8(1942)，勝率模型 31.0%/28.5%/40.5%，利物浦贏兩球+約19.5%(根據預測模型23.1%)。雙方歐聯同積9分，利物浦缺8人兼預期輪換，布魯日近10場9勝1和。期望值 +26.2%。【臨場首發覆核 04:08 HKT】官方 Starting XI：布魯日強陣出擊(蘇馬、華拿根、特雷索爾迪正選)；利物浦雲迪克(Virgil van Dijk)未正選，中軸起用小將查基特(Jérémy Jacquet)及尼安尼(Trey Nyoni)，且加普、加雲貝治、伊基迪克等6人缺陣，雖韋特斯、伊薩克、巴高拿正選但後防存隱憂，維持原3星1.0單位持有。",
       "settlement_note": "布魯日主場0-3負利物浦（伊薩克13'、82'、韋特斯79'；無紅牌），受讓+1全輸（-1.00單位）。",
       "updated_at": "2026-11-26 06:02 HKT",
       "model": "Gemini"
@@ -2679,8 +2595,8 @@
       "sheet_row": 46,
       "date": "2026-11-26",
       "kickoff_hkt": "04:00",
-      "league": "歐聯第5輪 (FB9464)",
-      "league_group": "歐聯第5輪 (FB9464)",
+      "league": "歐聯",
+      "league_group": "歐聯",
       "home": "國際米蘭",
       "away": "史特加",
       "fixture": "國際米蘭 vs 史特加",
@@ -2698,8 +2614,8 @@
       "result": "贏",
       "profit_units": 1.01,
       "status": "settled",
-      "reasoning": "ClubElo(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，Elo 1X2 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(λ=3.15)，細盤封頂3星，EV +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
-      "reasoning_display": "球會評分(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，勝率模型 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(預期入球總數=3.15)，細盤封頂3星，期望值 +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
+      "reasoning": "[歐聯第5輪 (FB9464)] ClubElo(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，Elo 1X2 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(λ=3.15)，細盤封頂3星，EV +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
+      "reasoning_display": "[歐聯第5輪 (FB9464)] 球會評分(2026-11-24): 國米 #7(1947) vs 史特加 #36(1820)，勝率模型 65.3%/21.4%/13.2%，國米贏兩球+約48.0%。國米缺查漢奴古、拿達路或後備，讓球深盤保守觀望，轉攻細3.5/4.0(預期入球總數=3.15)，細盤封頂3星，期望值 +32.1%。【臨場首發覆核 04:08 HKT】官方 Starting XI：國米確缺查漢奴古及施連斯基，拿達路·馬天尼斯(Lautaro Martínez)列後備由杜林配艾斯波西圖攻堅；史特加亦收起中場核心史迪拿(Angelo Stiller)改派拿堤(Nikolas Nartey)及史柏特(Yanik Spalt)，攻守節奏料偏穩，維持細3.5/4.0(3星1.0單位)持有。",
       "settlement_note": "國米主場2-0勝史特加（蘇錫57'十二碼、拿達路·馬天尼斯74'；無紅牌），全場2球，細3.5/4.0全贏（+1.01單位）。",
       "updated_at": "2026-11-26 05:57 HKT",
       "model": "Gemini"
@@ -2709,8 +2625,8 @@
       "sheet_row": 47,
       "date": "2026-11-27",
       "kickoff_hkt": "04:00",
-      "league": "歐霸第5輪 (FB9541)",
-      "league_group": "歐霸第5輪 (FB9541)",
+      "league": "歐霸",
+      "league_group": "歐霸",
       "home": "水晶宮",
       "away": "皇家蘇斯達",
       "fixture": "水晶宮 vs 皇家蘇斯達",
@@ -2728,8 +2644,8 @@
       "result": "輸",
       "profit_units": -1.0,
       "status": "settled",
-      "reasoning": "ClubElo(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，Elo接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(泊松19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。EV +13.3%。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：水晶宮正選迪沙斯(Axel Disasi)、鎌田大地(Daichi Kamada)、馬迪達(Jean-Philippe Mateta)及賓奴(Yéremy Pino)，續缺停賽的阿當·禾頓(Adam Wharton)，明古沙(Óscar Mingueza)列後備；皇蘇奧耶沙巴(Mikel Oyarzabal)及古亞迪斯(Gonçalo Guedes)正選，但久保建英(Takefusa Kubo)、蘇拿(Carlos Soler)及奧斯卡臣(Orri Óskarsson)輪換列後備。馬會皇蘇0/+0.5水位微調至1.86(02:41 HKT，隱含機率僅微升0.8%)，未觸發減倉門檻，維持持有(不建議臨場加注)。【03:23 HKT 臨場急跌覆核】03:11 HKT 馬會皇蘇0/+0.5急升至2.09(水晶宮跌至1.72，主勝由2.05跌至1.85)，去水隱含機率由50.5%急跌5.4個百分點至45.1%(較初盤跌4.6個百分點)。因皇蘇輪換久保建英、蘇拿、奧斯卡臣等5名主力列後備而市場重注主隊，重估客+0.25有效覆蓋率降至約48-50%(原1.89水EV轉負)，決定建議減注至0.5單位／利用提早結算(Cash Out)減倉避險，未買者轉觀望。",
-      "reasoning_display": "球會評分(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，勝率模型接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(根據預測模型19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。期望值 +13.3%。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：水晶宮正選迪沙斯(Axel Disasi)、鎌田大地(Daichi Kamada)、馬迪達(Jean-Philippe Mateta)及賓奴(Yéremy Pino)，續缺停賽的阿當·禾頓(Adam Wharton)，明古沙(Óscar Mingueza)列後備；皇蘇奧耶沙巴(Mikel Oyarzabal)及古亞迪斯(Gonçalo Guedes)正選，但久保建英(Takefusa Kubo)、蘇拿(Carlos Soler)及奧斯卡臣(Orri Óskarsson)輪換列後備。皇蘇0/+0.5水位微調至1.86(02:41 HKT，隱含機率僅微升0.8%)，未觸發減倉門檻，維持持有(不建議臨場加注)。【03:23 HKT 臨場急跌覆核】03:11 HKT 皇蘇0/+0.5急升至2.09(水晶宮跌至1.72，主勝由2.05跌至1.85)，去水隱含機率由50.5%急跌5.4個百分點至45.1%(較初盤跌4.6個百分點)。因皇蘇輪換久保建英、蘇拿、奧斯卡臣等5名主力列後備而市場重注主隊，重估客+0.25有效覆蓋率降至約48-50%(原1.89水期望值轉負)，決定建議減注至0.5單位／利用提早結算(Cash Out)減倉避險，未買者轉觀望。",
+      "reasoning": "[歐霸第5輪 (FB9541)] ClubElo(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，Elo接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(泊松19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。EV +13.3%。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：水晶宮正選迪沙斯(Axel Disasi)、鎌田大地(Daichi Kamada)、馬迪達(Jean-Philippe Mateta)及賓奴(Yéremy Pino)，續缺停賽的阿當·禾頓(Adam Wharton)，明古沙(Óscar Mingueza)列後備；皇蘇奧耶沙巴(Mikel Oyarzabal)及古亞迪斯(Gonçalo Guedes)正選，但久保建英(Takefusa Kubo)、蘇拿(Carlos Soler)及奧斯卡臣(Orri Óskarsson)輪換列後備。馬會皇蘇0/+0.5水位微調至1.86(02:41 HKT，隱含機率僅微升0.8%)，未觸發減倉門檻，維持持有(不建議臨場加注)。【03:23 HKT 臨場急跌覆核】03:11 HKT 馬會皇蘇0/+0.5急升至2.09(水晶宮跌至1.72，主勝由2.05跌至1.85)，去水隱含機率由50.5%急跌5.4個百分點至45.1%(較初盤跌4.6個百分點)。因皇蘇輪換久保建英、蘇拿、奧斯卡臣等5名主力列後備而市場重注主隊，重估客+0.25有效覆蓋率降至約48-50%(原1.89水EV轉負)，決定建議減注至0.5單位／利用提早結算(Cash Out)減倉避險，未買者轉觀望。",
+      "reasoning_display": "[歐霸第5輪 (FB9541)] 球會評分(2026-11-24): 水晶宮 #44(1796) vs 皇蘇 #50(1785)，勝率模型接近(約45%/28%/27%)，皇蘇贏兩球+約18.5%(根據預測模型19.9%)。水晶宮主場GA/G 2.60、近10場1W3D6L且傷停5主力(馬迪達/禾頓停賽)。期望值 +13.3%。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：水晶宮正選迪沙斯(Axel Disasi)、鎌田大地(Daichi Kamada)、馬迪達(Jean-Philippe Mateta)及賓奴(Yéremy Pino)，續缺停賽的阿當·禾頓(Adam Wharton)，明古沙(Óscar Mingueza)列後備；皇蘇奧耶沙巴(Mikel Oyarzabal)及古亞迪斯(Gonçalo Guedes)正選，但久保建英(Takefusa Kubo)、蘇拿(Carlos Soler)及奧斯卡臣(Orri Óskarsson)輪換列後備。皇蘇0/+0.5水位微調至1.86(02:41 HKT，隱含機率僅微升0.8%)，未觸發減倉門檻，維持持有(不建議臨場加注)。【03:23 HKT 臨場急跌覆核】03:11 HKT 皇蘇0/+0.5急升至2.09(水晶宮跌至1.72，主勝由2.05跌至1.85)，去水隱含機率由50.5%急跌5.4個百分點至45.1%(較初盤跌4.6個百分點)。因皇蘇輪換久保建英、蘇拿、奧斯卡臣等5名主力列後備而市場重注主隊，重估客+0.25有效覆蓋率降至約48-50%(原1.89水期望值轉負)，決定建議減注至0.5單位／利用提早結算(Cash Out)減倉避險，未買者轉觀望。",
       "settlement_note": "水晶宮主場2-1反勝十人皇家蘇斯達（馬馬度·沙亞66分鐘先開紀錄，莊·馬田71分鐘兩黃一紅被逐兼輸十二碼，馬迪達73分鐘十二碼扳平，麥尼爾81分鐘反超，賓奴93分鐘十二碼宴客）；皇蘇受讓0/+0.5全輸（-1.0單位）。",
       "updated_at": "2026-11-27 06:05 HKT",
       "model": "Gemini"
@@ -2739,7 +2655,7 @@
       "sheet_row": 62,
       "date": "2026-11-27",
       "kickoff_hkt": "04:00",
-      "league": "歐霸 第5輪 (FB9529)",
+      "league": "歐霸",
       "league_group": "歐霸",
       "home": "新特蘭",
       "away": "積基朗尼亞",
@@ -2758,8 +2674,8 @@
       "result": "贏",
       "profit_units": 1.47,
       "status": "settled",
-      "reasoning": "【ClubElo錨定泊松+核心傷停】雙方Elo: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；Elo隱含1X2為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。Elo錨定泊松λ=(2.26, 0.89)，受讓+1.5/+2.0理論EV達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 xG)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：新特蘭加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)如期全數缺陣，由亞賀卡(Jules Ahoka)、沙迪基(Noah Sadiki)及伊西多(Wilson Isidor)正選；積基朗尼亞強陣出擊，伊馬斯(Jesús Imaz)、羅曼丘克(Taras Romanczuk)、蘇奧(Ousmane Sow)及普雷萊茨(Nik Prelec)悉數正選。馬會積基朗尼亞+1.5/+2.0由1.98跌至1.84(02:41 HKT，重算EV仍達+10.3%)，初盤鎖定高CLV，維持持有(分注法可於1.84補齊餘下30%注碼)。",
-      "reasoning_display": "【根據預測模型】雙方勝率模型: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；勝率模型隱含為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。勝率模型錨定根據預測模型預期入球總數=2.26, 0.89受讓+1.5/+2.0理論期望值達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 預期入球)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：新特蘭加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)如期全數缺陣，由亞賀卡(Jules Ahoka)、沙迪基(Noah Sadiki)及伊西多(Wilson Isidor)正選；積基朗尼亞強陣出擊，伊馬斯(Jesús Imaz)、羅曼丘克(Taras Romanczuk)、蘇奧(Ousmane Sow)及普雷萊茨(Nik Prelec)悉數正選。積基朗尼亞+1.5/+2.0由1.98跌至1.84(02:41 HKT，重算期望值仍達+10.3%)，初盤鎖定高CLV，維持持有(分注法可於1.84補齊餘下30%注碼)。",
+      "reasoning": "[歐霸 第5輪 (FB9529)] 【ClubElo錨定泊松+核心傷停】雙方Elo: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；Elo隱含1X2為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。Elo錨定泊松λ=(2.26, 0.89)，受讓+1.5/+2.0理論EV達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 xG)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：新特蘭加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)如期全數缺陣，由亞賀卡(Jules Ahoka)、沙迪基(Noah Sadiki)及伊西多(Wilson Isidor)正選；積基朗尼亞強陣出擊，伊馬斯(Jesús Imaz)、羅曼丘克(Taras Romanczuk)、蘇奧(Ousmane Sow)及普雷萊茨(Nik Prelec)悉數正選。馬會積基朗尼亞+1.5/+2.0由1.98跌至1.84(02:41 HKT，重算EV仍達+10.3%)，初盤鎖定高CLV，維持持有(分注法可於1.84補齊餘下30%注碼)。",
+      "reasoning_display": "[歐霸 第5輪 (FB9529)] 【球會評分錨定根據預測模型+核心傷停】雙方勝率模型: 新特蘭#76(1732) vs 積基朗尼亞#395(1581)，分差+151；勝率模型隱含為68.5%/18.3%/13.2%，主贏2球以上僅45.2%。勝率模型錨定根據預測模型預期入球總數=2.26, 0.89受讓+1.5/+2.0理論期望值達+18.7%。新特蘭本土主場場均僅入0.40球、歐霸84射門轉化率僅4.8%(4球/9.49 預期入球)，且確認缺中軸核心加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)(來源: soccernews.com)。【出手時機】分注法(70%初盤鎖盤+30%賽前45分鐘首發補注)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：新特蘭加列·沙卡(Granit Xhaka)、拜仁·布羅比(Brian Brobbey)及丹·巴拉特(Dan Ballard)如期全數缺陣，由亞賀卡(Jules Ahoka)、沙迪基(Noah Sadiki)及伊西多(Wilson Isidor)正選；積基朗尼亞強陣出擊，伊馬斯(Jesús Imaz)、羅曼丘克(Taras Romanczuk)、蘇奧(Ousmane Sow)及普雷萊茨(Nik Prelec)悉數正選。積基朗尼亞+1.5/+2.0由1.98跌至1.84(02:41 HKT，重算期望值仍達+10.3%)，初盤鎖定高CLV，維持持有(分注法可於1.84補齊餘下30%注碼)。",
       "settlement_note": "新特蘭主場1-1賽和積基朗尼亞（圖蒂羅夫47分鐘先開紀錄，連尼度回傳失誤令祖斯維亞克52分鐘扳平）；積基朗尼亞受讓+1.5/+2.0輕鬆全贏（+1.47單位）。",
       "updated_at": "2026-11-27 09:02 HKT",
       "model": "Gemini"
@@ -2769,7 +2685,7 @@
       "sheet_row": 63,
       "date": "2026-11-27",
       "kickoff_hkt": "04:00",
-      "league": "歐霸 第5輪 (FB9538)",
+      "league": "歐霸",
       "league_group": "歐霸",
       "home": "祖雲達斯",
       "away": "奧摩尼亞",
@@ -2788,8 +2704,8 @@
       "result": "輸",
       "profit_units": -1.0,
       "status": "settled",
-      "reasoning": "【ClubElo錨定泊松+歐霸輪換】雙方Elo: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；Elo隱含1X2為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。Elo錨定泊松λ=(2.48, 0.77)，奧摩尼亞+2.0理論EV +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：祖雲達斯大幅輪換！維卡里奧(Guglielmo Vicario)、比雷默(Bremer)、古普美拿斯(Teun Koopmeiners)、禾特馬德(Nick Woltemade)及高路·梅安尼(Randal Kolo Muani)全數列後備，由尼圖(Neto)把關及小將謝夫·伊哈托(Jeff Ekhator)單箭頭；奧摩尼亞卡明斯基(Thomas Kaminski)、達拿斯(Florin Tănase)及卡古利斯(Andronikos Kakoullis)正選。馬會奧摩尼亞+2.0由2.00跌至1.88(02:41 HKT，重算EV仍達+9.9%)，完全符合輪換預期，維持持有(分注法可於1.88補齊餘下50%注碼)。",
-      "reasoning_display": "【根據預測模型】雙方勝率模型: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；勝率模型隱含為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。勝率模型錨定根據預測模型預期入球總數=2.48, 0.77奧摩尼亞+2.0理論期望值 +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：祖雲達斯大幅輪換！維卡里奧(Guglielmo Vicario)、比雷默(Bremer)、古普美拿斯(Teun Koopmeiners)、禾特馬德(Nick Woltemade)及高路·梅安尼(Randal Kolo Muani)全數列後備，由尼圖(Neto)把關及小將謝夫·伊哈托(Jeff Ekhator)單箭頭；奧摩尼亞卡明斯基(Thomas Kaminski)、達拿斯(Florin Tănase)及卡古利斯(Andronikos Kakoullis)正選。奧摩尼亞+2.0由2.00跌至1.88(02:41 HKT，重算期望值仍達+9.9%)，完全符合輪換預期，維持持有(分注法可於1.88補齊餘下50%注碼)。",
+      "reasoning": "[歐霸 第5輪 (FB9538)] 【ClubElo錨定泊松+歐霸輪換】雙方Elo: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；Elo隱含1X2為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。Elo錨定泊松λ=(2.48, 0.77)，奧摩尼亞+2.0理論EV +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：祖雲達斯大幅輪換！維卡里奧(Guglielmo Vicario)、比雷默(Bremer)、古普美拿斯(Teun Koopmeiners)、禾特馬德(Nick Woltemade)及高路·梅安尼(Randal Kolo Muani)全數列後備，由尼圖(Neto)把關及小將謝夫·伊哈托(Jeff Ekhator)單箭頭；奧摩尼亞卡明斯基(Thomas Kaminski)、達拿斯(Florin Tănase)及卡古利斯(Andronikos Kakoullis)正選。馬會奧摩尼亞+2.0由2.00跌至1.88(02:41 HKT，重算EV仍達+9.9%)，完全符合輪換預期，維持持有(分注法可於1.88補齊餘下50%注碼)。",
+      "reasoning_display": "[歐霸 第5輪 (FB9538)] 【球會評分錨定根據預測模型+歐霸輪換】雙方勝率模型: 祖雲達斯#27(1834) vs 奧摩尼亞#260(1629)，分差+205；勝率模型隱含為74.7%/15.7%/9.6%，主贏2球以上約52.4%(其中贏3球+僅約32%)。勝率模型錨定根據預測模型預期入球總數=2.48, 0.77奧摩尼亞+2.0理論期望值 +16.7%。祖雲達斯歐霸4戰10分形勢穩固，主帥史柏列堤(Luciano Spalletti)料輪換起用小將伊哈托(Jeff Ekhator)(來源: juventus.com/soccernews.com)，且缺基蘭·耶迪斯(Kenan Yildiz)、基夫倫·杜林(Khephren Thuram)及盧卡迪利(Manuel Locatelli)；奧摩尼亞陣容老練(平均29歲347日)。【出手時機】分注法(50%初盤+50%賽前45分鐘首發確認輪換幅度)。【臨場首發覆核 03:08 HKT】官方Starting XI公佈：祖雲達斯大幅輪換！維卡里奧(Guglielmo Vicario)、比雷默(Bremer)、古普美拿斯(Teun Koopmeiners)、禾特馬德(Nick Woltemade)及高路·梅安尼(Randal Kolo Muani)全數列後備，由尼圖(Neto)把關及小將謝夫·伊哈托(Jeff Ekhator)單箭頭；奧摩尼亞卡明斯基(Thomas Kaminski)、達拿斯(Florin Tănase)及卡古利斯(Andronikos Kakoullis)正選。奧摩尼亞+2.0由2.00跌至1.88(02:41 HKT，重算期望值仍達+9.9%)，完全符合輪換預期，維持持有(分注法可於1.88補齊餘下50%注碼)。",
       "settlement_note": "祖雲達斯主場4-1反勝奧摩尼亞（沙特卡15分鐘先拔頭籌，甘比亞素37分鐘、伊哈托43分鐘、干斯卡奧68分鐘、保加73分鐘連入四球）；奧摩尼亞受讓+2.0輸三球，全輸（-1.0單位）。",
       "updated_at": "2026-11-27 09:02 HKT",
       "model": "Gemini"
@@ -3054,14 +2970,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "1-5",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "【受讓+2/+2.5深盤＋極端EV煞車制】拉科魯尼亞主場6戰場均僅失1.00球(ATS 3贏1輸半2輸，主場未曾淨負3球以上)；巴塞雖攻力強惟客場曾僅2-1勝馬體會、主場3-2險勝維拉利爾(-2.0輸盤)。經對手實力調整及煞車制修正後泊松λ=(0.90,2.35)，+2.25折算勝率68.5%(EV +21.2%)，按新升班100/0煞車制保守取3星1.0注。分注60%初盤+40%首發覆核。\n\n💲💲💲【臨場首發覆核 22:40 HKT】官方Starting XI公佈：拉科魯尼亞排出3-5-2穩守陣式，由荷西·馬利亞·基文尼斯(José María Giménez)鎮守三中堅，倒戈的馬克·卡薩度(Marc Casadó)與奧巴美揚(Pierre-Emerick Aubameyang)正選；巴塞隆拿雖迎回拉明·耶馬爾(Lamine Yamal)、拉芬夏(Raphinha)及柏迪(Pedri)等主力，但儒勒·古迪(Jules Koundé)、基斯甸臣(Andreas Christensen)、洛迪(Rodri)及加維(Gavi)均列後備，費明·盧比斯(Fermín López)停賽、巴爾德(Alejandro Balde)傷缺。馬會盤口由初盤+2/+2.5@1.75縮窄至+2@1.81，初盤已鎖定CLV收盤線價值，維持持有（3星 1.0注）。",
       "reasoning_display": "【根據預測模型】拉科魯尼亞主場6戰場均僅失1.00球(讓球往績 3贏1輸半2輸，主場未曾淨負3球以上)；巴塞雖攻力強惟客場曾僅2-1勝馬體會、主場3-2險勝維拉利爾(-2.0輸盤)。經對手實力調整及煞車制修正後根據預測模型預期入球總數=0.90,2.35+2.25折算勝率68.5%(期望值 +21.2%)，按新升班根據預測模型煞車制保守取3星1.0注。分注60%初盤+40%首發覆核。 💲💲💲【臨場首發覆核 22:40 HKT】官方Starting XI公佈：拉科魯尼亞排出3-5-2穩守陣式，由荷西·馬利亞·基文尼斯(José María Giménez)鎮守三中堅，倒戈的馬克·卡薩度(Marc Casadó)與奧巴美揚(Pierre-Emerick Aubameyang)正選；巴塞隆拿雖迎回拉明·耶馬爾(Lamine Yamal)、拉芬夏(Raphinha)及柏迪(Pedri)等主力，但儒勒·古迪(Jules Koundé)、基斯甸臣(Andreas Christensen)、洛迪(Rodri)及加維(Gavi)均列後備，費明·盧比斯(Fermín López)停賽、巴爾德(Alejandro Balde)傷缺。盤口由初盤+2/+2.5@1.75縮窄至+2@1.81，初盤已鎖定CLV收盤線價值，維持持有（3星 1.0注）。",
-      "settlement_note": null,
-      "updated_at": "2026-11-29 22:40 HKT",
+      "settlement_note": "巴塞隆拿作客5-1大勝拉科魯尼亞（也馬2'、奧巴美揚9'、奧莫20'、拉斐爾·迪亞斯50' 83' 90+1'帽子戲法；無紅牌），拉科魯尼亞受讓+2/+2.5淨負4球全輸（-1.0單位）。",
+      "updated_at": "2026-11-30 09:20 HKT",
       "model": "Gemini"
     },
     {
@@ -3084,14 +3000,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-2",
+      "result": "輸半",
+      "profit_units": -0.5,
+      "status": "settled",
       "reasoning": "【榜首主場統治力＋曼城近4輪不勝＋傷停對照】阿仙奴Elo#1(2041)領跑英超，主場場均僅失0.40球，拉耶(David Raya)及沙卡(Bukayo Saka)已恢復訓練；曼城近4輪聯賽2和2負不勝且缺塞美尤(Antoine Semenyo)。修正泊松λ=(1.45,0.75)，阿仙奴-0.25折算勝率60.5%(EV +7.0%)。等賽前45分鐘官方首發確認拉耶與沙卡。\n\n💲💲💲【臨場首發覆核 23:32 HKT】官方Starting XI公佈：阿仙奴迎回門將大衛·拉耶(David Raya)、卡拉科利(Riccardo Calafiori)及夏維斯(Kai Havertz)正選，但迪格蘭·賴斯(Declan Rice)因輕微體能問題意外缺陣（連同蘇比文迪(Martín Zubimendi)及沙卡(Bukayo Saka)續缺），由基馬良斯(Bruno Guimarães)拍美連奴(Mikel Merino)鎮守中場，沙利巴(William Saliba)列後備；曼城方面賴恩·卓基(Rayan Cherki)意外缺陣大名單，菲爾·科頓(Phil Foden)及魯賓·迪亞斯(Rúben Dias)雙雙列後備，中堅起用胡辛諾夫(Abdukodir Khusanov)拍古希(Marc Guéhi)。雙方核心變動互相對沖，馬會阿仙奴0/-0.5水位由1.74微調至1.73無重大漂移，維持持有（3星 1.0注，賴斯缺陣不加注）。",
       "reasoning_display": "【根據預測模型】阿仙奴勝率模型#1(2041)領跑英超，主場場均僅失0.40球，拉耶(David Raya)及沙卡(Bukayo Saka)已恢復訓練；曼城近4輪聯賽2和2負不勝且缺塞美尤(Antoine Semenyo)。修正根據預測模型預期入球總數=1.45,0.75阿仙奴-0.25折算勝率60.5%(期望值 +7.0%)。等賽前45分鐘官方首發確認拉耶與沙卡。 💲💲💲【臨場首發覆核 23:32 HKT】官方Starting XI公佈：阿仙奴迎回門將大衛·拉耶(David Raya)、卡拉科利(Riccardo Calafiori)及夏維斯(Kai Havertz)正選，但迪格蘭·賴斯(Declan Rice)因輕微體能問題意外缺陣（連同蘇比文迪(Martín Zubimendi)及沙卡(Bukayo Saka)續缺），由基馬良斯(Bruno Guimarães)拍美連奴(Mikel Merino)鎮守中場，沙利巴(William Saliba)列後備；曼城方面賴恩·卓基(Rayan Cherki)意外缺陣大名單，菲爾·科頓(Phil Foden)及魯賓·迪亞斯(Rúben Dias)雙雙列後備，中堅起用胡辛諾夫(Abdukodir Khusanov)拍古希(Marc Guéhi)。雙方核心變動互相對沖，阿仙奴0/-0.5水位由1.74微調至1.73無重大漂移，維持持有（3星 1.0注，賴斯缺陣不加注）。",
-      "settlement_note": null,
-      "updated_at": "2026-11-29 23:32 HKT",
+      "settlement_note": "阿仙奴主場2-2賽和曼城（夏蘭特34'、夏維斯40'、安素·費南迪斯48'、添巴83'；無紅牌），阿仙奴讓平/半0/-0.5賽和輸半（-0.5單位）。",
+      "updated_at": "2026-11-30 09:20 HKT",
       "model": "Gemini"
     },
     {
@@ -3114,14 +3030,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "0-1",
+      "result": "贏",
+      "profit_units": 0.77,
+      "status": "settled",
       "reasoning": "白禮頓缺三笘薰(Kaoru Mitoma)、魯達(Georginio Rutter)、費格遜(Evan Ferguson)及兩名停賽球員共5人，讓-1.0折讓後負EV；紐卡素+1面對Elo領先40分主場5戰全勝強隊不推。\n\n🔥【臨場推薦 | 出陣容後 21:03 HKT】馬會盤口由初盤-1升深至-1/-1.5（紐卡素+1/+1.5@1.77，去水隱含53.5%），70/30泊松算出不輸盤率67.8%（EV +10.32%）；官方Starting XI確認白禮頓隊長中堅劉易斯·鄧克(Lewis Dunk)意外缺陣、波斯卡利(Olivier Boscagli)客串右閘，紐卡素迎回左閘路易斯·賀爾(Lewis Hall)正選，升級為臨場推薦（3星 1.0注）。",
       "reasoning_display": "白禮頓缺三笘薰(Kaoru Mitoma)、魯達(Georginio Rutter)、費格遜(Evan Ferguson)及兩名停賽球員共5人，讓-1.0折讓後負期望值；紐卡素+1面對勝率模型領先40分主場5戰全勝強隊不推。 🔥【臨場推薦 | 出陣容後 21:03 HKT】盤口由初盤-1升深至-1/-1.5（紐卡素+1/+1.5@1.77，去水隱含53.5%），根據預測模型根據預測模型算出不輸盤率67.8%（期望值 +10.32%）；官方Starting XI確認白禮頓隊長中堅劉易斯·鄧克(Lewis Dunk)意外缺陣、波斯卡利(Olivier Boscagli)客串右閘，紐卡素迎回左閘路易斯·賀爾(Lewis Hall)正選，升級為臨場推薦（3星 1.0注）。",
-      "settlement_note": null,
-      "updated_at": "2026-11-29 23:34 HKT",
+      "settlement_note": "紐卡素作客1-0力克白禮頓（哈維·班尼斯8'十二碼；無紅牌），受讓+1/+1.5下克上全贏（+0.77單位）。",
+      "updated_at": "2026-11-30 09:20 HKT",
       "model": "Gemini"
     }
   ],
@@ -3143,189 +3059,189 @@
     {
       "date": "2026-11-25",
       "fixture": "加拉塔沙雷 vs 阿士東維拉",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 25,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-25",
       "fixture": "科木 vs AEK雅典",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 27,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-25",
       "fixture": "曼城 vs 拿玻里",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 29,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-25",
       "fixture": "RB萊比錫 vs 朗斯",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 30,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "沙巴 vs 巴塞隆拿",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 33,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "布拉格斯拉維亞 vs 維拉利爾",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 34,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "馬德里體育會 vs 維京",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 35,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "布魯日 vs 利物浦",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 36,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "國際米蘭 vs 史特加",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 37,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "里爾 vs 拜仁慕尼黑",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 38,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "巴黎聖日耳門 vs 羅馬",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 39,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "薩克達 vs 費倫巴治",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 40,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "士砵亭 vs 曼聯",
-      "league": "歐聯 第5輪",
+      "league": "歐聯",
       "sheet_row": 41,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "沙巴FC vs 巴塞隆拿",
-      "league": "歐聯第5輪 (FB9466)",
+      "league": "歐聯",
       "sheet_row": 48,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "布拉格斯拉維亞 vs 維拉利爾",
-      "league": "歐聯第5輪 (FB9468)",
+      "league": "歐聯",
       "sheet_row": 49,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "馬德里體育會 vs 維京",
-      "league": "歐聯第5輪 (FB9469)",
+      "league": "歐聯",
       "sheet_row": 50,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-26",
       "fixture": "薩克達 vs 費倫巴治",
-      "league": "歐聯第5輪 (FB9521)",
+      "league": "歐聯",
       "sheet_row": 51,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-27",
       "fixture": "切爾達 vs 般尼茅夫",
-      "league": "歐霸第5輪 (FB9542)",
+      "league": "歐霸",
       "sheet_row": 52,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-27",
       "fixture": "薩格勒布戴拿模 vs 利華古遜",
-      "league": "歐霸第5輪 (FB9539)",
+      "league": "歐霸",
       "sheet_row": 53,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-27",
       "fixture": "奧林比亞高斯 vs AC米蘭",
-      "league": "歐霸第5輪 (FB9528)",
+      "league": "歐霸",
       "sheet_row": 54,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-27",
       "fixture": "聖基萊斯聯 vs 列治普斯納",
-      "league": "歐霸第5輪 (FB9553)",
+      "league": "歐霸",
       "sheet_row": 55,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-27",
       "fixture": "柏辛域陀尼亞 vs 賓菲加",
-      "league": "歐霸第5輪 (FB9527)",
+      "league": "歐霸",
       "sheet_row": 56,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-27",
       "fixture": "祖雲達斯 vs 奧摩尼亞",
-      "league": "歐霸第5輪 (FB9538)",
+      "league": "歐霸",
       "sheet_row": 57,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-27",
       "fixture": "里昂 vs 利尼史特朗",
-      "league": "歐霸第5輪 (FB9537)",
+      "league": "歐霸",
       "sheet_row": 58,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-27",
       "fixture": "新特蘭 vs 積基朗尼亞",
-      "league": "歐霸第5輪 (FB9529)",
+      "league": "歐霸",
       "sheet_row": 59,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-27",
       "fixture": "奈梅亨 vs 雷恩",
-      "league": "歐霸第5輪 (FB9540)",
+      "league": "歐霸",
       "sheet_row": 60,
       "status": "觀望不計"
     },
     {
       "date": "2026-11-27",
       "fixture": "杜連斯 vs 些路迪",
-      "league": "歐霸第5輪 (FB9534)",
+      "league": "歐霸",
       "sheet_row": 61,
       "status": "觀望不計"
     },
@@ -3513,7 +3429,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 27 of 41 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 30 of 44 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
@@ -3701,8 +3617,8 @@
       "id": "2026-11-27-62",
       "fixture": "新特蘭 vs 積基朗尼亞",
       "changes": [
-        "leading tag '【ClubElo錨定泊松+核心傷停】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
+        "'ClubElo' -> '球會評分'",
         "'Elo' -> '勝率模型'",
         "'1X2' -> ''",
         "'馬會' -> ''",
@@ -3715,8 +3631,8 @@
       "id": "2026-11-27-63",
       "fixture": "祖雲達斯 vs 奧摩尼亞",
       "changes": [
-        "leading tag '【ClubElo錨定泊松+歐霸輪換】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
+        "'ClubElo' -> '球會評分'",
         "'Elo' -> '勝率模型'",
         "'1X2' -> ''",
         "'馬會' -> ''",
