@@ -3,9 +3,9 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-11-30 10:26 HKT",
-  "date_range": "2026-11-17 to 2026-11-30",
-  "month": "2026-11",
+  "last_updated": "2026-11-30 18:40 HKT",
+  "date_range": "2026-11-17 to 2026-12-02",
+  "month": "2026-12",
   "months": [
     {
       "month": "2026-11",
@@ -1524,19 +1524,110 @@
           "model": "Gemini"
         }
       ]
+    },
+    {
+      "month": "2026-12",
+      "stats": {
+        "total_bets": 1,
+        "settled": 0,
+        "pending": 1,
+        "wins": 0,
+        "pushes": 0,
+        "losses": 0,
+        "hit_rate_pct": null,
+        "total_stake_units": 1.0,
+        "settled_stake_units": 0,
+        "pending_stake_units": 1.0,
+        "net_profit_units": 0,
+        "roi_all_pct": 0.0,
+        "roi_settled_pct": null,
+        "by_confidence": {
+          "4_star": {
+            "bets": 0,
+            "settled": 0,
+            "wins": 0,
+            "hit_rate_pct": null,
+            "stake_units": 0,
+            "settled_stake_units": 0,
+            "net_profit_units": 0,
+            "roi_settled_pct": null
+          },
+          "3_star": {
+            "bets": 1,
+            "settled": 0,
+            "wins": 0,
+            "hit_rate_pct": null,
+            "stake_units": 1.0,
+            "settled_stake_units": 0,
+            "net_profit_units": 0,
+            "roi_settled_pct": null
+          }
+        },
+        "by_league": {
+          "英格蘭超級聯賽": {
+            "bets": 1,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0.0
+          }
+        },
+        "daily": [
+          {
+            "date": "2026-12-02",
+            "bets": 1,
+            "settled": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0,
+            "cumulative_profit_units": 0.0
+          }
+        ]
+      },
+      "bets": [
+        {
+          "id": "2026-12-02-101",
+          "sheet_row": 101,
+          "date": "2026-12-02",
+          "kickoff_hkt": "04:00",
+          "league": "英格蘭超級聯賽 第13輪 (FB9861)",
+          "league_group": "英格蘭超級聯賽",
+          "home": "高雲地利",
+          "away": "葉士域治",
+          "fixture": "高雲地利 vs 葉士域治",
+          "pick": "大 (Over)",
+          "market": "asian_handicap",
+          "handicap": "2.5/3.0",
+          "handicap_raw": "2.5/3.0",
+          "odds": 1.77,
+          "implied_probability_pct": 53.6,
+          "assessed_probability_pct": 65.3,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【100/0升班馬泊松＋67%大球率＋雙防線洞開】馬會2.5/3.0大球@1.77（去水隱含53.6%）；100/0泊松算出λ=(1.77, 1.59)、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，EV +7.1%），與Statz模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（AxG_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；ClubElo高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。",
+          "reasoning_display": "【根據預測模型】2.5/3.0大球@1.77（去水隱含53.6%）；根據預測模型算出預期入球總數=1.77, 1.59、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，期望值 +7.1%），與Statz根據預測模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（A預期入球_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；球會評分高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。",
+          "settlement_note": null,
+          "updated_at": "2026-11-30 18:40 HKT",
+          "model": "Gemini"
+        }
+      ]
     }
   ],
   "stats": {
-    "total_bets": 44,
+    "total_bets": 45,
     "settled": 44,
-    "pending": 0,
+    "pending": 1,
     "wins": 20,
     "pushes": 2,
     "losses": 21,
     "hit_rate_pct": 45.45,
-    "total_stake_units": 50.0,
+    "total_stake_units": 51.0,
     "settled_stake_units": 50.0,
-    "pending_stake_units": 0,
+    "pending_stake_units": 1.0,
     "net_profit_units": -0.0525,
     "roi_all_pct": -0.1,
     "roi_settled_pct": -0.1,
@@ -1552,11 +1643,11 @@
         "roi_settled_pct": 21.04
       },
       "3_star": {
-        "bets": 32,
+        "bets": 33,
         "settled": 32,
         "wins": 13,
         "hit_rate_pct": 40.62,
-        "stake_units": 32.0,
+        "stake_units": 33.0,
         "settled_stake_units": 32.0,
         "net_profit_units": -3.84,
         "roi_settled_pct": -12.0
@@ -1571,10 +1662,10 @@
         "net_profit_units": 1.6025
       },
       "英格蘭超級聯賽": {
-        "bets": 10,
+        "bets": 11,
         "settled": 10,
         "wins": 5,
-        "stake_units": 12.0,
+        "stake_units": 13.0,
         "net_profit_units": 0.505
       },
       "西班牙甲組聯賽": {
@@ -1715,6 +1806,14 @@
         "settled": 1,
         "stake_units": 1.0,
         "net_profit_units": -0.5,
+        "cumulative_profit_units": -0.0525
+      },
+      {
+        "date": "2026-12-02",
+        "bets": 1,
+        "settled": 0,
+        "stake_units": 1.0,
+        "net_profit_units": 0,
         "cumulative_profit_units": -0.0525
       }
     ]
@@ -3039,6 +3138,36 @@
       "settlement_note": "紐卡素作客1-0力克白禮頓（哈維·班尼斯8'十二碼；無紅牌），受讓+1/+1.5下克上全贏（+0.77單位）。",
       "updated_at": "2026-11-30 09:20 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-12-02-101",
+      "sheet_row": 101,
+      "date": "2026-12-02",
+      "kickoff_hkt": "04:00",
+      "league": "英格蘭超級聯賽 第13輪 (FB9861)",
+      "league_group": "英格蘭超級聯賽",
+      "home": "高雲地利",
+      "away": "葉士域治",
+      "fixture": "高雲地利 vs 葉士域治",
+      "pick": "大 (Over)",
+      "market": "asian_handicap",
+      "handicap": "2.5/3.0",
+      "handicap_raw": "2.5/3.0",
+      "odds": 1.77,
+      "implied_probability_pct": 53.6,
+      "assessed_probability_pct": 65.3,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【100/0升班馬泊松＋67%大球率＋雙防線洞開】馬會2.5/3.0大球@1.77（去水隱含53.6%）；100/0泊松算出λ=(1.77, 1.59)、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，EV +7.1%），與Statz模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（AxG_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；ClubElo高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。",
+      "reasoning_display": "【根據預測模型】2.5/3.0大球@1.77（去水隱含53.6%）；根據預測模型算出預期入球總數=1.77, 1.59、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，期望值 +7.1%），與Statz根據預測模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（A預期入球_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；球會評分高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。",
+      "settlement_note": null,
+      "updated_at": "2026-11-30 18:40 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -3771,6 +3900,20 @@
         "'泊松算出' -> '根據預測模型算出'",
         "'70/30' -> '根據預測模型'",
         "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-02-101",
+      "fixture": "高雲地利 vs 葉士域治",
+      "changes": [
+        "leading tag '【100/0升班馬泊松＋67%大球率＋雙防線洞開】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'ClubElo' -> '球會評分'",
+        "'馬會' -> ''",
+        "'100/0泊松' -> '根據預測模型'",
+        "'xG' -> '預期入球'",
+        "'EV' -> '期望值'",
+        "bare 模型 -> 根據預測模型"
       ]
     }
   ]
