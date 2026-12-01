@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-01 18:22 HKT",
+  "last_updated": "2026-12-02 03:11 HKT",
   "date_range": "2026-11-17 to 2026-12-03",
   "month": "2026-12",
   "months": [
@@ -1616,10 +1616,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【100/0升班馬泊松＋67%大球率＋雙防線洞開】馬會2.5/3.0大球@1.77（去水隱含53.6%）；100/0泊松算出λ=(1.77, 1.59)、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，EV +7.1%），與Statz模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（AxG_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；ClubElo高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。",
-          "reasoning_display": "【根據預測模型】2.5/3.0大球@1.77（去水隱含53.6%）；根據預測模型算出預期入球總數=1.77, 1.59、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，期望值 +7.1%），與Statz根據預測模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（A預期入球_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；球會評分高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。",
+          "reasoning": "【100/0升班馬泊松＋67%大球率＋雙防線洞開】馬會2.5/3.0大球@1.77（去水隱含53.6%）；100/0泊松算出λ=(1.77, 1.59)、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，EV +7.1%），與Statz模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（AxG_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；ClubElo高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。\n💲💲💲【臨場首發覆核 2026-12-02 03:11 HKT】官方Starting XI公佈（Sports Mole / WhoScored，https://www.whoscored.com/news/E7PsrAWxU0SZdK6Skhs1eg/show/cng112-20261201-coventry-vs-ipswich-confirmed-lineup-1796151407）：高雲地利變陣4-2-3-1（卡爾·拉殊禾夫(Carl Rushworth)；米蘭·雲伊維克(Milan van Ewijk)、卜比·湯馬士(Bobby Thomas)、伊芬·平諾克(Ethan Pinnock)、史提芬·姆富尼(Stephen Mfuni)；馬特·格蘭姆斯(Matt Grimes)、域陀·托普(Victor Torp)；坂元達裕(Tatsuhiro Sakamoto)、積克·魯多尼(Jack Rudoni)、恩·博賀(Yann Gboho)；班頓·湯馬士-阿辛迪(Brandon Thomas-Asante)），林柏特撤下防中奧耶卡及哈馬改打四後衛強攻。葉士域治4-2-3-1（基斯甸·禾頓(Christian Walton)；阿卜杜勒·瓦塔拉(Abdoul Ouattara)、伊薩·迪奧普(Issa Diop)、達拉·奧沙(Dara O'Shea)、利夫·戴維斯(Leif Davis)；沙沙·盧基奇(Saša Lukić)、艾錫基爾·柏拉斯奧斯(Exequiel Palacios)；阿卜杜勒·法塔武(Abdul Fatawu Issahaku)、胡里奧·安斯素(Julio Enciso)、積頓·菲洛堅(Jaden Philogene)；艾馬遜(Emersonn)），奧尼爾以菲洛堅替奇勒配合安斯素與艾馬遜，火力完整。馬會臨場（02:56 HKT）2.5/3.0大球水位由1.77壓低至1.73（細球1.93升至1.98，2.5球大1.60跌至1.57），資金同向支持大球，初盤1.77鎖定高CLV，維持原推薦「大 2.5/3.0（3星 1.0注）」。",
+          "reasoning_display": "【根據預測模型】2.5/3.0大球@1.77（去水隱含53.6%）；根據預測模型算出預期入球總數=1.77, 1.59、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，期望值 +7.1%），與Statz根據預測模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（A預期入球_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；球會評分高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。\n💲💲💲【臨場首發覆核 2026-12-02 03:11 HKT】官方Starting XI公佈（Sports Mole / WhoScored，https://www.whoscored.com/news/E7PsrAWxU0SZdK6Skhs1eg/show/cng112-20261201-coventry-vs-ipswich-confirmed-lineup-1796151407）：高雲地利變陣4-2-3-1（卡爾·拉殊禾夫(Carl Rushworth)；米蘭·雲伊維克(Milan van Ewijk)、卜比·湯馬士(Bobby Thomas)、伊芬·平諾克(Ethan Pinnock)、史提芬·姆富尼(Stephen Mfuni)；馬特·格蘭姆斯(Matt Grimes)、域陀·托普(Victor Torp)；坂元達裕(Tatsuhiro Sakamoto)、積克·魯多尼(Jack Rudoni)、恩·博賀(Yann Gboho)；班頓·湯馬士-阿辛迪(Brandon Thomas-Asante)），林柏特撤下防中奧耶卡及哈馬改打四後衛強攻。葉士域治4-2-3-1（基斯甸·禾頓(Christian Walton)；阿卜杜勒·瓦塔拉(Abdoul Ouattara)、伊薩·迪奧普(Issa Diop)、達拉·奧沙(Dara O'Shea)、利夫·戴維斯(Leif Davis)；沙沙·盧基奇(Saša Lukić)、艾錫基爾·柏拉斯奧斯(Exequiel Palacios)；阿卜杜勒·法塔武(Abdul Fatawu Issahaku)、胡里奧·安斯素(Julio Enciso)、積頓·菲洛堅(Jaden Philogene)；艾馬遜(Emersonn)），奧尼爾以菲洛堅替奇勒配合安斯素與艾馬遜，火力完整。臨場（02:56 HKT）2.5/3.0大球水位由1.77壓低至1.73（細球1.93升至1.98，2.5球大1.60跌至1.57），資金同向支持大球，初盤1.77鎖定高CLV，維持原推薦「大 2.5/3.0（3星 1.0注）」。",
           "settlement_note": null,
-          "updated_at": "2026-11-30 18:40 HKT",
+          "updated_at": "2026-12-02 03:11 HKT",
           "model": "Gemini"
         },
         {
@@ -3269,10 +3269,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【100/0升班馬泊松＋67%大球率＋雙防線洞開】馬會2.5/3.0大球@1.77（去水隱含53.6%）；100/0泊松算出λ=(1.77, 1.59)、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，EV +7.1%），與Statz模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（AxG_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；ClubElo高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。",
-      "reasoning_display": "【根據預測模型】2.5/3.0大球@1.77（去水隱含53.6%）；根據預測模型算出預期入球總數=1.77, 1.59、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，期望值 +7.1%），與Statz根據預測模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（A預期入球_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；球會評分高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。",
+      "reasoning": "【100/0升班馬泊松＋67%大球率＋雙防線洞開】馬會2.5/3.0大球@1.77（去水隱含53.6%）；100/0泊松算出λ=(1.77, 1.59)、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，EV +7.1%），與Statz模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（AxG_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；ClubElo高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。\n💲💲💲【臨場首發覆核 2026-12-02 03:11 HKT】官方Starting XI公佈（Sports Mole / WhoScored，https://www.whoscored.com/news/E7PsrAWxU0SZdK6Skhs1eg/show/cng112-20261201-coventry-vs-ipswich-confirmed-lineup-1796151407）：高雲地利變陣4-2-3-1（卡爾·拉殊禾夫(Carl Rushworth)；米蘭·雲伊維克(Milan van Ewijk)、卜比·湯馬士(Bobby Thomas)、伊芬·平諾克(Ethan Pinnock)、史提芬·姆富尼(Stephen Mfuni)；馬特·格蘭姆斯(Matt Grimes)、域陀·托普(Victor Torp)；坂元達裕(Tatsuhiro Sakamoto)、積克·魯多尼(Jack Rudoni)、恩·博賀(Yann Gboho)；班頓·湯馬士-阿辛迪(Brandon Thomas-Asante)），林柏特撤下防中奧耶卡及哈馬改打四後衛強攻。葉士域治4-2-3-1（基斯甸·禾頓(Christian Walton)；阿卜杜勒·瓦塔拉(Abdoul Ouattara)、伊薩·迪奧普(Issa Diop)、達拉·奧沙(Dara O'Shea)、利夫·戴維斯(Leif Davis)；沙沙·盧基奇(Saša Lukić)、艾錫基爾·柏拉斯奧斯(Exequiel Palacios)；阿卜杜勒·法塔武(Abdul Fatawu Issahaku)、胡里奧·安斯素(Julio Enciso)、積頓·菲洛堅(Jaden Philogene)；艾馬遜(Emersonn)），奧尼爾以菲洛堅替奇勒配合安斯素與艾馬遜，火力完整。馬會臨場（02:56 HKT）2.5/3.0大球水位由1.77壓低至1.73（細球1.93升至1.98，2.5球大1.60跌至1.57），資金同向支持大球，初盤1.77鎖定高CLV，維持原推薦「大 2.5/3.0（3星 1.0注）」。",
+      "reasoning_display": "【根據預測模型】2.5/3.0大球@1.77（去水隱含53.6%）；根據預測模型算出預期入球總數=1.77, 1.59、總預期入球3.36球，2.5/3.0大球全贏43.3%+贏半22.0%（合計65.3%，期望值 +7.1%），與Statz根據預測模型（3.04球，Over 2.5達59-60%）一致。兩隊同積12分且12輪各失24球，葉士域治今季12輪0零封、作客場均失2.50球（A預期入球_ag 2.40）且75%場次雙方入球，兩隊67%場次開2.5大球並列英超最高；球會評分高雲地利1705(#112) vs 葉士域治1700(#126)實力極接近。\n💲💲💲【臨場首發覆核 2026-12-02 03:11 HKT】官方Starting XI公佈（Sports Mole / WhoScored，https://www.whoscored.com/news/E7PsrAWxU0SZdK6Skhs1eg/show/cng112-20261201-coventry-vs-ipswich-confirmed-lineup-1796151407）：高雲地利變陣4-2-3-1（卡爾·拉殊禾夫(Carl Rushworth)；米蘭·雲伊維克(Milan van Ewijk)、卜比·湯馬士(Bobby Thomas)、伊芬·平諾克(Ethan Pinnock)、史提芬·姆富尼(Stephen Mfuni)；馬特·格蘭姆斯(Matt Grimes)、域陀·托普(Victor Torp)；坂元達裕(Tatsuhiro Sakamoto)、積克·魯多尼(Jack Rudoni)、恩·博賀(Yann Gboho)；班頓·湯馬士-阿辛迪(Brandon Thomas-Asante)），林柏特撤下防中奧耶卡及哈馬改打四後衛強攻。葉士域治4-2-3-1（基斯甸·禾頓(Christian Walton)；阿卜杜勒·瓦塔拉(Abdoul Ouattara)、伊薩·迪奧普(Issa Diop)、達拉·奧沙(Dara O'Shea)、利夫·戴維斯(Leif Davis)；沙沙·盧基奇(Saša Lukić)、艾錫基爾·柏拉斯奧斯(Exequiel Palacios)；阿卜杜勒·法塔武(Abdul Fatawu Issahaku)、胡里奧·安斯素(Julio Enciso)、積頓·菲洛堅(Jaden Philogene)；艾馬遜(Emersonn)），奧尼爾以菲洛堅替奇勒配合安斯素與艾馬遜，火力完整。臨場（02:56 HKT）2.5/3.0大球水位由1.77壓低至1.73（細球1.93升至1.98，2.5球大1.60跌至1.57），資金同向支持大球，初盤1.77鎖定高CLV，維持原推薦「大 2.5/3.0（3星 1.0注）」。",
       "settlement_note": null,
-      "updated_at": "2026-11-30 18:40 HKT",
+      "updated_at": "2026-12-02 03:11 HKT",
       "model": "Gemini"
     },
     {
