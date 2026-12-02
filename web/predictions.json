@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-02 18:40 HKT",
+  "last_updated": "2026-12-03 03:39 HKT",
   "date_range": "2026-11-17 to 2026-12-04",
   "month": "2026-12",
   "months": [
@@ -1529,18 +1529,18 @@
       "month": "2026-12",
       "stats": {
         "total_bets": 5,
-        "settled": 1,
-        "pending": 4,
+        "settled": 2,
+        "pending": 3,
         "wins": 0,
         "pushes": 0,
         "losses": 1,
         "hit_rate_pct": 0.0,
         "total_stake_units": 5.0,
-        "settled_stake_units": 1.0,
-        "pending_stake_units": 4.0,
-        "net_profit_units": -1.0,
-        "roi_all_pct": -20.0,
-        "roi_settled_pct": -100.0,
+        "settled_stake_units": 2.0,
+        "pending_stake_units": 3.0,
+        "net_profit_units": -1.2,
+        "roi_all_pct": -24.0,
+        "roi_settled_pct": -60.0,
         "by_confidence": {
           "4_star": {
             "bets": 0,
@@ -1554,22 +1554,22 @@
           },
           "3_star": {
             "bets": 5,
-            "settled": 1,
+            "settled": 2,
             "wins": 0,
             "hit_rate_pct": 0.0,
             "stake_units": 5.0,
-            "settled_stake_units": 1.0,
-            "net_profit_units": -1.0,
-            "roi_settled_pct": -100.0
+            "settled_stake_units": 2.0,
+            "net_profit_units": -1.2,
+            "roi_settled_pct": -60.0
           }
         },
         "by_league": {
           "英格蘭超級聯賽": {
             "bets": 5,
-            "settled": 1,
+            "settled": 2,
             "wins": 0,
             "stake_units": 5.0,
-            "net_profit_units": -1.0
+            "net_profit_units": -1.2
           }
         },
         "daily": [
@@ -1584,10 +1584,10 @@
           {
             "date": "2026-12-03",
             "bets": 3,
-            "settled": 0,
+            "settled": 1,
             "stake_units": 3.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": -1.0
+            "net_profit_units": -0.2,
+            "cumulative_profit_units": -1.2
           },
           {
             "date": "2026-12-04",
@@ -1595,7 +1595,7 @@
             "settled": 0,
             "stake_units": 1.0,
             "net_profit_units": 0,
-            "cumulative_profit_units": -1.0
+            "cumulative_profit_units": -1.2
           }
         ]
       },
@@ -1651,13 +1651,13 @@
           "confidence_stars": 3,
           "stake_units": 1.0,
           "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
-          "reasoning": "【70/30 xG-泊松＋極端傷停修正｜初盤直接落注】曼聯排第19且作客ATS 0贏1走5輸，傷停潮極端（般奴·費南迪斯、阿馬德·迪亞洛、施斯高、拉舒福特、烏加特、巴萊巴6主力缺陣）；折讓曼聯攻擊λ後泊松λ=(1.74, 1.15)，讓平半EV +13.1%；ClubElo 1863 vs 1837（主場+65後領先91分）。",
-          "reasoning_display": "【根據預測模型】曼聯排第19且作客讓球往績 0贏1走5輸，傷停潮極端（般奴·費南迪斯、阿馬德·迪亞洛、施斯高、拉舒福特、烏加特、巴萊巴6主力缺陣）；折讓曼聯攻擊預期入球總數後根據預測模型預期入球總數=1.74, 1.15讓平半期望值 +13.1%；球會評分 1863 vs 1837（主場+65後領先91分）。",
-          "settlement_note": null,
-          "updated_at": "2026-12-01 18:22 HKT",
+          "result": "投降",
+          "profit_units": -0.2,
+          "status": "settled",
+          "reasoning": "【70/30 xG-泊松＋極端傷停修正｜初盤直接落注】曼聯排第19且作客ATS 0贏1走5輸，傷停潮極端（般奴·費南迪斯、阿馬德·迪亞洛、施斯高、拉舒福特、烏加特、巴萊巴6主力缺陣）；折讓曼聯攻擊λ後泊松λ=(1.74, 1.15)，讓平半EV +13.1%；ClubElo 1863 vs 1837（主場+65後領先91分）。\n⚠️⚠️⚠️【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：曼聯核心般奴·費南迪斯(Bruno Fernandes)及阿馬德·迪亞洛(Amad Diallo)意外正選上陣，拜仁·麥比奧莫(Bryan Mbeumo)亦列後備，原假設「6主力缺陣」失效；紐卡素中場續用路易斯·米利(Lewis Miley)拍雅各布·藍斯(Jacob Ramsey)。重算泊松λ=(1.74, 1.35)後紐卡素-0.25 EV由+13.1%急跌至+0.8%（外圍主勝亦漂移至2.30），觸發核心正選重大意外避險警號，決定執行提早結算（Cash Out／投降）。",
+          "reasoning_display": "【根據預測模型】曼聯排第19且作客讓球往績 0贏1走5輸，傷停潮極端（般奴·費南迪斯、阿馬德·迪亞洛、施斯高、拉舒福特、烏加特、巴萊巴6主力缺陣）；折讓曼聯攻擊預期入球總數後根據預測模型預期入球總數=1.74, 1.15讓平半期望值 +13.1%；球會評分 1863 vs 1837（主場+65後領先91分）。\n⚠️⚠️⚠️【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：曼聯核心般奴·費南迪斯(Bruno Fernandes)及阿馬德·迪亞洛(Amad Diallo)意外正選上陣，拜仁·麥比奧莫(Bryan Mbeumo)亦列後備，原假設「6主力缺陣」失效；紐卡素中場續用路易斯·米利(Lewis Miley)拍雅各布·藍斯(Jacob Ramsey)。重算根據預測模型預期入球總數=1.74, 1.35後紐卡素-0.25 期望值由+13.1%急跌至+0.8%（外圍主勝亦漂移至2.30），觸發核心正選重大意外避險警號，決定執行提早結算（Cash Out／投降）。",
+          "settlement_note": "臨場首發覆核觸發避險：曼聯核心般奴·費南迪斯(Bruno Fernandes)及阿馬德·迪亞洛(Amad Diallo)意外正選上陣（麥比奧莫列後備），原假設「6主力缺陣」失效，重算EV跌至+0.8%，按規則執行Cash Out投降避險（扣減20%注碼記-0.2單位）。 (Source: https://www.whoscored.com/news/nex-tF1qcE-M2eWCfbnJrQ/show/cng112-20261202-newcastle-vs-manchester-united-confirmed-lineup-1796238673)",
+          "updated_at": "2026-12-03 03:39 HKT",
           "model": "Gemini"
         },
         {
@@ -1684,10 +1684,10 @@
           "result": null,
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【70/30 xG-泊松＋傷停優勢｜初盤直接落注】般尼茅夫11連勝、主場失0.67球(xGA 1.13)，泊松λ=(1.92, 1.29)算讓平半EV +8.1%；白禮頓缺若昂·柏度(停賽)、三笘薰及伊雲·費格遜；ClubElo 1904 vs 1892（主場+65後領先77分）。",
-          "reasoning_display": "【根據預測模型】般尼茅夫11連勝、主場失0.67球(預期入球A 1.13)，根據預測模型預期入球總數=1.92, 1.29算讓平半期望值 +8.1%；白禮頓缺若昂·柏度(停賽)、三笘薰及伊雲·費格遜；球會評分 1904 vs 1892（主場+65後領先77分）。",
+          "reasoning": "【70/30 xG-泊松＋傷停優勢｜初盤直接落注】般尼茅夫11連勝、主場失0.67球(xGA 1.13)，泊松λ=(1.92, 1.29)算讓平半EV +8.1%；白禮頓缺若昂·柏度(停賽)、三笘薰及伊雲·費格遜；ClubElo 1904 vs 1892（主場+65後領先77分）。\n💲💲💲【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：般尼茅夫正選強陣出擊（彼德羅維奇把關，泰拿·阿當斯(Tyler Adams)、艾力斯·史葛(Alex Scott)、拉揚(Rayan)、克魯皮(Junior Kroupi)、艾雲尼爾森(Evanilson)全數正選）；白禮頓續缺若昂·柏度(João Pedro)、三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)，且佐真尼奧·魯達(Georginio Rutter)及明特(Yankuba Minteh)同列後備，改以小將科斯圖拉斯(Charalampos Kostoulas)掛帥。陣容優勢進一步擴大，維持持有。 (Source: https://www.whoscored.com/news/0Ax8nAjPJ0mpxXeBgQ1n_w/show/cng112-20261202-bournemouth-vs-brighton-confirmed-lineup-1796238671)",
+          "reasoning_display": "【根據預測模型】般尼茅夫11連勝、主場失0.67球(預期入球A 1.13)，根據預測模型預期入球總數=1.92, 1.29算讓平半期望值 +8.1%；白禮頓缺若昂·柏度(停賽)、三笘薰及伊雲·費格遜；球會評分 1904 vs 1892（主場+65後領先77分）。\n💲💲💲【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：般尼茅夫正選強陣出擊（彼德羅維奇把關，泰拿·阿當斯(Tyler Adams)、艾力斯·史葛(Alex Scott)、拉揚(Rayan)、克魯皮(Junior Kroupi)、艾雲尼爾森(Evanilson)全數正選）；白禮頓續缺若昂·柏度(João Pedro)、三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)，且佐真尼奧·魯達(Georginio Rutter)及明特(Yankuba Minteh)同列後備，改以小將科斯圖拉斯(Charalampos Kostoulas)掛帥。陣容優勢進一步擴大，維持持有。 (Source: https://www.whoscored.com/news/0Ax8nAjPJ0mpxXeBgQ1n_w/show/cng112-20261202-bournemouth-vs-brighton-confirmed-lineup-1796238671)",
           "settlement_note": null,
-          "updated_at": "2026-12-01 18:22 HKT",
+          "updated_at": "2026-12-03 03:39 HKT",
           "model": "Gemini"
         },
         {
@@ -1714,10 +1714,10 @@
           "result": null,
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【70/30 xG-泊松＋雙方鋒線傷停｜細盤封頂3星】泊松λ=(1.29, 1.11)總預期入球僅2.40球，細2.5/3.0 EV +12.9%；賓福特缺停賽泰亞高(威爾遜疑陣)，阿仙奴缺沙卡及蘇比文迪且作客場均僅失0.83球，無xG正回歸高危（Rule 6通過）。",
-          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.29, 1.11總預期入球僅2.40球，細2.5/3.0 期望值 +12.9%；賓福特缺停賽泰亞高(威爾遜疑陣)，阿仙奴缺沙卡及蘇比文迪且作客場均僅失0.83球，無預期入球正回歸高危（Rule 6通過）。",
+          "reasoning": "【70/30 xG-泊松＋雙方鋒線傷停｜細盤封頂3星】泊松λ=(1.29, 1.11)總預期入球僅2.40球，細2.5/3.0 EV +12.9%；賓福特缺停賽泰亞高(威爾遜疑陣)，阿仙奴缺沙卡及蘇比文迪且作客場均僅失0.83球，無xG正回歸高危（Rule 6通過）。\n💲💲💲【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored）：賓福特除伊戈爾·泰亞高(Igor Thiago)停賽外，卡林·威爾遜(Callum Wilson)亦缺席大名單，前線無正宗中鋒；阿仙奴如期缺布卡約·沙卡(Bukayo Saka)及蘇比門迪(Martin Zubimendi)，賴斯(Declan Rice)與夏維斯(Kai Havertz)亦先列後備，但拉耶(David Raya)、加布里埃爾(Gabriel Magalhães)、沙利巴(William Saliba)主力防線完整。兩隊攻力均受限且防線穩健，維持持有細2.5/3.0。 (Source: https://www.whoscored.com/news/5IlX-j-HaE-bnNtFdCk6cw/show/cng112-20261202-brentford-vs-arsenal-confirmed-lineup-1796238782)",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.29, 1.11總預期入球僅2.40球，細2.5/3.0 期望值 +12.9%；賓福特缺停賽泰亞高(威爾遜疑陣)，阿仙奴缺沙卡及蘇比文迪且作客場均僅失0.83球，無預期入球正回歸高危（Rule 6通過）。\n💲💲💲【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored）：賓福特除伊戈爾·泰亞高(Igor Thiago)停賽外，卡林·威爾遜(Callum Wilson)亦缺席大名單，前線無正宗中鋒；阿仙奴如期缺布卡約·沙卡(Bukayo Saka)及蘇比門迪(Martin Zubimendi)，賴斯(Declan Rice)與夏維斯(Kai Havertz)亦先列後備，但拉耶(David Raya)、加布里埃爾(Gabriel Magalhães)、沙利巴(William Saliba)主力防線完整。兩隊攻力均受限且防線穩健，維持持有細2.5/3.0。 (Source: https://www.whoscored.com/news/5IlX-j-HaE-bnNtFdCk6cw/show/cng112-20261202-brentford-vs-arsenal-confirmed-lineup-1796238782)",
           "settlement_note": null,
-          "updated_at": "2026-12-01 18:22 HKT",
+          "updated_at": "2026-12-03 03:39 HKT",
           "model": "Gemini"
         },
         {
@@ -1755,18 +1755,18 @@
   ],
   "stats": {
     "total_bets": 49,
-    "settled": 45,
-    "pending": 4,
+    "settled": 46,
+    "pending": 3,
     "wins": 20,
     "pushes": 2,
     "losses": 22,
-    "hit_rate_pct": 44.44,
+    "hit_rate_pct": 43.48,
     "total_stake_units": 55.0,
-    "settled_stake_units": 51.0,
-    "pending_stake_units": 4.0,
-    "net_profit_units": -1.0525,
-    "roi_all_pct": -1.91,
-    "roi_settled_pct": -2.06,
+    "settled_stake_units": 52.0,
+    "pending_stake_units": 3.0,
+    "net_profit_units": -1.2525,
+    "roi_all_pct": -2.28,
+    "roi_settled_pct": -2.41,
     "by_confidence": {
       "4_star": {
         "bets": 12,
@@ -1780,13 +1780,13 @@
       },
       "3_star": {
         "bets": 37,
-        "settled": 33,
+        "settled": 34,
         "wins": 13,
-        "hit_rate_pct": 39.39,
+        "hit_rate_pct": 38.24,
         "stake_units": 37.0,
-        "settled_stake_units": 33.0,
-        "net_profit_units": -4.84,
-        "roi_settled_pct": -14.67
+        "settled_stake_units": 34.0,
+        "net_profit_units": -5.04,
+        "roi_settled_pct": -14.82
       }
     },
     "by_league": {
@@ -1799,10 +1799,10 @@
       },
       "英格蘭超級聯賽": {
         "bets": 15,
-        "settled": 11,
+        "settled": 12,
         "wins": 5,
         "stake_units": 17.0,
-        "net_profit_units": -0.495
+        "net_profit_units": -0.695
       },
       "西班牙甲組聯賽": {
         "bets": 5,
@@ -1955,10 +1955,10 @@
       {
         "date": "2026-12-03",
         "bets": 3,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 3.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": -1.0525
+        "net_profit_units": -0.2,
+        "cumulative_profit_units": -1.2525
       },
       {
         "date": "2026-12-04",
@@ -1966,7 +1966,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": -1.0525
+        "cumulative_profit_units": -1.2525
       }
     ]
   },
@@ -3342,13 +3342,13 @@
       "confidence_stars": 3,
       "stake_units": 1.0,
       "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
-      "reasoning": "【70/30 xG-泊松＋極端傷停修正｜初盤直接落注】曼聯排第19且作客ATS 0贏1走5輸，傷停潮極端（般奴·費南迪斯、阿馬德·迪亞洛、施斯高、拉舒福特、烏加特、巴萊巴6主力缺陣）；折讓曼聯攻擊λ後泊松λ=(1.74, 1.15)，讓平半EV +13.1%；ClubElo 1863 vs 1837（主場+65後領先91分）。",
-      "reasoning_display": "【根據預測模型】曼聯排第19且作客讓球往績 0贏1走5輸，傷停潮極端（般奴·費南迪斯、阿馬德·迪亞洛、施斯高、拉舒福特、烏加特、巴萊巴6主力缺陣）；折讓曼聯攻擊預期入球總數後根據預測模型預期入球總數=1.74, 1.15讓平半期望值 +13.1%；球會評分 1863 vs 1837（主場+65後領先91分）。",
-      "settlement_note": null,
-      "updated_at": "2026-12-01 18:22 HKT",
+      "result": "投降",
+      "profit_units": -0.2,
+      "status": "settled",
+      "reasoning": "【70/30 xG-泊松＋極端傷停修正｜初盤直接落注】曼聯排第19且作客ATS 0贏1走5輸，傷停潮極端（般奴·費南迪斯、阿馬德·迪亞洛、施斯高、拉舒福特、烏加特、巴萊巴6主力缺陣）；折讓曼聯攻擊λ後泊松λ=(1.74, 1.15)，讓平半EV +13.1%；ClubElo 1863 vs 1837（主場+65後領先91分）。\n⚠️⚠️⚠️【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：曼聯核心般奴·費南迪斯(Bruno Fernandes)及阿馬德·迪亞洛(Amad Diallo)意外正選上陣，拜仁·麥比奧莫(Bryan Mbeumo)亦列後備，原假設「6主力缺陣」失效；紐卡素中場續用路易斯·米利(Lewis Miley)拍雅各布·藍斯(Jacob Ramsey)。重算泊松λ=(1.74, 1.35)後紐卡素-0.25 EV由+13.1%急跌至+0.8%（外圍主勝亦漂移至2.30），觸發核心正選重大意外避險警號，決定執行提早結算（Cash Out／投降）。",
+      "reasoning_display": "【根據預測模型】曼聯排第19且作客讓球往績 0贏1走5輸，傷停潮極端（般奴·費南迪斯、阿馬德·迪亞洛、施斯高、拉舒福特、烏加特、巴萊巴6主力缺陣）；折讓曼聯攻擊預期入球總數後根據預測模型預期入球總數=1.74, 1.15讓平半期望值 +13.1%；球會評分 1863 vs 1837（主場+65後領先91分）。\n⚠️⚠️⚠️【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：曼聯核心般奴·費南迪斯(Bruno Fernandes)及阿馬德·迪亞洛(Amad Diallo)意外正選上陣，拜仁·麥比奧莫(Bryan Mbeumo)亦列後備，原假設「6主力缺陣」失效；紐卡素中場續用路易斯·米利(Lewis Miley)拍雅各布·藍斯(Jacob Ramsey)。重算根據預測模型預期入球總數=1.74, 1.35後紐卡素-0.25 期望值由+13.1%急跌至+0.8%（外圍主勝亦漂移至2.30），觸發核心正選重大意外避險警號，決定執行提早結算（Cash Out／投降）。",
+      "settlement_note": "臨場首發覆核觸發避險：曼聯核心般奴·費南迪斯(Bruno Fernandes)及阿馬德·迪亞洛(Amad Diallo)意外正選上陣（麥比奧莫列後備），原假設「6主力缺陣」失效，重算EV跌至+0.8%，按規則執行Cash Out投降避險（扣減20%注碼記-0.2單位）。 (Source: https://www.whoscored.com/news/nex-tF1qcE-M2eWCfbnJrQ/show/cng112-20261202-newcastle-vs-manchester-united-confirmed-lineup-1796238673)",
+      "updated_at": "2026-12-03 03:39 HKT",
       "model": "Gemini"
     },
     {
@@ -3375,10 +3375,10 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【70/30 xG-泊松＋傷停優勢｜初盤直接落注】般尼茅夫11連勝、主場失0.67球(xGA 1.13)，泊松λ=(1.92, 1.29)算讓平半EV +8.1%；白禮頓缺若昂·柏度(停賽)、三笘薰及伊雲·費格遜；ClubElo 1904 vs 1892（主場+65後領先77分）。",
-      "reasoning_display": "【根據預測模型】般尼茅夫11連勝、主場失0.67球(預期入球A 1.13)，根據預測模型預期入球總數=1.92, 1.29算讓平半期望值 +8.1%；白禮頓缺若昂·柏度(停賽)、三笘薰及伊雲·費格遜；球會評分 1904 vs 1892（主場+65後領先77分）。",
+      "reasoning": "【70/30 xG-泊松＋傷停優勢｜初盤直接落注】般尼茅夫11連勝、主場失0.67球(xGA 1.13)，泊松λ=(1.92, 1.29)算讓平半EV +8.1%；白禮頓缺若昂·柏度(停賽)、三笘薰及伊雲·費格遜；ClubElo 1904 vs 1892（主場+65後領先77分）。\n💲💲💲【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：般尼茅夫正選強陣出擊（彼德羅維奇把關，泰拿·阿當斯(Tyler Adams)、艾力斯·史葛(Alex Scott)、拉揚(Rayan)、克魯皮(Junior Kroupi)、艾雲尼爾森(Evanilson)全數正選）；白禮頓續缺若昂·柏度(João Pedro)、三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)，且佐真尼奧·魯達(Georginio Rutter)及明特(Yankuba Minteh)同列後備，改以小將科斯圖拉斯(Charalampos Kostoulas)掛帥。陣容優勢進一步擴大，維持持有。 (Source: https://www.whoscored.com/news/0Ax8nAjPJ0mpxXeBgQ1n_w/show/cng112-20261202-bournemouth-vs-brighton-confirmed-lineup-1796238671)",
+      "reasoning_display": "【根據預測模型】般尼茅夫11連勝、主場失0.67球(預期入球A 1.13)，根據預測模型預期入球總數=1.92, 1.29算讓平半期望值 +8.1%；白禮頓缺若昂·柏度(停賽)、三笘薰及伊雲·費格遜；球會評分 1904 vs 1892（主場+65後領先77分）。\n💲💲💲【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：般尼茅夫正選強陣出擊（彼德羅維奇把關，泰拿·阿當斯(Tyler Adams)、艾力斯·史葛(Alex Scott)、拉揚(Rayan)、克魯皮(Junior Kroupi)、艾雲尼爾森(Evanilson)全數正選）；白禮頓續缺若昂·柏度(João Pedro)、三笘薰(Kaoru Mitoma)及伊雲·費格遜(Evan Ferguson)，且佐真尼奧·魯達(Georginio Rutter)及明特(Yankuba Minteh)同列後備，改以小將科斯圖拉斯(Charalampos Kostoulas)掛帥。陣容優勢進一步擴大，維持持有。 (Source: https://www.whoscored.com/news/0Ax8nAjPJ0mpxXeBgQ1n_w/show/cng112-20261202-bournemouth-vs-brighton-confirmed-lineup-1796238671)",
       "settlement_note": null,
-      "updated_at": "2026-12-01 18:22 HKT",
+      "updated_at": "2026-12-03 03:39 HKT",
       "model": "Gemini"
     },
     {
@@ -3405,10 +3405,10 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【70/30 xG-泊松＋雙方鋒線傷停｜細盤封頂3星】泊松λ=(1.29, 1.11)總預期入球僅2.40球，細2.5/3.0 EV +12.9%；賓福特缺停賽泰亞高(威爾遜疑陣)，阿仙奴缺沙卡及蘇比文迪且作客場均僅失0.83球，無xG正回歸高危（Rule 6通過）。",
-      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.29, 1.11總預期入球僅2.40球，細2.5/3.0 期望值 +12.9%；賓福特缺停賽泰亞高(威爾遜疑陣)，阿仙奴缺沙卡及蘇比文迪且作客場均僅失0.83球，無預期入球正回歸高危（Rule 6通過）。",
+      "reasoning": "【70/30 xG-泊松＋雙方鋒線傷停｜細盤封頂3星】泊松λ=(1.29, 1.11)總預期入球僅2.40球，細2.5/3.0 EV +12.9%；賓福特缺停賽泰亞高(威爾遜疑陣)，阿仙奴缺沙卡及蘇比文迪且作客場均僅失0.83球，無xG正回歸高危（Rule 6通過）。\n💲💲💲【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored）：賓福特除伊戈爾·泰亞高(Igor Thiago)停賽外，卡林·威爾遜(Callum Wilson)亦缺席大名單，前線無正宗中鋒；阿仙奴如期缺布卡約·沙卡(Bukayo Saka)及蘇比門迪(Martin Zubimendi)，賴斯(Declan Rice)與夏維斯(Kai Havertz)亦先列後備，但拉耶(David Raya)、加布里埃爾(Gabriel Magalhães)、沙利巴(William Saliba)主力防線完整。兩隊攻力均受限且防線穩健，維持持有細2.5/3.0。 (Source: https://www.whoscored.com/news/5IlX-j-HaE-bnNtFdCk6cw/show/cng112-20261202-brentford-vs-arsenal-confirmed-lineup-1796238782)",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.29, 1.11總預期入球僅2.40球，細2.5/3.0 期望值 +12.9%；賓福特缺停賽泰亞高(威爾遜疑陣)，阿仙奴缺沙卡及蘇比文迪且作客場均僅失0.83球，無預期入球正回歸高危（Rule 6通過）。\n💲💲💲【臨場首發覆核 2026-12-03 03:39 HKT】官方Starting XI公佈（WhoScored）：賓福特除伊戈爾·泰亞高(Igor Thiago)停賽外，卡林·威爾遜(Callum Wilson)亦缺席大名單，前線無正宗中鋒；阿仙奴如期缺布卡約·沙卡(Bukayo Saka)及蘇比門迪(Martin Zubimendi)，賴斯(Declan Rice)與夏維斯(Kai Havertz)亦先列後備，但拉耶(David Raya)、加布里埃爾(Gabriel Magalhães)、沙利巴(William Saliba)主力防線完整。兩隊攻力均受限且防線穩健，維持持有細2.5/3.0。 (Source: https://www.whoscored.com/news/5IlX-j-HaE-bnNtFdCk6cw/show/cng112-20261202-brentford-vs-arsenal-confirmed-lineup-1796238782)",
       "settlement_note": null,
-      "updated_at": "2026-12-01 18:22 HKT",
+      "updated_at": "2026-12-03 03:39 HKT",
       "model": "Gemini"
     },
     {
@@ -3879,7 +3879,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 31 of 45 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 32 of 46 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
