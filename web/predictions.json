@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-03 17:21 HKT",
+  "last_updated": "2026-12-04 03:25 HKT",
   "date_range": "2026-11-17 to 2026-12-04",
   "month": "2026-12",
   "months": [
@@ -1744,10 +1744,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【70/30泊松＋近況低入球雙重共振｜賽前預測階段】70/30時間衰減泊松（截至2026-11-29 E0_2627.csv）算出λ=(1.46, 0.85)，總預期入球僅2.31球（2.5球以下59.5%，2.75細全贏59.5%+輸半20.4%，折讓修正至58.0%後EV約+18%）；與Squawka模型（1.37 vs 0.93，Under 2.5達60%）及ClubElo（熱刺1825 vs 富咸1801）高度吻合。熱刺近5輪英超全開2球或以下（主場xGA僅0.74），且翼鋒沙維奧(Sávio)、馬菲斯·泰爾(Mathys Tel)、沙維·西蒙斯(Xavi Simons)、威爾遜·奧多貝特(Wilson Odobert)缺陣；富咸近6輪5場總入球≤2球，且缺核心奧斯卡·波布(Oscar Bobb)及伊美·史密夫路(Emile Smith Rowe)。讓球盤熱刺-0.5/-1.0負EV(-14.8%)不取，富咸+0.5/+1.0屬淺盤且缺波布不追；依細盤封頂規則評3星（1.0注）。建議初盤直接落注，賽前45分鐘覆核官方Starting XI。",
-          "reasoning_display": "【根據預測模型】根據預測模型時間衰減根據預測模型（截至2026-11-29 E0_2627.csv）算出預期入球總數=1.46, 0.85總預期入球僅2.31球（2.5球以下59.5%，2.75細全贏59.5%+輸半20.4%，折讓修正至58.0%後期望值約+18%）；與Squawka根據預測模型（1.37 vs 0.93，Under 2.5達60%）及球會評分（熱刺1825 vs 富咸1801）高度吻合。熱刺近5輪英超全開2球或以下（主場預期入球A僅0.74），且翼鋒沙維奧(Sávio)、馬菲斯·泰爾(Mathys Tel)、沙維·西蒙斯(Xavi Simons)、威爾遜·奧多貝特(Wilson Odobert)缺陣；富咸近6輪5場總入球≤2球，且缺核心奧斯卡·波布(Oscar Bobb)及伊美·史密夫路(Emile Smith Rowe)。讓球盤熱刺-0.5/-1.0負期望值(-14.8%)不取，富咸+0.5/+1.0屬淺盤且缺波布不追；依細盤封頂規則評3星（1.0注）。建議初盤直接落注，賽前45分鐘覆核官方Starting XI。",
+          "reasoning": "【70/30泊松＋近況低入球雙重共振｜賽前預測階段】70/30時間衰減泊松（截至2026-11-29 E0_2627.csv）算出λ=(1.46, 0.85)，總預期入球僅2.31球（2.5球以下59.5%，2.75細全贏59.5%+輸半20.4%，折讓修正至58.0%後EV約+18%）；與Squawka模型（1.37 vs 0.93，Under 2.5達60%）及ClubElo（熱刺1825 vs 富咸1801）高度吻合。熱刺近5輪英超全開2球或以下（主場xGA僅0.74），且翼鋒沙維奧(Sávio)、馬菲斯·泰爾(Mathys Tel)、沙維·西蒙斯(Xavi Simons)、威爾遜·奧多貝特(Wilson Odobert)缺陣；富咸近6輪5場總入球≤2球，且缺核心奧斯卡·波布(Oscar Bobb)及伊美·史密夫路(Emile Smith Rowe)。讓球盤熱刺-0.5/-1.0負EV(-14.8%)不取，富咸+0.5/+1.0屬淺盤且缺波布不追；依細盤封頂規則評3星（1.0注）。建議初盤直接落注，賽前45分鐘覆核官方Starting XI。\n💲💲💲【臨場首發覆核 2026-12-04 03:25 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：極度利好細盤！熱刺改排偏重中場控制的4-3-1-2陣式，中鋒蘇蘭基(Dominic Solanke)、右翼古度斯(Mohammed Kudus)及古路施夫斯基(Dejan Kulusevski)全列後備，麥迪臣(James Maddison)亦不在名單，改以東拿利(Sandro Tonali)、艾奇·格雷(Archie Gray)、馬迪奧斯·費南迪斯(Mateus Fernandes)及干拿·加拉加(Conor Gallagher)四中場支援馬穆殊(Omar Marmoush)與小將威廉斯-巴內特(Luca Williams-Barnett)，防線雲迪雲(Micky van de Ven)拍雲赫基(Jan Paul van Hecke)完整出擊；富咸續缺波布(Oscar Bobb)、史密夫路(Emile Smith Rowe)及安達臣(Joachim Andersen)，由穆尼斯(Rodrigo Muniz)單箭頭掛帥。馬會2.5細由2.07微跌至2.01（大盤升至1.71），資金同向利好細盤，維持持有細2.5/3.0。 (Sources: https://www.whoscored.com/news/mXsj5agqwUCI7bdwQGlpyw/show/cng112-20261203-tottenham-vs-fulham-confirmed-lineup-1796324175, https://bet.hkjc.com/en/football/hil)",
+          "reasoning_display": "【根據預測模型】根據預測模型時間衰減根據預測模型（截至2026-11-29 E0_2627.csv）算出預期入球總數=1.46, 0.85總預期入球僅2.31球（2.5球以下59.5%，2.75細全贏59.5%+輸半20.4%，折讓修正至58.0%後期望值約+18%）；與Squawka根據預測模型（1.37 vs 0.93，Under 2.5達60%）及球會評分（熱刺1825 vs 富咸1801）高度吻合。熱刺近5輪英超全開2球或以下（主場預期入球A僅0.74），且翼鋒沙維奧(Sávio)、馬菲斯·泰爾(Mathys Tel)、沙維·西蒙斯(Xavi Simons)、威爾遜·奧多貝特(Wilson Odobert)缺陣；富咸近6輪5場總入球≤2球，且缺核心奧斯卡·波布(Oscar Bobb)及伊美·史密夫路(Emile Smith Rowe)。讓球盤熱刺-0.5/-1.0負期望值(-14.8%)不取，富咸+0.5/+1.0屬淺盤且缺波布不追；依細盤封頂規則評3星（1.0注）。建議初盤直接落注，賽前45分鐘覆核官方Starting XI。\n💲💲💲【臨場首發覆核 2026-12-04 03:25 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：極度利好細盤！熱刺改排偏重中場控制的4-3-1-2陣式，中鋒蘇蘭基(Dominic Solanke)、右翼古度斯(Mohammed Kudus)及古路施夫斯基(Dejan Kulusevski)全列後備，麥迪臣(James Maddison)亦不在名單，改以東拿利(Sandro Tonali)、艾奇·格雷(Archie Gray)、馬迪奧斯·費南迪斯(Mateus Fernandes)及干拿·加拉加(Conor Gallagher)四中場支援馬穆殊(Omar Marmoush)與小將威廉斯-巴內特(Luca Williams-Barnett)，防線雲迪雲(Micky van de Ven)拍雲赫基(Jan Paul van Hecke)完整出擊；富咸續缺波布(Oscar Bobb)、史密夫路(Emile Smith Rowe)及安達臣(Joachim Andersen)，由穆尼斯(Rodrigo Muniz)單箭頭掛帥。2.5細由2.07微跌至2.01（大盤升至1.71），資金同向利好細盤，維持持有細2.5/3.0。 (Sources: https://www.whoscored.com/news/mXsj5agqwUCI7bdwQGlpyw/show/cng112-20261203-tottenham-vs-fulham-confirmed-lineup-1796324175, https://bet.hkjc.com/en/football/hil)",
           "settlement_note": null,
-          "updated_at": "2026-12-02 18:40 HKT",
+          "updated_at": "2026-12-04 03:25 HKT",
           "model": "Gemini"
         }
       ]
@@ -3435,10 +3435,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【70/30泊松＋近況低入球雙重共振｜賽前預測階段】70/30時間衰減泊松（截至2026-11-29 E0_2627.csv）算出λ=(1.46, 0.85)，總預期入球僅2.31球（2.5球以下59.5%，2.75細全贏59.5%+輸半20.4%，折讓修正至58.0%後EV約+18%）；與Squawka模型（1.37 vs 0.93，Under 2.5達60%）及ClubElo（熱刺1825 vs 富咸1801）高度吻合。熱刺近5輪英超全開2球或以下（主場xGA僅0.74），且翼鋒沙維奧(Sávio)、馬菲斯·泰爾(Mathys Tel)、沙維·西蒙斯(Xavi Simons)、威爾遜·奧多貝特(Wilson Odobert)缺陣；富咸近6輪5場總入球≤2球，且缺核心奧斯卡·波布(Oscar Bobb)及伊美·史密夫路(Emile Smith Rowe)。讓球盤熱刺-0.5/-1.0負EV(-14.8%)不取，富咸+0.5/+1.0屬淺盤且缺波布不追；依細盤封頂規則評3星（1.0注）。建議初盤直接落注，賽前45分鐘覆核官方Starting XI。",
-      "reasoning_display": "【根據預測模型】根據預測模型時間衰減根據預測模型（截至2026-11-29 E0_2627.csv）算出預期入球總數=1.46, 0.85總預期入球僅2.31球（2.5球以下59.5%，2.75細全贏59.5%+輸半20.4%，折讓修正至58.0%後期望值約+18%）；與Squawka根據預測模型（1.37 vs 0.93，Under 2.5達60%）及球會評分（熱刺1825 vs 富咸1801）高度吻合。熱刺近5輪英超全開2球或以下（主場預期入球A僅0.74），且翼鋒沙維奧(Sávio)、馬菲斯·泰爾(Mathys Tel)、沙維·西蒙斯(Xavi Simons)、威爾遜·奧多貝特(Wilson Odobert)缺陣；富咸近6輪5場總入球≤2球，且缺核心奧斯卡·波布(Oscar Bobb)及伊美·史密夫路(Emile Smith Rowe)。讓球盤熱刺-0.5/-1.0負期望值(-14.8%)不取，富咸+0.5/+1.0屬淺盤且缺波布不追；依細盤封頂規則評3星（1.0注）。建議初盤直接落注，賽前45分鐘覆核官方Starting XI。",
+      "reasoning": "【70/30泊松＋近況低入球雙重共振｜賽前預測階段】70/30時間衰減泊松（截至2026-11-29 E0_2627.csv）算出λ=(1.46, 0.85)，總預期入球僅2.31球（2.5球以下59.5%，2.75細全贏59.5%+輸半20.4%，折讓修正至58.0%後EV約+18%）；與Squawka模型（1.37 vs 0.93，Under 2.5達60%）及ClubElo（熱刺1825 vs 富咸1801）高度吻合。熱刺近5輪英超全開2球或以下（主場xGA僅0.74），且翼鋒沙維奧(Sávio)、馬菲斯·泰爾(Mathys Tel)、沙維·西蒙斯(Xavi Simons)、威爾遜·奧多貝特(Wilson Odobert)缺陣；富咸近6輪5場總入球≤2球，且缺核心奧斯卡·波布(Oscar Bobb)及伊美·史密夫路(Emile Smith Rowe)。讓球盤熱刺-0.5/-1.0負EV(-14.8%)不取，富咸+0.5/+1.0屬淺盤且缺波布不追；依細盤封頂規則評3星（1.0注）。建議初盤直接落注，賽前45分鐘覆核官方Starting XI。\n💲💲💲【臨場首發覆核 2026-12-04 03:25 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：極度利好細盤！熱刺改排偏重中場控制的4-3-1-2陣式，中鋒蘇蘭基(Dominic Solanke)、右翼古度斯(Mohammed Kudus)及古路施夫斯基(Dejan Kulusevski)全列後備，麥迪臣(James Maddison)亦不在名單，改以東拿利(Sandro Tonali)、艾奇·格雷(Archie Gray)、馬迪奧斯·費南迪斯(Mateus Fernandes)及干拿·加拉加(Conor Gallagher)四中場支援馬穆殊(Omar Marmoush)與小將威廉斯-巴內特(Luca Williams-Barnett)，防線雲迪雲(Micky van de Ven)拍雲赫基(Jan Paul van Hecke)完整出擊；富咸續缺波布(Oscar Bobb)、史密夫路(Emile Smith Rowe)及安達臣(Joachim Andersen)，由穆尼斯(Rodrigo Muniz)單箭頭掛帥。馬會2.5細由2.07微跌至2.01（大盤升至1.71），資金同向利好細盤，維持持有細2.5/3.0。 (Sources: https://www.whoscored.com/news/mXsj5agqwUCI7bdwQGlpyw/show/cng112-20261203-tottenham-vs-fulham-confirmed-lineup-1796324175, https://bet.hkjc.com/en/football/hil)",
+      "reasoning_display": "【根據預測模型】根據預測模型時間衰減根據預測模型（截至2026-11-29 E0_2627.csv）算出預期入球總數=1.46, 0.85總預期入球僅2.31球（2.5球以下59.5%，2.75細全贏59.5%+輸半20.4%，折讓修正至58.0%後期望值約+18%）；與Squawka根據預測模型（1.37 vs 0.93，Under 2.5達60%）及球會評分（熱刺1825 vs 富咸1801）高度吻合。熱刺近5輪英超全開2球或以下（主場預期入球A僅0.74），且翼鋒沙維奧(Sávio)、馬菲斯·泰爾(Mathys Tel)、沙維·西蒙斯(Xavi Simons)、威爾遜·奧多貝特(Wilson Odobert)缺陣；富咸近6輪5場總入球≤2球，且缺核心奧斯卡·波布(Oscar Bobb)及伊美·史密夫路(Emile Smith Rowe)。讓球盤熱刺-0.5/-1.0負期望值(-14.8%)不取，富咸+0.5/+1.0屬淺盤且缺波布不追；依細盤封頂規則評3星（1.0注）。建議初盤直接落注，賽前45分鐘覆核官方Starting XI。\n💲💲💲【臨場首發覆核 2026-12-04 03:25 HKT】官方Starting XI公佈（WhoScored/Oddschecker）：極度利好細盤！熱刺改排偏重中場控制的4-3-1-2陣式，中鋒蘇蘭基(Dominic Solanke)、右翼古度斯(Mohammed Kudus)及古路施夫斯基(Dejan Kulusevski)全列後備，麥迪臣(James Maddison)亦不在名單，改以東拿利(Sandro Tonali)、艾奇·格雷(Archie Gray)、馬迪奧斯·費南迪斯(Mateus Fernandes)及干拿·加拉加(Conor Gallagher)四中場支援馬穆殊(Omar Marmoush)與小將威廉斯-巴內特(Luca Williams-Barnett)，防線雲迪雲(Micky van de Ven)拍雲赫基(Jan Paul van Hecke)完整出擊；富咸續缺波布(Oscar Bobb)、史密夫路(Emile Smith Rowe)及安達臣(Joachim Andersen)，由穆尼斯(Rodrigo Muniz)單箭頭掛帥。2.5細由2.07微跌至2.01（大盤升至1.71），資金同向利好細盤，維持持有細2.5/3.0。 (Sources: https://www.whoscored.com/news/mXsj5agqwUCI7bdwQGlpyw/show/cng112-20261203-tottenham-vs-fulham-confirmed-lineup-1796324175, https://bet.hkjc.com/en/football/hil)",
       "settlement_note": null,
-      "updated_at": "2026-12-02 18:40 HKT",
+      "updated_at": "2026-12-04 03:25 HKT",
       "model": "Gemini"
     }
   ],
@@ -4280,6 +4280,7 @@
         "leading tag '【70/30泊松＋近況低入球雙重共振｜賽前預測階段】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
         "'ClubElo' -> '球會評分'",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'70/30' -> '根據預測模型'",
         "'xG' -> '預期入球'",
