@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-04 18:35 HKT",
+  "last_updated": "2026-12-05 03:10 HKT",
   "date_range": "2026-11-17 to 2026-12-06",
   "month": "2026-12",
   "months": [
@@ -1811,10 +1811,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【70/30泊松＋傷停修正】泊松λ=(0.76,2.72)總入球3.48球，2.5大機率67.5%(EV+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因Elo分歧大不讓球，集中大球。",
-          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=0.76,2.72總入球3.48球，2.5大機率67.5%(期望值+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因勝率模型分歧大不讓球，集中大球。",
+          "reasoning": "【70/30泊松＋傷停修正】泊松λ=(0.76,2.72)總入球3.48球，2.5大機率67.5%(EV+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因Elo分歧大不讓球，集中大球。\n💲💲💲【臨場首發覆核 2026-12-05 03:10 HKT】官方Starting XI已公佈：羅馬輪換5主力，射手馬倫(Donyell Malen)、蘇利(Matías Soulé)、中堅尼迪卡(Evan Ndicka)、靴莫素(Mario Hermoso)及干尼(Manu Koné)均先列後備，由戴巴拿(Paulo Dybala)、摩拉(Rodrigo Mora)支援卡斯度(Santiago Castro)，後防改派巴列迪(Leonardo Balerdi)及高列亞歷基斯(Konstantinos Koulierakis)；博洛尼亞續缺賀姆等，由艾哈辛尼(Rahim Alhassane)任左翼衛，奧蘇連尼(Riccardo Orsolini)與奧迪加特(Jens Odgaard)攻堅。馬會臨場羅馬-0.5/-1升至2.08(印證不讓球正確)，2.5球大維持1.71(隱含機率無跌)。兩隊防線齊輪換兼馬倫/蘇利後備待命，重算2.5大綜合勝率約61.0%(EV+4.3%)，維持持有2.5大@1.71(1.0注)。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=0.76,2.72總入球3.48球，2.5大機率67.5%(期望值+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因勝率模型分歧大不讓球，集中大球。\n💲💲💲【臨場首發覆核 2026-12-05 03:10 HKT】官方Starting XI已公佈：羅馬輪換5主力，射手馬倫(Donyell Malen)、蘇利(Matías Soulé)、中堅尼迪卡(Evan Ndicka)、靴莫素(Mario Hermoso)及干尼(Manu Koné)均先列後備，由戴巴拿(Paulo Dybala)、摩拉(Rodrigo Mora)支援卡斯度(Santiago Castro)，後防改派巴列迪(Leonardo Balerdi)及高列亞歷基斯(Konstantinos Koulierakis)；博洛尼亞續缺賀姆等，由艾哈辛尼(Rahim Alhassane)任左翼衛，奧蘇連尼(Riccardo Orsolini)與奧迪加特(Jens Odgaard)攻堅。臨場羅馬-0.5/-1升至2.08(印證不讓球正確)，2.5球大維持1.71(隱含機率無跌)。兩隊防線齊輪換兼馬倫/蘇利後備待命，重算2.5大綜合勝率約61.0%(期望值+4.3%)，維持持有2.5大@1.71(1.0注)。",
           "settlement_note": null,
-          "updated_at": "2026-12-04 18:35 HKT",
+          "updated_at": "2026-12-05 03:10 HKT",
           "model": "Gemini"
         },
         {
@@ -3668,10 +3668,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【70/30泊松＋傷停修正】泊松λ=(0.76,2.72)總入球3.48球，2.5大機率67.5%(EV+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因Elo分歧大不讓球，集中大球。",
-      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=0.76,2.72總入球3.48球，2.5大機率67.5%(期望值+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因勝率模型分歧大不讓球，集中大球。",
+      "reasoning": "【70/30泊松＋傷停修正】泊松λ=(0.76,2.72)總入球3.48球，2.5大機率67.5%(EV+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因Elo分歧大不讓球，集中大球。\n💲💲💲【臨場首發覆核 2026-12-05 03:10 HKT】官方Starting XI已公佈：羅馬輪換5主力，射手馬倫(Donyell Malen)、蘇利(Matías Soulé)、中堅尼迪卡(Evan Ndicka)、靴莫素(Mario Hermoso)及干尼(Manu Koné)均先列後備，由戴巴拿(Paulo Dybala)、摩拉(Rodrigo Mora)支援卡斯度(Santiago Castro)，後防改派巴列迪(Leonardo Balerdi)及高列亞歷基斯(Konstantinos Koulierakis)；博洛尼亞續缺賀姆等，由艾哈辛尼(Rahim Alhassane)任左翼衛，奧蘇連尼(Riccardo Orsolini)與奧迪加特(Jens Odgaard)攻堅。馬會臨場羅馬-0.5/-1升至2.08(印證不讓球正確)，2.5球大維持1.71(隱含機率無跌)。兩隊防線齊輪換兼馬倫/蘇利後備待命，重算2.5大綜合勝率約61.0%(EV+4.3%)，維持持有2.5大@1.71(1.0注)。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=0.76,2.72總入球3.48球，2.5大機率67.5%(期望值+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因勝率模型分歧大不讓球，集中大球。\n💲💲💲【臨場首發覆核 2026-12-05 03:10 HKT】官方Starting XI已公佈：羅馬輪換5主力，射手馬倫(Donyell Malen)、蘇利(Matías Soulé)、中堅尼迪卡(Evan Ndicka)、靴莫素(Mario Hermoso)及干尼(Manu Koné)均先列後備，由戴巴拿(Paulo Dybala)、摩拉(Rodrigo Mora)支援卡斯度(Santiago Castro)，後防改派巴列迪(Leonardo Balerdi)及高列亞歷基斯(Konstantinos Koulierakis)；博洛尼亞續缺賀姆等，由艾哈辛尼(Rahim Alhassane)任左翼衛，奧蘇連尼(Riccardo Orsolini)與奧迪加特(Jens Odgaard)攻堅。臨場羅馬-0.5/-1升至2.08(印證不讓球正確)，2.5球大維持1.71(隱含機率無跌)。兩隊防線齊輪換兼馬倫/蘇利後備待命，重算2.5大綜合勝率約61.0%(期望值+4.3%)，維持持有2.5大@1.71(1.0注)。",
       "settlement_note": null,
-      "updated_at": "2026-12-04 18:35 HKT",
+      "updated_at": "2026-12-05 03:10 HKT",
       "model": "Gemini"
     },
     {
@@ -4802,6 +4802,7 @@
         "leading tag '【70/30泊松＋傷停修正】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
         "'Elo' -> '勝率模型'",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
