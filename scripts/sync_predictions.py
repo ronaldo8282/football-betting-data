@@ -191,7 +191,7 @@ def display_reasoning(text, row_id):
 
 
 BANNED_DISPLAY = ["泊松", "Poisson", "poisson", "HxG", "xG", "λ", "70/30",
-                  "100/0", "馬會", "Opta", "Understat", "FBref", "SofaScore",
+                  "100/0", "馬會", "Opta", "Understat", "FBref",
                   "Pinnacle", "Gemini", "ClubElo", "Club Elo", "Elo勝率", "Elo",
                   "1X2"]
 
@@ -472,3 +472,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+
