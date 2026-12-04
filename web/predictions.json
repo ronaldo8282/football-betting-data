@@ -3,8 +3,8 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-04 07:10 HKT",
-  "date_range": "2026-11-17 to 2026-12-04",
+  "last_updated": "2026-12-04 18:35 HKT",
+  "date_range": "2026-11-17 to 2026-12-06",
   "month": "2026-12",
   "months": [
     {
@@ -1528,18 +1528,18 @@
     {
       "month": "2026-12",
       "stats": {
-        "total_bets": 5,
+        "total_bets": 10,
         "settled": 5,
-        "pending": 0,
+        "pending": 5,
         "wins": 2,
         "pushes": 0,
         "losses": 2,
         "hit_rate_pct": 40.0,
-        "total_stake_units": 5.0,
+        "total_stake_units": 10.0,
         "settled_stake_units": 5.0,
-        "pending_stake_units": 0,
+        "pending_stake_units": 5.0,
         "net_profit_units": -0.05,
-        "roi_all_pct": -1.0,
+        "roi_all_pct": -0.5,
         "roi_settled_pct": -1.0,
         "by_confidence": {
           "4_star": {
@@ -1553,11 +1553,11 @@
             "roi_settled_pct": null
           },
           "3_star": {
-            "bets": 5,
+            "bets": 10,
             "settled": 5,
             "wins": 2,
             "hit_rate_pct": 40.0,
-            "stake_units": 5.0,
+            "stake_units": 10.0,
             "settled_stake_units": 5.0,
             "net_profit_units": -0.05,
             "roi_settled_pct": -1.0
@@ -1565,11 +1565,32 @@
         },
         "by_league": {
           "英格蘭超級聯賽": {
-            "bets": 5,
+            "bets": 6,
             "settled": 5,
             "wins": 2,
-            "stake_units": 5.0,
+            "stake_units": 6.0,
             "net_profit_units": -0.05
+          },
+          "意大利甲組聯賽": {
+            "bets": 2,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 2.0,
+            "net_profit_units": 0.0
+          },
+          "德國甲組聯賽": {
+            "bets": 1,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0.0
+          },
+          "西班牙甲組聯賽": {
+            "bets": 1,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0.0
           }
         },
         "daily": [
@@ -1595,6 +1616,22 @@
             "settled": 1,
             "stake_units": 1.0,
             "net_profit_units": 0.85,
+            "cumulative_profit_units": -0.05
+          },
+          {
+            "date": "2026-12-05",
+            "bets": 3,
+            "settled": 0,
+            "stake_units": 3.0,
+            "net_profit_units": 0,
+            "cumulative_profit_units": -0.05
+          },
+          {
+            "date": "2026-12-06",
+            "bets": 2,
+            "settled": 0,
+            "stake_units": 2.0,
+            "net_profit_units": 0,
             "cumulative_profit_units": -0.05
           }
         ]
@@ -1749,23 +1786,173 @@
           "settlement_note": "熱刺主場1-1賽和富咸（洛迪高·蒙尼斯 Rodrigo Muniz 21'、盧卡斯·貝治禾 Lucas Bergvall 60'；無紅牌），總入球2球低於2.5/3.0全贏（+0.85單位）。",
           "updated_at": "2026-12-04 07:10 HKT",
           "model": "Gemini"
+        },
+        {
+          "id": "2026-12-05-113",
+          "sheet_row": 113,
+          "date": "2026-12-05",
+          "kickoff_hkt": "03:45",
+          "league": "意大利甲組聯賽 第14輪 (FB9997)",
+          "league_group": "意大利甲組聯賽",
+          "home": "博洛尼亞",
+          "away": "羅馬",
+          "fixture": "博洛尼亞 vs 羅馬",
+          "pick": "大 (Over)",
+          "market": "asian_handicap",
+          "handicap": "2.5",
+          "handicap_raw": "2.5",
+          "odds": 1.71,
+          "implied_probability_pct": 54.03,
+          "assessed_probability_pct": 62.5,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【70/30泊松＋傷停修正】泊松λ=(0.76,2.72)總入球3.48球，2.5大機率67.5%(EV+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因Elo分歧大不讓球，集中大球。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=0.76,2.72總入球3.48球，2.5大機率67.5%(期望值+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因勝率模型分歧大不讓球，集中大球。",
+          "settlement_note": null,
+          "updated_at": "2026-12-04 18:35 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-05-114",
+          "sheet_row": 114,
+          "date": "2026-12-05",
+          "kickoff_hkt": "22:30",
+          "league": "德國甲組聯賽 第12輪 (FB0090)",
+          "league_group": "德國甲組聯賽",
+          "home": "RB萊比錫",
+          "away": "緬恩斯",
+          "fixture": "RB萊比錫 vs 緬恩斯",
+          "pick": "RB萊比錫",
+          "market": "asian_handicap",
+          "handicap": "-1",
+          "handicap_raw": "-1",
+          "odds": 1.84,
+          "implied_probability_pct": 51.06,
+          "assessed_probability_pct": 64.0,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【70/30泊松＋主場ATS 5戰全勝＋Rule5過關】泊松λ=(3.64,0.94)不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；Elo 1846 vs 1703(+65主場=+208)吻合-1盤。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=3.64,0.94不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；勝率模型 1846 vs 1703(+65主場=+208)吻合-1盤。",
+          "settlement_note": null,
+          "updated_at": "2026-12-04 18:35 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-05-115",
+          "sheet_row": 115,
+          "date": "2026-12-05",
+          "kickoff_hkt": "23:00",
+          "league": "英格蘭超級聯賽 第14輪 (FB0114)",
+          "league_group": "英格蘭超級聯賽",
+          "home": "列斯聯",
+          "away": "葉士域治",
+          "fixture": "列斯聯 vs 葉士域治",
+          "pick": "列斯聯",
+          "market": "asian_handicap",
+          "handicap": "-1/-1.5",
+          "handicap_raw": "-1/-1.5",
+          "odds": 2.02,
+          "implied_probability_pct": 46.56,
+          "assessed_probability_pct": 58.5,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【70/30泊松＋主客防線反差】泊松λ=(2.59,0.83)，EV+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。Elo 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.59,0.83期望值+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。勝率模型 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。",
+          "settlement_note": null,
+          "updated_at": "2026-12-04 18:35 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-06-116",
+          "sheet_row": 116,
+          "date": "2026-12-06",
+          "kickoff_hkt": "03:45",
+          "league": "意大利甲組聯賽 第14輪 (FB0048)",
+          "league_group": "意大利甲組聯賽",
+          "home": "拿玻里",
+          "away": "萊切",
+          "fixture": "拿玻里 vs 萊切",
+          "pick": "萊切",
+          "market": "asian_handicap",
+          "handicap": "+1.5/+2",
+          "handicap_raw": "+1.5/+2",
+          "odds": 1.77,
+          "implied_probability_pct": 53.05,
+          "assessed_probability_pct": 60.5,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【Rule1受讓深盤＋主隊9人傷停】泊松λ=(1.89,0.69)，萊切+1.75不敗覆蓋60.1%(EV+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；Elo差+282僅值-1.25，-1.5/-2過深。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.89,0.69萊切+1.75不敗覆蓋60.1%(期望值+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；勝率模型差+282僅值-1.25，-1.5/-2過深。",
+          "settlement_note": null,
+          "updated_at": "2026-12-04 18:35 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-06-117",
+          "sheet_row": 117,
+          "date": "2026-12-06",
+          "kickoff_hkt": "04:00",
+          "league": "西班牙甲組聯賽 第15輪 (FB0054)",
+          "league_group": "西班牙甲組聯賽",
+          "home": "巴塞隆拿",
+          "away": "切爾達",
+          "fixture": "巴塞隆拿 vs 切爾達",
+          "pick": "切爾達",
+          "market": "asian_handicap",
+          "handicap": "+2/+2.5",
+          "handicap_raw": "+2/+2.5",
+          "odds": 1.95,
+          "implied_probability_pct": 48.28,
+          "assessed_probability_pct": 63.0,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【Rule1受讓深盤＋歐聯前輪換】泊松λ=(2.33,0.53)，切爾達+2.25不敗68.5%(EV+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客ATS 2W-2HW-1P-1L。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.33,0.53切爾達+2.25不敗68.5%(期望值+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客讓球往績 2W-2HW-1P-1L。",
+          "settlement_note": null,
+          "updated_at": "2026-12-04 18:35 HKT",
+          "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 49,
+    "total_bets": 54,
     "settled": 49,
-    "pending": 0,
+    "pending": 5,
     "wins": 22,
     "pushes": 2,
     "losses": 23,
     "hit_rate_pct": 44.9,
-    "total_stake_units": 55.0,
+    "total_stake_units": 60.0,
     "settled_stake_units": 55.0,
-    "pending_stake_units": 0,
+    "pending_stake_units": 5.0,
     "net_profit_units": -0.1025,
-    "roi_all_pct": -0.19,
+    "roi_all_pct": -0.17,
     "roi_settled_pct": -0.19,
     "by_confidence": {
       "4_star": {
@@ -1779,11 +1966,11 @@
         "roi_settled_pct": 21.04
       },
       "3_star": {
-        "bets": 37,
+        "bets": 42,
         "settled": 37,
         "wins": 15,
         "hit_rate_pct": 40.54,
-        "stake_units": 37.0,
+        "stake_units": 42.0,
         "settled_stake_units": 37.0,
         "net_profit_units": -3.89,
         "roi_settled_pct": -10.51
@@ -1798,24 +1985,24 @@
         "net_profit_units": 1.6025
       },
       "英格蘭超級聯賽": {
-        "bets": 15,
+        "bets": 16,
         "settled": 15,
         "wins": 7,
-        "stake_units": 17.0,
+        "stake_units": 18.0,
         "net_profit_units": 0.455
       },
       "西班牙甲組聯賽": {
-        "bets": 5,
+        "bets": 6,
         "settled": 5,
         "wins": 3,
-        "stake_units": 5.0,
+        "stake_units": 6.0,
         "net_profit_units": 0.58
       },
       "德國甲組聯賽": {
-        "bets": 6,
+        "bets": 7,
         "settled": 6,
         "wins": 3,
-        "stake_units": 7.0,
+        "stake_units": 8.0,
         "net_profit_units": -0.62
       },
       "法國甲組聯賽": {
@@ -1826,10 +2013,10 @@
         "net_profit_units": -0.05
       },
       "意大利甲組聯賽": {
-        "bets": 2,
+        "bets": 4,
         "settled": 2,
         "wins": 0,
-        "stake_units": 2.0,
+        "stake_units": 4.0,
         "net_profit_units": -1.5
       },
       "歐聯": {
@@ -1966,6 +2153,22 @@
         "settled": 1,
         "stake_units": 1.0,
         "net_profit_units": 0.85,
+        "cumulative_profit_units": -0.1025
+      },
+      {
+        "date": "2026-12-05",
+        "bets": 3,
+        "settled": 0,
+        "stake_units": 3.0,
+        "net_profit_units": 0,
+        "cumulative_profit_units": -0.1025
+      },
+      {
+        "date": "2026-12-06",
+        "bets": 2,
+        "settled": 0,
+        "stake_units": 2.0,
+        "net_profit_units": 0,
         "cumulative_profit_units": -0.1025
       }
     ]
@@ -3440,6 +3643,156 @@
       "settlement_note": "熱刺主場1-1賽和富咸（洛迪高·蒙尼斯 Rodrigo Muniz 21'、盧卡斯·貝治禾 Lucas Bergvall 60'；無紅牌），總入球2球低於2.5/3.0全贏（+0.85單位）。",
       "updated_at": "2026-12-04 07:10 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-12-05-113",
+      "sheet_row": 113,
+      "date": "2026-12-05",
+      "kickoff_hkt": "03:45",
+      "league": "意大利甲組聯賽 第14輪 (FB9997)",
+      "league_group": "意大利甲組聯賽",
+      "home": "博洛尼亞",
+      "away": "羅馬",
+      "fixture": "博洛尼亞 vs 羅馬",
+      "pick": "大 (Over)",
+      "market": "asian_handicap",
+      "handicap": "2.5",
+      "handicap_raw": "2.5",
+      "odds": 1.71,
+      "implied_probability_pct": 54.03,
+      "assessed_probability_pct": 62.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【70/30泊松＋傷停修正】泊松λ=(0.76,2.72)總入球3.48球，2.5大機率67.5%(EV+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因Elo分歧大不讓球，集中大球。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=0.76,2.72總入球3.48球，2.5大機率67.5%(期望值+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因勝率模型分歧大不讓球，集中大球。",
+      "settlement_note": null,
+      "updated_at": "2026-12-04 18:35 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-05-114",
+      "sheet_row": 114,
+      "date": "2026-12-05",
+      "kickoff_hkt": "22:30",
+      "league": "德國甲組聯賽 第12輪 (FB0090)",
+      "league_group": "德國甲組聯賽",
+      "home": "RB萊比錫",
+      "away": "緬恩斯",
+      "fixture": "RB萊比錫 vs 緬恩斯",
+      "pick": "RB萊比錫",
+      "market": "asian_handicap",
+      "handicap": "-1",
+      "handicap_raw": "-1",
+      "odds": 1.84,
+      "implied_probability_pct": 51.06,
+      "assessed_probability_pct": 64.0,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【70/30泊松＋主場ATS 5戰全勝＋Rule5過關】泊松λ=(3.64,0.94)不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；Elo 1846 vs 1703(+65主場=+208)吻合-1盤。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=3.64,0.94不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；勝率模型 1846 vs 1703(+65主場=+208)吻合-1盤。",
+      "settlement_note": null,
+      "updated_at": "2026-12-04 18:35 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-05-115",
+      "sheet_row": 115,
+      "date": "2026-12-05",
+      "kickoff_hkt": "23:00",
+      "league": "英格蘭超級聯賽 第14輪 (FB0114)",
+      "league_group": "英格蘭超級聯賽",
+      "home": "列斯聯",
+      "away": "葉士域治",
+      "fixture": "列斯聯 vs 葉士域治",
+      "pick": "列斯聯",
+      "market": "asian_handicap",
+      "handicap": "-1/-1.5",
+      "handicap_raw": "-1/-1.5",
+      "odds": 2.02,
+      "implied_probability_pct": 46.56,
+      "assessed_probability_pct": 58.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【70/30泊松＋主客防線反差】泊松λ=(2.59,0.83)，EV+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。Elo 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.59,0.83期望值+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。勝率模型 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。",
+      "settlement_note": null,
+      "updated_at": "2026-12-04 18:35 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-06-116",
+      "sheet_row": 116,
+      "date": "2026-12-06",
+      "kickoff_hkt": "03:45",
+      "league": "意大利甲組聯賽 第14輪 (FB0048)",
+      "league_group": "意大利甲組聯賽",
+      "home": "拿玻里",
+      "away": "萊切",
+      "fixture": "拿玻里 vs 萊切",
+      "pick": "萊切",
+      "market": "asian_handicap",
+      "handicap": "+1.5/+2",
+      "handicap_raw": "+1.5/+2",
+      "odds": 1.77,
+      "implied_probability_pct": 53.05,
+      "assessed_probability_pct": 60.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【Rule1受讓深盤＋主隊9人傷停】泊松λ=(1.89,0.69)，萊切+1.75不敗覆蓋60.1%(EV+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；Elo差+282僅值-1.25，-1.5/-2過深。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.89,0.69萊切+1.75不敗覆蓋60.1%(期望值+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；勝率模型差+282僅值-1.25，-1.5/-2過深。",
+      "settlement_note": null,
+      "updated_at": "2026-12-04 18:35 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-06-117",
+      "sheet_row": 117,
+      "date": "2026-12-06",
+      "kickoff_hkt": "04:00",
+      "league": "西班牙甲組聯賽 第15輪 (FB0054)",
+      "league_group": "西班牙甲組聯賽",
+      "home": "巴塞隆拿",
+      "away": "切爾達",
+      "fixture": "巴塞隆拿 vs 切爾達",
+      "pick": "切爾達",
+      "market": "asian_handicap",
+      "handicap": "+2/+2.5",
+      "handicap_raw": "+2/+2.5",
+      "odds": 1.95,
+      "implied_probability_pct": 48.28,
+      "assessed_probability_pct": 63.0,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【Rule1受讓深盤＋歐聯前輪換】泊松λ=(2.33,0.53)，切爾達+2.25不敗68.5%(EV+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客ATS 2W-2HW-1P-1L。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.33,0.53切爾達+2.25不敗68.5%(期望值+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客讓球往績 2W-2HW-1P-1L。",
+      "settlement_note": null,
+      "updated_at": "2026-12-04 18:35 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -3876,6 +4229,160 @@
       "league": "西班牙甲組聯賽 (FB9905)",
       "sheet_row": 111,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "拜仁慕尼黑 vs 柏達邦",
+      "league": "德國甲組聯賽 第12輪 (FB0004)",
+      "sheet_row": 118,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "圖盧茲 vs 巴黎聖日耳門",
+      "league": "法國甲組聯賽 第13輪 (FB0001)",
+      "sheet_row": 119,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "艾拉維斯 vs 愛斯賓奴",
+      "league": "西班牙甲組聯賽 第15輪 (FB0002)",
+      "sheet_row": 120,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "車路士 vs 利物浦",
+      "league": "英格蘭超級聯賽 第14輪 (FB9950)",
+      "sheet_row": 121,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "桑坦德 vs 拉科魯尼亞",
+      "league": "西班牙甲組聯賽 第15輪 (FB0037)",
+      "sheet_row": 122,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "蒙沙 vs 科木",
+      "league": "意大利甲組聯賽 第14輪 (FB0038)",
+      "sheet_row": 123,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "利華古遜 vs 慕遜加柏",
+      "league": "德國甲組聯賽 第12輪 (FB0091)",
+      "sheet_row": 124,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "弗賴堡 vs 賀芬咸",
+      "league": "德國甲組聯賽 第12輪 (FB0087)",
+      "sheet_row": 125,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "奧格斯堡 vs 科隆",
+      "league": "德國甲組聯賽 第12輪 (FB0092)",
+      "sheet_row": 126,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "柏林聯 vs 漢堡",
+      "league": "德國甲組聯賽 第12輪 (FB0089)",
+      "sheet_row": 127,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "曼聯 vs 高雲地利",
+      "league": "英格蘭超級聯賽 第14輪 (FB0111)",
+      "sheet_row": 128,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "阿士東維拉 vs 水晶宮",
+      "league": "英格蘭超級聯賽 第14輪 (FB0113)",
+      "sheet_row": 129,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "般尼茅夫 vs 侯城",
+      "league": "英格蘭超級聯賽 第14輪 (FB0110)",
+      "sheet_row": 130,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-05",
+      "fixture": "華歷簡奴 vs 利雲特",
+      "league": "西班牙甲組聯賽 第15輪 (FB0132)",
+      "sheet_row": 131,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "里爾 vs 歐塞爾",
+      "league": "法國甲組聯賽 第13輪 (FB0042)",
+      "sheet_row": 132,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "費辛隆尼 vs 國際米蘭",
+      "league": "意大利甲組聯賽 第14輪 (FB0043)",
+      "sheet_row": 133,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "諾定咸森林 vs 白禮頓",
+      "league": "英格蘭超級聯賽 第14輪 (FB0109)",
+      "sheet_row": 134,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "維拉利爾 vs 皇家蘇斯達",
+      "league": "西班牙甲組聯賽 第15輪 (FB0044)",
+      "sheet_row": 135,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "法蘭克福 vs 雲達不萊梅",
+      "league": "德國甲組聯賽 第12輪 (FB0088)",
+      "sheet_row": 136,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "巴黎FC vs 勒芒",
+      "league": "法國甲組聯賽 第13輪 (FB0049)",
+      "sheet_row": 137,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "摩納哥 vs 昂熱",
+      "league": "法國甲組聯賽 第13輪 (FB0051)",
+      "sheet_row": 138,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "賓福特 vs 曼城",
+      "league": "英格蘭超級聯賽 第14輪 (FB0115)",
+      "sheet_row": 139,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
@@ -4286,6 +4793,60 @@
         "'xG' -> '預期入球'",
         "'EV' -> '期望值'",
         "bare 模型 -> 根據預測模型"
+      ]
+    },
+    {
+      "id": "2026-12-05-113",
+      "fixture": "博洛尼亞 vs 羅馬",
+      "changes": [
+        "leading tag '【70/30泊松＋傷停修正】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-05-114",
+      "fixture": "RB萊比錫 vs 緬恩斯",
+      "changes": [
+        "leading tag '【70/30泊松＋主場ATS 5戰全勝＋Rule5過關】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'"
+      ]
+    },
+    {
+      "id": "2026-12-05-115",
+      "fixture": "列斯聯 vs 葉士域治",
+      "changes": [
+        "leading tag '【70/30泊松＋主客防線反差】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-06-116",
+      "fixture": "拿玻里 vs 萊切",
+      "changes": [
+        "leading tag '【Rule1受讓深盤＋主隊9人傷停】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-06-117",
+      "fixture": "巴塞隆拿 vs 切爾達",
+      "changes": [
+        "leading tag '【Rule1受讓深盤＋歐聯前輪換】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
       ]
     }
   ]
