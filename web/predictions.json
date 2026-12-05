@@ -3,8 +3,8 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-05 11:25 HKT",
-  "date_range": "2026-11-17 to 2026-12-06",
+  "last_updated": "2026-12-05 19:25 HKT",
+  "date_range": "2026-11-17 to 2026-12-07",
   "month": "2026-12",
   "months": [
     {
@@ -1528,19 +1528,19 @@
     {
       "month": "2026-12",
       "stats": {
-        "total_bets": 12,
-        "settled": 5,
-        "pending": 7,
+        "total_bets": 15,
+        "settled": 6,
+        "pending": 9,
         "wins": 2,
         "pushes": 0,
-        "losses": 2,
-        "hit_rate_pct": 40.0,
-        "total_stake_units": 11.0,
-        "settled_stake_units": 5.0,
-        "pending_stake_units": 6.0,
-        "net_profit_units": -0.05,
-        "roi_all_pct": -0.45,
-        "roi_settled_pct": -1.0,
+        "losses": 3,
+        "hit_rate_pct": 33.33,
+        "total_stake_units": 14.0,
+        "settled_stake_units": 6.0,
+        "pending_stake_units": 8.0,
+        "net_profit_units": -1.05,
+        "roi_all_pct": -7.5,
+        "roi_settled_pct": -17.5,
         "by_confidence": {
           "4_star": {
             "bets": 0,
@@ -1553,39 +1553,46 @@
             "roi_settled_pct": null
           },
           "3_star": {
-            "bets": 12,
-            "settled": 5,
+            "bets": 15,
+            "settled": 6,
             "wins": 2,
-            "hit_rate_pct": 40.0,
-            "stake_units": 11.0,
-            "settled_stake_units": 5.0,
-            "net_profit_units": -0.05,
-            "roi_settled_pct": -1.0
+            "hit_rate_pct": 33.33,
+            "stake_units": 14.0,
+            "settled_stake_units": 6.0,
+            "net_profit_units": -1.05,
+            "roi_settled_pct": -17.5
           }
         },
         "by_league": {
           "英格蘭超級聯賽": {
-            "bets": 8,
+            "bets": 9,
             "settled": 5,
             "wins": 2,
-            "stake_units": 7.0,
+            "stake_units": 8.0,
             "net_profit_units": -0.05
           },
           "意大利甲組聯賽": {
+            "bets": 2,
+            "settled": 1,
+            "wins": 0,
+            "stake_units": 2.0,
+            "net_profit_units": -1.0
+          },
+          "德國甲組聯賽": {
             "bets": 2,
             "settled": 0,
             "wins": 0,
             "stake_units": 2.0,
             "net_profit_units": 0.0
           },
-          "德國甲組聯賽": {
+          "西班牙甲組聯賽": {
             "bets": 1,
             "settled": 0,
             "wins": 0,
             "stake_units": 1.0,
             "net_profit_units": 0.0
           },
-          "西班牙甲組聯賽": {
+          "法國甲組聯賽": {
             "bets": 1,
             "settled": 0,
             "wins": 0,
@@ -1621,18 +1628,26 @@
           {
             "date": "2026-12-05",
             "bets": 5,
-            "settled": 0,
+            "settled": 1,
             "stake_units": 4.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": -0.05
+            "net_profit_units": -1.0,
+            "cumulative_profit_units": -1.05
           },
           {
             "date": "2026-12-06",
+            "bets": 3,
+            "settled": 0,
+            "stake_units": 3.0,
+            "net_profit_units": 0,
+            "cumulative_profit_units": -1.05
+          },
+          {
+            "date": "2026-12-07",
             "bets": 2,
             "settled": 0,
             "stake_units": 2.0,
             "net_profit_units": 0,
-            "cumulative_profit_units": -0.05
+            "cumulative_profit_units": -1.05
           }
         ]
       },
@@ -1807,14 +1822,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "1-0",
+          "result": "輸",
+          "profit_units": -1.0,
+          "status": "settled",
           "reasoning": "【70/30泊松＋傷停修正】泊松λ=(0.76,2.72)總入球3.48球，2.5大機率67.5%(EV+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因Elo分歧大不讓球，集中大球。\n💲💲💲【臨場首發覆核 2026-12-05 03:10 HKT】官方Starting XI已公佈：羅馬輪換5主力，射手馬倫(Donyell Malen)、蘇利(Matías Soulé)、中堅尼迪卡(Evan Ndicka)、靴莫素(Mario Hermoso)及干尼(Manu Koné)均先列後備，由戴巴拿(Paulo Dybala)、摩拉(Rodrigo Mora)支援卡斯度(Santiago Castro)，後防改派巴列迪(Leonardo Balerdi)及高列亞歷基斯(Konstantinos Koulierakis)；博洛尼亞續缺賀姆等，由艾哈辛尼(Rahim Alhassane)任左翼衛，奧蘇連尼(Riccardo Orsolini)與奧迪加特(Jens Odgaard)攻堅。馬會臨場羅馬-0.5/-1升至2.08(印證不讓球正確)，2.5球大維持1.71(隱含機率無跌)。兩隊防線齊輪換兼馬倫/蘇利後備待命，重算2.5大綜合勝率約61.0%(EV+4.3%)，維持持有2.5大@1.71(1.0注)。",
           "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=0.76,2.72總入球3.48球，2.5大機率67.5%(期望值+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因勝率模型分歧大不讓球，集中大球。\n💲💲💲【臨場首發覆核 2026-12-05 03:10 HKT】官方Starting XI已公佈：羅馬輪換5主力，射手馬倫(Donyell Malen)、蘇利(Matías Soulé)、中堅尼迪卡(Evan Ndicka)、靴莫素(Mario Hermoso)及干尼(Manu Koné)均先列後備，由戴巴拿(Paulo Dybala)、摩拉(Rodrigo Mora)支援卡斯度(Santiago Castro)，後防改派巴列迪(Leonardo Balerdi)及高列亞歷基斯(Konstantinos Koulierakis)；博洛尼亞續缺賀姆等，由艾哈辛尼(Rahim Alhassane)任左翼衛，奧蘇連尼(Riccardo Orsolini)與奧迪加特(Jens Odgaard)攻堅。臨場羅馬-0.5/-1升至2.08(印證不讓球正確)，2.5球大維持1.71(隱含機率無跌)。兩隊防線齊輪換兼馬倫/蘇利後備待命，重算2.5大綜合勝率約61.0%(期望值+4.3%)，維持持有2.5大@1.71(1.0注)。",
-          "settlement_note": null,
-          "updated_at": "2026-12-05 03:10 HKT",
+          "settlement_note": "博洛尼亞主場1-0擊敗羅馬(波貝加44分鐘遠射破門，馬倫53分鐘射失十二碼)，全場僅1球，大2.5全輸(-1.0單位)。",
+          "updated_at": "2026-12-05 18:20 HKT",
           "model": "Gemini"
         },
         {
@@ -1961,10 +1976,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(EV+16.5%)，客場GA僅0.83(ATS 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。",
-          "reasoning_display": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(期望值+16.5%)，客場GA僅0.83(讓球往績 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。",
+          "reasoning": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(EV+16.5%)，客場GA僅0.83(ATS 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。\n💲💲💲【臨場首發覆核 2026-12-05 19:25 HKT】官方Starting XI已公佈：利物浦強陣出擊(輪換3人)，卡基斯(Miloš Kerkez)、麥阿里士打(Alexis Mac Allister)及巴高拉(Bradley Barcola)齊返正選，配伊薩(Alexander Isak)及域斯(Florian Wirtz)攻堅；車路士缺列斯·占士(Reece James)、祖奧·柏度(João Pedro)及拉克魯瓦(Maxence Lacroix)等，由巴利斯查(Marco Palestra)與艾卓邦(Josh Acheampong)守防線，韋碧克(Danny Welbeck)掛帥，科芬拿(Wesley Fofana)列後備。馬會臨場利物浦0/-0.5微升至1.77(原1.76)，隱含機率無跌，維持持有0.5注。",
+          "reasoning_display": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(期望值+16.5%)，客場GA僅0.83(讓球往績 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。\n💲💲💲【臨場首發覆核 2026-12-05 19:25 HKT】官方Starting XI已公佈：利物浦強陣出擊(輪換3人)，卡基斯(Miloš Kerkez)、麥阿里士打(Alexis Mac Allister)及巴高拉(Bradley Barcola)齊返正選，配伊薩(Alexander Isak)及域斯(Florian Wirtz)攻堅；車路士缺列斯·占士(Reece James)、祖奧·柏度(João Pedro)及拉克魯瓦(Maxence Lacroix)等，由巴利斯查(Marco Palestra)與艾卓邦(Josh Acheampong)守防線，韋碧克(Danny Welbeck)掛帥，科芬拿(Wesley Fofana)列後備。臨場利物浦0/-0.5微升至1.77(原1.76)，隱含機率無跌，維持持有0.5注。",
           "settlement_note": null,
-          "updated_at": "2026-12-05 11:25 HKT",
+          "updated_at": "2026-12-05 19:25 HKT",
           "model": "Gemini"
         },
         {
@@ -1996,24 +2011,114 @@
           "settlement_note": null,
           "updated_at": "2026-12-05 11:25 HKT",
           "model": "Gemini"
+        },
+        {
+          "id": "2026-12-06-140",
+          "sheet_row": 140,
+          "date": "2026-12-06",
+          "kickoff_hkt": "22:00",
+          "league": "英格蘭超級聯賽 第14輪 (FB0145)",
+          "league_group": "英格蘭超級聯賽",
+          "home": "愛華頓",
+          "away": "富咸",
+          "fixture": "愛華頓 vs 富咸",
+          "pick": "細 (Under)",
+          "market": "over_under",
+          "handicap": "2.5",
+          "handicap_raw": "2.5",
+          "odds": 1.82,
+          "implied_probability_pct": 50.81,
+          "assessed_probability_pct": 62.5,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【Rule4封頂3星＋Rule6低xG檢核】泊松λ=(1.01,0.67)總入球1.69球，2.5細EV+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.01,0.67總入球1.69球，2.5細期望值+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。",
+          "settlement_note": null,
+          "updated_at": "2026-12-05 18:20 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-07-141",
+          "sheet_row": 141,
+          "date": "2026-12-07",
+          "kickoff_hkt": "00:30",
+          "league": "德國甲組聯賽 第12輪 (FB0086)",
+          "league_group": "德國甲組聯賽",
+          "home": "艾華斯堡",
+          "away": "史特加",
+          "fixture": "艾華斯堡 vs 史特加",
+          "pick": "大 (Over)",
+          "market": "asian_handicap",
+          "handicap": "3.5",
+          "handicap_raw": "3.5",
+          "odds": 1.87,
+          "implied_probability_pct": 49.46,
+          "assessed_probability_pct": 56.5,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【70/30泊松＋雙邊高失球】泊松λ=(2.01,2.18)總入球4.20球，3.5大機率60.4%(EV+12.9%)。艾華斯堡主場GA1.80但ATS 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.01,2.18總入球4.20球，3.5大機率60.4%(期望值+12.9%)。艾華斯堡主場GA1.80但讓球往績 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。",
+          "settlement_note": null,
+          "updated_at": "2026-12-05 18:20 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-07-142",
+          "sheet_row": 142,
+          "date": "2026-12-07",
+          "kickoff_hkt": "03:45",
+          "league": "法國甲組聯賽 第13輪 (FB0074)",
+          "league_group": "法國甲組聯賽",
+          "home": "馬賽",
+          "away": "尼斯",
+          "fixture": "馬賽 vs 尼斯",
+          "pick": "馬賽",
+          "market": "asian_handicap",
+          "handicap": "-0.5/-1",
+          "handicap_raw": "-0.5/-1",
+          "odds": 2.11,
+          "implied_probability_pct": 44.47,
+          "assessed_probability_pct": 54.5,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【70/30泊松＋Elo吻合＋客軍4傷兵】泊松λ=(2.39,1.25)不敗率62.7%(EV+20.2%，Rule3封頂3星)。Elo 1775 vs 1694(+65主場=+146)吻合-0.75；古爾利(Amine Gouiri)連4場入球，尼斯缺邦比圖等4守將。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.39,1.25不敗率62.7%(期望值+20.2%，Rule3封頂3星)。勝率模型 1775 vs 1694(+65主場=+146)吻合-0.75；古爾利(Amine Gouiri)連4場入球，尼斯缺邦比圖等4守將。",
+          "settlement_note": null,
+          "updated_at": "2026-12-05 18:20 HKT",
+          "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 56,
-    "settled": 49,
-    "pending": 7,
+    "total_bets": 59,
+    "settled": 50,
+    "pending": 9,
     "wins": 22,
     "pushes": 2,
-    "losses": 23,
-    "hit_rate_pct": 44.9,
-    "total_stake_units": 61.0,
-    "settled_stake_units": 55.0,
-    "pending_stake_units": 6.0,
-    "net_profit_units": -0.1025,
-    "roi_all_pct": -0.17,
-    "roi_settled_pct": -0.19,
+    "losses": 24,
+    "hit_rate_pct": 44.0,
+    "total_stake_units": 64.0,
+    "settled_stake_units": 56.0,
+    "pending_stake_units": 8.0,
+    "net_profit_units": -1.1025,
+    "roi_all_pct": -1.72,
+    "roi_settled_pct": -1.97,
     "by_confidence": {
       "4_star": {
         "bets": 12,
@@ -2026,14 +2131,14 @@
         "roi_settled_pct": 21.04
       },
       "3_star": {
-        "bets": 44,
-        "settled": 37,
+        "bets": 47,
+        "settled": 38,
         "wins": 15,
-        "hit_rate_pct": 40.54,
-        "stake_units": 43.0,
-        "settled_stake_units": 37.0,
-        "net_profit_units": -3.89,
-        "roi_settled_pct": -10.51
+        "hit_rate_pct": 39.47,
+        "stake_units": 46.0,
+        "settled_stake_units": 38.0,
+        "net_profit_units": -4.89,
+        "roi_settled_pct": -12.87
       }
     },
     "by_league": {
@@ -2045,10 +2150,10 @@
         "net_profit_units": 1.6025
       },
       "英格蘭超級聯賽": {
-        "bets": 18,
+        "bets": 19,
         "settled": 15,
         "wins": 7,
-        "stake_units": 19.0,
+        "stake_units": 20.0,
         "net_profit_units": 0.455
       },
       "西班牙甲組聯賽": {
@@ -2059,25 +2164,25 @@
         "net_profit_units": 0.58
       },
       "德國甲組聯賽": {
-        "bets": 7,
+        "bets": 8,
         "settled": 6,
         "wins": 3,
-        "stake_units": 8.0,
+        "stake_units": 9.0,
         "net_profit_units": -0.62
       },
       "法國甲組聯賽": {
-        "bets": 3,
+        "bets": 4,
         "settled": 3,
         "wins": 1,
-        "stake_units": 3.5,
+        "stake_units": 4.5,
         "net_profit_units": -0.05
       },
       "意大利甲組聯賽": {
         "bets": 4,
-        "settled": 2,
+        "settled": 3,
         "wins": 0,
         "stake_units": 4.0,
-        "net_profit_units": -1.5
+        "net_profit_units": -2.5
       },
       "歐聯": {
         "bets": 10,
@@ -2218,18 +2323,26 @@
       {
         "date": "2026-12-05",
         "bets": 5,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 4.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": -0.1025
+        "net_profit_units": -1.0,
+        "cumulative_profit_units": -1.1025
       },
       {
         "date": "2026-12-06",
+        "bets": 3,
+        "settled": 0,
+        "stake_units": 3.0,
+        "net_profit_units": 0,
+        "cumulative_profit_units": -1.1025
+      },
+      {
+        "date": "2026-12-07",
         "bets": 2,
         "settled": 0,
         "stake_units": 2.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": -0.1025
+        "cumulative_profit_units": -1.1025
       }
     ]
   },
@@ -3724,14 +3837,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "1-0",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "【70/30泊松＋傷停修正】泊松λ=(0.76,2.72)總入球3.48球，2.5大機率67.5%(EV+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因Elo分歧大不讓球，集中大球。\n💲💲💲【臨場首發覆核 2026-12-05 03:10 HKT】官方Starting XI已公佈：羅馬輪換5主力，射手馬倫(Donyell Malen)、蘇利(Matías Soulé)、中堅尼迪卡(Evan Ndicka)、靴莫素(Mario Hermoso)及干尼(Manu Koné)均先列後備，由戴巴拿(Paulo Dybala)、摩拉(Rodrigo Mora)支援卡斯度(Santiago Castro)，後防改派巴列迪(Leonardo Balerdi)及高列亞歷基斯(Konstantinos Koulierakis)；博洛尼亞續缺賀姆等，由艾哈辛尼(Rahim Alhassane)任左翼衛，奧蘇連尼(Riccardo Orsolini)與奧迪加特(Jens Odgaard)攻堅。馬會臨場羅馬-0.5/-1升至2.08(印證不讓球正確)，2.5球大維持1.71(隱含機率無跌)。兩隊防線齊輪換兼馬倫/蘇利後備待命，重算2.5大綜合勝率約61.0%(EV+4.3%)，維持持有2.5大@1.71(1.0注)。",
       "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=0.76,2.72總入球3.48球，2.5大機率67.5%(期望值+15.5%)。博洛尼亞主場GA1.50且缺賀姆(Emil Holm)、迪施維斯迪(Lorenzo De Silvestri)等6將；羅馬13輪入40球近5連勝。因勝率模型分歧大不讓球，集中大球。\n💲💲💲【臨場首發覆核 2026-12-05 03:10 HKT】官方Starting XI已公佈：羅馬輪換5主力，射手馬倫(Donyell Malen)、蘇利(Matías Soulé)、中堅尼迪卡(Evan Ndicka)、靴莫素(Mario Hermoso)及干尼(Manu Koné)均先列後備，由戴巴拿(Paulo Dybala)、摩拉(Rodrigo Mora)支援卡斯度(Santiago Castro)，後防改派巴列迪(Leonardo Balerdi)及高列亞歷基斯(Konstantinos Koulierakis)；博洛尼亞續缺賀姆等，由艾哈辛尼(Rahim Alhassane)任左翼衛，奧蘇連尼(Riccardo Orsolini)與奧迪加特(Jens Odgaard)攻堅。臨場羅馬-0.5/-1升至2.08(印證不讓球正確)，2.5球大維持1.71(隱含機率無跌)。兩隊防線齊輪換兼馬倫/蘇利後備待命，重算2.5大綜合勝率約61.0%(期望值+4.3%)，維持持有2.5大@1.71(1.0注)。",
-      "settlement_note": null,
-      "updated_at": "2026-12-05 03:10 HKT",
+      "settlement_note": "博洛尼亞主場1-0擊敗羅馬(波貝加44分鐘遠射破門，馬倫53分鐘射失十二碼)，全場僅1球，大2.5全輸(-1.0單位)。",
+      "updated_at": "2026-12-05 18:20 HKT",
       "model": "Gemini"
     },
     {
@@ -3878,10 +3991,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(EV+16.5%)，客場GA僅0.83(ATS 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。",
-      "reasoning_display": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(期望值+16.5%)，客場GA僅0.83(讓球往績 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。",
+      "reasoning": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(EV+16.5%)，客場GA僅0.83(ATS 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。\n💲💲💲【臨場首發覆核 2026-12-05 19:25 HKT】官方Starting XI已公佈：利物浦強陣出擊(輪換3人)，卡基斯(Miloš Kerkez)、麥阿里士打(Alexis Mac Allister)及巴高拉(Bradley Barcola)齊返正選，配伊薩(Alexander Isak)及域斯(Florian Wirtz)攻堅；車路士缺列斯·占士(Reece James)、祖奧·柏度(João Pedro)及拉克魯瓦(Maxence Lacroix)等，由巴利斯查(Marco Palestra)與艾卓邦(Josh Acheampong)守防線，韋碧克(Danny Welbeck)掛帥，科芬拿(Wesley Fofana)列後備。馬會臨場利物浦0/-0.5微升至1.77(原1.76)，隱含機率無跌，維持持有0.5注。",
+      "reasoning_display": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(期望值+16.5%)，客場GA僅0.83(讓球往績 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。\n💲💲💲【臨場首發覆核 2026-12-05 19:25 HKT】官方Starting XI已公佈：利物浦強陣出擊(輪換3人)，卡基斯(Miloš Kerkez)、麥阿里士打(Alexis Mac Allister)及巴高拉(Bradley Barcola)齊返正選，配伊薩(Alexander Isak)及域斯(Florian Wirtz)攻堅；車路士缺列斯·占士(Reece James)、祖奧·柏度(João Pedro)及拉克魯瓦(Maxence Lacroix)等，由巴利斯查(Marco Palestra)與艾卓邦(Josh Acheampong)守防線，韋碧克(Danny Welbeck)掛帥，科芬拿(Wesley Fofana)列後備。臨場利物浦0/-0.5微升至1.77(原1.76)，隱含機率無跌，維持持有0.5注。",
       "settlement_note": null,
-      "updated_at": "2026-12-05 11:25 HKT",
+      "updated_at": "2026-12-05 19:25 HKT",
       "model": "Gemini"
     },
     {
@@ -3912,6 +4025,96 @@
       "reasoning_display": "侯城+1/+1.5作客讓球往績 4W-1P-1HL強但勝率模型落後302分且非+1.5深盤，2.5細2.20待觀察雙方進攻預期入球，觀望。\n🔥【英超實驗 Top 3 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(74/100分，第3名)納入實驗落注0.5注：侯城+1/+1.5 @ 1.95(期望值+37.6%，不敗率77.0%)，今季作客讓球往績 4W-1P-1HL-0L未嘗全輸盤且近3輪不敗。",
       "settlement_note": null,
       "updated_at": "2026-12-05 11:25 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-06-140",
+      "sheet_row": 140,
+      "date": "2026-12-06",
+      "kickoff_hkt": "22:00",
+      "league": "英格蘭超級聯賽 第14輪 (FB0145)",
+      "league_group": "英格蘭超級聯賽",
+      "home": "愛華頓",
+      "away": "富咸",
+      "fixture": "愛華頓 vs 富咸",
+      "pick": "細 (Under)",
+      "market": "over_under",
+      "handicap": "2.5",
+      "handicap_raw": "2.5",
+      "odds": 1.82,
+      "implied_probability_pct": 50.81,
+      "assessed_probability_pct": 62.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【Rule4封頂3星＋Rule6低xG檢核】泊松λ=(1.01,0.67)總入球1.69球，2.5細EV+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.01,0.67總入球1.69球，2.5細期望值+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。",
+      "settlement_note": null,
+      "updated_at": "2026-12-05 18:20 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-07-141",
+      "sheet_row": 141,
+      "date": "2026-12-07",
+      "kickoff_hkt": "00:30",
+      "league": "德國甲組聯賽 第12輪 (FB0086)",
+      "league_group": "德國甲組聯賽",
+      "home": "艾華斯堡",
+      "away": "史特加",
+      "fixture": "艾華斯堡 vs 史特加",
+      "pick": "大 (Over)",
+      "market": "asian_handicap",
+      "handicap": "3.5",
+      "handicap_raw": "3.5",
+      "odds": 1.87,
+      "implied_probability_pct": 49.46,
+      "assessed_probability_pct": 56.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【70/30泊松＋雙邊高失球】泊松λ=(2.01,2.18)總入球4.20球，3.5大機率60.4%(EV+12.9%)。艾華斯堡主場GA1.80但ATS 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.01,2.18總入球4.20球，3.5大機率60.4%(期望值+12.9%)。艾華斯堡主場GA1.80但讓球往績 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。",
+      "settlement_note": null,
+      "updated_at": "2026-12-05 18:20 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-07-142",
+      "sheet_row": 142,
+      "date": "2026-12-07",
+      "kickoff_hkt": "03:45",
+      "league": "法國甲組聯賽 第13輪 (FB0074)",
+      "league_group": "法國甲組聯賽",
+      "home": "馬賽",
+      "away": "尼斯",
+      "fixture": "馬賽 vs 尼斯",
+      "pick": "馬賽",
+      "market": "asian_handicap",
+      "handicap": "-0.5/-1",
+      "handicap_raw": "-0.5/-1",
+      "odds": 2.11,
+      "implied_probability_pct": 44.47,
+      "assessed_probability_pct": 54.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【70/30泊松＋Elo吻合＋客軍4傷兵】泊松λ=(2.39,1.25)不敗率62.7%(EV+20.2%，Rule3封頂3星)。Elo 1775 vs 1694(+65主場=+146)吻合-0.75；古爾利(Amine Gouiri)連4場入球，尼斯缺邦比圖等4守將。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.39,1.25不敗率62.7%(期望值+20.2%，Rule3封頂3星)。勝率模型 1775 vs 1694(+65主場=+146)吻合-0.75；古爾利(Amine Gouiri)連4場入球，尼斯缺邦比圖等4守將。",
+      "settlement_note": null,
+      "updated_at": "2026-12-05 18:20 HKT",
       "model": "Gemini"
     }
   ],
@@ -4489,10 +4692,101 @@
       "league": "英格蘭超級聯賽 第14輪 (FB0115)",
       "sheet_row": 139,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "熱拿亞 vs 拖連奴",
+      "league": "意大利甲組聯賽 第14輪 (FB0066)",
+      "sheet_row": 143,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "奧沙辛拿 vs 艾爾切",
+      "league": "西班牙甲組聯賽 第15輪 (FB0162)",
+      "sheet_row": 144,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "紐卡素 vs 新特蘭",
+      "league": "英格蘭超級聯賽 第14輪 (FB0112)",
+      "sheet_row": 145,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "拉素 vs 阿特蘭大",
+      "league": "意大利甲組聯賽 第14輪 (FB0072)",
+      "sheet_row": 146,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "特魯瓦 vs 里昂",
+      "league": "法國甲組聯賽 第13輪 (FB0071)",
+      "sheet_row": 147,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "史浩克04 vs 多蒙特",
+      "league": "德國甲組聯賽 第12輪 (FB0085)",
+      "sheet_row": 148,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-06",
+      "fixture": "畢爾包 vs 皇家馬德里",
+      "league": "西班牙甲組聯賽 第15輪 (FB0075)",
+      "sheet_row": 149,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-07",
+      "fixture": "雷恩 vs 比斯特",
+      "league": "法國甲組聯賽 第13輪 (FB0076)",
+      "sheet_row": 150,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-07",
+      "fixture": "熱刺 vs 阿仙奴",
+      "league": "英格蘭超級聯賽 第14輪 (FB0144)",
+      "sheet_row": 151,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-07",
+      "fixture": "祖雲達斯 vs 烏甸尼斯",
+      "league": "意大利甲組聯賽 第14輪 (FB0169)",
+      "sheet_row": 152,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-07",
+      "fixture": "基達菲 vs 華倫西亞",
+      "league": "西班牙甲組聯賽 第15輪 (FB0174)",
+      "sheet_row": 153,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-07",
+      "fixture": "AC米蘭 vs 帕爾馬",
+      "league": "意大利甲組聯賽 第14輪 (FB0069)",
+      "sheet_row": 154,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-07",
+      "fixture": "馬德里體育會 vs 貝迪斯",
+      "league": "西班牙甲組聯賽 第15輪 (FB0083)",
+      "sheet_row": 155,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 35 of 49 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 36 of 50 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
@@ -4960,6 +5254,7 @@
       "id": "2026-12-05-121",
       "fixture": "車路士 vs 利物浦",
       "changes": [
+        "'馬會' -> ''",
         "'EV' -> '期望值'",
         "'ATS' -> '讓球往績'"
       ]
@@ -4972,6 +5267,38 @@
         "'xG' -> '預期入球'",
         "'EV' -> '期望值'",
         "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2026-12-06-140",
+      "fixture": "愛華頓 vs 富咸",
+      "changes": [
+        "leading tag '【Rule4封頂3星＋Rule6低xG檢核】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-07-141",
+      "fixture": "艾華斯堡 vs 史特加",
+      "changes": [
+        "leading tag '【70/30泊松＋雙邊高失球】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2026-12-07-142",
+      "fixture": "馬賽 vs 尼斯",
+      "changes": [
+        "leading tag '【70/30泊松＋Elo吻合＋客軍4傷兵】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
       ]
     }
   ]
