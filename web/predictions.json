@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-05 19:25 HKT",
+  "last_updated": "2026-12-05 21:31 HKT",
   "date_range": "2026-11-17 to 2026-12-07",
   "month": "2026-12",
   "months": [
@@ -1856,10 +1856,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【70/30泊松＋主場ATS 5戰全勝＋Rule5過關】泊松λ=(3.64,0.94)不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；Elo 1846 vs 1703(+65主場=+208)吻合-1盤。",
-          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=3.64,0.94不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；勝率模型 1846 vs 1703(+65主場=+208)吻合-1盤。",
+          "reasoning": "【70/30泊松＋主場ATS 5戰全勝＋Rule5過關】泊松λ=(3.64,0.94)不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；Elo 1846 vs 1703(+65主場=+208)吻合-1盤。\n💲💲💲【臨場首發覆核 2026-12-05 21:31 HKT】官方名單顯示RB萊比錫前場主力如期出戰：尼干古(Christopher Nkunku)、盧沙(Antonio Nusa)、高路達(Brajan Gruda)及羅慕路(Rômulo)領銜，奧賓(Willi Orbán)與艾斯迪維(Maxime Estève)鎮守中路，僅缺基奧(Marc Guiu)及奧達奧高(Assan Ouédraogo)；緬恩斯缺高亞(Dominik Kohr)及施拿斯(Silas)，由碧加(Sheraldo Becker)拍迪亞茨(Phillip Tietz)攻堅。馬會臨場由-1退至-0.5/-1 @ 1.84(主勝1.44→1.54，反映週中德國盃120分鐘消耗)，惟陣容無意外且原-1@1.84仍具正EV(約+12%)，維持持有1.0注。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=3.64,0.94不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；勝率模型 1846 vs 1703(+65主場=+208)吻合-1盤。\n💲💲💲【臨場首發覆核 2026-12-05 21:31 HKT】官方名單顯示RB萊比錫前場主力如期出戰：尼干古(Christopher Nkunku)、盧沙(Antonio Nusa)、高路達(Brajan Gruda)及羅慕路(Rômulo)領銜，奧賓(Willi Orbán)與艾斯迪維(Maxime Estève)鎮守中路，僅缺基奧(Marc Guiu)及奧達奧高(Assan Ouédraogo)；緬恩斯缺高亞(Dominik Kohr)及施拿斯(Silas)，由碧加(Sheraldo Becker)拍迪亞茨(Phillip Tietz)攻堅。臨場由-1退至-0.5/-1 @ 1.84(主勝1.44→1.54，反映週中德國盃120分鐘消耗)，惟陣容無意外且原-1@1.84仍具正期望值(約+12%)，維持持有1.0注。",
           "settlement_note": null,
-          "updated_at": "2026-12-04 18:35 HKT",
+          "updated_at": "2026-12-05 21:31 HKT",
           "model": "Gemini"
         },
         {
@@ -3871,10 +3871,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【70/30泊松＋主場ATS 5戰全勝＋Rule5過關】泊松λ=(3.64,0.94)不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；Elo 1846 vs 1703(+65主場=+208)吻合-1盤。",
-      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=3.64,0.94不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；勝率模型 1846 vs 1703(+65主場=+208)吻合-1盤。",
+      "reasoning": "【70/30泊松＋主場ATS 5戰全勝＋Rule5過關】泊松λ=(3.64,0.94)不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；Elo 1846 vs 1703(+65主場=+208)吻合-1盤。\n💲💲💲【臨場首發覆核 2026-12-05 21:31 HKT】官方名單顯示RB萊比錫前場主力如期出戰：尼干古(Christopher Nkunku)、盧沙(Antonio Nusa)、高路達(Brajan Gruda)及羅慕路(Rômulo)領銜，奧賓(Willi Orbán)與艾斯迪維(Maxime Estève)鎮守中路，僅缺基奧(Marc Guiu)及奧達奧高(Assan Ouédraogo)；緬恩斯缺高亞(Dominik Kohr)及施拿斯(Silas)，由碧加(Sheraldo Becker)拍迪亞茨(Phillip Tietz)攻堅。馬會臨場由-1退至-0.5/-1 @ 1.84(主勝1.44→1.54，反映週中德國盃120分鐘消耗)，惟陣容無意外且原-1@1.84仍具正EV(約+12%)，維持持有1.0注。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=3.64,0.94不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；勝率模型 1846 vs 1703(+65主場=+208)吻合-1盤。\n💲💲💲【臨場首發覆核 2026-12-05 21:31 HKT】官方名單顯示RB萊比錫前場主力如期出戰：尼干古(Christopher Nkunku)、盧沙(Antonio Nusa)、高路達(Brajan Gruda)及羅慕路(Rômulo)領銜，奧賓(Willi Orbán)與艾斯迪維(Maxime Estève)鎮守中路，僅缺基奧(Marc Guiu)及奧達奧高(Assan Ouédraogo)；緬恩斯缺高亞(Dominik Kohr)及施拿斯(Silas)，由碧加(Sheraldo Becker)拍迪亞茨(Phillip Tietz)攻堅。臨場由-1退至-0.5/-1 @ 1.84(主勝1.44→1.54，反映週中德國盃120分鐘消耗)，惟陣容無意外且原-1@1.84仍具正期望值(約+12%)，維持持有1.0注。",
       "settlement_note": null,
-      "updated_at": "2026-12-04 18:35 HKT",
+      "updated_at": "2026-12-05 21:31 HKT",
       "model": "Gemini"
     },
     {
@@ -5214,7 +5214,9 @@
         "leading tag '【70/30泊松＋主場ATS 5戰全勝＋Rule5過關】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
         "'Elo' -> '勝率模型'",
-        "'泊松' -> '根據預測模型'"
+        "'馬會' -> ''",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
       ]
     },
     {
