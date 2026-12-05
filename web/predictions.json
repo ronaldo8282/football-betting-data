@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-06 03:32 HKT",
+  "last_updated": "2026-12-06 05:13 HKT",
   "date_range": "2026-11-17 to 2026-12-07",
   "month": "2026-12",
   "months": [
@@ -1529,18 +1529,18 @@
       "month": "2026-12",
       "stats": {
         "total_bets": 15,
-        "settled": 6,
-        "pending": 9,
-        "wins": 2,
+        "settled": 10,
+        "pending": 5,
+        "wins": 3,
         "pushes": 0,
-        "losses": 3,
-        "hit_rate_pct": 33.33,
+        "losses": 6,
+        "hit_rate_pct": 30.0,
         "total_stake_units": 14.0,
-        "settled_stake_units": 6.0,
-        "pending_stake_units": 8.0,
-        "net_profit_units": -1.05,
-        "roi_all_pct": -7.5,
-        "roi_settled_pct": -17.5,
+        "settled_stake_units": 9.0,
+        "pending_stake_units": 5.0,
+        "net_profit_units": -2.575,
+        "roi_all_pct": -18.39,
+        "roi_settled_pct": -28.61,
         "by_confidence": {
           "4_star": {
             "bets": 0,
@@ -1554,22 +1554,22 @@
           },
           "3_star": {
             "bets": 15,
-            "settled": 6,
-            "wins": 2,
-            "hit_rate_pct": 33.33,
+            "settled": 10,
+            "wins": 3,
+            "hit_rate_pct": 30.0,
             "stake_units": 14.0,
-            "settled_stake_units": 6.0,
-            "net_profit_units": -1.05,
-            "roi_settled_pct": -17.5
+            "settled_stake_units": 9.0,
+            "net_profit_units": -2.575,
+            "roi_settled_pct": -28.61
           }
         },
         "by_league": {
           "英格蘭超級聯賽": {
             "bets": 9,
-            "settled": 5,
-            "wins": 2,
+            "settled": 8,
+            "wins": 3,
             "stake_units": 8.0,
-            "net_profit_units": -0.05
+            "net_profit_units": -0.575
           },
           "意大利甲組聯賽": {
             "bets": 2,
@@ -1580,10 +1580,10 @@
           },
           "德國甲組聯賽": {
             "bets": 2,
-            "settled": 0,
+            "settled": 1,
             "wins": 0,
             "stake_units": 2.0,
-            "net_profit_units": 0.0
+            "net_profit_units": -1.0
           },
           "西班牙甲組聯賽": {
             "bets": 1,
@@ -1628,10 +1628,10 @@
           {
             "date": "2026-12-05",
             "bets": 5,
-            "settled": 1,
+            "settled": 5,
             "stake_units": 4.0,
-            "net_profit_units": -1.0,
-            "cumulative_profit_units": -1.05
+            "net_profit_units": -2.525,
+            "cumulative_profit_units": -2.575
           },
           {
             "date": "2026-12-06",
@@ -1639,7 +1639,7 @@
             "settled": 0,
             "stake_units": 3.0,
             "net_profit_units": 0,
-            "cumulative_profit_units": -1.05
+            "cumulative_profit_units": -2.575
           },
           {
             "date": "2026-12-07",
@@ -1647,7 +1647,7 @@
             "settled": 0,
             "stake_units": 2.0,
             "net_profit_units": 0,
-            "cumulative_profit_units": -1.05
+            "cumulative_profit_units": -2.575
           }
         ]
       },
@@ -1852,14 +1852,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "1-3",
+          "result": "輸",
+          "profit_units": -1.0,
+          "status": "settled",
           "reasoning": "【70/30泊松＋主場ATS 5戰全勝＋Rule5過關】泊松λ=(3.64,0.94)不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；Elo 1846 vs 1703(+65主場=+208)吻合-1盤。\n💲💲💲【臨場首發覆核 2026-12-05 21:31 HKT】官方名單顯示RB萊比錫前場主力如期出戰：尼干古(Christopher Nkunku)、盧沙(Antonio Nusa)、高路達(Brajan Gruda)及羅慕路(Rômulo)領銜，奧賓(Willi Orbán)與艾斯迪維(Maxime Estève)鎮守中路，僅缺基奧(Marc Guiu)及奧達奧高(Assan Ouédraogo)；緬恩斯缺高亞(Dominik Kohr)及施拿斯(Silas)，由碧加(Sheraldo Becker)拍迪亞茨(Phillip Tietz)攻堅。馬會臨場由-1退至-0.5/-1 @ 1.84(主勝1.44→1.54，反映週中德國盃120分鐘消耗)，惟陣容無意外且原-1@1.84仍具正EV(約+12%)，維持持有1.0注。",
           "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=3.64,0.94不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；勝率模型 1846 vs 1703(+65主場=+208)吻合-1盤。\n💲💲💲【臨場首發覆核 2026-12-05 21:31 HKT】官方名單顯示RB萊比錫前場主力如期出戰：尼干古(Christopher Nkunku)、盧沙(Antonio Nusa)、高路達(Brajan Gruda)及羅慕路(Rômulo)領銜，奧賓(Willi Orbán)與艾斯迪維(Maxime Estève)鎮守中路，僅缺基奧(Marc Guiu)及奧達奧高(Assan Ouédraogo)；緬恩斯缺高亞(Dominik Kohr)及施拿斯(Silas)，由碧加(Sheraldo Becker)拍迪亞茨(Phillip Tietz)攻堅。臨場由-1退至-0.5/-1 @ 1.84(主勝1.44→1.54，反映週中德國盃120分鐘消耗)，惟陣容無意外且原-1@1.84仍具正期望值(約+12%)，維持持有1.0注。",
-          "settlement_note": null,
-          "updated_at": "2026-12-05 21:31 HKT",
+          "settlement_note": "RB萊比錫主場1-3爆冷負緬恩斯（迪亞茨3分鐘先拔頭籌，列斯10分鐘扳平，李在成83分鐘及芬克格拉菲85分鐘烏龍鎖定勝局），受週中德國盃120分鐘消耗影響，讓-1全輸（-1.0單位）。",
+          "updated_at": "2026-12-06 05:13 HKT",
           "model": "Gemini"
         },
         {
@@ -1882,14 +1882,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "2-1",
+          "result": "輸半",
+          "profit_units": -0.5,
+          "status": "settled",
           "reasoning": "【70/30泊松＋主客防線反差】泊松λ=(2.59,0.83)，EV+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。Elo 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：列斯聯強陣出擊，原本停賽或傷疑的保高(Jayden Bogle)及古蒙臣(Gabriel Gudmundsson)齊齊正選，配卡維特-利雲(Dominic Calvert-Lewin)及田中碧(Ao Tanaka)；葉士域治前田大然(Daizen Maeda)先列後備。馬會臨場列斯聯-1/-1.5由2.02急跌至1.89(主勝1.38→1.30)，初盤鎖定高CLV，維持持有1.0注。",
           "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.59,0.83期望值+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。勝率模型 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：列斯聯強陣出擊，原本停賽或傷疑的保高(Jayden Bogle)及古蒙臣(Gabriel Gudmundsson)齊齊正選，配卡維特-利雲(Dominic Calvert-Lewin)及田中碧(Ao Tanaka)；葉士域治前田大然(Daizen Maeda)先列後備。臨場列斯聯-1/-1.5由2.02急跌至1.89(主勝1.38→1.30)，初盤鎖定高CLV，維持持有1.0注。",
-          "settlement_note": null,
-          "updated_at": "2026-12-05 22:36 HKT",
+          "settlement_note": "列斯聯主場2-1險勝葉士域治（卡維特-利雲4分鐘閃電破門、費倫天奴68分鐘扳平、卡維特-利雲90+1分鐘絕殺），僅淨勝1球，讓-1/-1.5輸半（-0.5單位）。",
+          "updated_at": "2026-12-06 05:13 HKT",
           "model": "Gemini"
         },
         {
@@ -1972,14 +1972,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 0.5,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "3-0",
+          "result": "輸",
+          "profit_units": -0.5,
+          "status": "settled",
           "reasoning": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(EV+16.5%)，客場GA僅0.83(ATS 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。\n💲💲💲【臨場首發覆核 2026-12-05 19:25 HKT】官方Starting XI已公佈：利物浦強陣出擊(輪換3人)，卡基斯(Miloš Kerkez)、麥阿里士打(Alexis Mac Allister)及巴高拉(Bradley Barcola)齊返正選，配伊薩(Alexander Isak)及域斯(Florian Wirtz)攻堅；車路士缺列斯·占士(Reece James)、祖奧·柏度(João Pedro)及拉克魯瓦(Maxence Lacroix)等，由巴利斯查(Marco Palestra)與艾卓邦(Josh Acheampong)守防線，韋碧克(Danny Welbeck)掛帥，科芬拿(Wesley Fofana)列後備。馬會臨場利物浦0/-0.5微升至1.77(原1.76)，隱含機率無跌，維持持有0.5注。",
           "reasoning_display": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(期望值+16.5%)，客場GA僅0.83(讓球往績 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。\n💲💲💲【臨場首發覆核 2026-12-05 19:25 HKT】官方Starting XI已公佈：利物浦強陣出擊(輪換3人)，卡基斯(Miloš Kerkez)、麥阿里士打(Alexis Mac Allister)及巴高拉(Bradley Barcola)齊返正選，配伊薩(Alexander Isak)及域斯(Florian Wirtz)攻堅；車路士缺列斯·占士(Reece James)、祖奧·柏度(João Pedro)及拉克魯瓦(Maxence Lacroix)等，由巴利斯查(Marco Palestra)與艾卓邦(Josh Acheampong)守防線，韋碧克(Danny Welbeck)掛帥，科芬拿(Wesley Fofana)列後備。臨場利物浦0/-0.5微升至1.77(原1.76)，隱含機率無跌，維持持有0.5注。",
-          "settlement_note": null,
-          "updated_at": "2026-12-05 19:25 HKT",
+          "settlement_note": "車路士主場3-0大勝利物浦（卡些度17分鐘頭槌先開紀錄；利物浦巴高拉60分鐘兩黃一紅被逐；伊美加82分鐘、艾斯迪華奧87分鐘建功），利物浦0/-0.5全輸（-0.5單位）。",
+          "updated_at": "2026-12-06 05:13 HKT",
           "model": "Gemini"
         },
         {
@@ -2002,14 +2002,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 0.5,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "0-2",
+          "result": "贏",
+          "profit_units": 0.475,
+          "status": "settled",
           "reasoning": "侯城+1/+1.5作客ATS 4W-1P-1HL強但Elo落後302分且非+1.5深盤，2.5細2.20待觀察雙方進攻xG，觀望。\n🔥【英超實驗 Top 3 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(74/100分，第3名)納入實驗落注0.5注：侯城+1/+1.5 @ 1.95(EV+37.6%，不敗率77.0%)，今季作客ATS 4W-1P-1HL-0L未嘗全輸盤且近3輪不敗。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：侯城排5-4-1死守陣式，貝路美(Mohamed Belloumi)及麥般尼(Oli McBurnie)列後備，由曹(Mohamed-Ali Cho)單箭頭；般尼茅夫伊雲尼爾遜(Evanilson)與古華特(Justin Kluivert)正選。馬會侯城+1/+1.5升至2.07(隱含機率微跌2.5%，未觸5%門檻)，+1.25容錯仍具正EV，維持持有0.5注。",
           "reasoning_display": "侯城+1/+1.5作客讓球往績 4W-1P-1HL強但勝率模型落後302分且非+1.5深盤，2.5細2.20待觀察雙方進攻預期入球，觀望。\n🔥【英超實驗 Top 3 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(74/100分，第3名)納入實驗落注0.5注：侯城+1/+1.5 @ 1.95(期望值+37.6%，不敗率77.0%)，今季作客讓球往績 4W-1P-1HL-0L未嘗全輸盤且近3輪不敗。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：侯城排5-4-1死守陣式，貝路美(Mohamed Belloumi)及麥般尼(Oli McBurnie)列後備，由曹(Mohamed-Ali Cho)單箭頭；般尼茅夫伊雲尼爾遜(Evanilson)與古華特(Justin Kluivert)正選。侯城+1/+1.5升至2.07(隱含機率微跌2.5%，未觸5%門檻)，+1.25容錯仍具正期望值，維持持有0.5注。",
-          "settlement_note": null,
-          "updated_at": "2026-12-05 22:36 HKT",
+          "settlement_note": "侯城作客2-0爆冷擊敗般尼茅夫（古拿-杜亞夫29分鐘射入、貝路美67分鐘後備建功），受讓+1/+1.5輕鬆全贏（+0.475單位）。",
+          "updated_at": "2026-12-06 05:13 HKT",
           "model": "Gemini"
         },
         {
@@ -2107,18 +2107,18 @@
   ],
   "stats": {
     "total_bets": 59,
-    "settled": 50,
-    "pending": 9,
-    "wins": 22,
+    "settled": 54,
+    "pending": 5,
+    "wins": 23,
     "pushes": 2,
-    "losses": 24,
-    "hit_rate_pct": 44.0,
+    "losses": 27,
+    "hit_rate_pct": 42.59,
     "total_stake_units": 64.0,
-    "settled_stake_units": 56.0,
-    "pending_stake_units": 8.0,
-    "net_profit_units": -1.1025,
-    "roi_all_pct": -1.72,
-    "roi_settled_pct": -1.97,
+    "settled_stake_units": 59.0,
+    "pending_stake_units": 5.0,
+    "net_profit_units": -2.6275,
+    "roi_all_pct": -4.11,
+    "roi_settled_pct": -4.45,
     "by_confidence": {
       "4_star": {
         "bets": 12,
@@ -2132,13 +2132,13 @@
       },
       "3_star": {
         "bets": 47,
-        "settled": 38,
-        "wins": 15,
-        "hit_rate_pct": 39.47,
+        "settled": 42,
+        "wins": 16,
+        "hit_rate_pct": 38.1,
         "stake_units": 46.0,
-        "settled_stake_units": 38.0,
-        "net_profit_units": -4.89,
-        "roi_settled_pct": -12.87
+        "settled_stake_units": 41.0,
+        "net_profit_units": -6.415,
+        "roi_settled_pct": -15.65
       }
     },
     "by_league": {
@@ -2151,10 +2151,10 @@
       },
       "英格蘭超級聯賽": {
         "bets": 19,
-        "settled": 15,
-        "wins": 7,
+        "settled": 18,
+        "wins": 8,
         "stake_units": 20.0,
-        "net_profit_units": 0.455
+        "net_profit_units": -0.07
       },
       "西班牙甲組聯賽": {
         "bets": 6,
@@ -2165,10 +2165,10 @@
       },
       "德國甲組聯賽": {
         "bets": 8,
-        "settled": 6,
+        "settled": 7,
         "wins": 3,
         "stake_units": 9.0,
-        "net_profit_units": -0.62
+        "net_profit_units": -1.62
       },
       "法國甲組聯賽": {
         "bets": 4,
@@ -2323,10 +2323,10 @@
       {
         "date": "2026-12-05",
         "bets": 5,
-        "settled": 1,
+        "settled": 5,
         "stake_units": 4.0,
-        "net_profit_units": -1.0,
-        "cumulative_profit_units": -1.1025
+        "net_profit_units": -2.525,
+        "cumulative_profit_units": -2.6275
       },
       {
         "date": "2026-12-06",
@@ -2334,7 +2334,7 @@
         "settled": 0,
         "stake_units": 3.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": -1.1025
+        "cumulative_profit_units": -2.6275
       },
       {
         "date": "2026-12-07",
@@ -2342,7 +2342,7 @@
         "settled": 0,
         "stake_units": 2.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": -1.1025
+        "cumulative_profit_units": -2.6275
       }
     ]
   },
@@ -3867,14 +3867,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "1-3",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "【70/30泊松＋主場ATS 5戰全勝＋Rule5過關】泊松λ=(3.64,0.94)不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；Elo 1846 vs 1703(+65主場=+208)吻合-1盤。\n💲💲💲【臨場首發覆核 2026-12-05 21:31 HKT】官方名單顯示RB萊比錫前場主力如期出戰：尼干古(Christopher Nkunku)、盧沙(Antonio Nusa)、高路達(Brajan Gruda)及羅慕路(Rômulo)領銜，奧賓(Willi Orbán)與艾斯迪維(Maxime Estève)鎮守中路，僅缺基奧(Marc Guiu)及奧達奧高(Assan Ouédraogo)；緬恩斯缺高亞(Dominik Kohr)及施拿斯(Silas)，由碧加(Sheraldo Becker)拍迪亞茨(Phillip Tietz)攻堅。馬會臨場由-1退至-0.5/-1 @ 1.84(主勝1.44→1.54，反映週中德國盃120分鐘消耗)，惟陣容無意外且原-1@1.84仍具正EV(約+12%)，維持持有1.0注。",
       "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=3.64,0.94不敗率85.3%，受Rule3煞車制封頂3星。萊比錫主場GA僅0.40(<=1.2)；緬恩斯作客GA2.00；勝率模型 1846 vs 1703(+65主場=+208)吻合-1盤。\n💲💲💲【臨場首發覆核 2026-12-05 21:31 HKT】官方名單顯示RB萊比錫前場主力如期出戰：尼干古(Christopher Nkunku)、盧沙(Antonio Nusa)、高路達(Brajan Gruda)及羅慕路(Rômulo)領銜，奧賓(Willi Orbán)與艾斯迪維(Maxime Estève)鎮守中路，僅缺基奧(Marc Guiu)及奧達奧高(Assan Ouédraogo)；緬恩斯缺高亞(Dominik Kohr)及施拿斯(Silas)，由碧加(Sheraldo Becker)拍迪亞茨(Phillip Tietz)攻堅。臨場由-1退至-0.5/-1 @ 1.84(主勝1.44→1.54，反映週中德國盃120分鐘消耗)，惟陣容無意外且原-1@1.84仍具正期望值(約+12%)，維持持有1.0注。",
-      "settlement_note": null,
-      "updated_at": "2026-12-05 21:31 HKT",
+      "settlement_note": "RB萊比錫主場1-3爆冷負緬恩斯（迪亞茨3分鐘先拔頭籌，列斯10分鐘扳平，李在成83分鐘及芬克格拉菲85分鐘烏龍鎖定勝局），受週中德國盃120分鐘消耗影響，讓-1全輸（-1.0單位）。",
+      "updated_at": "2026-12-06 05:13 HKT",
       "model": "Gemini"
     },
     {
@@ -3897,14 +3897,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-1",
+      "result": "輸半",
+      "profit_units": -0.5,
+      "status": "settled",
       "reasoning": "【70/30泊松＋主客防線反差】泊松λ=(2.59,0.83)，EV+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。Elo 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：列斯聯強陣出擊，原本停賽或傷疑的保高(Jayden Bogle)及古蒙臣(Gabriel Gudmundsson)齊齊正選，配卡維特-利雲(Dominic Calvert-Lewin)及田中碧(Ao Tanaka)；葉士域治前田大然(Daizen Maeda)先列後備。馬會臨場列斯聯-1/-1.5由2.02急跌至1.89(主勝1.38→1.30)，初盤鎖定高CLV，維持持有1.0注。",
       "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.59,0.83期望值+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。勝率模型 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：列斯聯強陣出擊，原本停賽或傷疑的保高(Jayden Bogle)及古蒙臣(Gabriel Gudmundsson)齊齊正選，配卡維特-利雲(Dominic Calvert-Lewin)及田中碧(Ao Tanaka)；葉士域治前田大然(Daizen Maeda)先列後備。臨場列斯聯-1/-1.5由2.02急跌至1.89(主勝1.38→1.30)，初盤鎖定高CLV，維持持有1.0注。",
-      "settlement_note": null,
-      "updated_at": "2026-12-05 22:36 HKT",
+      "settlement_note": "列斯聯主場2-1險勝葉士域治（卡維特-利雲4分鐘閃電破門、費倫天奴68分鐘扳平、卡維特-利雲90+1分鐘絕殺），僅淨勝1球，讓-1/-1.5輸半（-0.5單位）。",
+      "updated_at": "2026-12-06 05:13 HKT",
       "model": "Gemini"
     },
     {
@@ -3987,14 +3987,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 0.5,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "3-0",
+      "result": "輸",
+      "profit_units": -0.5,
+      "status": "settled",
       "reasoning": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(EV+16.5%)，客場GA僅0.83(ATS 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。\n💲💲💲【臨場首發覆核 2026-12-05 19:25 HKT】官方Starting XI已公佈：利物浦強陣出擊(輪換3人)，卡基斯(Miloš Kerkez)、麥阿里士打(Alexis Mac Allister)及巴高拉(Bradley Barcola)齊返正選，配伊薩(Alexander Isak)及域斯(Florian Wirtz)攻堅；車路士缺列斯·占士(Reece James)、祖奧·柏度(João Pedro)及拉克魯瓦(Maxence Lacroix)等，由巴利斯查(Marco Palestra)與艾卓邦(Josh Acheampong)守防線，韋碧克(Danny Welbeck)掛帥，科芬拿(Wesley Fofana)列後備。馬會臨場利物浦0/-0.5微升至1.77(原1.76)，隱含機率無跌，維持持有0.5注。",
       "reasoning_display": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(期望值+16.5%)，客場GA僅0.83(讓球往績 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。\n💲💲💲【臨場首發覆核 2026-12-05 19:25 HKT】官方Starting XI已公佈：利物浦強陣出擊(輪換3人)，卡基斯(Miloš Kerkez)、麥阿里士打(Alexis Mac Allister)及巴高拉(Bradley Barcola)齊返正選，配伊薩(Alexander Isak)及域斯(Florian Wirtz)攻堅；車路士缺列斯·占士(Reece James)、祖奧·柏度(João Pedro)及拉克魯瓦(Maxence Lacroix)等，由巴利斯查(Marco Palestra)與艾卓邦(Josh Acheampong)守防線，韋碧克(Danny Welbeck)掛帥，科芬拿(Wesley Fofana)列後備。臨場利物浦0/-0.5微升至1.77(原1.76)，隱含機率無跌，維持持有0.5注。",
-      "settlement_note": null,
-      "updated_at": "2026-12-05 19:25 HKT",
+      "settlement_note": "車路士主場3-0大勝利物浦（卡些度17分鐘頭槌先開紀錄；利物浦巴高拉60分鐘兩黃一紅被逐；伊美加82分鐘、艾斯迪華奧87分鐘建功），利物浦0/-0.5全輸（-0.5單位）。",
+      "updated_at": "2026-12-06 05:13 HKT",
       "model": "Gemini"
     },
     {
@@ -4017,14 +4017,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 0.5,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "0-2",
+      "result": "贏",
+      "profit_units": 0.475,
+      "status": "settled",
       "reasoning": "侯城+1/+1.5作客ATS 4W-1P-1HL強但Elo落後302分且非+1.5深盤，2.5細2.20待觀察雙方進攻xG，觀望。\n🔥【英超實驗 Top 3 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(74/100分，第3名)納入實驗落注0.5注：侯城+1/+1.5 @ 1.95(EV+37.6%，不敗率77.0%)，今季作客ATS 4W-1P-1HL-0L未嘗全輸盤且近3輪不敗。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：侯城排5-4-1死守陣式，貝路美(Mohamed Belloumi)及麥般尼(Oli McBurnie)列後備，由曹(Mohamed-Ali Cho)單箭頭；般尼茅夫伊雲尼爾遜(Evanilson)與古華特(Justin Kluivert)正選。馬會侯城+1/+1.5升至2.07(隱含機率微跌2.5%，未觸5%門檻)，+1.25容錯仍具正EV，維持持有0.5注。",
       "reasoning_display": "侯城+1/+1.5作客讓球往績 4W-1P-1HL強但勝率模型落後302分且非+1.5深盤，2.5細2.20待觀察雙方進攻預期入球，觀望。\n🔥【英超實驗 Top 3 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(74/100分，第3名)納入實驗落注0.5注：侯城+1/+1.5 @ 1.95(期望值+37.6%，不敗率77.0%)，今季作客讓球往績 4W-1P-1HL-0L未嘗全輸盤且近3輪不敗。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：侯城排5-4-1死守陣式，貝路美(Mohamed Belloumi)及麥般尼(Oli McBurnie)列後備，由曹(Mohamed-Ali Cho)單箭頭；般尼茅夫伊雲尼爾遜(Evanilson)與古華特(Justin Kluivert)正選。侯城+1/+1.5升至2.07(隱含機率微跌2.5%，未觸5%門檻)，+1.25容錯仍具正期望值，維持持有0.5注。",
-      "settlement_note": null,
-      "updated_at": "2026-12-05 22:36 HKT",
+      "settlement_note": "侯城作客2-0爆冷擊敗般尼茅夫（古拿-杜亞夫29分鐘射入、貝路美67分鐘後備建功），受讓+1/+1.5輕鬆全贏（+0.475單位）。",
+      "updated_at": "2026-12-06 05:13 HKT",
       "model": "Gemini"
     },
     {
@@ -4786,7 +4786,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 36 of 50 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 40 of 54 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
