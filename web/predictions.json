@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-05 03:10 HKT",
+  "last_updated": "2026-12-05 11:25 HKT",
   "date_range": "2026-11-17 to 2026-12-06",
   "month": "2026-12",
   "months": [
@@ -1528,18 +1528,18 @@
     {
       "month": "2026-12",
       "stats": {
-        "total_bets": 10,
+        "total_bets": 12,
         "settled": 5,
-        "pending": 5,
+        "pending": 7,
         "wins": 2,
         "pushes": 0,
         "losses": 2,
         "hit_rate_pct": 40.0,
-        "total_stake_units": 10.0,
+        "total_stake_units": 11.0,
         "settled_stake_units": 5.0,
-        "pending_stake_units": 5.0,
+        "pending_stake_units": 6.0,
         "net_profit_units": -0.05,
-        "roi_all_pct": -0.5,
+        "roi_all_pct": -0.45,
         "roi_settled_pct": -1.0,
         "by_confidence": {
           "4_star": {
@@ -1553,11 +1553,11 @@
             "roi_settled_pct": null
           },
           "3_star": {
-            "bets": 10,
+            "bets": 12,
             "settled": 5,
             "wins": 2,
             "hit_rate_pct": 40.0,
-            "stake_units": 10.0,
+            "stake_units": 11.0,
             "settled_stake_units": 5.0,
             "net_profit_units": -0.05,
             "roi_settled_pct": -1.0
@@ -1565,10 +1565,10 @@
         },
         "by_league": {
           "英格蘭超級聯賽": {
-            "bets": 6,
+            "bets": 8,
             "settled": 5,
             "wins": 2,
-            "stake_units": 6.0,
+            "stake_units": 7.0,
             "net_profit_units": -0.05
           },
           "意大利甲組聯賽": {
@@ -1620,9 +1620,9 @@
           },
           {
             "date": "2026-12-05",
-            "bets": 3,
+            "bets": 5,
             "settled": 0,
-            "stake_units": 3.0,
+            "stake_units": 4.0,
             "net_profit_units": 0,
             "cumulative_profit_units": -0.05
           },
@@ -1936,21 +1936,81 @@
           "settlement_note": null,
           "updated_at": "2026-12-04 18:35 HKT",
           "model": "Gemini"
+        },
+        {
+          "id": "2026-12-05-121",
+          "sheet_row": 121,
+          "date": "2026-12-05",
+          "kickoff_hkt": "20:30",
+          "league": "英格蘭超級聯賽 第14輪 (FB9950)",
+          "league_group": "英格蘭超級聯賽",
+          "home": "車路士",
+          "away": "利物浦",
+          "fixture": "車路士 vs 利物浦",
+          "pick": "利物浦",
+          "market": "asian_handicap",
+          "handicap": "0/-0.5",
+          "handicap_raw": "0/-0.5",
+          "odds": 1.76,
+          "implied_probability_pct": 53.39,
+          "assessed_probability_pct": 61.0,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 0.5,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(EV+16.5%)，客場GA僅0.83(ATS 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。",
+          "reasoning_display": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(期望值+16.5%)，客場GA僅0.83(讓球往績 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。",
+          "settlement_note": null,
+          "updated_at": "2026-12-05 11:25 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-05-130",
+          "sheet_row": 130,
+          "date": "2026-12-05",
+          "kickoff_hkt": "23:00",
+          "league": "英格蘭超級聯賽 第14輪 (FB0110)",
+          "league_group": "英格蘭超級聯賽",
+          "home": "般尼茅夫",
+          "away": "侯城",
+          "fixture": "般尼茅夫 vs 侯城",
+          "pick": "侯城",
+          "market": "asian_handicap",
+          "handicap": "+1/+1.5",
+          "handicap_raw": "+1/+1.5",
+          "odds": 1.95,
+          "implied_probability_pct": 48.3,
+          "assessed_probability_pct": 63.5,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 0.5,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "侯城+1/+1.5作客ATS 4W-1P-1HL強但Elo落後302分且非+1.5深盤，2.5細2.20待觀察雙方進攻xG，觀望。\n🔥【英超實驗 Top 3 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(74/100分，第3名)納入實驗落注0.5注：侯城+1/+1.5 @ 1.95(EV+37.6%，不敗率77.0%)，今季作客ATS 4W-1P-1HL-0L未嘗全輸盤且近3輪不敗。",
+          "reasoning_display": "侯城+1/+1.5作客讓球往績 4W-1P-1HL強但勝率模型落後302分且非+1.5深盤，2.5細2.20待觀察雙方進攻預期入球，觀望。\n🔥【英超實驗 Top 3 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(74/100分，第3名)納入實驗落注0.5注：侯城+1/+1.5 @ 1.95(期望值+37.6%，不敗率77.0%)，今季作客讓球往績 4W-1P-1HL-0L未嘗全輸盤且近3輪不敗。",
+          "settlement_note": null,
+          "updated_at": "2026-12-05 11:25 HKT",
+          "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 54,
+    "total_bets": 56,
     "settled": 49,
-    "pending": 5,
+    "pending": 7,
     "wins": 22,
     "pushes": 2,
     "losses": 23,
     "hit_rate_pct": 44.9,
-    "total_stake_units": 60.0,
+    "total_stake_units": 61.0,
     "settled_stake_units": 55.0,
-    "pending_stake_units": 5.0,
+    "pending_stake_units": 6.0,
     "net_profit_units": -0.1025,
     "roi_all_pct": -0.17,
     "roi_settled_pct": -0.19,
@@ -1966,11 +2026,11 @@
         "roi_settled_pct": 21.04
       },
       "3_star": {
-        "bets": 42,
+        "bets": 44,
         "settled": 37,
         "wins": 15,
         "hit_rate_pct": 40.54,
-        "stake_units": 42.0,
+        "stake_units": 43.0,
         "settled_stake_units": 37.0,
         "net_profit_units": -3.89,
         "roi_settled_pct": -10.51
@@ -1985,10 +2045,10 @@
         "net_profit_units": 1.6025
       },
       "英格蘭超級聯賽": {
-        "bets": 16,
+        "bets": 18,
         "settled": 15,
         "wins": 7,
-        "stake_units": 18.0,
+        "stake_units": 19.0,
         "net_profit_units": 0.455
       },
       "西班牙甲組聯賽": {
@@ -2157,9 +2217,9 @@
       },
       {
         "date": "2026-12-05",
-        "bets": 3,
+        "bets": 5,
         "settled": 0,
-        "stake_units": 3.0,
+        "stake_units": 4.0,
         "net_profit_units": 0,
         "cumulative_profit_units": -0.1025
       },
@@ -3793,6 +3853,66 @@
       "settlement_note": null,
       "updated_at": "2026-12-04 18:35 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-12-05-121",
+      "sheet_row": 121,
+      "date": "2026-12-05",
+      "kickoff_hkt": "20:30",
+      "league": "英格蘭超級聯賽 第14輪 (FB9950)",
+      "league_group": "英格蘭超級聯賽",
+      "home": "車路士",
+      "away": "利物浦",
+      "fixture": "車路士 vs 利物浦",
+      "pick": "利物浦",
+      "market": "asian_handicap",
+      "handicap": "0/-0.5",
+      "handicap_raw": "0/-0.5",
+      "odds": 1.76,
+      "implied_probability_pct": 53.39,
+      "assessed_probability_pct": 61.0,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 0.5,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(EV+16.5%)，客場GA僅0.83(ATS 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。",
+      "reasoning_display": "Rule2排除平半盤常規出手；車路士缺列斯·占士(Reece James)等、利物浦停賽及傷缺5人，3.5大受卡些度客串防線變數影響，觀望。\n🔥【英超實驗 Top 2 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(76/100分，第2名)納入實驗落注0.5注：利物浦0/-0.5 @ 1.76(期望值+16.5%)，客場GA僅0.83(讓球往績 4W-2L)，車路士主場GA 2.00兼缺列斯·占士(Reece James)。",
+      "settlement_note": null,
+      "updated_at": "2026-12-05 11:25 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-05-130",
+      "sheet_row": 130,
+      "date": "2026-12-05",
+      "kickoff_hkt": "23:00",
+      "league": "英格蘭超級聯賽 第14輪 (FB0110)",
+      "league_group": "英格蘭超級聯賽",
+      "home": "般尼茅夫",
+      "away": "侯城",
+      "fixture": "般尼茅夫 vs 侯城",
+      "pick": "侯城",
+      "market": "asian_handicap",
+      "handicap": "+1/+1.5",
+      "handicap_raw": "+1/+1.5",
+      "odds": 1.95,
+      "implied_probability_pct": 48.3,
+      "assessed_probability_pct": 63.5,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 0.5,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "侯城+1/+1.5作客ATS 4W-1P-1HL強但Elo落後302分且非+1.5深盤，2.5細2.20待觀察雙方進攻xG，觀望。\n🔥【英超實驗 Top 3 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(74/100分，第3名)納入實驗落注0.5注：侯城+1/+1.5 @ 1.95(EV+37.6%，不敗率77.0%)，今季作客ATS 4W-1P-1HL-0L未嘗全輸盤且近3輪不敗。",
+      "reasoning_display": "侯城+1/+1.5作客讓球往績 4W-1P-1HL強但勝率模型落後302分且非+1.5深盤，2.5細2.20待觀察雙方進攻預期入球，觀望。\n🔥【英超實驗 Top 3 | 2026-12-05 11:25 HKT】按英超全輪信心排名法(74/100分，第3名)納入實驗落注0.5注：侯城+1/+1.5 @ 1.95(期望值+37.6%，不敗率77.0%)，今季作客讓球往績 4W-1P-1HL-0L未嘗全輸盤且近3輪不敗。",
+      "settlement_note": null,
+      "updated_at": "2026-12-05 11:25 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -4253,13 +4373,6 @@
     },
     {
       "date": "2026-12-05",
-      "fixture": "車路士 vs 利物浦",
-      "league": "英格蘭超級聯賽 第14輪 (FB9950)",
-      "sheet_row": 121,
-      "status": "觀望不計"
-    },
-    {
-      "date": "2026-12-05",
       "fixture": "桑坦德 vs 拉科魯尼亞",
       "league": "西班牙甲組聯賽 第15輪 (FB0037)",
       "sheet_row": 122,
@@ -4312,13 +4425,6 @@
       "fixture": "阿士東維拉 vs 水晶宮",
       "league": "英格蘭超級聯賽 第14輪 (FB0113)",
       "sheet_row": 129,
-      "status": "觀望不計"
-    },
-    {
-      "date": "2026-12-05",
-      "fixture": "般尼茅夫 vs 侯城",
-      "league": "英格蘭超級聯賽 第14輪 (FB0110)",
-      "sheet_row": 130,
       "status": "觀望不計"
     },
     {
@@ -4846,6 +4952,24 @@
         "leading tag '【Rule1受讓深盤＋歐聯前輪換】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
         "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2026-12-05-121",
+      "fixture": "車路士 vs 利物浦",
+      "changes": [
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2026-12-05-130",
+      "fixture": "般尼茅夫 vs 侯城",
+      "changes": [
+        "'Elo' -> '勝率模型'",
+        "'xG' -> '預期入球'",
         "'EV' -> '期望值'",
         "'ATS' -> '讓球往績'"
       ]
