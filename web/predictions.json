@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-05 22:36 HKT",
+  "last_updated": "2026-12-06 03:32 HKT",
   "date_range": "2026-11-17 to 2026-12-07",
   "month": "2026-12",
   "months": [
@@ -1916,10 +1916,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【Rule1受讓深盤＋主隊9人傷停】泊松λ=(1.89,0.69)，萊切+1.75不敗覆蓋60.1%(EV+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；Elo差+282僅值-1.25，-1.5/-2過深。",
-          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.89,0.69萊切+1.75不敗覆蓋60.1%(期望值+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；勝率模型差+282僅值-1.25，-1.5/-2過深。",
+          "reasoning": "【Rule1受讓深盤＋主隊9人傷停】泊松λ=(1.89,0.69)，萊切+1.75不敗覆蓋60.1%(EV+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；Elo差+282僅值-1.25，-1.5/-2過深。\n💲💲💲【臨場首發覆核 2026-12-06 03:32 HKT】官方Starting XI已公佈：拿玻里迪羅倫素(Giovanni Di Lorenzo)及安古沙(Frank Anguissa)復出正選，法華蘇利(Costantino Favasuli)配海倫(Rasmus Højlund)及諾亞·朗(Noa Lang)攻堅，惟凱文·迪布尼(Kevin De Bruyne)缺陣、保列坦奴(Matteo Politano)與拿利斯(David Neres)列後備；萊切古貝爾斯(Willem Geubbels)與馬利(Youssef Maleh)正選。馬會臨場萊切+1.5/+2由1.77急跌至1.69(拿玻里升至2.14)，初盤鎖定高CLV，維持持有1.0注。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.89,0.69萊切+1.75不敗覆蓋60.1%(期望值+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；勝率模型差+282僅值-1.25，-1.5/-2過深。\n💲💲💲【臨場首發覆核 2026-12-06 03:32 HKT】官方Starting XI已公佈：拿玻里迪羅倫素(Giovanni Di Lorenzo)及安古沙(Frank Anguissa)復出正選，法華蘇利(Costantino Favasuli)配海倫(Rasmus Højlund)及諾亞·朗(Noa Lang)攻堅，惟凱文·迪布尼(Kevin De Bruyne)缺陣、保列坦奴(Matteo Politano)與拿利斯(David Neres)列後備；萊切古貝爾斯(Willem Geubbels)與馬利(Youssef Maleh)正選。臨場萊切+1.5/+2由1.77急跌至1.69(拿玻里升至2.14)，初盤鎖定高CLV，維持持有1.0注。",
           "settlement_note": null,
-          "updated_at": "2026-12-04 18:35 HKT",
+          "updated_at": "2026-12-06 03:32 HKT",
           "model": "Gemini"
         },
         {
@@ -1946,10 +1946,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【Rule1受讓深盤＋歐聯前輪換】泊松λ=(2.33,0.53)，切爾達+2.25不敗68.5%(EV+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客ATS 2W-2HW-1P-1L。",
-          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.33,0.53切爾達+2.25不敗68.5%(期望值+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客讓球往績 2W-2HW-1P-1L。",
+          "reasoning": "【Rule1受讓深盤＋歐聯前輪換】泊松λ=(2.33,0.53)，切爾達+2.25不敗68.5%(EV+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客ATS 2W-2HW-1P-1L。\n💲💲💲【臨場首發覆核 2026-12-06 03:32 HKT】官方Starting XI已公佈：巴塞隆拿大規模輪換！耶馬爾(Lamine Yamal)及迪莊(Frenkie de Jong)傷缺，拉芬夏(Raphinha)、柏迪(Pedri)、巴爾德(Alejandro Balde)及奧莫(Dani Olmo)全數列後備，改派加比爾·捷西斯(Gabriel Jesus)、哥頓(Anthony Gordon)及艾迪耶美(Karim Adeyemi)掛帥；切爾達艾斯巴斯(Iago Aspas)後備待命。馬會臨場由+2/+2.5退至+2 @ 1.94，初盤+2/+2.5 @ 1.95極具CLV優勢，維持持有1.0注。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.33,0.53切爾達+2.25不敗68.5%(期望值+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客讓球往績 2W-2HW-1P-1L。\n💲💲💲【臨場首發覆核 2026-12-06 03:32 HKT】官方Starting XI已公佈：巴塞隆拿大規模輪換！耶馬爾(Lamine Yamal)及迪莊(Frenkie de Jong)傷缺，拉芬夏(Raphinha)、柏迪(Pedri)、巴爾德(Alejandro Balde)及奧莫(Dani Olmo)全數列後備，改派加比爾·捷西斯(Gabriel Jesus)、哥頓(Anthony Gordon)及艾迪耶美(Karim Adeyemi)掛帥；切爾達艾斯巴斯(Iago Aspas)後備待命。臨場由+2/+2.5退至+2 @ 1.94，初盤+2/+2.5 @ 1.95極具CLV優勢，維持持有1.0注。",
           "settlement_note": null,
-          "updated_at": "2026-12-04 18:35 HKT",
+          "updated_at": "2026-12-06 03:32 HKT",
           "model": "Gemini"
         },
         {
@@ -3931,10 +3931,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【Rule1受讓深盤＋主隊9人傷停】泊松λ=(1.89,0.69)，萊切+1.75不敗覆蓋60.1%(EV+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；Elo差+282僅值-1.25，-1.5/-2過深。",
-      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.89,0.69萊切+1.75不敗覆蓋60.1%(期望值+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；勝率模型差+282僅值-1.25，-1.5/-2過深。",
+      "reasoning": "【Rule1受讓深盤＋主隊9人傷停】泊松λ=(1.89,0.69)，萊切+1.75不敗覆蓋60.1%(EV+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；Elo差+282僅值-1.25，-1.5/-2過深。\n💲💲💲【臨場首發覆核 2026-12-06 03:32 HKT】官方Starting XI已公佈：拿玻里迪羅倫素(Giovanni Di Lorenzo)及安古沙(Frank Anguissa)復出正選，法華蘇利(Costantino Favasuli)配海倫(Rasmus Højlund)及諾亞·朗(Noa Lang)攻堅，惟凱文·迪布尼(Kevin De Bruyne)缺陣、保列坦奴(Matteo Politano)與拿利斯(David Neres)列後備；萊切古貝爾斯(Willem Geubbels)與馬利(Youssef Maleh)正選。馬會臨場萊切+1.5/+2由1.77急跌至1.69(拿玻里升至2.14)，初盤鎖定高CLV，維持持有1.0注。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.89,0.69萊切+1.75不敗覆蓋60.1%(期望值+16.5%)。拿玻里缺美列特(Alex Meret)、邦佐奴(Alessandro Buongiorno)、迪羅倫素(Giovanni Di Lorenzo)、盧保卡(Stanislav Lobotka)等9將；勝率模型差+282僅值-1.25，-1.5/-2過深。\n💲💲💲【臨場首發覆核 2026-12-06 03:32 HKT】官方Starting XI已公佈：拿玻里迪羅倫素(Giovanni Di Lorenzo)及安古沙(Frank Anguissa)復出正選，法華蘇利(Costantino Favasuli)配海倫(Rasmus Højlund)及諾亞·朗(Noa Lang)攻堅，惟凱文·迪布尼(Kevin De Bruyne)缺陣、保列坦奴(Matteo Politano)與拿利斯(David Neres)列後備；萊切古貝爾斯(Willem Geubbels)與馬利(Youssef Maleh)正選。臨場萊切+1.5/+2由1.77急跌至1.69(拿玻里升至2.14)，初盤鎖定高CLV，維持持有1.0注。",
       "settlement_note": null,
-      "updated_at": "2026-12-04 18:35 HKT",
+      "updated_at": "2026-12-06 03:32 HKT",
       "model": "Gemini"
     },
     {
@@ -3961,10 +3961,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【Rule1受讓深盤＋歐聯前輪換】泊松λ=(2.33,0.53)，切爾達+2.25不敗68.5%(EV+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客ATS 2W-2HW-1P-1L。",
-      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.33,0.53切爾達+2.25不敗68.5%(期望值+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客讓球往績 2W-2HW-1P-1L。",
+      "reasoning": "【Rule1受讓深盤＋歐聯前輪換】泊松λ=(2.33,0.53)，切爾達+2.25不敗68.5%(EV+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客ATS 2W-2HW-1P-1L。\n💲💲💲【臨場首發覆核 2026-12-06 03:32 HKT】官方Starting XI已公佈：巴塞隆拿大規模輪換！耶馬爾(Lamine Yamal)及迪莊(Frenkie de Jong)傷缺，拉芬夏(Raphinha)、柏迪(Pedri)、巴爾德(Alejandro Balde)及奧莫(Dani Olmo)全數列後備，改派加比爾·捷西斯(Gabriel Jesus)、哥頓(Anthony Gordon)及艾迪耶美(Karim Adeyemi)掛帥；切爾達艾斯巴斯(Iago Aspas)後備待命。馬會臨場由+2/+2.5退至+2 @ 1.94，初盤+2/+2.5 @ 1.95極具CLV優勢，維持持有1.0注。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.33,0.53切爾達+2.25不敗68.5%(期望值+22.6%，Rule3封頂3星)。巴塞主場GA1.29(>1.2)且下週二歐聯對曼城料輪換；切爾達作客讓球往績 2W-2HW-1P-1L。\n💲💲💲【臨場首發覆核 2026-12-06 03:32 HKT】官方Starting XI已公佈：巴塞隆拿大規模輪換！耶馬爾(Lamine Yamal)及迪莊(Frenkie de Jong)傷缺，拉芬夏(Raphinha)、柏迪(Pedri)、巴爾德(Alejandro Balde)及奧莫(Dani Olmo)全數列後備，改派加比爾·捷西斯(Gabriel Jesus)、哥頓(Anthony Gordon)及艾迪耶美(Karim Adeyemi)掛帥；切爾達艾斯巴斯(Iago Aspas)後備待命。臨場由+2/+2.5退至+2 @ 1.94，初盤+2/+2.5 @ 1.95極具CLV優勢，維持持有1.0注。",
       "settlement_note": null,
-      "updated_at": "2026-12-04 18:35 HKT",
+      "updated_at": "2026-12-06 03:32 HKT",
       "model": "Gemini"
     },
     {
@@ -5238,6 +5238,7 @@
         "leading tag '【Rule1受讓深盤＋主隊9人傷停】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
         "'Elo' -> '勝率模型'",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
@@ -5248,6 +5249,7 @@
       "changes": [
         "leading tag '【Rule1受讓深盤＋歐聯前輪換】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'",
         "'ATS' -> '讓球往績'"
