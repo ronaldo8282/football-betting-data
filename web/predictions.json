@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-06 18:15 HKT",
+  "last_updated": "2026-12-06 21:18 HKT",
   "date_range": "2026-11-17 to 2026-12-08",
   "month": "2026-12",
   "months": [
@@ -2044,10 +2044,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【Rule4封頂3星＋Rule6低xG檢核】泊松λ=(1.01,0.67)總入球1.69球，2.5細EV+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。",
-          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.01,0.67總入球1.69球，2.5細期望值+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。",
+          "reasoning": "【Rule4封頂3星＋Rule6低xG檢核】泊松λ=(1.01,0.67)總入球1.69球，2.5細EV+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。\n💲💲💲【臨場首發覆核 2026-12-06 21:18 HKT】官方Starting XI已公佈：富咸輪換3人加強中場硬度，伊禾比(Alex Iwobi)及祖舒·京治(Josh King)雙雙貶為後備，改派拿臣(Hugo Larsson)配貝治(Sander Berge)與查爾斯(Shea Charles)扼守中場，波比(Oscar Bobb)及安達臣(Joachim Andersen)續缺；愛華頓達哥夫斯基(James Tarkowski)停賽由堅尼(Michael Keane)拍班夫韋迪(Jarrad Branthwaite)，巴利(Thierno Barry)單箭頭。馬會臨場2.5球細企穩1.82(原1.82，隱含機率零下跌)，富咸進攻創造力進一步削弱，維持持有2.5細@1.82(1.0注)。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.01,0.67總入球1.69球，2.5細期望值+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。\n💲💲💲【臨場首發覆核 2026-12-06 21:18 HKT】官方Starting XI已公佈：富咸輪換3人加強中場硬度，伊禾比(Alex Iwobi)及祖舒·京治(Josh King)雙雙貶為後備，改派拿臣(Hugo Larsson)配貝治(Sander Berge)與查爾斯(Shea Charles)扼守中場，波比(Oscar Bobb)及安達臣(Joachim Andersen)續缺；愛華頓達哥夫斯基(James Tarkowski)停賽由堅尼(Michael Keane)拍班夫韋迪(Jarrad Branthwaite)，巴利(Thierno Barry)單箭頭。臨場2.5球細企穩1.82(原1.82，隱含機率零下跌)，富咸進攻創造力進一步削弱，維持持有2.5細@1.82(1.0注)。",
           "settlement_note": null,
-          "updated_at": "2026-12-05 18:20 HKT",
+          "updated_at": "2026-12-06 21:18 HKT",
           "model": "Gemini"
         },
         {
@@ -4127,10 +4127,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【Rule4封頂3星＋Rule6低xG檢核】泊松λ=(1.01,0.67)總入球1.69球，2.5細EV+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。",
-      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.01,0.67總入球1.69球，2.5細期望值+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。",
+      "reasoning": "【Rule4封頂3星＋Rule6低xG檢核】泊松λ=(1.01,0.67)總入球1.69球，2.5細EV+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。\n💲💲💲【臨場首發覆核 2026-12-06 21:18 HKT】官方Starting XI已公佈：富咸輪換3人加強中場硬度，伊禾比(Alex Iwobi)及祖舒·京治(Josh King)雙雙貶為後備，改派拿臣(Hugo Larsson)配貝治(Sander Berge)與查爾斯(Shea Charles)扼守中場，波比(Oscar Bobb)及安達臣(Joachim Andersen)續缺；愛華頓達哥夫斯基(James Tarkowski)停賽由堅尼(Michael Keane)拍班夫韋迪(Jarrad Branthwaite)，巴利(Thierno Barry)單箭頭。馬會臨場2.5球細企穩1.82(原1.82，隱含機率零下跌)，富咸進攻創造力進一步削弱，維持持有2.5細@1.82(1.0注)。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=1.01,0.67總入球1.69球，2.5細期望值+38.5%(Rule3封頂3星)。兩隊近10輪場均入球皆僅0.9球(GA1.00/0.83)，富咸近20場15場開細且缺波比(Oscar Bobb)。\n💲💲💲【臨場首發覆核 2026-12-06 21:18 HKT】官方Starting XI已公佈：富咸輪換3人加強中場硬度，伊禾比(Alex Iwobi)及祖舒·京治(Josh King)雙雙貶為後備，改派拿臣(Hugo Larsson)配貝治(Sander Berge)與查爾斯(Shea Charles)扼守中場，波比(Oscar Bobb)及安達臣(Joachim Andersen)續缺；愛華頓達哥夫斯基(James Tarkowski)停賽由堅尼(Michael Keane)拍班夫韋迪(Jarrad Branthwaite)，巴利(Thierno Barry)單箭頭。臨場2.5球細企穩1.82(原1.82，隱含機率零下跌)，富咸進攻創造力進一步削弱，維持持有2.5細@1.82(1.0注)。",
       "settlement_note": null,
-      "updated_at": "2026-12-05 18:20 HKT",
+      "updated_at": "2026-12-06 21:18 HKT",
       "model": "Gemini"
     },
     {
@@ -5424,6 +5424,7 @@
       "changes": [
         "leading tag '【Rule4封頂3星＋Rule6低xG檢核】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
