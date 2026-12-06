@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-06 21:18 HKT",
+  "last_updated": "2026-12-06 23:21 HKT",
   "date_range": "2026-11-17 to 2026-12-08",
   "month": "2026-12",
   "months": [
@@ -2074,10 +2074,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【70/30泊松＋雙邊高失球】泊松λ=(2.01,2.18)總入球4.20球，3.5大機率60.4%(EV+12.9%)。艾華斯堡主場GA1.80但ATS 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。",
-          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.01,2.18總入球4.20球，3.5大機率60.4%(期望值+12.9%)。艾華斯堡主場GA1.80但讓球往績 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。",
+          "reasoning": "【70/30泊松＋雙邊高失球】泊松λ=(2.01,2.18)總入球4.20球，3.5大機率60.4%(EV+12.9%)。艾華斯堡主場GA1.80但ATS 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。\n💲💲💲【臨場首發覆核 2026-12-06 23:21 HKT】官方Starting XI已公佈：艾華斯堡由阿斯蘭尼(Fisnik Asllani)夥拍舒尼巴查(Luca Schnellbacher)正選攻堅，陣式維持積極進攻；史特加落實陣容輪換，史迪拿(Angelo Stiller)先列後備，前線由安達夫(Deniz Undav)夥拍迪美路域(Ermedin Demirović)與富列治(Chris Führich)掛帥，火力依舊強勁，雙方對攻失球風險高。馬會臨場3.5球大盤維持1.87(細1.83，賠率企穩)，完全符合雙邊高失球與大球預期，維持持有3.5大@1.87(1.0注)。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.01,2.18總入球4.20球，3.5大機率60.4%(期望值+12.9%)。艾華斯堡主場GA1.80但讓球往績 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。\n💲💲💲【臨場首發覆核 2026-12-06 23:21 HKT】官方Starting XI已公佈：艾華斯堡由阿斯蘭尼(Fisnik Asllani)夥拍舒尼巴查(Luca Schnellbacher)正選攻堅，陣式維持積極進攻；史特加落實陣容輪換，史迪拿(Angelo Stiller)先列後備，前線由安達夫(Deniz Undav)夥拍迪美路域(Ermedin Demirović)與富列治(Chris Führich)掛帥，火力依舊強勁，雙方對攻失球風險高。臨場3.5球大盤維持1.87(細1.83，賠率企穩)，完全符合雙邊高失球與大球預期，維持持有3.5大@1.87(1.0注)。",
           "settlement_note": null,
-          "updated_at": "2026-12-05 18:20 HKT",
+          "updated_at": "2026-12-06 23:21 HKT",
           "model": "Gemini"
         },
         {
@@ -4157,10 +4157,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【70/30泊松＋雙邊高失球】泊松λ=(2.01,2.18)總入球4.20球，3.5大機率60.4%(EV+12.9%)。艾華斯堡主場GA1.80但ATS 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。",
-      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.01,2.18總入球4.20球，3.5大機率60.4%(期望值+12.9%)。艾華斯堡主場GA1.80但讓球往績 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。",
+      "reasoning": "【70/30泊松＋雙邊高失球】泊松λ=(2.01,2.18)總入球4.20球，3.5大機率60.4%(EV+12.9%)。艾華斯堡主場GA1.80但ATS 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。\n💲💲💲【臨場首發覆核 2026-12-06 23:21 HKT】官方Starting XI已公佈：艾華斯堡由阿斯蘭尼(Fisnik Asllani)夥拍舒尼巴查(Luca Schnellbacher)正選攻堅，陣式維持積極進攻；史特加落實陣容輪換，史迪拿(Angelo Stiller)先列後備，前線由安達夫(Deniz Undav)夥拍迪美路域(Ermedin Demirović)與富列治(Chris Führich)掛帥，火力依舊強勁，雙方對攻失球風險高。馬會臨場3.5球大盤維持1.87(細1.83，賠率企穩)，完全符合雙邊高失球與大球預期，維持持有3.5大@1.87(1.0注)。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.01,2.18總入球4.20球，3.5大機率60.4%(期望值+12.9%)。艾華斯堡主場GA1.80但讓球往績 4W-1L攻力足，史特加作客GA1.67且史迪拿(Angelo Stiller)料輪換。\n💲💲💲【臨場首發覆核 2026-12-06 23:21 HKT】官方Starting XI已公佈：艾華斯堡由阿斯蘭尼(Fisnik Asllani)夥拍舒尼巴查(Luca Schnellbacher)正選攻堅，陣式維持積極進攻；史特加落實陣容輪換，史迪拿(Angelo Stiller)先列後備，前線由安達夫(Deniz Undav)夥拍迪美路域(Ermedin Demirović)與富列治(Chris Führich)掛帥，火力依舊強勁，雙方對攻失球風險高。臨場3.5球大盤維持1.87(細1.83，賠率企穩)，完全符合雙邊高失球與大球預期，維持持有3.5大@1.87(1.0注)。",
       "settlement_note": null,
-      "updated_at": "2026-12-05 18:20 HKT",
+      "updated_at": "2026-12-06 23:21 HKT",
       "model": "Gemini"
     },
     {
@@ -5435,6 +5435,7 @@
       "changes": [
         "leading tag '【70/30泊松＋雙邊高失球】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'",
         "'ATS' -> '讓球往績'"
