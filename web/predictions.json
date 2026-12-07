@@ -3,8 +3,8 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-07 08:29 HKT",
-  "date_range": "2026-11-17 to 2026-12-08",
+  "last_updated": "2026-12-07 19:27 HKT",
+  "date_range": "2026-11-17 to 2026-12-09",
   "month": "2026-12",
   "months": [
     {
@@ -1528,36 +1528,36 @@
     {
       "month": "2026-12",
       "stats": {
-        "total_bets": 17,
+        "total_bets": 20,
         "settled": 15,
-        "pending": 2,
+        "pending": 5,
         "wins": 6,
         "pushes": 0,
         "losses": 8,
         "hit_rate_pct": 40.0,
-        "total_stake_units": 16.0,
+        "total_stake_units": 19.5,
         "settled_stake_units": 14.0,
-        "pending_stake_units": 2.0,
+        "pending_stake_units": 5.5,
         "net_profit_units": -1.825,
-        "roi_all_pct": -11.41,
+        "roi_all_pct": -9.36,
         "roi_settled_pct": -13.04,
         "by_confidence": {
           "4_star": {
-            "bets": 0,
+            "bets": 1,
             "settled": 0,
             "wins": 0,
             "hit_rate_pct": null,
-            "stake_units": 0,
+            "stake_units": 1.5,
             "settled_stake_units": 0,
             "net_profit_units": 0,
             "roi_settled_pct": null
           },
           "3_star": {
-            "bets": 17,
+            "bets": 19,
             "settled": 15,
             "wins": 6,
             "hit_rate_pct": 40.0,
-            "stake_units": 16.0,
+            "stake_units": 18.0,
             "settled_stake_units": 14.0,
             "net_profit_units": -1.825,
             "roi_settled_pct": -13.04
@@ -1598,6 +1598,13 @@
             "wins": 1,
             "stake_units": 1.0,
             "net_profit_units": 1.11
+          },
+          "歐洲聯賽冠軍盃": {
+            "bets": 3,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 3.5,
+            "net_profit_units": 0.0
           }
         },
         "daily": [
@@ -1654,6 +1661,14 @@
             "bets": 2,
             "settled": 0,
             "stake_units": 2.0,
+            "net_profit_units": 0,
+            "cumulative_profit_units": -1.825
+          },
+          {
+            "date": "2026-12-09",
+            "bets": 3,
+            "settled": 0,
+            "stake_units": 3.5,
             "net_profit_units": 0,
             "cumulative_profit_units": -1.825
           }
@@ -2169,41 +2184,131 @@
           "settlement_note": null,
           "updated_at": "2026-12-06 18:15 HKT",
           "model": "Gemini"
+        },
+        {
+          "id": "2026-12-09-159",
+          "sheet_row": 159,
+          "date": "2026-12-09",
+          "kickoff_hkt": "04:00",
+          "league": "歐洲聯賽冠軍盃 第6輪 (FB0249)",
+          "league_group": "歐洲聯賽冠軍盃",
+          "home": "羅馬",
+          "away": "士砵亭",
+          "fixture": "羅馬 vs 士砵亭",
+          "pick": "士砵亭",
+          "market": "asian_handicap",
+          "handicap": "+1/+1.5",
+          "handicap_raw": "+1/+1.5",
+          "odds": 1.81,
+          "implied_probability_pct": 52.0,
+          "assessed_probability_pct": 76.4,
+          "confidence": "4星",
+          "confidence_stars": 4,
+          "stake_units": 1.5,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【UCL Elo交叉驗證＋受讓深盤】羅馬Elo 1871(#18) vs 士砵亭Elo 1853(#21)，含主場Elo僅+83（1X2隱含49.4%/24.7%/25.9%，理論分差+0.39，贏2球+僅23.6%）。羅馬歐聯5分排25且剛負博洛尼亞，缺韋斯利(Wesley)及柏歷堅尼(Lorenzo Pellegrini)；士砵亭10分排9作客歐聯不敗。泊松λ=(1.55,1.15)，士砵亭+1/+1.5不全輸率76.4%(EV+28.9%)。",
+          "reasoning_display": "【根據預測模型】羅馬勝率模型 1871(#18) vs 士砵亭勝率模型 1853(#21)，含主場勝率模型僅+83（隱含49.4%/24.7%/25.9%，理論分差+0.39，贏2球+僅23.6%）。羅馬歐聯5分排25且剛負博洛尼亞，缺韋斯利(Wesley)及柏歷堅尼(Lorenzo Pellegrini)；士砵亭10分排9作客歐聯不敗。根據預測模型預期入球總數=1.55,1.15士砵亭+1/+1.5不全輸率76.4%(期望值+28.9%)。",
+          "settlement_note": null,
+          "updated_at": "2026-12-07 19:02 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-09-160",
+          "sheet_row": 160,
+          "date": "2026-12-09",
+          "kickoff_hkt": "04:00",
+          "league": "歐洲聯賽冠軍盃 第6輪 (FB0250)",
+          "league_group": "歐洲聯賽冠軍盃",
+          "home": "拿坡里",
+          "away": "布魯日",
+          "fixture": "拿坡里 vs 布魯日",
+          "pick": "布魯日",
+          "market": "asian_handicap",
+          "handicap": "+0.5/+1",
+          "handicap_raw": "+0.5/+1",
+          "odds": 1.95,
+          "implied_probability_pct": 48.3,
+          "assessed_probability_pct": 73.0,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【UCL Elo交叉驗證＋極端傷停危機】拿坡里Elo 1813(#38) vs 布魯日Elo 1812(#39)，含主場+66（1X2隱含46.6%/25.5%/27.8%，理論分差+0.31，贏2球+僅14.8%）。拿坡里11名一隊球員傷缺（含4大中堅邦佐奴Alessandro Buongiorno、比奧基馬Sam Beukema等及迪布尼Kevin De Bruyne），歐聯4分排28失13球；布魯日9分排13。泊松λ=(1.35,1.55)，EV+39.4%，依極端EV煞車封頂3星。",
+          "reasoning_display": "【根據預測模型】拿坡里勝率模型 1813(#38) vs 布魯日勝率模型 1812(#39)，含主場+66（隱含46.6%/25.5%/27.8%，理論分差+0.31，贏2球+僅14.8%）。拿坡里11名一隊球員傷缺（含4大中堅邦佐奴Alessandro Buongiorno、比奧基馬Sam Beukema等及迪布尼Kevin De Bruyne），歐聯4分排28失13球；布魯日9分排13。根據預測模型預期入球總數=1.35,1.55期望值+39.4%，依極端期望值煞車封頂3星。",
+          "settlement_note": null,
+          "updated_at": "2026-12-07 19:02 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-09-161",
+          "sheet_row": 161,
+          "date": "2026-12-09",
+          "kickoff_hkt": "04:00",
+          "league": "歐洲聯賽冠軍盃 第6輪 (FB0247)",
+          "league_group": "歐洲聯賽冠軍盃",
+          "home": "拜仁慕尼黑",
+          "away": "布拉格斯拉維亞",
+          "fixture": "拜仁慕尼黑 vs 布拉格斯拉維亞",
+          "pick": "布拉格斯拉維亞",
+          "market": "asian_handicap",
+          "handicap": "+2/+2.5",
+          "handicap_raw": "+2/+2.5",
+          "odds": 1.98,
+          "implied_probability_pct": 47.5,
+          "assessed_probability_pct": 64.7,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【UCL Elo交叉驗證＋核心傷停】拜仁Elo 2028(#3) vs 斯拉維亞Elo 1750(#63)，含主場+343（1X2隱含84.8%/6.0%/9.2%，理論分差+1.63）。拜仁缺哈利·簡尼(Harry Kane腳踝手術)、穆斯亞拿(Jamal Musiala)、紐亞(Manuel Neuer)、萊默(Konrad Laimer)等且德甲ATS僅4W-7L；修正泊松λ=(2.35,0.70)，贏2球+51.1%，斯拉維亞+2/+2.5 EV+29.4%。",
+          "reasoning_display": "【根據預測模型】拜仁勝率模型 2028(#3) vs 斯拉維亞勝率模型 1750(#63)，含主場+343（隱含84.8%/6.0%/9.2%，理論分差+1.63）。拜仁缺哈利·簡尼(Harry Kane腳踝手術)、穆斯亞拿(Jamal Musiala)、紐亞(Manuel Neuer)、萊默(Konrad Laimer)等且德甲讓球往績僅4W-7L；修正根據預測模型預期入球總數=2.35,0.70贏2球+51.1%，斯拉維亞+2/+2.5 期望值+29.4%。",
+          "settlement_note": null,
+          "updated_at": "2026-12-07 19:02 HKT",
+          "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 61,
+    "total_bets": 64,
     "settled": 59,
-    "pending": 2,
+    "pending": 5,
     "wins": 26,
     "pushes": 2,
     "losses": 29,
     "hit_rate_pct": 44.07,
-    "total_stake_units": 66.0,
+    "total_stake_units": 69.5,
     "settled_stake_units": 64.0,
-    "pending_stake_units": 2.0,
+    "pending_stake_units": 5.5,
     "net_profit_units": -1.8775,
-    "roi_all_pct": -2.84,
+    "roi_all_pct": -2.7,
     "roi_settled_pct": -2.93,
     "by_confidence": {
       "4_star": {
-        "bets": 12,
+        "bets": 13,
         "settled": 12,
         "wins": 7,
         "hit_rate_pct": 58.33,
-        "stake_units": 18.0,
+        "stake_units": 19.5,
         "settled_stake_units": 18.0,
         "net_profit_units": 3.7875,
         "roi_settled_pct": 21.04
       },
       "3_star": {
-        "bets": 49,
+        "bets": 51,
         "settled": 47,
         "wins": 19,
         "hit_rate_pct": 40.43,
-        "stake_units": 48.0,
+        "stake_units": 50.0,
         "settled_stake_units": 46.0,
         "net_profit_units": -5.665,
         "roi_settled_pct": -12.32
@@ -2265,6 +2370,13 @@
         "wins": 1,
         "stake_units": 3.5,
         "net_profit_units": -0.53
+      },
+      "歐洲聯賽冠軍盃": {
+        "bets": 3,
+        "settled": 0,
+        "wins": 0,
+        "stake_units": 3.5,
+        "net_profit_units": 0.0
       }
     },
     "daily": [
@@ -2417,6 +2529,14 @@
         "bets": 2,
         "settled": 0,
         "stake_units": 2.0,
+        "net_profit_units": 0,
+        "cumulative_profit_units": -1.8775
+      },
+      {
+        "date": "2026-12-09",
+        "bets": 3,
+        "settled": 0,
+        "stake_units": 3.5,
         "net_profit_units": 0,
         "cumulative_profit_units": -1.8775
       }
@@ -4252,6 +4372,96 @@
       "settlement_note": null,
       "updated_at": "2026-12-06 18:15 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-12-09-159",
+      "sheet_row": 159,
+      "date": "2026-12-09",
+      "kickoff_hkt": "04:00",
+      "league": "歐洲聯賽冠軍盃 第6輪 (FB0249)",
+      "league_group": "歐洲聯賽冠軍盃",
+      "home": "羅馬",
+      "away": "士砵亭",
+      "fixture": "羅馬 vs 士砵亭",
+      "pick": "士砵亭",
+      "market": "asian_handicap",
+      "handicap": "+1/+1.5",
+      "handicap_raw": "+1/+1.5",
+      "odds": 1.81,
+      "implied_probability_pct": 52.0,
+      "assessed_probability_pct": 76.4,
+      "confidence": "4星",
+      "confidence_stars": 4,
+      "stake_units": 1.5,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【UCL Elo交叉驗證＋受讓深盤】羅馬Elo 1871(#18) vs 士砵亭Elo 1853(#21)，含主場Elo僅+83（1X2隱含49.4%/24.7%/25.9%，理論分差+0.39，贏2球+僅23.6%）。羅馬歐聯5分排25且剛負博洛尼亞，缺韋斯利(Wesley)及柏歷堅尼(Lorenzo Pellegrini)；士砵亭10分排9作客歐聯不敗。泊松λ=(1.55,1.15)，士砵亭+1/+1.5不全輸率76.4%(EV+28.9%)。",
+      "reasoning_display": "【根據預測模型】羅馬勝率模型 1871(#18) vs 士砵亭勝率模型 1853(#21)，含主場勝率模型僅+83（隱含49.4%/24.7%/25.9%，理論分差+0.39，贏2球+僅23.6%）。羅馬歐聯5分排25且剛負博洛尼亞，缺韋斯利(Wesley)及柏歷堅尼(Lorenzo Pellegrini)；士砵亭10分排9作客歐聯不敗。根據預測模型預期入球總數=1.55,1.15士砵亭+1/+1.5不全輸率76.4%(期望值+28.9%)。",
+      "settlement_note": null,
+      "updated_at": "2026-12-07 19:02 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-09-160",
+      "sheet_row": 160,
+      "date": "2026-12-09",
+      "kickoff_hkt": "04:00",
+      "league": "歐洲聯賽冠軍盃 第6輪 (FB0250)",
+      "league_group": "歐洲聯賽冠軍盃",
+      "home": "拿坡里",
+      "away": "布魯日",
+      "fixture": "拿坡里 vs 布魯日",
+      "pick": "布魯日",
+      "market": "asian_handicap",
+      "handicap": "+0.5/+1",
+      "handicap_raw": "+0.5/+1",
+      "odds": 1.95,
+      "implied_probability_pct": 48.3,
+      "assessed_probability_pct": 73.0,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【UCL Elo交叉驗證＋極端傷停危機】拿坡里Elo 1813(#38) vs 布魯日Elo 1812(#39)，含主場+66（1X2隱含46.6%/25.5%/27.8%，理論分差+0.31，贏2球+僅14.8%）。拿坡里11名一隊球員傷缺（含4大中堅邦佐奴Alessandro Buongiorno、比奧基馬Sam Beukema等及迪布尼Kevin De Bruyne），歐聯4分排28失13球；布魯日9分排13。泊松λ=(1.35,1.55)，EV+39.4%，依極端EV煞車封頂3星。",
+      "reasoning_display": "【根據預測模型】拿坡里勝率模型 1813(#38) vs 布魯日勝率模型 1812(#39)，含主場+66（隱含46.6%/25.5%/27.8%，理論分差+0.31，贏2球+僅14.8%）。拿坡里11名一隊球員傷缺（含4大中堅邦佐奴Alessandro Buongiorno、比奧基馬Sam Beukema等及迪布尼Kevin De Bruyne），歐聯4分排28失13球；布魯日9分排13。根據預測模型預期入球總數=1.35,1.55期望值+39.4%，依極端期望值煞車封頂3星。",
+      "settlement_note": null,
+      "updated_at": "2026-12-07 19:02 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-09-161",
+      "sheet_row": 161,
+      "date": "2026-12-09",
+      "kickoff_hkt": "04:00",
+      "league": "歐洲聯賽冠軍盃 第6輪 (FB0247)",
+      "league_group": "歐洲聯賽冠軍盃",
+      "home": "拜仁慕尼黑",
+      "away": "布拉格斯拉維亞",
+      "fixture": "拜仁慕尼黑 vs 布拉格斯拉維亞",
+      "pick": "布拉格斯拉維亞",
+      "market": "asian_handicap",
+      "handicap": "+2/+2.5",
+      "handicap_raw": "+2/+2.5",
+      "odds": 1.98,
+      "implied_probability_pct": 47.5,
+      "assessed_probability_pct": 64.7,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【UCL Elo交叉驗證＋核心傷停】拜仁Elo 2028(#3) vs 斯拉維亞Elo 1750(#63)，含主場+343（1X2隱含84.8%/6.0%/9.2%，理論分差+1.63）。拜仁缺哈利·簡尼(Harry Kane腳踝手術)、穆斯亞拿(Jamal Musiala)、紐亞(Manuel Neuer)、萊默(Konrad Laimer)等且德甲ATS僅4W-7L；修正泊松λ=(2.35,0.70)，贏2球+51.1%，斯拉維亞+2/+2.5 EV+29.4%。",
+      "reasoning_display": "【根據預測模型】拜仁勝率模型 2028(#3) vs 斯拉維亞勝率模型 1750(#63)，含主場+343（隱含84.8%/6.0%/9.2%，理論分差+1.63）。拜仁缺哈利·簡尼(Harry Kane腳踝手術)、穆斯亞拿(Jamal Musiala)、紐亞(Manuel Neuer)、萊默(Konrad Laimer)等且德甲讓球往績僅4W-7L；修正根據預測模型預期入球總數=2.35,0.70贏2球+51.1%，斯拉維亞+2/+2.5 期望值+29.4%。",
+      "settlement_note": null,
+      "updated_at": "2026-12-07 19:02 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -4926,6 +5136,48 @@
       "league": "意大利甲組聯賽 第14輪 (FB0168)",
       "sheet_row": 158,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-09",
+      "fixture": "維京 vs 飛燕諾",
+      "league": "歐洲聯賽冠軍盃 第6輪 (FB0252)",
+      "sheet_row": 162,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-09",
+      "fixture": "維拉利爾 vs 沙巴FC",
+      "league": "歐洲聯賽冠軍盃 第6輪 (FB0245)",
+      "sheet_row": 163,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-09",
+      "fixture": "巴塞隆拿 vs 曼城",
+      "league": "歐洲聯賽冠軍盃 第6輪 (FB0246)",
+      "sheet_row": 164,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-09",
+      "fixture": "曼聯 vs RB萊比錫",
+      "league": "歐洲聯賽冠軍盃 第6輪 (FB0253)",
+      "sheet_row": 165,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-09",
+      "fixture": "阿士東維拉 vs 巴黎聖日耳門",
+      "league": "歐洲聯賽冠軍盃 第6輪 (FB0251)",
+      "sheet_row": 166,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-09",
+      "fixture": "AEK雅典 vs 加拉塔沙雷",
+      "league": "歐洲聯賽冠軍盃 第6輪 (FB0248)",
+      "sheet_row": 167,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
@@ -5471,6 +5723,43 @@
         "λ=... -> 預期入球總數=...",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-09-159",
+      "fixture": "羅馬 vs 士砵亭",
+      "changes": [
+        "leading tag '【UCL Elo交叉驗證＋受讓深盤】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'1X2' -> ''",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-09-160",
+      "fixture": "拿坡里 vs 布魯日",
+      "changes": [
+        "leading tag '【UCL Elo交叉驗證＋極端傷停危機】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'1X2' -> ''",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-09-161",
+      "fixture": "拜仁慕尼黑 vs 布拉格斯拉維亞",
+      "changes": [
+        "leading tag '【UCL Elo交叉驗證＋核心傷停】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'1X2' -> ''",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
       ]
     }
   ]
