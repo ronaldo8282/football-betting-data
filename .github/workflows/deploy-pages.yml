@@ -1,0 +1,89 @@
+# Deploy Match Prediction to Cloudflare Pages
+#
+# Publishes web/ (index.html + predictions.json) to the match-prediction
+# Pages project (https://match-prediction.pages.dev). Runs entirely in
+# GitHub Actions — no approval taps needed.
+#
+# SETUP (Daniel, two manual steps — Muse cannot do these):
+# 1. Cloudflare dashboard -> My Profile -> API Tokens -> Create Token ->
+#    Custom token: Account -> Cloudflare Pages -> Edit, account resources =
+#    include account 6abc612f0102fa13fdf42dba555bb74b, expiry 1 year.
+#    Then GitHub repo ronaldo8282/football-betting-data -> Settings ->
+#    Secrets and variables -> Actions -> New repository secret:
+#    name CLOUDFLARE_API_TOKEN, value = the token (shown once, never paste
+#    it in chat). The SAME token also serves the rs-us-daily site (same
+#    Cloudflare account, same secret name) — one token covers both repos.
+# 2. Create THIS file in the repo via the GitHub web UI (the API returns 403
+#    on .github/workflows files): repo -> Add file -> Create new file ->
+#    path .github/workflows/deploy-pages.yml -> paste this content.
+#
+# Triggers:
+# - push to web/index.html or web/predictions.json (human edits)
+# - after "Sync predictions.json" completes (the sync pushes with the
+#   built-in GITHUB_TOKEN, and such pushes do NOT trigger other workflows,
+#   so push alone would never fire after a sync — workflow_run is required)
+# - manual workflow_dispatch from the Actions tab
+#
+# The bundled predictions.json is only a fallback: the page fetches live data
+# from the match-prediction-api Worker first. The deploy keeps the fallback
+# fresh so a Worker outage never shows days-old data. The freshness guard
+# skips the deploy when a sync run changed nothing.
+#
+# First run after setup: trigger manually via workflow_dispatch and watch it.
+
+name: Deploy Match Prediction to Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'web/index.html'
+      - 'web/predictions.json'
+  workflow_run:
+    workflows: ['Sync predictions.json']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: match-prediction-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check whether live bundle is already current
+        id: freshness
+        if: github.event_name == 'workflow_run'
+        run: |
+          REPO_UPDATED=$(python3 -c "import json;print(json.load(open('web/predictions.json'))['last_updated'])")
+          LIVE_UPDATED=$(curl -s https://match-prediction.pages.dev/predictions.json | python3 -c "import json,sys;print(json.load(sys.stdin)['last_updated'])")
+          echo "repo=$REPO_UPDATED live=$LIVE_UPDATED"
+          if [ "$REPO_UPDATED" = "$LIVE_UPDATED" ]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+            echo "Live bundle already current — skipping deploy."
+          else
+            echo "current=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Deploy with wrangler
+        if: steps.freshness.outputs.current != 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 6abc612f0102fa13fdf42dba555bb74b
+        run: npx -y wrangler@4 pages deploy web --project-name=match-prediction --branch=main
+
+      - name: Verify live site
+        if: steps.freshness.outputs.current != 'true'
+        run: |
+          curl -sf -o /dev/null https://match-prediction.pages.dev/ || { echo "FAIL: page did not return 200"; exit 1; }
+          curl -s https://match-prediction.pages.dev/predictions.json | python3 -c "import json,sys;d=json.load(sys.stdin);print('live last_updated:',d['last_updated'],'bets:',len(d['bets']))"
+          curl -s https://match-prediction.pages.dev/ | grep -q 'match-prediction-api' || { echo "FAIL: served page has no Worker URL"; exit 1; }
+          echo "Live verification passed"
