@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-10 00:44 HKT",
+  "last_updated": "2026-12-10 03:00 HKT",
   "date_range": "2026-11-17 to 2026-12-11",
   "month": "2026-12",
   "months": [
@@ -2322,10 +2322,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【UCL Elo交叉驗證＋受讓深盤】利物浦Elo 1941(#8) vs 波圖Elo 1849(#22)，含主場Elo+157（1X2隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。泊松λ=(1.65,1.05)，波圖+1/+1.5不全輸率72.5%(EV+25.8%)。",
-          "reasoning_display": "【根據預測模型】利物浦勝率模型 1941(#8) vs 波圖勝率模型 1849(#22)，含主場勝率模型+157（隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。根據預測模型預期入球總數=1.65,1.05波圖+1/+1.5不全輸率72.5%(期望值+25.8%)。",
+          "reasoning": "【UCL Elo交叉驗證＋受讓深盤】利物浦Elo 1941(#8) vs 波圖Elo 1849(#22)，含主場Elo+157（1X2隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。泊松λ=(1.65,1.05)，波圖+1/+1.5不全輸率72.5%(EV+25.8%)。\n\n💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：利物浦大幅輪換5人，雲迪克（Virgil van Dijk）缺陣大名單，伊沙克（Alexander Isak）、蘇保斯萊（Dominik Szoboszlai）及加普（Cody Gakpo）均列後備，前線起用小將路易斯·高馬斯（Lewis Koumas）、里奧·恩古莫哈（Rio Ngumoha）配巴庫拉（Bradley Barcola）及韋茨（Florian Wirtz），中場由麥阿里士打（Alexis Mac Allister）搭小將特雷·尼奧尼（Trey Nyoni）；波圖(4-3-3)強陣出擊，迪奧戈·科斯塔（Diogo Costa）、基維奧（Jakub Kiwior）、碧拿歷克（Jan Bednarek）、加比爾·維加（Gabri Veiga）、比比（Pepê）及薩穆（Samu Aghehowa）悉數正選。馬會臨場讓球盤維持波圖[+1/+1.5] 1.88（隱含機率50.0%，變動0.0%），利物浦輪換幅度遠超預期且主力中堅缺陣，進一步利好受讓深盤，決定：維持持有（1.5單位）。",
+          "reasoning_display": "【根據預測模型】利物浦勝率模型 1941(#8) vs 波圖勝率模型 1849(#22)，含主場勝率模型+157（隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。根據預測模型預期入球總數=1.65,1.05波圖+1/+1.5不全輸率72.5%(期望值+25.8%)。 💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：利物浦大幅輪換5人，雲迪克（Virgil van Dijk）缺陣大名單，伊沙克（Alexander Isak）、蘇保斯萊（Dominik Szoboszlai）及加普（Cody Gakpo）均列後備，前線起用小將路易斯·高馬斯（Lewis Koumas）、里奧·恩古莫哈（Rio Ngumoha）配巴庫拉（Bradley Barcola）及韋茨（Florian Wirtz），中場由麥阿里士打（Alexis Mac Allister）搭小將特雷·尼奧尼（Trey Nyoni）；波圖(4-3-3)強陣出擊，迪奧戈·科斯塔（Diogo Costa）、基維奧（Jakub Kiwior）、碧拿歷克（Jan Bednarek）、加比爾·維加（Gabri Veiga）、比比（Pepê）及薩穆（Samu Aghehowa）悉數正選。臨場讓球盤維持波圖[+1/+1.5] 1.88（隱含機率50.0%，變動0.0%），利物浦輪換幅度遠超預期且主力中堅缺陣，進一步利好受讓深盤，決定：維持持有（1.5單位）。",
           "settlement_note": null,
-          "updated_at": "2026-12-08 18:45 HKT",
+          "updated_at": "2026-12-10 03:00 HKT",
           "model": "Gemini"
         },
         {
@@ -2352,10 +2352,10 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【UCL Elo交叉驗證＋防線傷停】史特加Elo 1815(#37) vs 里爾Elo 1770(#56)，含主場+110（1X2隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。泊松λ=(1.45,1.15)，里爾+0.5/+1 EV+16.6%。",
-          "reasoning_display": "【根據預測模型】史特加勝率模型 1815(#37) vs 里爾勝率模型 1770(#56)，含主場+110（隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。根據預測模型預期入球總數=1.45,1.15里爾+0.5/+1 期望值+16.6%。",
+          "reasoning": "【UCL Elo交叉驗證＋防線傷停】史特加Elo 1815(#37) vs 里爾Elo 1770(#56)，含主場+110（1X2隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。泊松λ=(1.45,1.15)，里爾+0.5/+1 EV+16.6%。\n\n💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：史特加(4-2-3-1)正選中堅查博特（Jeff Chabot）及左閘米圖斯達特（Maximilian Mittelstädt）續缺，由塞文（Dennis Seimen）把關配艾達希爾（Ameen Al-Dakhil）、積基斯（Luca Jaquez），前場安達夫（Deniz Undav）及迪美羅域（Ermedin Demirović）正選；里爾(4-3-3)由奧澤（Berke Özer）把關，中後場主力阿歷山度·列比路（Alexsandro Ribeiro）、賓達立（Nabil Bentaleb）、安德雷（Benjamin André）及前線哈拉爾德松（Hákon Arnar Haraldsson）、上田綺世（Ayase Ueda）悉數正選，基奧特（Olivier Giroud）列後備。馬會臨場讓球盤維持里爾[+0.5/+1] 1.88（隱含機率50.0%，變動0.0%），盤口及陣容無負面意外，重算EV維持+16.6%，決定：維持持有（1.0單位）。",
+          "reasoning_display": "【根據預測模型】史特加勝率模型 1815(#37) vs 里爾勝率模型 1770(#56)，含主場+110（隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。根據預測模型預期入球總數=1.45,1.15里爾+0.5/+1 期望值+16.6%。 💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：史特加(4-2-3-1)正選中堅查博特（Jeff Chabot）及左閘米圖斯達特（Maximilian Mittelstädt）續缺，由塞文（Dennis Seimen）把關配艾達希爾（Ameen Al-Dakhil）、積基斯（Luca Jaquez），前場安達夫（Deniz Undav）及迪美羅域（Ermedin Demirović）正選；里爾(4-3-3)由奧澤（Berke Özer）把關，中後場主力阿歷山度·列比路（Alexsandro Ribeiro）、賓達立（Nabil Bentaleb）、安德雷（Benjamin André）及前線哈拉爾德松（Hákon Arnar Haraldsson）、上田綺世（Ayase Ueda）悉數正選，基奧特（Olivier Giroud）列後備。臨場讓球盤維持里爾[+0.5/+1] 1.88（隱含機率50.0%，變動0.0%），盤口及陣容無負面意外，重算期望值維持+16.6%，決定：維持持有（1.0單位）。",
           "settlement_note": null,
-          "updated_at": "2026-12-08 18:45 HKT",
+          "updated_at": "2026-12-10 03:00 HKT",
           "model": "Gemini"
         },
         {
@@ -4653,10 +4653,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【UCL Elo交叉驗證＋受讓深盤】利物浦Elo 1941(#8) vs 波圖Elo 1849(#22)，含主場Elo+157（1X2隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。泊松λ=(1.65,1.05)，波圖+1/+1.5不全輸率72.5%(EV+25.8%)。",
-      "reasoning_display": "【根據預測模型】利物浦勝率模型 1941(#8) vs 波圖勝率模型 1849(#22)，含主場勝率模型+157（隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。根據預測模型預期入球總數=1.65,1.05波圖+1/+1.5不全輸率72.5%(期望值+25.8%)。",
+      "reasoning": "【UCL Elo交叉驗證＋受讓深盤】利物浦Elo 1941(#8) vs 波圖Elo 1849(#22)，含主場Elo+157（1X2隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。泊松λ=(1.65,1.05)，波圖+1/+1.5不全輸率72.5%(EV+25.8%)。\n\n💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：利物浦大幅輪換5人，雲迪克（Virgil van Dijk）缺陣大名單，伊沙克（Alexander Isak）、蘇保斯萊（Dominik Szoboszlai）及加普（Cody Gakpo）均列後備，前線起用小將路易斯·高馬斯（Lewis Koumas）、里奧·恩古莫哈（Rio Ngumoha）配巴庫拉（Bradley Barcola）及韋茨（Florian Wirtz），中場由麥阿里士打（Alexis Mac Allister）搭小將特雷·尼奧尼（Trey Nyoni）；波圖(4-3-3)強陣出擊，迪奧戈·科斯塔（Diogo Costa）、基維奧（Jakub Kiwior）、碧拿歷克（Jan Bednarek）、加比爾·維加（Gabri Veiga）、比比（Pepê）及薩穆（Samu Aghehowa）悉數正選。馬會臨場讓球盤維持波圖[+1/+1.5] 1.88（隱含機率50.0%，變動0.0%），利物浦輪換幅度遠超預期且主力中堅缺陣，進一步利好受讓深盤，決定：維持持有（1.5單位）。",
+      "reasoning_display": "【根據預測模型】利物浦勝率模型 1941(#8) vs 波圖勝率模型 1849(#22)，含主場勝率模型+157（隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。根據預測模型預期入球總數=1.65,1.05波圖+1/+1.5不全輸率72.5%(期望值+25.8%)。 💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：利物浦大幅輪換5人，雲迪克（Virgil van Dijk）缺陣大名單，伊沙克（Alexander Isak）、蘇保斯萊（Dominik Szoboszlai）及加普（Cody Gakpo）均列後備，前線起用小將路易斯·高馬斯（Lewis Koumas）、里奧·恩古莫哈（Rio Ngumoha）配巴庫拉（Bradley Barcola）及韋茨（Florian Wirtz），中場由麥阿里士打（Alexis Mac Allister）搭小將特雷·尼奧尼（Trey Nyoni）；波圖(4-3-3)強陣出擊，迪奧戈·科斯塔（Diogo Costa）、基維奧（Jakub Kiwior）、碧拿歷克（Jan Bednarek）、加比爾·維加（Gabri Veiga）、比比（Pepê）及薩穆（Samu Aghehowa）悉數正選。臨場讓球盤維持波圖[+1/+1.5] 1.88（隱含機率50.0%，變動0.0%），利物浦輪換幅度遠超預期且主力中堅缺陣，進一步利好受讓深盤，決定：維持持有（1.5單位）。",
       "settlement_note": null,
-      "updated_at": "2026-12-08 18:45 HKT",
+      "updated_at": "2026-12-10 03:00 HKT",
       "model": "Gemini"
     },
     {
@@ -4683,10 +4683,10 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【UCL Elo交叉驗證＋防線傷停】史特加Elo 1815(#37) vs 里爾Elo 1770(#56)，含主場+110（1X2隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。泊松λ=(1.45,1.15)，里爾+0.5/+1 EV+16.6%。",
-      "reasoning_display": "【根據預測模型】史特加勝率模型 1815(#37) vs 里爾勝率模型 1770(#56)，含主場+110（隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。根據預測模型預期入球總數=1.45,1.15里爾+0.5/+1 期望值+16.6%。",
+      "reasoning": "【UCL Elo交叉驗證＋防線傷停】史特加Elo 1815(#37) vs 里爾Elo 1770(#56)，含主場+110（1X2隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。泊松λ=(1.45,1.15)，里爾+0.5/+1 EV+16.6%。\n\n💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：史特加(4-2-3-1)正選中堅查博特（Jeff Chabot）及左閘米圖斯達特（Maximilian Mittelstädt）續缺，由塞文（Dennis Seimen）把關配艾達希爾（Ameen Al-Dakhil）、積基斯（Luca Jaquez），前場安達夫（Deniz Undav）及迪美羅域（Ermedin Demirović）正選；里爾(4-3-3)由奧澤（Berke Özer）把關，中後場主力阿歷山度·列比路（Alexsandro Ribeiro）、賓達立（Nabil Bentaleb）、安德雷（Benjamin André）及前線哈拉爾德松（Hákon Arnar Haraldsson）、上田綺世（Ayase Ueda）悉數正選，基奧特（Olivier Giroud）列後備。馬會臨場讓球盤維持里爾[+0.5/+1] 1.88（隱含機率50.0%，變動0.0%），盤口及陣容無負面意外，重算EV維持+16.6%，決定：維持持有（1.0單位）。",
+      "reasoning_display": "【根據預測模型】史特加勝率模型 1815(#37) vs 里爾勝率模型 1770(#56)，含主場+110（隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。根據預測模型預期入球總數=1.45,1.15里爾+0.5/+1 期望值+16.6%。 💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：史特加(4-2-3-1)正選中堅查博特（Jeff Chabot）及左閘米圖斯達特（Maximilian Mittelstädt）續缺，由塞文（Dennis Seimen）把關配艾達希爾（Ameen Al-Dakhil）、積基斯（Luca Jaquez），前場安達夫（Deniz Undav）及迪美羅域（Ermedin Demirović）正選；里爾(4-3-3)由奧澤（Berke Özer）把關，中後場主力阿歷山度·列比路（Alexsandro Ribeiro）、賓達立（Nabil Bentaleb）、安德雷（Benjamin André）及前線哈拉爾德松（Hákon Arnar Haraldsson）、上田綺世（Ayase Ueda）悉數正選，基奧特（Olivier Giroud）列後備。臨場讓球盤維持里爾[+0.5/+1] 1.88（隱含機率50.0%，變動0.0%），盤口及陣容無負面意外，重算期望值維持+16.6%，決定：維持持有（1.0單位）。",
       "settlement_note": null,
-      "updated_at": "2026-12-08 18:45 HKT",
+      "updated_at": "2026-12-10 03:00 HKT",
       "model": "Gemini"
     },
     {
@@ -6112,6 +6112,7 @@
         "λ=... -> 預期入球總數=...",
         "'Elo' -> '勝率模型'",
         "'1X2' -> ''",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
@@ -6124,6 +6125,7 @@
         "λ=... -> 預期入球總數=...",
         "'Elo' -> '勝率模型'",
         "'1X2' -> ''",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
