@@ -3,8 +3,8 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-09 17:50 HKT",
-  "date_range": "2026-11-17 to 2026-12-10",
+  "last_updated": "2026-12-10 00:44 HKT",
+  "date_range": "2026-11-17 to 2026-12-11",
   "month": "2026-12",
   "months": [
     {
@@ -1528,18 +1528,18 @@
     {
       "month": "2026-12",
       "stats": {
-        "total_bets": 23,
+        "total_bets": 24,
         "settled": 20,
-        "pending": 3,
+        "pending": 4,
         "wins": 8,
         "pushes": 0,
         "losses": 11,
         "hit_rate_pct": 40.0,
-        "total_stake_units": 23.0,
+        "total_stake_units": 24.0,
         "settled_stake_units": 19.5,
-        "pending_stake_units": 3.5,
+        "pending_stake_units": 4.5,
         "net_profit_units": -2.13,
-        "roi_all_pct": -9.26,
+        "roi_all_pct": -8.88,
         "roi_settled_pct": -10.92,
         "by_confidence": {
           "4_star": {
@@ -1553,11 +1553,11 @@
             "roi_settled_pct": 81.0
           },
           "3_star": {
-            "bets": 21,
+            "bets": 22,
             "settled": 19,
             "wins": 7,
             "hit_rate_pct": 36.84,
-            "stake_units": 20.0,
+            "stake_units": 21.0,
             "settled_stake_units": 18.0,
             "net_profit_units": -3.345,
             "roi_settled_pct": -18.58
@@ -1605,6 +1605,13 @@
             "wins": 2,
             "stake_units": 7.0,
             "net_profit_units": 1.695
+          },
+          "歐霸盃": {
+            "bets": 1,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0.0
           }
         },
         "daily": [
@@ -1677,6 +1684,14 @@
             "bets": 3,
             "settled": 0,
             "stake_units": 3.5,
+            "net_profit_units": 0,
+            "cumulative_profit_units": -2.13
+          },
+          {
+            "date": "2026-12-11",
+            "bets": 1,
+            "settled": 0,
+            "stake_units": 1.0,
             "net_profit_units": 0,
             "cumulative_profit_units": -2.13
           }
@@ -2367,28 +2382,58 @@
           "result": "",
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【UCL Elo交叉驗證＋強弱懸殊】施洛雲Elo 1540(#566) vs 薩克達Elo 1666(#186)，含主場-61（1X2隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。泊松λ=(0.65,2.05)，薩克達-0.5/-1 EV+14.0%。",
-          "reasoning_display": "【根據預測模型】施洛雲勝率模型 1540(#566) vs 薩克達勝率模型 1666(#186)，含主場-61（隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。根據預測模型預期入球總數=0.65,2.05薩克達-0.5/-1 期望值+14.0%。",
+          "reasoning": "【UCL Elo交叉驗證＋強弱懸殊】施洛雲Elo 1540(#566) vs 薩克達Elo 1666(#186)，含主場-61（1X2隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。泊松λ=(0.65,2.05)，薩克達-0.5/-1 EV+14.0%。\n\n💲💲💲【臨場首發覆核 2026-12-10 00:44 HKT】官方11人首發已公佈：薩克達(4-5-1)主力防線馬特維恩科（Mykola Matviyenko）、邦達（Valeriy Bondar）、列斯歷（Dmytro Riznyk）及中場馬龍·高美斯（Marlon Gomes）、艾利臣·辛坦拿（Alisson Santana）悉數正選，拿斯拿·查奧爾（Lassina Traoré）任單箭頭；施洛雲(4-1-4-1)由史保拿（Andraž Šporar）、巴錫揚（Tigran Barseghyan）、馬些利（Nino Marcelli）攻堅，傷兵奇雲·韋馬（Kevin Wimmer）、艾杜·加杜斯（Artur Gajdoš）及蘇里曼·卡馬拉（Suleiman Camara）續缺。馬會臨場讓球盤維持薩克達[-0.5/-1] 1.76（隱含機率53.4%，變動0.0%），盤口及陣容無負面意外，重算EV維持+14.0%，決定：維持持有（1.0單位）。",
+          "reasoning_display": "【根據預測模型】施洛雲勝率模型 1540(#566) vs 薩克達勝率模型 1666(#186)，含主場-61（隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。根據預測模型預期入球總數=0.65,2.05薩克達-0.5/-1 期望值+14.0%。 💲💲💲【臨場首發覆核 2026-12-10 00:44 HKT】官方11人首發已公佈：薩克達(4-5-1)主力防線馬特維恩科（Mykola Matviyenko）、邦達（Valeriy Bondar）、列斯歷（Dmytro Riznyk）及中場馬龍·高美斯（Marlon Gomes）、艾利臣·辛坦拿（Alisson Santana）悉數正選，拿斯拿·查奧爾（Lassina Traoré）任單箭頭；施洛雲(4-1-4-1)由史保拿（Andraž Šporar）、巴錫揚（Tigran Barseghyan）、馬些利（Nino Marcelli）攻堅，傷兵奇雲·韋馬（Kevin Wimmer）、艾杜·加杜斯（Artur Gajdoš）及蘇里曼·卡馬拉（Suleiman Camara）續缺。臨場讓球盤維持薩克達[-0.5/-1] 1.76（隱含機率53.4%，變動0.0%），盤口及陣容無負面意外，重算期望值維持+14.0%，決定：維持持有（1.0單位）。",
           "settlement_note": null,
-          "updated_at": "2026-12-08 18:45 HKT",
+          "updated_at": "2026-12-10 00:44 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-11-177",
+          "sheet_row": 177,
+          "date": "2026-12-11",
+          "kickoff_hkt": "01:45",
+          "league": "歐霸盃 第6輪 (FB0309)",
+          "league_group": "歐霸盃",
+          "home": "馬賽",
+          "away": "切爾達",
+          "fixture": "馬賽 vs 切爾達",
+          "pick": "馬賽 (主勝 HAD)",
+          "market": "asian_handicap",
+          "handicap": "主勝 (HAD)",
+          "handicap_raw": "主勝 (HAD)",
+          "odds": 2.02,
+          "implied_probability_pct": 44.1,
+          "assessed_probability_pct": 56.0,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【UEC Elo交叉驗證＋對手傷停】馬賽Elo 1775(#54) vs 切爾達Elo 1729(#79)，含主場+111（1X2隱含50.3%/23.1%/26.6%）。切爾達5連敗且作客西甲場均僅入0.33球，缺隊長伊亞高·艾斯巴斯(Iago Aspas腿筋撕裂)及艾華路·紐涅斯(Álvaro Núñez闌尾炎)；馬賽近8戰7勝兼近3場零封。泊松λ=(1.70,0.85)，馬會主勝2.02(去水44.1%) vs 綜合56.0%，EV+13.1%。",
+          "reasoning_display": "【根據預測模型】馬賽勝率模型 1775(#54) vs 切爾達勝率模型 1729(#79)，含主場+111（隱含50.3%/23.1%/26.6%）。切爾達5連敗且作客西甲場均僅入0.33球，缺隊長伊亞高·艾斯巴斯(Iago Aspas腿筋撕裂)及艾華路·紐涅斯(Álvaro Núñez闌尾炎)；馬賽近8戰7勝兼近3場零封。根據預測模型預期入球總數=1.70,0.85主勝2.02(去水44.1%) vs 綜合56.0%，期望值+13.1%。",
+          "settlement_note": null,
+          "updated_at": "2026-12-09 18:55 HKT",
           "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 67,
+    "total_bets": 68,
     "settled": 64,
-    "pending": 3,
+    "pending": 4,
     "wins": 28,
     "pushes": 2,
     "losses": 32,
     "hit_rate_pct": 43.75,
-    "total_stake_units": 73.0,
+    "total_stake_units": 74.0,
     "settled_stake_units": 69.5,
-    "pending_stake_units": 3.5,
+    "pending_stake_units": 4.5,
     "net_profit_units": -2.1825,
-    "roi_all_pct": -2.99,
+    "roi_all_pct": -2.95,
     "roi_settled_pct": -3.14,
     "by_confidence": {
       "4_star": {
@@ -2402,11 +2447,11 @@
         "roi_settled_pct": 25.65
       },
       "3_star": {
-        "bets": 53,
+        "bets": 54,
         "settled": 51,
         "wins": 20,
         "hit_rate_pct": 39.22,
-        "stake_units": 52.0,
+        "stake_units": 53.0,
         "settled_stake_units": 50.0,
         "net_profit_units": -7.185,
         "roi_settled_pct": -14.37
@@ -2475,6 +2520,13 @@
         "wins": 2,
         "stake_units": 7.0,
         "net_profit_units": 1.695
+      },
+      "歐霸盃": {
+        "bets": 1,
+        "settled": 0,
+        "wins": 0,
+        "stake_units": 1.0,
+        "net_profit_units": 0.0
       }
     },
     "daily": [
@@ -2643,6 +2695,14 @@
         "bets": 3,
         "settled": 0,
         "stake_units": 3.5,
+        "net_profit_units": 0,
+        "cumulative_profit_units": -2.1825
+      },
+      {
+        "date": "2026-12-11",
+        "bets": 1,
+        "settled": 0,
+        "stake_units": 1.0,
         "net_profit_units": 0,
         "cumulative_profit_units": -2.1825
       }
@@ -4653,10 +4713,40 @@
       "result": "",
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【UCL Elo交叉驗證＋強弱懸殊】施洛雲Elo 1540(#566) vs 薩克達Elo 1666(#186)，含主場-61（1X2隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。泊松λ=(0.65,2.05)，薩克達-0.5/-1 EV+14.0%。",
-      "reasoning_display": "【根據預測模型】施洛雲勝率模型 1540(#566) vs 薩克達勝率模型 1666(#186)，含主場-61（隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。根據預測模型預期入球總數=0.65,2.05薩克達-0.5/-1 期望值+14.0%。",
+      "reasoning": "【UCL Elo交叉驗證＋強弱懸殊】施洛雲Elo 1540(#566) vs 薩克達Elo 1666(#186)，含主場-61（1X2隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。泊松λ=(0.65,2.05)，薩克達-0.5/-1 EV+14.0%。\n\n💲💲💲【臨場首發覆核 2026-12-10 00:44 HKT】官方11人首發已公佈：薩克達(4-5-1)主力防線馬特維恩科（Mykola Matviyenko）、邦達（Valeriy Bondar）、列斯歷（Dmytro Riznyk）及中場馬龍·高美斯（Marlon Gomes）、艾利臣·辛坦拿（Alisson Santana）悉數正選，拿斯拿·查奧爾（Lassina Traoré）任單箭頭；施洛雲(4-1-4-1)由史保拿（Andraž Šporar）、巴錫揚（Tigran Barseghyan）、馬些利（Nino Marcelli）攻堅，傷兵奇雲·韋馬（Kevin Wimmer）、艾杜·加杜斯（Artur Gajdoš）及蘇里曼·卡馬拉（Suleiman Camara）續缺。馬會臨場讓球盤維持薩克達[-0.5/-1] 1.76（隱含機率53.4%，變動0.0%），盤口及陣容無負面意外，重算EV維持+14.0%，決定：維持持有（1.0單位）。",
+      "reasoning_display": "【根據預測模型】施洛雲勝率模型 1540(#566) vs 薩克達勝率模型 1666(#186)，含主場-61（隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。根據預測模型預期入球總數=0.65,2.05薩克達-0.5/-1 期望值+14.0%。 💲💲💲【臨場首發覆核 2026-12-10 00:44 HKT】官方11人首發已公佈：薩克達(4-5-1)主力防線馬特維恩科（Mykola Matviyenko）、邦達（Valeriy Bondar）、列斯歷（Dmytro Riznyk）及中場馬龍·高美斯（Marlon Gomes）、艾利臣·辛坦拿（Alisson Santana）悉數正選，拿斯拿·查奧爾（Lassina Traoré）任單箭頭；施洛雲(4-1-4-1)由史保拿（Andraž Šporar）、巴錫揚（Tigran Barseghyan）、馬些利（Nino Marcelli）攻堅，傷兵奇雲·韋馬（Kevin Wimmer）、艾杜·加杜斯（Artur Gajdoš）及蘇里曼·卡馬拉（Suleiman Camara）續缺。臨場讓球盤維持薩克達[-0.5/-1] 1.76（隱含機率53.4%，變動0.0%），盤口及陣容無負面意外，重算期望值維持+14.0%，決定：維持持有（1.0單位）。",
       "settlement_note": null,
-      "updated_at": "2026-12-08 18:45 HKT",
+      "updated_at": "2026-12-10 00:44 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-11-177",
+      "sheet_row": 177,
+      "date": "2026-12-11",
+      "kickoff_hkt": "01:45",
+      "league": "歐霸盃 第6輪 (FB0309)",
+      "league_group": "歐霸盃",
+      "home": "馬賽",
+      "away": "切爾達",
+      "fixture": "馬賽 vs 切爾達",
+      "pick": "馬賽 (主勝 HAD)",
+      "market": "asian_handicap",
+      "handicap": "主勝 (HAD)",
+      "handicap_raw": "主勝 (HAD)",
+      "odds": 2.02,
+      "implied_probability_pct": 44.1,
+      "assessed_probability_pct": 56.0,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【UEC Elo交叉驗證＋對手傷停】馬賽Elo 1775(#54) vs 切爾達Elo 1729(#79)，含主場+111（1X2隱含50.3%/23.1%/26.6%）。切爾達5連敗且作客西甲場均僅入0.33球，缺隊長伊亞高·艾斯巴斯(Iago Aspas腿筋撕裂)及艾華路·紐涅斯(Álvaro Núñez闌尾炎)；馬賽近8戰7勝兼近3場零封。泊松λ=(1.70,0.85)，馬會主勝2.02(去水44.1%) vs 綜合56.0%，EV+13.1%。",
+      "reasoning_display": "【根據預測模型】馬賽勝率模型 1775(#54) vs 切爾達勝率模型 1729(#79)，含主場+111（隱含50.3%/23.1%/26.6%）。切爾達5連敗且作客西甲場均僅入0.33球，缺隊長伊亞高·艾斯巴斯(Iago Aspas腿筋撕裂)及艾華路·紐涅斯(Álvaro Núñez闌尾炎)；馬賽近8戰7勝兼近3場零封。根據預測模型預期入球總數=1.70,0.85主勝2.02(去水44.1%) vs 綜合56.0%，期望值+13.1%。",
+      "settlement_note": null,
+      "updated_at": "2026-12-09 18:55 HKT",
       "model": "Gemini"
     }
   ],
@@ -5416,6 +5506,20 @@
       "league": "歐洲聯賽冠軍盃 第6輪 (FB0263)",
       "sheet_row": 176,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-11",
+      "fixture": "利華古遜 vs 比錫達斯",
+      "league": "歐霸盃 第6輪 (FB0307)",
+      "sheet_row": 178,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-11",
+      "fixture": "比亞斯華夏普爾 vs 祖雲達斯",
+      "league": "歐霸盃 第6輪 (FB0305)",
+      "sheet_row": 179,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
@@ -6032,6 +6136,20 @@
         "λ=... -> 預期入球總數=...",
         "'Elo' -> '勝率模型'",
         "'1X2' -> ''",
+        "'馬會' -> ''",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-11-177",
+      "fixture": "馬賽 vs 切爾達",
+      "changes": [
+        "leading tag '【UEC Elo交叉驗證＋對手傷停】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'1X2' -> ''",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
