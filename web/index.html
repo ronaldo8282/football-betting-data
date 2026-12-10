@@ -46,9 +46,19 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 .sum-meta{color:var(--muted);font-size:.85rem;margin-top:6px}
 .chart-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
 padding:14px 14px 8px;margin-top:16px}
-.chart-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
-.chart-head h2{font-size:.95rem;margin:0;font-weight:700}
-.chart-head span{color:var(--muted);font-size:.8rem}
+.chart-head{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:center}
+.chart-head h2{grid-column:1;grid-row:1;font-size:.95rem;margin:0;font-weight:700}
+.chart-big{grid-column:1;grid-row:2}
+.chart-sub,.chart-range{grid-column:1 / -1}
+.chart-head h2,.chart-big,.chart-sub,.chart-range{min-width:0}
+.chart-range{color:var(--muted);font-size:.8rem;margin-top:2px}
+.page-switch{grid-column:2;grid-row:1 / span 2;justify-self:end;align-self:center;display:inline-flex;align-items:center;justify-content:center;
+min-height:44px;padding:8px 12px;border:2px solid var(--accent);border-radius:999px;
+background:var(--surface);color:var(--accent-ink);font-weight:900;font-size:.82rem;line-height:1.15;
+text-decoration:none;white-space:nowrap;box-shadow:0 3px 0 var(--accent-ink)}
+.page-switch:hover{background:var(--accent);color:#fff}
+.page-switch:active{transform:translateY(2px);box-shadow:0 1px 0 var(--accent-ink)}
+.page-switch:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .chart-big{font-size:2.2rem;font-weight:700;line-height:1.15;margin-top:2px}
 .chart-big small{font-size:1rem;font-weight:600;color:var(--muted);margin-left:6px}
 .chart-sub{color:var(--muted);font-size:.8rem;margin-top:2px}
@@ -124,6 +134,14 @@ border:1px solid var(--accent);border-radius:99px;padding:0 5px;margin-left:5px;
 .bet-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .bet-match{font-weight:900;font-size:1.05rem}
 .bet-meta{color:var(--muted);font-size:.8rem;margin-top:1px}
+a.bet-meta{display:flex;align-items:center;flex-wrap:nowrap;box-sizing:border-box;width:calc(100% + 16px);margin-left:-8px;margin-right:-8px;min-height:44px;padding:10px 8px;color:var(--muted);font-weight:500;font-size:.72rem;letter-spacing:-0.02em;text-decoration:none}
+a.bet-meta .meta-label{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--accent);white-space:nowrap}
+a.bet-meta .meta-tail{display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap}
+a.bet-meta .meta-ext{flex:0 0 auto;color:var(--accent-ink);font-weight:900;font-size:1.5rem;line-height:1;margin-left:4px;letter-spacing:0}
+a.bet-meta:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+@media (max-width:369px){
+a.bet-meta{flex-wrap:wrap;width:100%;margin-left:0;margin-right:0;padding:12px 0;font-size:.78rem;letter-spacing:0}
+}
 .badge{font-size:.78rem;font-weight:700;border-radius:99px;padding:3px 10px;white-space:nowrap;align-self:flex-start}
 .badge.win{background:var(--up-bg);color:var(--up)}
 .badge.loss{background:var(--down-bg);color:var(--down)}
@@ -231,6 +249,7 @@ footer a{color:var(--accent-ink);display:inline-flex;align-items:center;min-heig
 .day.p{font-size:.85rem}
 .day.c{font-size:.64rem}
 .bar-row{grid-template-columns:52px 1fr 76px}
+.page-switch{padding:8px 10px;font-size:.78rem}
 }
 </style>
 </head>
@@ -254,12 +273,11 @@ footer a{color:var(--accent-ink);display:inline-flex;align-items:center;min-heig
 
 <div class="chart-card">
 <div class="chart-head">
-<div>
 <h2>累計盈虧走勢</h2>
+<a class="page-switch" href="polymarket.html" aria-label="開啟 Polymarket 預測頁">Polymarket →</a>
 <div class="chart-big num" id="chartBig">—</div>
 <div class="chart-sub" id="chartMeta"></div>
-</div>
-<span id="chartRange"></span>
+<div class="chart-range" id="chartRange"></div>
 </div>
 <div class="chart-wrap" id="chart"></div>
 </div>
@@ -376,6 +394,7 @@ footer a{color:var(--accent-ink);display:inline-flex;align-items:center;min-heig
 </footer>
 </div>
 
+<script src="./quote-links.js"></script>
 <script>
 /* Live data: Cloudflare Worker first, bundled predictions.json as fallback. */
 var WORKER_URL = "https://match-prediction-api.ronaldo8282.workers.dev/predictions.json";
@@ -419,6 +438,7 @@ return s;
 function fmtPct(n){ return fmt(n, 1) + "%";}
 function fmtStake(n){ return (Math.round(n * 10) / 10).toFixed(1);}
 function esc(s){ return String(s == null? "": s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function escAttr(s){ return esc(s).replace(/"/g,"&quot;");}
 function dayBets(date){ return BETS.filter(function(b){ return b.date === date;});}
 function sortNear(list){
 var _now = Date.now();
@@ -471,7 +491,12 @@ if (_def) selectDay(_def, scroll); else showAll(scroll);
 }
 
 function mapBet(b){
+var quote = (typeof QuoteLinks !== "undefined") ? QuoteLinks.resolveQuoteUrl(b, QUOTE_LINKS) : "";
 return {
+id: b.id || "",
+home: b.home || "",
+away: b.away || "",
+polymarketUrl: quote,
 date: b.date, time: b.kickoff_hkt || "", league: b.league || "",
 match: b.fixture || ((b.home || "") + " vs " + (b.away || "")),
 pick: b.pick || "", line: (b.handicap == null? "": String(b.handicap)),
@@ -509,6 +534,15 @@ function loadData(){
 return fetchJson(WORKER_URL + "?v=" + Date.now())
 .then(function(d){ return {data: d, bundled: false};})
 .then(null, function(){ return tryFallback(0);});
+}
+var QUOTE_LINKS = [];
+function loadQuoteLinks(){
+return fetch("./polymarket-links.json", {cache: "no-store"}).then(function(r){
+if (!r.ok) throw new Error("no links");
+return r.json();
+}).then(function(d){
+QUOTE_LINKS = (d && Object.prototype.toString.call(d.links) === "[object Array]") ? d.links : [];
+}, function(){ QUOTE_LINKS = []; });
 }
 
 /* ---------- summary + chart + tiles ---------- */
@@ -685,13 +719,20 @@ if (conf === "3星") return '<span class="stars">★★★</span> 3星';
 return esc(conf);
 }
 
+function metaLine(b){
+var league = b.league ? esc(b.league) + " · " : "";
+var tail = "開賽 " + esc(b.time || "—") + " HKT";
+var text = (b.league ? b.league + " · " : "") + "開賽 " + (b.time || "—") + " HKT";
+if (!b.polymarketUrl) return '<div class="bet-meta">'+esc(text)+'</div>';
+return '<a class="bet-meta" href="'+escAttr(b.polymarketUrl)+'" target="_blank" rel="noopener noreferrer" aria-label="'+escAttr(text)+'，開啟 Polymarket 報價"><span class="meta-label">'+league+'</span><span class="meta-tail"><span class="meta-label">'+tail+'</span><span class="meta-ext" aria-hidden="true">↗</span></span></a>';
+}
 function betCard(b){
 var foot = b.status === "settled"
 ? '<span>賽果 <b>'+esc(b.score)+'</b></span><span>盤路 <b>'+esc(b.result)+'</b></span><span>淨盈虧 <b class="'+(b.pnl>=0?"up":"down")+'">'+fmt(b.pnl)+' 單位</b></span>'
 : '<span>狀態 <b>待開賽</b></span><span>注碼 <b>'+b.stake+' 注</b></span>';
 return '<article class="bet">' +
 '<div class="bet-top"><div><div class="bet-match">'+esc(b.match)+'</div>' +
-'<div class="bet-meta">'+esc(b.league)+' · 開賽 '+esc(b.time)+' HKT</div></div>' + badgeFor(b) + '</div>' +
+metaLine(b) + '</div>' + badgeFor(b) + '</div>' +
 '<div class="bet-rec">' +
 '<span class="rec-pick">'+esc(b.pick)+' '+esc(b.line)+'</span>' +
 '<span class="rec-item"><span class="k">注碼（注大小）</span><span class="val num">'+b.stake+' 注</span></span>' +
@@ -821,7 +862,8 @@ if (btn) selectDay(btn.getAttribute("data-date"), true);
 }
 
 /* ---------- boot ---------- */
-loadData().then(function(res){
+Promise.all([loadData(), loadQuoteLinks()]).then(function(pair){
+var res = pair[0];
 DATA = res.data;
 MONTHS = getMonths(DATA);
 ALL_BETS = DATA.bets.map(mapBet);

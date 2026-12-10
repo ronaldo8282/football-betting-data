@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "description": "Polymarket quote URLs for matches already on the tracker. Kept outside the Google Sheet and outside predictions.json so a tracker sync cannot wipe them. A bet may also set polymarket_url itself. When a moneyline URL and a more-markets URL are both known, the page uses the more-markets event (spread lines). Matches with no entry stay plain text.",
+  "links": [
+    {
+      "id": "2026-12-10-168",
+      "date": "2026-12-10",
+      "home": "利物浦",
+      "away": "波圖",
+      "fixture": "利物浦 vs 波圖",
+      "moneyline_url": "https://polymarket.com/event/ucl-liv-por-2026-12-09",
+      "polymarket_url": "https://polymarket.com/event/ucl-liv-por-2026-12-09-more-markets"
+    }
+  ]
+}
