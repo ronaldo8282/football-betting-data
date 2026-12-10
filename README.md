@@ -40,6 +40,16 @@ The HKJC endpoint is unofficial and may change; a fetch or append failure exits 
 
 A third workflow, **Sync Club Elo**, is present but **canceled**. The public Club Elo API (`http://api.clubelo.com/{YYYY-MM-DD}`) has been returning 500/502 since September 2026 and may now require authentication that is not open. Do not enable a daily schedule for this workflow. A header-only `club_elo_latest.csv` remains in [`Club_Elo`](https://drive.google.com/drive/folders/1Jv2XnNSKNH6lVGSg9Nsm9ljCwG38FbgE). This repo stays focused on **Sync football data** and **Sync HKJC odds**.
 
+## Sync predictions.json
+
+**Sync predictions.json** regenerates `web/predictions.json` from the Google Sheets betting tracker and commits it when the file changed. The schedule is Hong Kong time (HKT, UTC+8). GitHub cron uses UTC days, and the weekend window crosses midnight UTC, so the 08:10 HKT slot is a separate cron on the next UTC day:
+
+- Friday, Saturday, and Sunday nights, hourly from 19:10 through 08:10 the next morning (`cron: "10 11-23 * * 5,6,0"` and `cron: "10 0 * * 6,0,1"` in UTC)
+- Weekdays at 03:10 HKT. Monday 03:10 HKT is the Sunday-night 03:10 slot (Sunday 19:10 UTC), so the weekday cron is Tuesday–Friday only (`cron: "10 19 * * 1,2,3,4"` in UTC)
+- Every day at 06:40, 08:30, 12:00, and 18:00 HKT (`cron: "40 22 * * *"`, `cron: "30 0 * * *"`, and `cron: "0 4,10 * * *"` in UTC)
+
+It can also be started manually with **Run workflow**. About 320 scheduled runs per month. Recent runs finish in under a minute, so each bills 1 Actions minute, about 320 of the 2,000 free minutes on a private repo.
+
 ## Out of scope for now
 
 - UEFA competitions (no Asian-handicap CSVs on football-data.co.uk)
