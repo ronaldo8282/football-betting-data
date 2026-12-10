@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""Download domestic-league historical CSVs and overwrite pinned Drive folders."""
+"""Download domestic-league historical CSVs and keep Drive and the GitHub mirror in sync."""
 from __future__ import annotations
 
 import csv
 import json
 import os
-import sys
-import tempfile
 import urllib.request
 from datetime import datetime, timezone, timedelta
 from io import BytesIO
@@ -14,7 +12,7 @@ from pathlib import Path
 
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
-from googleapiclient.http import MediaIoBaseUpload
+from googleapiclient.http import MediaIoBaseDownload, MediaIoBaseUpload
 
 HKT = timezone(timedelta(hours=8))
 
@@ -56,6 +54,8 @@ SECRET_NEEDLES = (
     "Authorization",
     "GOOGLE_SERVICE_ACCOUNT_JSON",
 )
+REPO_ROOT = Path(__file__).resolve().parents[1]
+MIRROR_ROOT = REPO_ROOT / "data" / "csv"
 
 
 def log(msg: str) -> None:
@@ -73,43 +73,53 @@ def now_hkt() -> str:
     return datetime.now(HKT).strftime("%Y-%m-%d %H:%M:%S %z")
 
 
-def download_and_validate(cache: Path) -> dict[str, list[tuple[str, Path, int, str]]]:
-    by_folder: dict[str, list[tuple[str, Path, int, str]]] = {
-        folder_id: [] for _, folder_id in LEAGUES.values()
-    }
-    for code, (folder_name, folder_id) in LEAGUES.items():
-        dest_dir = cache / folder_name
-        dest_dir.mkdir(parents=True, exist_ok=True)
-        for season in SEASONS:
-            filename = f"{code}_{season}.csv"
-            url = f"https://www.football-data.co.uk/mmz4281/{season}/{code}.csv"
-            dest = dest_dir / filename
-            req = urllib.request.Request(url, headers=HEADERS)
-            try:
-                with urllib.request.urlopen(req, timeout=20) as resp:
-                    if resp.status != 200:
-                        log(f"[ERROR] {filename} HTTP {resp.status}")
-                        continue
-                    raw = resp.read().decode("utf-8-sig", errors="replace")
-            except Exception as exc:
-                log(f"[FAIL] {filename} download: {redact(str(exc))}")
-                continue
-            lines = [line for line in raw.splitlines() if line.strip()]
-            if len(lines) < 2:
-                log(f"[WARN] {filename} too short, skip overwrite")
-                continue
-            header = next(csv.reader([lines[0]]))
-            missing = [col for col in REQUIRED_COLS if col not in header]
-            if missing:
-                log(f"[ERROR] {filename} missing columns: {', '.join(missing)}")
-                continue
-            dest.write_text(raw, encoding="utf-8-sig", newline="\n")
-            last = list(csv.DictReader([lines[0], lines[-1]]))
-            last_date = last[0].get("Date", "") if last else ""
-            rows = len(lines) - 1
-            log(f"[OK] {filename} rows={rows} last={last_date} -> {folder_name}")
-            by_folder[folder_id].append((filename, dest, rows, last_date))
-    return by_folder
+def validate_csv(raw: bytes | None) -> tuple[bool, int, str]:
+    if not raw:
+        return False, 0, ""
+    text = raw.decode("utf-8-sig", errors="replace")
+    lines = [line for line in text.splitlines() if line.strip()]
+    if len(lines) < 2:
+        return False, 0, ""
+    header = next(csv.reader([lines[0]]))
+    missing = [col for col in REQUIRED_COLS if col not in header]
+    if missing:
+        return False, 0, ""
+    last = list(csv.DictReader([lines[0], lines[-1]]))
+    last_date = last[0].get("Date", "") if last else ""
+    return True, len(lines) - 1, last_date
+
+
+def date_key(value: str) -> tuple[int, int, int]:
+    parts = value.strip().split("/")
+    if len(parts) != 3:
+        return (0, 0, 0)
+    try:
+        day, month, year = (int(part) for part in parts)
+    except ValueError:
+        return (0, 0, 0)
+    if year < 100:
+        year += 2000
+    return (year, month, day)
+
+
+def download_source(season: str, code: str, filename: str) -> bytes | None:
+    url = f"https://www.football-data.co.uk/mmz4281/{season}/{code}.csv"
+    req = urllib.request.Request(url, headers=HEADERS)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            if resp.status != 200:
+                log(f"[ERROR] {filename} HTTP {resp.status}")
+                return None
+            raw = resp.read()
+    except Exception as exc:
+        log(f"[FAIL] {filename} download: {redact(str(exc))}")
+        return None
+    ok, rows, last_date = validate_csv(raw)
+    if not ok:
+        log(f"[WARN] {filename} source file invalid, skip overwrite")
+        return None
+    log(f"[OK] {filename} source rows={rows} last={last_date}")
+    return raw
 
 
 def drive_service():
@@ -146,10 +156,22 @@ def find_file_id(service, folder_id: str, name: str) -> str | None:
     return files[0]["id"]
 
 
-def upload_csv(service, folder_id: str, path: Path) -> None:
-    data = path.read_bytes()
+def download_drive_bytes(service, folder_id: str, name: str) -> bytes | None:
+    file_id = find_file_id(service, folder_id, name)
+    if not file_id:
+        return None
+    request = service.files().get_media(fileId=file_id, supportsAllDrives=True)
+    buf = BytesIO()
+    downloader = MediaIoBaseDownload(buf, request)
+    done = False
+    while not done:
+        _, done = downloader.next_chunk()
+    return buf.getvalue()
+
+
+def upload_drive_bytes(service, folder_id: str, name: str, data: bytes) -> None:
     media = MediaIoBaseUpload(BytesIO(data), mimetype="text/csv", resumable=False)
-    file_id = find_file_id(service, folder_id, path.name)
+    file_id = find_file_id(service, folder_id, name)
     if file_id:
         service.files().update(
             fileId=file_id,
@@ -157,54 +179,143 @@ def upload_csv(service, folder_id: str, path: Path) -> None:
             supportsAllDrives=True,
             fields="id",
         ).execute()
-        log(f"[UPLOAD] updated {path.name}")
+        log(f"[DRIVE] updated {name}")
     else:
         service.files().create(
-            body={"name": path.name, "parents": [folder_id], "mimeType": "text/csv"},
+            body={"name": name, "parents": [folder_id], "mimeType": "text/csv"},
             media_body=media,
             supportsAllDrives=True,
             fields="id",
         ).execute()
-        log(f"[UPLOAD] created {path.name}")
+        log(f"[DRIVE] created {name}")
+
+
+def read_mirror(path: Path) -> bytes | None:
+    if not path.is_file():
+        return None
+    return path.read_bytes()
+
+
+def write_mirror(path: Path, data: bytes) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    log(f"[GITHUB] wrote {path.relative_to(REPO_ROOT)}")
+
+
+def pick_backup(repo_raw: bytes | None, drive_raw: bytes | None) -> tuple[bytes | None, str]:
+    repo_ok, _, repo_last = validate_csv(repo_raw)
+    drive_ok, _, drive_last = validate_csv(drive_raw)
+    if repo_ok and not drive_ok:
+        return repo_raw, "github"
+    if drive_ok and not repo_ok:
+        return drive_raw, "drive"
+    if repo_ok and drive_ok:
+        if repo_raw == drive_raw:
+            return repo_raw, "both-same"
+        if date_key(repo_last) > date_key(drive_last):
+            return repo_raw, "github-newer"
+        if date_key(drive_last) > date_key(repo_last):
+            return drive_raw, "drive-newer"
+        return None, "diverged"
+    return None, "none"
 
 
 def main() -> int:
-    with tempfile.TemporaryDirectory(prefix="football-sync-") as tmp:
-        by_folder = download_and_validate(Path(tmp))
-        valid = sum(len(files) for files in by_folder.values())
-        if valid == 0:
-            log("[ABORT] no valid files to upload")
-            return 2
-        try:
-            service = drive_service()
-        except Exception as exc:
-            log(f"[ABORT] Drive auth failed: {redact(str(exc))}")
-            return 2
-        rc = 0
-        uploaded = 0
-        expected = len(LEAGUES) * len(SEASONS)
-        for folder_id, files in by_folder.items():
-            if not files:
-                log(f"[WARN] no valid files for folder {folder_id}")
-                rc = rc or 1
-                continue
-            for filename, dest, rows, last_date in files:
+    service = None
+    drive_auth_error = ""
+    try:
+        service = drive_service()
+    except Exception as exc:
+        drive_auth_error = redact(str(exc))
+        log(f"[WARN] Drive auth failed: {drive_auth_error}")
+
+    expected = len(LEAGUES) * len(SEASONS)
+    both_ok = 0
+    source_miss = 0
+    store_fail = 0
+    missing = 0
+
+    for code, (folder_name, folder_id) in LEAGUES.items():
+        for season in SEASONS:
+            filename = f"{code}_{season}.csv"
+            mirror_path = MIRROR_ROOT / folder_name / filename
+            source_raw = download_source(season, code, filename)
+
+            repo_raw = read_mirror(mirror_path)
+            drive_raw = None
+            if service is not None:
                 try:
-                    upload_csv(service, folder_id, dest)
-                    uploaded += 1
-                    log(f"[SYNC SUCCESS] {filename} rows={rows} last={last_date}")
+                    drive_raw = download_drive_bytes(service, folder_id, filename)
                 except Exception as exc:
-                    rc = rc or 1
-                    log(f"[SYNC ERROR] {filename}: {redact(str(exc))}")
-        if uploaded == 0:
-            log("[ABORT] all uploads failed")
-            return 2
-        if uploaded < expected:
-            rc = rc or 1
-            log(f"[WARN] uploaded {uploaded}/{expected} files")
-        if rc == 0:
-            log(f"[SYNC SUCCESS] {now_hkt()} uploaded={uploaded}/{expected}")
-        return rc
+                    log(f"[WARN] {filename} Drive read: {redact(str(exc))}")
+
+            if source_raw is not None:
+                chosen = source_raw
+                chosen_from = "source"
+            else:
+                source_miss += 1
+                chosen, chosen_from = pick_backup(repo_raw, drive_raw)
+                if chosen is None:
+                    if chosen_from == "diverged":
+                        log(
+                            f"[WARN] {filename} source unavailable and Drive/GitHub copies differ; left both unchanged"
+                        )
+                    else:
+                        log(f"[ERROR] {filename} no valid copy on source, Drive, or GitHub")
+                        missing += 1
+                    continue
+                log(f"[FALLBACK] {filename} using {chosen_from} copy")
+
+            drive_written = False
+            if service is None:
+                log(f"[WARN] {filename} Drive unavailable")
+                store_fail += 1
+            elif drive_raw == chosen:
+                drive_written = True
+                log(f"[DRIVE] unchanged {filename}")
+            else:
+                try:
+                    upload_drive_bytes(service, folder_id, filename, chosen)
+                    drive_written = True
+                except Exception as exc:
+                    store_fail += 1
+                    log(f"[SYNC ERROR] {filename} Drive write: {redact(str(exc))}")
+
+            repo_written = False
+            if repo_raw == chosen:
+                repo_written = True
+                log(f"[GITHUB] unchanged {filename}")
+            else:
+                try:
+                    write_mirror(mirror_path, chosen)
+                    repo_written = True
+                except Exception as exc:
+                    store_fail += 1
+                    log(f"[SYNC ERROR] {filename} GitHub write: {redact(str(exc))}")
+
+            if drive_written and repo_written:
+                both_ok += 1
+                ok, rows, last_date = validate_csv(chosen)
+                log(
+                    f"[SYNC SUCCESS] {filename} from={chosen_from} rows={rows} last={last_date}"
+                )
+            elif drive_written or repo_written:
+                log(f"[WARN] {filename} only one store updated")
+            else:
+                missing += 1
+                log(f"[ERROR] {filename} neither store updated")
+
+    log(
+        f"[SUMMARY] {now_hkt()} both_stores={both_ok}/{expected} "
+        f"source_miss={source_miss} store_fail={store_fail} missing={missing}"
+    )
+    if both_ok == 0:
+        log("[ABORT] no file is present on both stores")
+        return 2
+    if source_miss or store_fail or missing or both_ok < expected:
+        return 1
+    log(f"[SYNC SUCCESS] {now_hkt()} both stores have {both_ok}/{expected}")
+    return 0
 
 
 if __name__ == "__main__":
