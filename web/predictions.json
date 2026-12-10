@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-10 17:41 HKT",
+  "last_updated": "2026-12-10 18:55 HKT",
   "date_range": "2026-11-17 to 2026-12-11",
   "month": "2026-12",
   "months": [
@@ -1528,18 +1528,18 @@
     {
       "month": "2026-12",
       "stats": {
-        "total_bets": 24,
+        "total_bets": 26,
         "settled": 23,
-        "pending": 1,
+        "pending": 3,
         "wins": 11,
         "pushes": 0,
         "losses": 11,
         "hit_rate_pct": 47.83,
-        "total_stake_units": 24.0,
+        "total_stake_units": 26.0,
         "settled_stake_units": 23.0,
-        "pending_stake_units": 1.0,
+        "pending_stake_units": 3.0,
         "net_profit_units": 0.83,
-        "roi_all_pct": 3.46,
+        "roi_all_pct": 3.19,
         "roi_settled_pct": 3.61,
         "by_confidence": {
           "4_star": {
@@ -1553,11 +1553,11 @@
             "roi_settled_pct": 84.5
           },
           "3_star": {
-            "bets": 22,
+            "bets": 24,
             "settled": 21,
             "wins": 9,
             "hit_rate_pct": 42.86,
-            "stake_units": 21.0,
+            "stake_units": 23.0,
             "settled_stake_units": 20.0,
             "net_profit_units": -1.705,
             "roi_settled_pct": -8.53
@@ -1607,10 +1607,10 @@
             "net_profit_units": 4.655
           },
           "歐霸盃": {
-            "bets": 1,
+            "bets": 3,
             "settled": 0,
             "wins": 0,
-            "stake_units": 1.0,
+            "stake_units": 3.0,
             "net_profit_units": 0.0
           }
         },
@@ -1689,9 +1689,9 @@
           },
           {
             "date": "2026-12-11",
-            "bets": 1,
+            "bets": 3,
             "settled": 0,
-            "stake_units": 1.0,
+            "stake_units": 3.0,
             "net_profit_units": 0,
             "cumulative_profit_units": 0.83
           }
@@ -2417,23 +2417,83 @@
           "settlement_note": null,
           "updated_at": "2026-12-09 18:55 HKT",
           "model": "Gemini"
+        },
+        {
+          "id": "2026-12-11-180",
+          "sheet_row": 180,
+          "date": "2026-12-11",
+          "kickoff_hkt": "04:00",
+          "league": "歐霸盃 第6輪 (FB0312)",
+          "league_group": "歐霸盃",
+          "home": "AC米蘭",
+          "away": "新特蘭",
+          "fixture": "AC米蘭 vs 新特蘭",
+          "pick": "AC米蘭",
+          "market": "asian_handicap",
+          "handicap": "-0.5/-1",
+          "handicap_raw": "-0.5/-1",
+          "odds": 1.9,
+          "implied_probability_pct": 49.5,
+          "assessed_probability_pct": 54.6,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【初盤分注/等03:15首發確認】AC米蘭意甲5連勝且主場場均入3.00球（意甲CSV截至2026-11-30，ATS全季7贏3贏半1輸半2輸、主場4贏1贏半1輸）；新特蘭傷兵極度嚴重，加列·沙卡（Granit Xhaka）、恩素·拿菲（Enzo Le Fee）、巴拿特（Dan Ballard）、布羅比（Brian Brobbey）等7名主力傷停疑陣，英超作客場均失2.17球且近5戰僅入3球。Elo交叉驗證：AC米蘭 1837（#24）vs 新特蘭 1720（#91），主場+65修正後Elo隱含主勝63.7%、和20.6%、客勝15.7%；70/30泊松（λH=2.05, λA=0.78）主勝66.9%、贏2球以上42.2%、贏1球24.7%，折算-0.5/-1勝率54.6%（EV +16.1%，觸發R3煞車制封頂3星）。",
+          "reasoning_display": "【根據預測模型】AC米蘭意甲5連勝且主場場均入3.00球（意甲CSV截至2026-11-30，讓球往績全季7贏3贏半1輸半2輸、主場4贏1贏半1輸）；新特蘭傷兵極度嚴重，加列·沙卡（Granit Xhaka）、恩素·拿菲（Enzo Le Fee）、巴拿特（Dan Ballard）、布羅比（Brian Brobbey）等7名主力傷停疑陣，英超作客場均失2.17球且近5戰僅入3球。勝率模型交叉驗證：AC米蘭 1837（#24）vs 新特蘭 1720（#91），主場+65修正後勝率模型隱含主勝63.7%、和20.6%、客勝15.7%；根據預測模型根據預測模型（預期入球總數H=2.05, 預期入球總數A=0.78）主勝66.9%、贏2球以上42.2%、贏1球24.7%，折算-0.5/-1勝率54.6%（期望值 +16.1%，觸發R3煞車制封頂3星）。",
+          "settlement_note": null,
+          "updated_at": "2026-12-10 18:55 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-11-181",
+          "sheet_row": 181,
+          "date": "2026-12-11",
+          "kickoff_hkt": "04:00",
+          "league": "歐霸盃 第6輪 (FB0315)",
+          "league_group": "歐霸盃",
+          "home": "般尼茅夫",
+          "away": "柏辛域陀尼亞",
+          "fixture": "般尼茅夫 vs 柏辛域陀尼亞",
+          "pick": "3.5 細",
+          "market": "asian_handicap",
+          "handicap": "3.5 細",
+          "handicap_raw": "3.5 細",
+          "odds": 1.7,
+          "implied_probability_pct": 54.3,
+          "assessed_probability_pct": 63.7,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": "",
+          "result": "",
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【初盤直接落注／細盤封頂3星】般尼茅夫歐霸5戰全勝排第1，英超主場場均僅失0.67球（近7個主場6次零封、近8個主場均至少一方未能入球），今仗前有迪亞基迪（Bafodé Diakité）停賽且主帥馬高·路斯（Marco Rose）預計為週日對阿仙奴輕微輪換；柏辛域陀尼亞雖上輪4-0爆冷勝賓菲加，但近16次作客有11場未能入球。Elo交叉驗證：般尼茅夫 1886（#13）vs 柏辛域陀尼亞 1648（#223），Elo隱含主勝78.7%、和12.8%、客勝8.5%、贏2球以上48.1%；70/30泊松（λH=2.15, λA=0.62）3.5細機率69.9%（EV +18.8%，觸發R3及R4細盤封頂3星，保守折讓至63.7%／EV +8.3%）。",
+          "reasoning_display": "【根據預測模型】般尼茅夫歐霸5戰全勝排第1，英超主場場均僅失0.67球（近7個主場6次零封、近8個主場均至少一方未能入球），今仗前有迪亞基迪（Bafodé Diakité）停賽且主帥馬高·路斯（Marco Rose）預計為週日對阿仙奴輕微輪換；柏辛域陀尼亞雖上輪4-0爆冷勝賓菲加，但近16次作客有11場未能入球。勝率模型交叉驗證：般尼茅夫 1886（#13）vs 柏辛域陀尼亞 1648（#223），勝率模型隱含主勝78.7%、和12.8%、客勝8.5%、贏2球以上48.1%；根據預測模型根據預測模型（預期入球總數H=2.15, 預期入球總數A=0.62）3.5細機率69.9%（期望值 +18.8%，觸發R3及R4細盤封頂3星，保守折讓至63.7%／期望值 +8.3%）。",
+          "settlement_note": null,
+          "updated_at": "2026-12-10 18:55 HKT",
+          "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 68,
+    "total_bets": 70,
     "settled": 67,
-    "pending": 1,
+    "pending": 3,
     "wins": 31,
     "pushes": 2,
     "losses": 32,
     "hit_rate_pct": 46.27,
-    "total_stake_units": 74.0,
+    "total_stake_units": 76.0,
     "settled_stake_units": 73.0,
-    "pending_stake_units": 1.0,
+    "pending_stake_units": 3.0,
     "net_profit_units": 0.7775,
-    "roi_all_pct": 1.05,
+    "roi_all_pct": 1.02,
     "roi_settled_pct": 1.07,
     "by_confidence": {
       "4_star": {
@@ -2447,11 +2507,11 @@
         "roi_settled_pct": 30.11
       },
       "3_star": {
-        "bets": 54,
+        "bets": 56,
         "settled": 53,
         "wins": 22,
         "hit_rate_pct": 41.51,
-        "stake_units": 53.0,
+        "stake_units": 55.0,
         "settled_stake_units": 52.0,
         "net_profit_units": -5.545,
         "roi_settled_pct": -10.66
@@ -2522,10 +2582,10 @@
         "net_profit_units": 4.655
       },
       "歐霸盃": {
-        "bets": 1,
+        "bets": 3,
         "settled": 0,
         "wins": 0,
-        "stake_units": 1.0,
+        "stake_units": 3.0,
         "net_profit_units": 0.0
       }
     },
@@ -2700,9 +2760,9 @@
       },
       {
         "date": "2026-12-11",
-        "bets": 1,
+        "bets": 3,
         "settled": 0,
-        "stake_units": 1.0,
+        "stake_units": 3.0,
         "net_profit_units": 0,
         "cumulative_profit_units": 0.7775
       }
@@ -4748,6 +4808,66 @@
       "settlement_note": null,
       "updated_at": "2026-12-09 18:55 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-12-11-180",
+      "sheet_row": 180,
+      "date": "2026-12-11",
+      "kickoff_hkt": "04:00",
+      "league": "歐霸盃 第6輪 (FB0312)",
+      "league_group": "歐霸盃",
+      "home": "AC米蘭",
+      "away": "新特蘭",
+      "fixture": "AC米蘭 vs 新特蘭",
+      "pick": "AC米蘭",
+      "market": "asian_handicap",
+      "handicap": "-0.5/-1",
+      "handicap_raw": "-0.5/-1",
+      "odds": 1.9,
+      "implied_probability_pct": 49.5,
+      "assessed_probability_pct": 54.6,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【初盤分注/等03:15首發確認】AC米蘭意甲5連勝且主場場均入3.00球（意甲CSV截至2026-11-30，ATS全季7贏3贏半1輸半2輸、主場4贏1贏半1輸）；新特蘭傷兵極度嚴重，加列·沙卡（Granit Xhaka）、恩素·拿菲（Enzo Le Fee）、巴拿特（Dan Ballard）、布羅比（Brian Brobbey）等7名主力傷停疑陣，英超作客場均失2.17球且近5戰僅入3球。Elo交叉驗證：AC米蘭 1837（#24）vs 新特蘭 1720（#91），主場+65修正後Elo隱含主勝63.7%、和20.6%、客勝15.7%；70/30泊松（λH=2.05, λA=0.78）主勝66.9%、贏2球以上42.2%、贏1球24.7%，折算-0.5/-1勝率54.6%（EV +16.1%，觸發R3煞車制封頂3星）。",
+      "reasoning_display": "【根據預測模型】AC米蘭意甲5連勝且主場場均入3.00球（意甲CSV截至2026-11-30，讓球往績全季7贏3贏半1輸半2輸、主場4贏1贏半1輸）；新特蘭傷兵極度嚴重，加列·沙卡（Granit Xhaka）、恩素·拿菲（Enzo Le Fee）、巴拿特（Dan Ballard）、布羅比（Brian Brobbey）等7名主力傷停疑陣，英超作客場均失2.17球且近5戰僅入3球。勝率模型交叉驗證：AC米蘭 1837（#24）vs 新特蘭 1720（#91），主場+65修正後勝率模型隱含主勝63.7%、和20.6%、客勝15.7%；根據預測模型根據預測模型（預期入球總數H=2.05, 預期入球總數A=0.78）主勝66.9%、贏2球以上42.2%、贏1球24.7%，折算-0.5/-1勝率54.6%（期望值 +16.1%，觸發R3煞車制封頂3星）。",
+      "settlement_note": null,
+      "updated_at": "2026-12-10 18:55 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-11-181",
+      "sheet_row": 181,
+      "date": "2026-12-11",
+      "kickoff_hkt": "04:00",
+      "league": "歐霸盃 第6輪 (FB0315)",
+      "league_group": "歐霸盃",
+      "home": "般尼茅夫",
+      "away": "柏辛域陀尼亞",
+      "fixture": "般尼茅夫 vs 柏辛域陀尼亞",
+      "pick": "3.5 細",
+      "market": "asian_handicap",
+      "handicap": "3.5 細",
+      "handicap_raw": "3.5 細",
+      "odds": 1.7,
+      "implied_probability_pct": 54.3,
+      "assessed_probability_pct": 63.7,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": "",
+      "result": "",
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【初盤直接落注／細盤封頂3星】般尼茅夫歐霸5戰全勝排第1，英超主場場均僅失0.67球（近7個主場6次零封、近8個主場均至少一方未能入球），今仗前有迪亞基迪（Bafodé Diakité）停賽且主帥馬高·路斯（Marco Rose）預計為週日對阿仙奴輕微輪換；柏辛域陀尼亞雖上輪4-0爆冷勝賓菲加，但近16次作客有11場未能入球。Elo交叉驗證：般尼茅夫 1886（#13）vs 柏辛域陀尼亞 1648（#223），Elo隱含主勝78.7%、和12.8%、客勝8.5%、贏2球以上48.1%；70/30泊松（λH=2.15, λA=0.62）3.5細機率69.9%（EV +18.8%，觸發R3及R4細盤封頂3星，保守折讓至63.7%／EV +8.3%）。",
+      "reasoning_display": "【根據預測模型】般尼茅夫歐霸5戰全勝排第1，英超主場場均僅失0.67球（近7個主場6次零封、近8個主場均至少一方未能入球），今仗前有迪亞基迪（Bafodé Diakité）停賽且主帥馬高·路斯（Marco Rose）預計為週日對阿仙奴輕微輪換；柏辛域陀尼亞雖上輪4-0爆冷勝賓菲加，但近16次作客有11場未能入球。勝率模型交叉驗證：般尼茅夫 1886（#13）vs 柏辛域陀尼亞 1648（#223），勝率模型隱含主勝78.7%、和12.8%、客勝8.5%、贏2球以上48.1%；根據預測模型根據預測模型（預期入球總數H=2.15, 預期入球總數A=0.62）3.5細機率69.9%（期望值 +18.8%，觸發R3及R4細盤封頂3星，保守折讓至63.7%／期望值 +8.3%）。",
+      "settlement_note": null,
+      "updated_at": "2026-12-10 18:55 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -5520,6 +5640,27 @@
       "league": "歐霸盃 第6輪 (FB0305)",
       "sheet_row": 179,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-11",
+      "fixture": "安德列治 vs 賀芬咸",
+      "league": "歐霸盃 第6輪 (FB0303)",
+      "sheet_row": 182,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-11",
+      "fixture": "積基朗尼亞 vs 水晶宮",
+      "league": "歐霸盃 第6輪 (FB0306)",
+      "sheet_row": 183,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-11",
+      "fixture": "雷恩 vs 薩格勒布戴拿模",
+      "league": "歐霸盃 第6輪 (FB0310)",
+      "sheet_row": 184,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
@@ -6153,6 +6294,31 @@
         "'1X2' -> ''",
         "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-11-180",
+      "fixture": "AC米蘭 vs 新特蘭",
+      "changes": [
+        "leading tag '【初盤分注/等03:15首發確認】' -> 【根據預測模型】",
+        "λ -> 預期入球總數",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'70/30' -> '根據預測模型'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2026-12-11-181",
+      "fixture": "般尼茅夫 vs 柏辛域陀尼亞",
+      "changes": [
+        "leading tag '【初盤直接落注／細盤封頂3星】' -> 【根據預測模型】",
+        "λ -> 預期入球總數",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'70/30' -> '根據預測模型'",
         "'EV' -> '期望值'"
       ]
     }
