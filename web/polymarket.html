@@ -142,9 +142,10 @@ border:1px solid var(--accent);border-radius:99px;padding:0 5px;margin-left:5px;
 .bet-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .bet-match{font-weight:900;font-size:1.05rem}
 .bet-meta{color:var(--muted);font-size:.8rem;margin-top:1px}
-a.bet-meta{display:block;min-height:44px;padding:10px 0;color:var(--muted);font-weight:500;text-decoration:none}
-a.bet-meta .meta-ext{color:var(--accent-ink);font-weight:900;margin-left:3px}
-a.bet-meta:hover .meta-label,a.bet-meta:focus-visible .meta-label{text-decoration:underline;text-underline-offset:3px}
+a.bet-meta{display:block;width:100%;min-height:44px;padding:12px 0;color:var(--muted);font-weight:500;text-decoration:none}
+a.bet-meta .meta-label{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--accent)}
+a.bet-meta .meta-tail{white-space:nowrap}
+a.bet-meta .meta-ext{display:inline-block;color:var(--accent-ink);font-weight:900;font-size:1.55rem;line-height:1;margin-left:6px;vertical-align:-0.08em}
 a.bet-meta:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
 .badge{font-size:.78rem;font-weight:700;border-radius:99px;padding:3px 10px;white-space:nowrap;align-self:flex-start}
 .badge.win{background:var(--up-bg);color:var(--up)}
@@ -729,9 +730,11 @@ return esc(conf);
 }
 
 function metaLine(b){
+var league = b.league ? esc(b.league) + " · " : "";
+var tail = "開賽 " + esc(b.time || "—") + " HKT";
 var text = (b.league ? b.league + " · " : "") + "開賽 " + (b.time || "—") + " HKT";
 if (!b.polymarketUrl) return '<div class="bet-meta">'+esc(text)+'</div>';
-return '<a class="bet-meta" href="'+escAttr(b.polymarketUrl)+'" target="_blank" rel="noopener noreferrer" aria-label="'+escAttr(text)+'，開啟 Polymarket 報價"><span class="meta-label">'+esc(text)+'<span class="meta-ext" aria-hidden="true">↗</span></span></a>';
+return '<a class="bet-meta" href="'+escAttr(b.polymarketUrl)+'" target="_blank" rel="noopener noreferrer" aria-label="'+escAttr(text)+'，開啟 Polymarket 報價"><span class="meta-label">'+league+'</span><span class="meta-tail"><span class="meta-label">'+tail+'</span><span class="meta-ext" aria-hidden="true">↗</span></span></a>';
 }
 function betCard(b){
 var foot = b.status === "settled"
