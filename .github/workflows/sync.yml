@@ -6,7 +6,7 @@ on:
     - cron: "0 6 * * 1,4" # 14:00 HKT Mon/Thu
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   sync:
@@ -23,7 +23,27 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Sync CSVs to Google Drive
+      - name: Sync CSVs to Google Drive and GitHub mirror
+        id: sync
+        continue-on-error: true
         env:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: python scripts/sync_football_data.py
+
+      - name: Commit GitHub CSV mirror
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/csv
+          if git diff --cached --quiet; then
+            echo "mirror unchanged"
+            exit 0
+          fi
+          git commit -m "chore(data): mirror football CSVs"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Fail if sync failed
+        if: steps.sync.outcome == 'failure'
+        run: exit 1
