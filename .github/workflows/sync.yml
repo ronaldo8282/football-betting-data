@@ -35,6 +35,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p data/csv
           git add data/csv
           if git diff --cached --quiet; then
             echo "mirror unchanged"
