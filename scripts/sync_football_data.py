@@ -1,14 +1,21 @@
 #!/usr/bin/env python3
-"""Download domestic-league historical CSVs and keep Drive and the GitHub mirror in sync."""
+"""Download domestic-league historical CSVs and keep Drive and the GitHub mirror in sync.
+
+Source downloads that fail are retried twice at the end of the same run. If the
+source is still unavailable, the previous Drive or GitHub copy is kept and the
+run exits non-zero so the workflow shows the source was not refreshed.
+"""
 from __future__ import annotations
 
 import csv
 import json
 import os
+import time
 import urllib.request
 from datetime import datetime, timezone, timedelta
 from io import BytesIO
 from pathlib import Path
+from typing import NamedTuple
 
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
@@ -56,6 +63,11 @@ SECRET_NEEDLES = (
 )
 REPO_ROOT = Path(__file__).resolve().parents[1]
 MIRROR_ROOT = REPO_ROOT / "data" / "csv"
+# football-data.co.uk drops the connection mid-download, so a longer timeout is
+# not enough. Failed files are retried at the end of the run, after the other
+# leagues have been fetched, with a pause between those attempts.
+SOURCE_RETRY_ATTEMPTS = 2
+SOURCE_RETRY_PAUSE_SECONDS = 30
 
 
 def log(msg: str) -> None:
@@ -220,6 +232,173 @@ def pick_backup(repo_raw: bytes | None, drive_raw: bytes | None) -> tuple[bytes 
     return None, "none"
 
 
+class LeagueFile(NamedTuple):
+    season: str
+    code: str
+    folder_id: str
+    filename: str
+    mirror_path: Path
+
+
+class SyncStats:
+    def __init__(self) -> None:
+        self.both_ok = 0
+        self.source_miss = 0
+        self.store_fail = 0
+        self.missing = 0
+
+
+def iter_league_files() -> list[LeagueFile]:
+    files: list[LeagueFile] = []
+    for code, (folder_name, folder_id) in LEAGUES.items():
+        for season in SEASONS:
+            filename = f"{code}_{season}.csv"
+            files.append(
+                LeagueFile(
+                    season=season,
+                    code=code,
+                    folder_id=folder_id,
+                    filename=filename,
+                    mirror_path=MIRROR_ROOT / folder_name / filename,
+                )
+            )
+    return files
+
+
+def load_existing_copies(
+    service, folder_id: str, filename: str, mirror_path: Path
+) -> tuple[bytes | None, bytes | None]:
+    repo_raw = read_mirror(mirror_path)
+    drive_raw = None
+    if service is not None:
+        try:
+            drive_raw = download_drive_bytes(service, folder_id, filename)
+        except Exception as exc:
+            log(f"[WARN] {filename} Drive read: {redact(str(exc))}")
+    return repo_raw, drive_raw
+
+
+def write_both_stores(
+    service,
+    folder_id: str,
+    filename: str,
+    mirror_path: Path,
+    chosen: bytes,
+    chosen_from: str,
+    repo_raw: bytes | None,
+    drive_raw: bytes | None,
+    stats: SyncStats,
+) -> None:
+    drive_written = False
+    if service is None:
+        log(f"[WARN] {filename} Drive unavailable")
+        stats.store_fail += 1
+    elif drive_raw == chosen:
+        drive_written = True
+        log(f"[DRIVE] unchanged {filename}")
+    else:
+        try:
+            upload_drive_bytes(service, folder_id, filename, chosen)
+            drive_written = True
+        except Exception as exc:
+            stats.store_fail += 1
+            log(f"[SYNC ERROR] {filename} Drive write: {redact(str(exc))}")
+
+    repo_written = False
+    if repo_raw == chosen:
+        repo_written = True
+        log(f"[GITHUB] unchanged {filename}")
+    else:
+        try:
+            write_mirror(mirror_path, chosen)
+            repo_written = True
+        except Exception as exc:
+            stats.store_fail += 1
+            log(f"[SYNC ERROR] {filename} GitHub write: {redact(str(exc))}")
+
+    if drive_written and repo_written:
+        stats.both_ok += 1
+        _ok, rows, last_date = validate_csv(chosen)
+        log(f"[SYNC SUCCESS] {filename} from={chosen_from} rows={rows} last={last_date}")
+    elif drive_written or repo_written:
+        log(f"[WARN] {filename} only one store updated")
+    else:
+        stats.missing += 1
+        log(f"[ERROR] {filename} neither store updated")
+
+
+def publish_source(service, item: LeagueFile, source_raw: bytes, stats: SyncStats) -> None:
+    repo_raw, drive_raw = load_existing_copies(
+        service, item.folder_id, item.filename, item.mirror_path
+    )
+    write_both_stores(
+        service,
+        item.folder_id,
+        item.filename,
+        item.mirror_path,
+        source_raw,
+        "source",
+        repo_raw,
+        drive_raw,
+        stats,
+    )
+
+
+def publish_fallback(service, item: LeagueFile, stats: SyncStats) -> None:
+    stats.source_miss += 1
+    repo_raw, drive_raw = load_existing_copies(
+        service, item.folder_id, item.filename, item.mirror_path
+    )
+    chosen, chosen_from = pick_backup(repo_raw, drive_raw)
+    if chosen is None:
+        if chosen_from == "diverged":
+            log(
+                f"[WARN] {item.filename} source unavailable and Drive/GitHub copies differ; left both unchanged"
+            )
+        else:
+            log(f"[ERROR] {item.filename} no valid copy on source, Drive, or GitHub")
+            stats.missing += 1
+        return
+    log(f"[FALLBACK] {item.filename} using {chosen_from} copy")
+    write_both_stores(
+        service,
+        item.folder_id,
+        item.filename,
+        item.mirror_path,
+        chosen,
+        chosen_from,
+        repo_raw,
+        drive_raw,
+        stats,
+    )
+
+
+def retry_failed_sources(service, pending: list[LeagueFile], stats: SyncStats) -> list[LeagueFile]:
+    """Pause, then download each still-failing file. Stop early once none remain."""
+    for attempt in range(1, SOURCE_RETRY_ATTEMPTS + 1):
+        if not pending:
+            break
+        log(
+            f"[RETRY] pausing {SOURCE_RETRY_PAUSE_SECONDS}s "
+            f"before retry {attempt}/{SOURCE_RETRY_ATTEMPTS} "
+            f"({len(pending)} file(s))"
+        )
+        time.sleep(SOURCE_RETRY_PAUSE_SECONDS)
+        still_failed: list[LeagueFile] = []
+        for item in pending:
+            source_raw = download_source(item.season, item.code, item.filename)
+            if source_raw is None:
+                still_failed.append(item)
+                continue
+            log(
+                f"[RETRY] {item.filename} source recovered "
+                f"on retry {attempt}/{SOURCE_RETRY_ATTEMPTS}"
+            )
+            publish_source(service, item, source_raw, stats)
+        pending = still_failed
+    return pending
+
+
 def main() -> int:
     service = None
     drive_auth_error = ""
@@ -230,91 +409,35 @@ def main() -> int:
         log(f"[WARN] Drive auth failed: {drive_auth_error}")
 
     expected = len(LEAGUES) * len(SEASONS)
-    both_ok = 0
-    source_miss = 0
-    store_fail = 0
-    missing = 0
+    stats = SyncStats()
+    pending: list[LeagueFile] = []
 
-    for code, (folder_name, folder_id) in LEAGUES.items():
-        for season in SEASONS:
-            filename = f"{code}_{season}.csv"
-            mirror_path = MIRROR_ROOT / folder_name / filename
-            source_raw = download_source(season, code, filename)
+    for item in iter_league_files():
+        source_raw = download_source(item.season, item.code, item.filename)
+        if source_raw is None:
+            log(f"[RETRY] {item.filename} queued for end-of-run source retry")
+            pending.append(item)
+            continue
+        publish_source(service, item, source_raw, stats)
 
-            repo_raw = read_mirror(mirror_path)
-            drive_raw = None
-            if service is not None:
-                try:
-                    drive_raw = download_drive_bytes(service, folder_id, filename)
-                except Exception as exc:
-                    log(f"[WARN] {filename} Drive read: {redact(str(exc))}")
-
-            if source_raw is not None:
-                chosen = source_raw
-                chosen_from = "source"
-            else:
-                source_miss += 1
-                chosen, chosen_from = pick_backup(repo_raw, drive_raw)
-                if chosen is None:
-                    if chosen_from == "diverged":
-                        log(
-                            f"[WARN] {filename} source unavailable and Drive/GitHub copies differ; left both unchanged"
-                        )
-                    else:
-                        log(f"[ERROR] {filename} no valid copy on source, Drive, or GitHub")
-                        missing += 1
-                    continue
-                log(f"[FALLBACK] {filename} using {chosen_from} copy")
-
-            drive_written = False
-            if service is None:
-                log(f"[WARN] {filename} Drive unavailable")
-                store_fail += 1
-            elif drive_raw == chosen:
-                drive_written = True
-                log(f"[DRIVE] unchanged {filename}")
-            else:
-                try:
-                    upload_drive_bytes(service, folder_id, filename, chosen)
-                    drive_written = True
-                except Exception as exc:
-                    store_fail += 1
-                    log(f"[SYNC ERROR] {filename} Drive write: {redact(str(exc))}")
-
-            repo_written = False
-            if repo_raw == chosen:
-                repo_written = True
-                log(f"[GITHUB] unchanged {filename}")
-            else:
-                try:
-                    write_mirror(mirror_path, chosen)
-                    repo_written = True
-                except Exception as exc:
-                    store_fail += 1
-                    log(f"[SYNC ERROR] {filename} GitHub write: {redact(str(exc))}")
-
-            if drive_written and repo_written:
-                both_ok += 1
-                ok, rows, last_date = validate_csv(chosen)
-                log(
-                    f"[SYNC SUCCESS] {filename} from={chosen_from} rows={rows} last={last_date}"
-                )
-            elif drive_written or repo_written:
-                log(f"[WARN] {filename} only one store updated")
-            else:
-                missing += 1
-                log(f"[ERROR] {filename} neither store updated")
+    pending = retry_failed_sources(service, pending, stats)
+    for item in pending:
+        log(
+            f"[RETRY] {item.filename} source still unavailable "
+            f"after {SOURCE_RETRY_ATTEMPTS} retries"
+        )
+        publish_fallback(service, item, stats)
 
     log(
-        f"[SUMMARY] {now_hkt()} both_stores={both_ok}/{expected} "
-        f"source_miss={source_miss} store_fail={store_fail} missing={missing}"
+        f"[SUMMARY] {now_hkt()} both_stores={stats.both_ok}/{expected} "
+        f"source_miss={stats.source_miss} store_fail={stats.store_fail} missing={stats.missing}"
     )
-    if both_ok == 0:
+    if stats.both_ok == 0:
         log("[ABORT] no file is present on both stores")
         return 2
-    if source_miss or store_fail or missing or both_ok < expected:
+    if stats.source_miss or stats.store_fail or stats.missing or stats.both_ok < expected:
         return 1
-    log(f"[SYNC SUCCESS] {now_hkt()} both stores have {both_ok}/{expected}")
+    log(f"[SYNC SUCCESS] {now_hkt()} both stores have {stats.both_ok}/{expected}")
     return 0
 
 
