@@ -6,20 +6,28 @@ name: Sync predictions.json
 # https://match-prediction-api.ronaldo8282.workers.dev/predictions.json
 # (15-min edge cache).
 #
-# Weekend nights: hourly 19:10-05:10 HKT Fri/Sat/Sun, plus 06:40 HKT;
-# weekday nights: 03:10 and 06:40 HKT Mon-Fri;
-# plus 12:00 and 18:00 HKT every day for new picks.
-# (~260 runs/month, well inside the free Actions minutes for a private repo.)
+# Weekend nights: hourly 19:10-08:10 HKT Fri/Sat/Sun (through 08:10
+# the next morning). Weekdays Mon-Fri 03:10 HKT; Monday 03:10 is the
+# Sunday-night slot (Sunday 19:10 UTC), so that minute has one cron.
+# Every day: 06:40, 08:30, 12:00, and 18:00 HKT.
+# (~320 runs/month, about 320 of the 2,000 free Actions minutes for a
+# private repo; each run bills 1 minute.)
 
 on:
   schedule:
-    # Weekend nights: Fri/Sat/Sun 19:10-05:10 HKT, hourly
-    - cron: "10 11-21 * * 5,6,0"
-    # Weekday early mornings: Mon-Fri 03:10 HKT
-    - cron: "10 19 * * 0,1,2,3,4"
-    # Daily early-morning catch-up: 06:40 HKT
+    # Weekend nights: Fri/Sat/Sun 19:10 HKT through 07:10 HKT next morning, hourly.
+    # UTC hours 11-23 on Fri/Sat/Sun. 08:10 HKT falls on the next UTC day.
+    - cron: "10 11-23 * * 5,6,0"
+    # 08:10 HKT Sat, Sun, and Mon: end of the Fri, Sat, and Sun night windows.
+    - cron: "10 0 * * 6,0,1"
+    # Tue-Fri 03:10 HKT (Mon-Thu 19:10 UTC). Monday 03:10 HKT is Sunday 19:10 UTC,
+    # already covered by the Sunday-night window above.
+    - cron: "10 19 * * 1,2,3,4"
+    # Daily 06:40 HKT (22:40 UTC).
     - cron: "40 22 * * *"
-    # Daily checks: 12:00 and 18:00 HKT
+    # Daily 08:30 HKT (00:30 UTC).
+    - cron: "30 0 * * *"
+    # Daily 12:00 and 18:00 HKT (04:00 and 10:00 UTC).
     - cron: "0 4,10 * * *"
   workflow_dispatch:
 
