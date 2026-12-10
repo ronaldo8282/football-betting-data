@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-10 03:00 HKT",
+  "last_updated": "2026-12-10 09:42 HKT",
   "date_range": "2026-11-17 to 2026-12-11",
   "month": "2026-12",
   "months": [
@@ -1529,38 +1529,38 @@
       "month": "2026-12",
       "stats": {
         "total_bets": 24,
-        "settled": 20,
-        "pending": 4,
-        "wins": 8,
+        "settled": 23,
+        "pending": 1,
+        "wins": 11,
         "pushes": 0,
         "losses": 11,
-        "hit_rate_pct": 40.0,
+        "hit_rate_pct": 47.83,
         "total_stake_units": 24.0,
-        "settled_stake_units": 19.5,
-        "pending_stake_units": 4.5,
-        "net_profit_units": -2.13,
-        "roi_all_pct": -8.88,
-        "roi_settled_pct": -10.92,
+        "settled_stake_units": 23.0,
+        "pending_stake_units": 1.0,
+        "net_profit_units": 0.83,
+        "roi_all_pct": 3.46,
+        "roi_settled_pct": 3.61,
         "by_confidence": {
           "4_star": {
             "bets": 2,
-            "settled": 1,
-            "wins": 1,
+            "settled": 2,
+            "wins": 2,
             "hit_rate_pct": 100.0,
             "stake_units": 3.0,
-            "settled_stake_units": 1.5,
-            "net_profit_units": 1.215,
-            "roi_settled_pct": 81.0
+            "settled_stake_units": 3.0,
+            "net_profit_units": 2.535,
+            "roi_settled_pct": 84.5
           },
           "3_star": {
             "bets": 22,
-            "settled": 19,
-            "wins": 7,
-            "hit_rate_pct": 36.84,
+            "settled": 21,
+            "wins": 9,
+            "hit_rate_pct": 42.86,
             "stake_units": 21.0,
-            "settled_stake_units": 18.0,
-            "net_profit_units": -3.345,
-            "roi_settled_pct": -18.58
+            "settled_stake_units": 20.0,
+            "net_profit_units": -1.705,
+            "roi_settled_pct": -8.53
           }
         },
         "by_league": {
@@ -1601,10 +1601,10 @@
           },
           "歐洲聯賽冠軍盃": {
             "bets": 6,
-            "settled": 3,
-            "wins": 2,
+            "settled": 6,
+            "wins": 5,
             "stake_units": 7.0,
-            "net_profit_units": 1.695
+            "net_profit_units": 4.655
           },
           "歐霸盃": {
             "bets": 1,
@@ -1682,10 +1682,10 @@
           {
             "date": "2026-12-10",
             "bets": 3,
-            "settled": 0,
+            "settled": 3,
             "stake_units": 3.5,
-            "net_profit_units": 0,
-            "cumulative_profit_units": -2.13
+            "net_profit_units": 2.96,
+            "cumulative_profit_units": 0.83
           },
           {
             "date": "2026-12-11",
@@ -1693,7 +1693,7 @@
             "settled": 0,
             "stake_units": 1.0,
             "net_profit_units": 0,
-            "cumulative_profit_units": -2.13
+            "cumulative_profit_units": 0.83
           }
         ]
       },
@@ -2318,14 +2318,14 @@
           "confidence": "4星",
           "confidence_stars": 4,
           "stake_units": 1.5,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "1-2",
+          "result": "贏",
+          "profit_units": 1.32,
+          "status": "settled",
           "reasoning": "【UCL Elo交叉驗證＋受讓深盤】利物浦Elo 1941(#8) vs 波圖Elo 1849(#22)，含主場Elo+157（1X2隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。泊松λ=(1.65,1.05)，波圖+1/+1.5不全輸率72.5%(EV+25.8%)。\n\n💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：利物浦大幅輪換5人，雲迪克（Virgil van Dijk）缺陣大名單，伊沙克（Alexander Isak）、蘇保斯萊（Dominik Szoboszlai）及加普（Cody Gakpo）均列後備，前線起用小將路易斯·高馬斯（Lewis Koumas）、里奧·恩古莫哈（Rio Ngumoha）配巴庫拉（Bradley Barcola）及韋茨（Florian Wirtz），中場由麥阿里士打（Alexis Mac Allister）搭小將特雷·尼奧尼（Trey Nyoni）；波圖(4-3-3)強陣出擊，迪奧戈·科斯塔（Diogo Costa）、基維奧（Jakub Kiwior）、碧拿歷克（Jan Bednarek）、加比爾·維加（Gabri Veiga）、比比（Pepê）及薩穆（Samu Aghehowa）悉數正選。馬會臨場讓球盤維持波圖[+1/+1.5] 1.88（隱含機率50.0%，變動0.0%），利物浦輪換幅度遠超預期且主力中堅缺陣，進一步利好受讓深盤，決定：維持持有（1.5單位）。",
           "reasoning_display": "【根據預測模型】利物浦勝率模型 1941(#8) vs 波圖勝率模型 1849(#22)，含主場勝率模型+157（隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。根據預測模型預期入球總數=1.65,1.05波圖+1/+1.5不全輸率72.5%(期望值+25.8%)。 💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：利物浦大幅輪換5人，雲迪克（Virgil van Dijk）缺陣大名單，伊沙克（Alexander Isak）、蘇保斯萊（Dominik Szoboszlai）及加普（Cody Gakpo）均列後備，前線起用小將路易斯·高馬斯（Lewis Koumas）、里奧·恩古莫哈（Rio Ngumoha）配巴庫拉（Bradley Barcola）及韋茨（Florian Wirtz），中場由麥阿里士打（Alexis Mac Allister）搭小將特雷·尼奧尼（Trey Nyoni）；波圖(4-3-3)強陣出擊，迪奧戈·科斯塔（Diogo Costa）、基維奧（Jakub Kiwior）、碧拿歷克（Jan Bednarek）、加比爾·維加（Gabri Veiga）、比比（Pepê）及薩穆（Samu Aghehowa）悉數正選。臨場讓球盤維持波圖[+1/+1.5] 1.88（隱含機率50.0%，變動0.0%），利物浦輪換幅度遠超預期且主力中堅缺陣，進一步利好受讓深盤，決定：維持持有（1.5單位）。",
-          "settlement_note": null,
-          "updated_at": "2026-12-10 03:00 HKT",
+          "settlement_note": "利物浦主場1-2負波圖（科利安·域斯 Florian Wirtz 60'先開紀錄，比比 Pepe 80'折射扳平，波查·賽恩斯 Borja Sainz 89'補射反勝；無紅牌），波圖受讓一球/球半+1/+1.5作客取勝全贏（+1.32單位）。",
+          "updated_at": "2026-12-10 09:42 HKT",
           "model": "Gemini"
         },
         {
@@ -2348,14 +2348,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "0-1",
+          "result": "贏",
+          "profit_units": 0.88,
+          "status": "settled",
           "reasoning": "【UCL Elo交叉驗證＋防線傷停】史特加Elo 1815(#37) vs 里爾Elo 1770(#56)，含主場+110（1X2隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。泊松λ=(1.45,1.15)，里爾+0.5/+1 EV+16.6%。\n\n💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：史特加(4-2-3-1)正選中堅查博特（Jeff Chabot）及左閘米圖斯達特（Maximilian Mittelstädt）續缺，由塞文（Dennis Seimen）把關配艾達希爾（Ameen Al-Dakhil）、積基斯（Luca Jaquez），前場安達夫（Deniz Undav）及迪美羅域（Ermedin Demirović）正選；里爾(4-3-3)由奧澤（Berke Özer）把關，中後場主力阿歷山度·列比路（Alexsandro Ribeiro）、賓達立（Nabil Bentaleb）、安德雷（Benjamin André）及前線哈拉爾德松（Hákon Arnar Haraldsson）、上田綺世（Ayase Ueda）悉數正選，基奧特（Olivier Giroud）列後備。馬會臨場讓球盤維持里爾[+0.5/+1] 1.88（隱含機率50.0%，變動0.0%），盤口及陣容無負面意外，重算EV維持+16.6%，決定：維持持有（1.0單位）。",
           "reasoning_display": "【根據預測模型】史特加勝率模型 1815(#37) vs 里爾勝率模型 1770(#56)，含主場+110（隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。根據預測模型預期入球總數=1.45,1.15里爾+0.5/+1 期望值+16.6%。 💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：史特加(4-2-3-1)正選中堅查博特（Jeff Chabot）及左閘米圖斯達特（Maximilian Mittelstädt）續缺，由塞文（Dennis Seimen）把關配艾達希爾（Ameen Al-Dakhil）、積基斯（Luca Jaquez），前場安達夫（Deniz Undav）及迪美羅域（Ermedin Demirović）正選；里爾(4-3-3)由奧澤（Berke Özer）把關，中後場主力阿歷山度·列比路（Alexsandro Ribeiro）、賓達立（Nabil Bentaleb）、安德雷（Benjamin André）及前線哈拉爾德松（Hákon Arnar Haraldsson）、上田綺世（Ayase Ueda）悉數正選，基奧特（Olivier Giroud）列後備。臨場讓球盤維持里爾[+0.5/+1] 1.88（隱含機率50.0%，變動0.0%），盤口及陣容無負面意外，重算期望值維持+16.6%，決定：維持持有（1.0單位）。",
-          "settlement_note": null,
-          "updated_at": "2026-12-10 03:00 HKT",
+          "settlement_note": "史特加主場0-1負里爾（上田綺世 Ayase Ueda 3'閃電破網；無紅牌），里爾受讓半球/一球+0.5/+1作客取勝全贏（+0.88單位）。",
+          "updated_at": "2026-12-10 09:42 HKT",
           "model": "Gemini"
         },
         {
@@ -2378,14 +2378,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "0-3",
+          "result": "贏",
+          "profit_units": 0.76,
+          "status": "settled",
           "reasoning": "【UCL Elo交叉驗證＋強弱懸殊】施洛雲Elo 1540(#566) vs 薩克達Elo 1666(#186)，含主場-61（1X2隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。泊松λ=(0.65,2.05)，薩克達-0.5/-1 EV+14.0%。\n\n💲💲💲【臨場首發覆核 2026-12-10 00:44 HKT】官方11人首發已公佈：薩克達(4-5-1)主力防線馬特維恩科（Mykola Matviyenko）、邦達（Valeriy Bondar）、列斯歷（Dmytro Riznyk）及中場馬龍·高美斯（Marlon Gomes）、艾利臣·辛坦拿（Alisson Santana）悉數正選，拿斯拿·查奧爾（Lassina Traoré）任單箭頭；施洛雲(4-1-4-1)由史保拿（Andraž Šporar）、巴錫揚（Tigran Barseghyan）、馬些利（Nino Marcelli）攻堅，傷兵奇雲·韋馬（Kevin Wimmer）、艾杜·加杜斯（Artur Gajdoš）及蘇里曼·卡馬拉（Suleiman Camara）續缺。馬會臨場讓球盤維持薩克達[-0.5/-1] 1.76（隱含機率53.4%，變動0.0%），盤口及陣容無負面意外，重算EV維持+14.0%，決定：維持持有（1.0單位）。",
           "reasoning_display": "【根據預測模型】施洛雲勝率模型 1540(#566) vs 薩克達勝率模型 1666(#186)，含主場-61（隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。根據預測模型預期入球總數=0.65,2.05薩克達-0.5/-1 期望值+14.0%。 💲💲💲【臨場首發覆核 2026-12-10 00:44 HKT】官方11人首發已公佈：薩克達(4-5-1)主力防線馬特維恩科（Mykola Matviyenko）、邦達（Valeriy Bondar）、列斯歷（Dmytro Riznyk）及中場馬龍·高美斯（Marlon Gomes）、艾利臣·辛坦拿（Alisson Santana）悉數正選，拿斯拿·查奧爾（Lassina Traoré）任單箭頭；施洛雲(4-1-4-1)由史保拿（Andraž Šporar）、巴錫揚（Tigran Barseghyan）、馬些利（Nino Marcelli）攻堅，傷兵奇雲·韋馬（Kevin Wimmer）、艾杜·加杜斯（Artur Gajdoš）及蘇里曼·卡馬拉（Suleiman Camara）續缺。臨場讓球盤維持薩克達[-0.5/-1] 1.76（隱含機率53.4%，變動0.0%），盤口及陣容無負面意外，重算期望值維持+14.0%，決定：維持持有（1.0單位）。",
-          "settlement_note": null,
-          "updated_at": "2026-12-10 00:44 HKT",
+          "settlement_note": "施洛雲主場0-3負薩克達（阿里臣·山塔納 Alisson Santana 4'、馬龍·高美斯 Marlon Gomes 55'、盧卡·梅雷萊斯 Luca Meirelles 59'；無紅牌），薩克達讓半/一-0.5/-1淨勝3球全贏（+0.76單位）。",
+          "updated_at": "2026-12-10 09:42 HKT",
           "model": "Gemini"
         },
         {
@@ -2423,38 +2423,38 @@
   ],
   "stats": {
     "total_bets": 68,
-    "settled": 64,
-    "pending": 4,
-    "wins": 28,
+    "settled": 67,
+    "pending": 1,
+    "wins": 31,
     "pushes": 2,
     "losses": 32,
-    "hit_rate_pct": 43.75,
+    "hit_rate_pct": 46.27,
     "total_stake_units": 74.0,
-    "settled_stake_units": 69.5,
-    "pending_stake_units": 4.5,
-    "net_profit_units": -2.1825,
-    "roi_all_pct": -2.95,
-    "roi_settled_pct": -3.14,
+    "settled_stake_units": 73.0,
+    "pending_stake_units": 1.0,
+    "net_profit_units": 0.7775,
+    "roi_all_pct": 1.05,
+    "roi_settled_pct": 1.07,
     "by_confidence": {
       "4_star": {
         "bets": 14,
-        "settled": 13,
-        "wins": 8,
-        "hit_rate_pct": 61.54,
+        "settled": 14,
+        "wins": 9,
+        "hit_rate_pct": 64.29,
         "stake_units": 21.0,
-        "settled_stake_units": 19.5,
-        "net_profit_units": 5.0025,
-        "roi_settled_pct": 25.65
+        "settled_stake_units": 21.0,
+        "net_profit_units": 6.3225,
+        "roi_settled_pct": 30.11
       },
       "3_star": {
         "bets": 54,
-        "settled": 51,
-        "wins": 20,
-        "hit_rate_pct": 39.22,
+        "settled": 53,
+        "wins": 22,
+        "hit_rate_pct": 41.51,
         "stake_units": 53.0,
-        "settled_stake_units": 50.0,
-        "net_profit_units": -7.185,
-        "roi_settled_pct": -14.37
+        "settled_stake_units": 52.0,
+        "net_profit_units": -5.545,
+        "roi_settled_pct": -10.66
       }
     },
     "by_league": {
@@ -2516,10 +2516,10 @@
       },
       "歐洲聯賽冠軍盃": {
         "bets": 6,
-        "settled": 3,
-        "wins": 2,
+        "settled": 6,
+        "wins": 5,
         "stake_units": 7.0,
-        "net_profit_units": 1.695
+        "net_profit_units": 4.655
       },
       "歐霸盃": {
         "bets": 1,
@@ -2693,10 +2693,10 @@
       {
         "date": "2026-12-10",
         "bets": 3,
-        "settled": 0,
+        "settled": 3,
         "stake_units": 3.5,
-        "net_profit_units": 0,
-        "cumulative_profit_units": -2.1825
+        "net_profit_units": 2.96,
+        "cumulative_profit_units": 0.7775
       },
       {
         "date": "2026-12-11",
@@ -2704,7 +2704,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": -2.1825
+        "cumulative_profit_units": 0.7775
       }
     ]
   },
@@ -4649,14 +4649,14 @@
       "confidence": "4星",
       "confidence_stars": 4,
       "stake_units": 1.5,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "1-2",
+      "result": "贏",
+      "profit_units": 1.32,
+      "status": "settled",
       "reasoning": "【UCL Elo交叉驗證＋受讓深盤】利物浦Elo 1941(#8) vs 波圖Elo 1849(#22)，含主場Elo+157（1X2隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。泊松λ=(1.65,1.05)，波圖+1/+1.5不全輸率72.5%(EV+25.8%)。\n\n💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：利物浦大幅輪換5人，雲迪克（Virgil van Dijk）缺陣大名單，伊沙克（Alexander Isak）、蘇保斯萊（Dominik Szoboszlai）及加普（Cody Gakpo）均列後備，前線起用小將路易斯·高馬斯（Lewis Koumas）、里奧·恩古莫哈（Rio Ngumoha）配巴庫拉（Bradley Barcola）及韋茨（Florian Wirtz），中場由麥阿里士打（Alexis Mac Allister）搭小將特雷·尼奧尼（Trey Nyoni）；波圖(4-3-3)強陣出擊，迪奧戈·科斯塔（Diogo Costa）、基維奧（Jakub Kiwior）、碧拿歷克（Jan Bednarek）、加比爾·維加（Gabri Veiga）、比比（Pepê）及薩穆（Samu Aghehowa）悉數正選。馬會臨場讓球盤維持波圖[+1/+1.5] 1.88（隱含機率50.0%，變動0.0%），利物浦輪換幅度遠超預期且主力中堅缺陣，進一步利好受讓深盤，決定：維持持有（1.5單位）。",
       "reasoning_display": "【根據預測模型】利物浦勝率模型 1941(#8) vs 波圖勝率模型 1849(#22)，含主場勝率模型+157（隱含61.3%/19.7%/19.0%，理論分差+0.75，利物浦贏2球+約27.5%）。利物浦剛負車路士0-3且缺巴特利(Conor Bradley)、艾基迪基(Hugo Ekitiké)、菲林邦(Jeremie Frimpong)、加普(Cody Gakpo)及格拉芬貝治(Ryan Gravenberch)等，加上12分排第5料輪休；波圖6分排22急需搶分。根據預測模型預期入球總數=1.65,1.05波圖+1/+1.5不全輸率72.5%(期望值+25.8%)。 💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：利物浦大幅輪換5人，雲迪克（Virgil van Dijk）缺陣大名單，伊沙克（Alexander Isak）、蘇保斯萊（Dominik Szoboszlai）及加普（Cody Gakpo）均列後備，前線起用小將路易斯·高馬斯（Lewis Koumas）、里奧·恩古莫哈（Rio Ngumoha）配巴庫拉（Bradley Barcola）及韋茨（Florian Wirtz），中場由麥阿里士打（Alexis Mac Allister）搭小將特雷·尼奧尼（Trey Nyoni）；波圖(4-3-3)強陣出擊，迪奧戈·科斯塔（Diogo Costa）、基維奧（Jakub Kiwior）、碧拿歷克（Jan Bednarek）、加比爾·維加（Gabri Veiga）、比比（Pepê）及薩穆（Samu Aghehowa）悉數正選。臨場讓球盤維持波圖[+1/+1.5] 1.88（隱含機率50.0%，變動0.0%），利物浦輪換幅度遠超預期且主力中堅缺陣，進一步利好受讓深盤，決定：維持持有（1.5單位）。",
-      "settlement_note": null,
-      "updated_at": "2026-12-10 03:00 HKT",
+      "settlement_note": "利物浦主場1-2負波圖（科利安·域斯 Florian Wirtz 60'先開紀錄，比比 Pepe 80'折射扳平，波查·賽恩斯 Borja Sainz 89'補射反勝；無紅牌），波圖受讓一球/球半+1/+1.5作客取勝全贏（+1.32單位）。",
+      "updated_at": "2026-12-10 09:42 HKT",
       "model": "Gemini"
     },
     {
@@ -4679,14 +4679,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "0-1",
+      "result": "贏",
+      "profit_units": 0.88,
+      "status": "settled",
       "reasoning": "【UCL Elo交叉驗證＋防線傷停】史特加Elo 1815(#37) vs 里爾Elo 1770(#56)，含主場+110（1X2隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。泊松λ=(1.45,1.15)，里爾+0.5/+1 EV+16.6%。\n\n💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：史特加(4-2-3-1)正選中堅查博特（Jeff Chabot）及左閘米圖斯達特（Maximilian Mittelstädt）續缺，由塞文（Dennis Seimen）把關配艾達希爾（Ameen Al-Dakhil）、積基斯（Luca Jaquez），前場安達夫（Deniz Undav）及迪美羅域（Ermedin Demirović）正選；里爾(4-3-3)由奧澤（Berke Özer）把關，中後場主力阿歷山度·列比路（Alexsandro Ribeiro）、賓達立（Nabil Bentaleb）、安德雷（Benjamin André）及前線哈拉爾德松（Hákon Arnar Haraldsson）、上田綺世（Ayase Ueda）悉數正選，基奧特（Olivier Giroud）列後備。馬會臨場讓球盤維持里爾[+0.5/+1] 1.88（隱含機率50.0%，變動0.0%），盤口及陣容無負面意外，重算EV維持+16.6%，決定：維持持有（1.0單位）。",
       "reasoning_display": "【根據預測模型】史特加勝率模型 1815(#37) vs 里爾勝率模型 1770(#56)，含主場+110（隱含53.8%/23.1%/23.1%，理論分差+0.52，史特加贏2球+21.4%）。史特加上輪德甲2-5慘敗艾華斯堡且缺中堅查博特(Jeff Chabot)，耶捷(Finn Jeltsch)及米圖斯達特(Maximilian Mittelstädt)傷疑；里爾曾2-1勝拜仁。根據預測模型預期入球總數=1.45,1.15里爾+0.5/+1 期望值+16.6%。 💲💲💲【臨場首發覆核 2026-12-10 03:00 HKT】官方11人首發已公佈：史特加(4-2-3-1)正選中堅查博特（Jeff Chabot）及左閘米圖斯達特（Maximilian Mittelstädt）續缺，由塞文（Dennis Seimen）把關配艾達希爾（Ameen Al-Dakhil）、積基斯（Luca Jaquez），前場安達夫（Deniz Undav）及迪美羅域（Ermedin Demirović）正選；里爾(4-3-3)由奧澤（Berke Özer）把關，中後場主力阿歷山度·列比路（Alexsandro Ribeiro）、賓達立（Nabil Bentaleb）、安德雷（Benjamin André）及前線哈拉爾德松（Hákon Arnar Haraldsson）、上田綺世（Ayase Ueda）悉數正選，基奧特（Olivier Giroud）列後備。臨場讓球盤維持里爾[+0.5/+1] 1.88（隱含機率50.0%，變動0.0%），盤口及陣容無負面意外，重算期望值維持+16.6%，決定：維持持有（1.0單位）。",
-      "settlement_note": null,
-      "updated_at": "2026-12-10 03:00 HKT",
+      "settlement_note": "史特加主場0-1負里爾（上田綺世 Ayase Ueda 3'閃電破網；無紅牌），里爾受讓半球/一球+0.5/+1作客取勝全贏（+0.88單位）。",
+      "updated_at": "2026-12-10 09:42 HKT",
       "model": "Gemini"
     },
     {
@@ -4709,14 +4709,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "0-3",
+      "result": "贏",
+      "profit_units": 0.76,
+      "status": "settled",
       "reasoning": "【UCL Elo交叉驗證＋強弱懸殊】施洛雲Elo 1540(#566) vs 薩克達Elo 1666(#186)，含主場-61（1X2隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。泊松λ=(0.65,2.05)，薩克達-0.5/-1 EV+14.0%。\n\n💲💲💲【臨場首發覆核 2026-12-10 00:44 HKT】官方11人首發已公佈：薩克達(4-5-1)主力防線馬特維恩科（Mykola Matviyenko）、邦達（Valeriy Bondar）、列斯歷（Dmytro Riznyk）及中場馬龍·高美斯（Marlon Gomes）、艾利臣·辛坦拿（Alisson Santana）悉數正選，拿斯拿·查奧爾（Lassina Traoré）任單箭頭；施洛雲(4-1-4-1)由史保拿（Andraž Šporar）、巴錫揚（Tigran Barseghyan）、馬些利（Nino Marcelli）攻堅，傷兵奇雲·韋馬（Kevin Wimmer）、艾杜·加杜斯（Artur Gajdoš）及蘇里曼·卡馬拉（Suleiman Camara）續缺。馬會臨場讓球盤維持薩克達[-0.5/-1] 1.76（隱含機率53.4%，變動0.0%），盤口及陣容無負面意外，重算EV維持+14.0%，決定：維持持有（1.0單位）。",
       "reasoning_display": "【根據預測模型】施洛雲勝率模型 1540(#566) vs 薩克達勝率模型 1666(#186)，含主場-61（隱含28.4%/25.7%/45.8%，薩克達贏2球+45.0%）。施洛雲歐聯5戰全敗入1球失19球（場均失3.8球）0分墊底；薩克達4分急需搶分保附加賽。根據預測模型預期入球總數=0.65,2.05薩克達-0.5/-1 期望值+14.0%。 💲💲💲【臨場首發覆核 2026-12-10 00:44 HKT】官方11人首發已公佈：薩克達(4-5-1)主力防線馬特維恩科（Mykola Matviyenko）、邦達（Valeriy Bondar）、列斯歷（Dmytro Riznyk）及中場馬龍·高美斯（Marlon Gomes）、艾利臣·辛坦拿（Alisson Santana）悉數正選，拿斯拿·查奧爾（Lassina Traoré）任單箭頭；施洛雲(4-1-4-1)由史保拿（Andraž Šporar）、巴錫揚（Tigran Barseghyan）、馬些利（Nino Marcelli）攻堅，傷兵奇雲·韋馬（Kevin Wimmer）、艾杜·加杜斯（Artur Gajdoš）及蘇里曼·卡馬拉（Suleiman Camara）續缺。臨場讓球盤維持薩克達[-0.5/-1] 1.76（隱含機率53.4%，變動0.0%），盤口及陣容無負面意外，重算期望值維持+14.0%，決定：維持持有（1.0單位）。",
-      "settlement_note": null,
-      "updated_at": "2026-12-10 00:44 HKT",
+      "settlement_note": "施洛雲主場0-3負薩克達（阿里臣·山塔納 Alisson Santana 4'、馬龍·高美斯 Marlon Gomes 55'、盧卡·梅雷萊斯 Luca Meirelles 59'；無紅牌），薩克達讓半/一-0.5/-1淨勝3球全贏（+0.76單位）。",
+      "updated_at": "2026-12-10 09:42 HKT",
       "model": "Gemini"
     },
     {
@@ -5523,7 +5523,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 50 of 64 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 53 of 67 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
