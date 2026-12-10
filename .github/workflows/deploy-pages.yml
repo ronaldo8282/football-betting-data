@@ -1,8 +1,9 @@
 # Deploy Match Prediction to Cloudflare Pages
 #
-# Publishes web/ (index.html + predictions.json) to the match-prediction
-# Pages project (https://match-prediction.pages.dev). Runs entirely in
-# GitHub Actions — no approval taps needed.
+# Publishes the whole web/ directory (index.html, polymarket.html,
+# predictions.json, polymarket.json, polymarket-links.json, quote-links.js)
+# to the match-prediction Pages project (https://match-prediction.pages.dev).
+# Runs entirely in GitHub Actions — no approval taps needed.
 #
 # SETUP (Daniel, two manual steps — Muse cannot do these):
 # 1. Cloudflare dashboard -> My Profile -> API Tokens -> Create Token ->
@@ -18,7 +19,7 @@
 #    path .github/workflows/deploy-pages.yml -> paste this content.
 #
 # Triggers:
-# - push to web/index.html or web/predictions.json (human edits)
+# - push to web/index.html, web/polymarket.html, or the JSON feeds (human edits)
 # - after "Sync predictions.json" completes (the sync pushes with the
 #   built-in GITHUB_TOKEN, and such pushes do NOT trigger other workflows,
 #   so push alone would never fire after a sync — workflow_run is required)
@@ -39,6 +40,10 @@ on:
     paths:
       - 'web/index.html'
       - 'web/predictions.json'
+      - 'web/polymarket.html'
+      - 'web/polymarket.json'
+      - 'web/polymarket-links.json'
+      - 'web/quote-links.js'
   workflow_run:
     workflows: ['Sync predictions.json']
     types: [completed]
@@ -86,4 +91,10 @@ jobs:
           curl -sf -o /dev/null https://match-prediction.pages.dev/ || { echo "FAIL: page did not return 200"; exit 1; }
           curl -s https://match-prediction.pages.dev/predictions.json | python3 -c "import json,sys;d=json.load(sys.stdin);print('live last_updated:',d['last_updated'],'bets:',len(d['bets']))"
           curl -s https://match-prediction.pages.dev/ | grep -q 'match-prediction-api' || { echo "FAIL: served page has no Worker URL"; exit 1; }
+          curl -s https://match-prediction.pages.dev/ | grep -q 'polymarket.html' || { echo "FAIL: home page has no Polymarket switch"; exit 1; }
+          curl -sf -o /dev/null https://match-prediction.pages.dev/polymarket.html || { echo "FAIL: polymarket page did not return 200"; exit 1; }
+          curl -s https://match-prediction.pages.dev/polymarket.html | grep -q '暫未有 Polymarket 推薦' || { echo "FAIL: polymarket empty state missing"; exit 1; }
+          if curl -s https://match-prediction.pages.dev/polymarket.html | grep -q 'match-prediction-api'; then echo "FAIL: polymarket page points at the HKJC worker"; exit 1; fi
+          curl -sf -o /dev/null https://match-prediction.pages.dev/polymarket-links.json || { echo "FAIL: polymarket link file missing"; exit 1; }
+          curl -sf -o /dev/null https://match-prediction.pages.dev/quote-links.js || { echo "FAIL: quote-links.js missing"; exit 1; }
           echo "Live verification passed"

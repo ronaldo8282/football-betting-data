@@ -1,0 +1,974 @@
+<!doctype html>
+<!--
+  Polymarket predictions page. No Google Sheet is wired: Polymarket
+  recommendations will use a separate sheet that does not exist yet.
+  This page reads only ./polymarket.json (empty until that feed exists)
+  and never reads the HKJC tracker. Each future bet may set polymarket_url
+  or polymarket_slug. The league and kickoff line opens that quote page in
+  a new tab, preferring a more-markets URL when one is known.
+-->
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Polymarket — 足球推介追蹤</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+--bg:#f4f2ec; --surface:#fffdf8; --surface2:#ece8dd; --ink:#1c1a15; --muted:#6f6a5c;
+--line:#ddd6c6; --accent:#e8590c; --accent-ink:#c24e02;
+--up:#0a8f5b; --up-bg:#e2f4ea; --down:#d92b3a; --down-bg:#fbe7e9;
+--gold:#b8860b; --chip:#ece8dd; --shadow:0 1px 3px rgba(28,26,21,.08);
+}
+@media (prefers-color-scheme: dark){
+:root{
+--bg:#0c0e11; --surface:#15181d; --surface2:#1d2129; --ink:#f2efe8; --muted:#9aa0ab;
+--line:#262b34; --accent:#ff7d1f; --accent-ink:#ff9a4d;
+--up:#2fd68a; --up-bg:#10301f; --down:#ff5c6c; --down-bg:#33151a;
+--gold:#e8b33c; --chip:#1d2129; --shadow:0 1px 3px rgba(0,0,0,.4);
+}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang HK","Microsoft JhengHei",sans-serif;
+font-size:16px;line-height:1.55}
+.num{font-family:"Barlow Condensed","Noto Sans TC",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px 56px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
+.up{color:var(--up)}.down{color:var(--down)}
+
+/* ---------- summary header ---------- */
+.summary{padding:26px 0 6px}
+.sum-top{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px;align-items:end}
+.sum-cell{min-width:0}
+.sum-label{font-size:.82rem;color:var(--muted);font-weight:500}
+.sum-big{font-size:clamp(2rem,7vw,3.2rem);line-height:1;font-weight:700;margin:2px 0 4px;white-space:nowrap}
+.sum-big small{font-size:1.15rem;font-weight:600;color:var(--muted);margin-left:6px}
+.sum-big.hit{color:var(--gold)}
+.sum-roi{font-size:1.5rem;font-weight:700}
+.sum-meta{color:var(--muted);font-size:.85rem;margin-top:6px}
+.chart-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
+padding:14px 14px 8px;margin-top:16px}
+.chart-head{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:center}
+.chart-head h2{grid-column:1;grid-row:1;font-size:.95rem;margin:0;font-weight:700}
+.chart-big{grid-column:1;grid-row:2}
+.chart-sub,.chart-range{grid-column:1 / -1}
+.chart-head h2,.chart-big,.chart-sub,.chart-range{min-width:0}
+.chart-range{color:var(--muted);font-size:.8rem;margin-top:2px}
+.page-switch{grid-column:2;grid-row:1 / span 2;justify-self:end;align-self:center;display:inline-flex;align-items:center;justify-content:center;
+min-height:44px;padding:8px 12px;border:2px solid var(--accent);border-radius:999px;
+background:var(--surface);color:var(--accent-ink);font-weight:900;font-size:.82rem;line-height:1.15;
+text-decoration:none;white-space:nowrap;box-shadow:0 3px 0 var(--accent-ink)}
+.page-switch:hover{background:var(--accent);color:#fff}
+.page-switch:active{transform:translateY(2px);box-shadow:0 1px 0 var(--accent-ink)}
+.page-switch:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.chart-big{font-size:2.2rem;font-weight:700;line-height:1.15;margin-top:2px}
+.chart-big small{font-size:1rem;font-weight:600;color:var(--muted);margin-left:6px}
+.chart-sub{color:var(--muted);font-size:.8rem;margin-top:2px}
+.chart-wrap{width:100%}
+svg.chart{width:100%;height:auto;display:block}
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:12px 14px}
+.stat.k{font-size:.78rem;color:var(--muted)}
+.stat.v{font-size:1.55rem;font-weight:700;line-height:1.15;margin-top:2px}
+.stat.s{font-size:.76rem;color:var(--muted)}
+
+/* ---------- sections ---------- */
+section.block{margin-top:34px}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.sec-head h2{font-size:1.3rem;margin:0;font-weight:900}
+.sec-head.hint{color:var(--muted);font-size:.82rem}
+
+/* ---------- calendar ---------- */
+.cal-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:16px}
+.cal-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.cal-month{font-size:1.25rem;font-weight:900}
+.cal-month small{color:var(--muted);font-weight:500;font-size:.85rem;margin-left:8px}
+.cal-nav{display:flex;align-items:center;gap:8px}
+.cal-nav-btn{min-width:44px;min-height:44px;border:2px solid var(--line);border-radius:10px;background:var(--surface);font-weight:900;font-size:1.15rem;line-height:1;cursor:pointer;color:var(--ink)}
+.cal-nav-btn:not(:disabled):hover{border-color:var(--accent);color:var(--accent-ink)}
+.cal-nav-btn:disabled{opacity:.35;cursor:default}
+.cal-total{text-align:right}
+.cal-total.k{font-size:.78rem;color:var(--muted)}
+.cal-total.v{font-size:1.3rem;font-weight:700;line-height:1.1}
+.week-head,.cal-grid{display:grid;grid-template-columns:repeat(7,1fr)}
+.week-head{margin-top:14px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.week-head div{text-align:center;color:var(--muted);font-size:.85rem;font-weight:500}
+.day{position:relative;text-align:left;padding:8px 6px 10px;min-height:76px;border-bottom:1px solid var(--line);
+display:flex;flex-direction:column;gap:2px;border-radius:8px;width:100%}
+.day.d{font-size:1.05rem;font-weight:700;line-height:1.1}
+.day.p{font-size:1rem;font-weight:700;line-height:1.15}
+.day.c{font-size:.72rem;color:var(--muted)}
+.day.empty{color:var(--muted)}
+.day.empty.d{font-weight:500}
+.day.other{opacity:.38}
+button.day{cursor:pointer}
+button.day:hover{background:var(--surface2)}
+button.day:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.day.selected{background:var(--accent);box-shadow:inset 0 0 0 2px var(--accent-ink),0 4px 12px rgba(0,0,0,.25);transform:scale(1.04)}
+.day.selected .d,.day.selected .p,.day.selected .c{color:#fff}
+.day.selected .up,.day.selected .down{color:#fff}
+.day.selected .dot{background:#fff}
+.day.selected.today.d::after{color:#fff;border-color:#fff}
+.day.today.d::after{content:"今日";font-size:.62rem;font-weight:700;color:var(--accent-ink);
+border:1px solid var(--accent);border-radius:99px;padding:0 5px;margin-left:5px;vertical-align:2px}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:4px;vertical-align:1px}
+.day .medal{position:absolute;top:4px;right:4px;display:flex;flex-direction:column;align-items:center;gap:0;min-width:52px;padding:3px 6px 4px;border-radius:10px;background:linear-gradient(135deg,#ffd43b,#f59f00);color:#5c3d00;font-size:.68rem;font-weight:900;line-height:1.15;box-shadow:0 2px 6px rgba(0,0,0,.35);z-index:2}
+.day .medal .m-ico{font-size:1.05rem;line-height:1}
+.day .medal.streak{background:linear-gradient(135deg,#ff922b,#f76707);color:#fff}
+.day .c .pend{display:none}
+.day:hover .c .pend{display:inline}
+.day:hover .c .tot{display:none}
+@media (max-width:640px){.day .medal{min-width:0;padding:2px 4px;border-radius:8px}.day .medal .m-txt{display:none}.day .medal .m-ico{font-size:.95rem}}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:.78rem}
+
+/* ---------- day detail ---------- */
+.detail-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:16px}
+.detail-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}
+.detail-head h3{margin:0;font-size:1.15rem;font-weight:900}
+.detail-head.sub{color:var(--muted);font-size:.85rem;margin-top:2px}
+.day-pnl{text-align:right}
+.day-pnl.k{font-size:.76rem;color:var(--muted)}
+.day-pnl.v{font-size:1.6rem;font-weight:700;line-height:1.1}
+.toggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 4px;cursor:pointer;font-size:.88rem;font-weight:500}
+.toggle input{width:20px;height:20px;accent-color:var(--accent)}
+.bets{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.bet{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--surface)}
+.bet-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.bet-match{font-weight:900;font-size:1.05rem}
+.bet-meta{color:var(--muted);font-size:.8rem;margin-top:1px}
+a.bet-meta{display:block;min-height:44px;padding:10px 0;color:var(--muted);font-weight:500;text-decoration:none}
+a.bet-meta .meta-ext{color:var(--accent-ink);font-weight:900;margin-left:3px}
+a.bet-meta:hover .meta-label,a.bet-meta:focus-visible .meta-label{text-decoration:underline;text-underline-offset:3px}
+a.bet-meta:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.badge{font-size:.78rem;font-weight:700;border-radius:99px;padding:3px 10px;white-space:nowrap;align-self:flex-start}
+.badge.win{background:var(--up-bg);color:var(--up)}
+.badge.loss{background:var(--down-bg);color:var(--down)}
+.badge.pend{background:var(--chip);color:var(--gold)}
+.bet-rec{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;align-items:baseline}
+.rec-pick{font-size:1.12rem;font-weight:900;color:var(--accent-ink)}
+.rec-item{font-size:.9rem}
+.rec-item.k{color:var(--muted);font-size:.76rem;display:block}
+.rec-item.val{font-weight:700}
+.stars{color:var(--gold);font-weight:700}
+.reason{margin-top:10px;background:var(--surface2);border-radius:10px;padding:10px 12px;font-size:.88rem}
+.reason.rk{font-size:.74rem;color:var(--muted);font-weight:700;margin-bottom:3px}
+.bet-foot{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:.85rem;color:var(--muted)}
+.bet-foot b{color:var(--ink)}
+.empty-day{color:var(--muted);padding:18px 4px 6px;font-size:.95rem}
+
+/* ---------- monthly stats ---------- */
+.tile-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:14px}
+.tile.k{font-size:.8rem;color:var(--muted)}
+.tile.v{font-size:1.7rem;font-weight:700;line-height:1.15;margin-top:2px}
+.tile.s{font-size:.78rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:16px}
+.panel h3{margin:0 0 12px;font-size:1rem;font-weight:900}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{color:var(--muted);font-weight:500;font-size:.8rem;border-bottom:1px solid var(--line)}
+tbody tr:last-child td{border-bottom:0}
+.bar-row{display:grid;grid-template-columns:64px 1fr 86px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.bar-row:last-child{border-bottom:0}
+.bar-track{height:10px;background:var(--surface2);border-radius:99px;overflow:hidden}
+.bar-fill{height:100%;border-radius:99px;background:var(--up)}
+.bar-fill.neg{background:var(--down)}
+.bar-val{text-align:right;font-weight:700}
+.wl{display:flex;height:14px;border-radius:99px;overflow:hidden;margin:6px 0 4px;background:var(--surface2)}
+.wl.w{background:var(--up)}.wl.l{background:var(--down)}
+.wl-cap{font-size:.8rem;color:var(--muted)}
+
+/* ---------- game feel ---------- */
+body{background-image:radial-gradient(var(--line) 1px, transparent 1.1px);background-size:26px 26px}
+.chart-card,.cal-card,.detail-card,.panel,.stat,.tile{border-width:2px}
+.stat,.tile{position:relative;overflow:hidden}
+.stat::before,.tile::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--accent)}
+.quest{margin-top:14px;background:var(--ink);color:var(--bg);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+.quest-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:900;font-size:.95rem}
+.quest-top .qxp{color:var(--gold)}
+.quest-bar{height:14px;background:rgba(140,140,140,.35);border-radius:99px;overflow:hidden;margin-top:9px}
+.quest-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--up))}
+.quest-cap{font-size:.8rem;opacity:.85;margin-top:6px}
+.tap-cta{flex:1 1 100%;display:flex;align-items:center;gap:10px;background:var(--accent);color:#fff;
+border-radius:12px;padding:12px 16px;font-weight:900;font-size:1rem;box-shadow:0 4px 0 var(--accent-ink);
+animation:ctaBounce 1.6s ease-in-out infinite}
+.tap-cta .tap-hand{font-size:1.5rem;line-height:1;animation:handTap 1.6s ease-in-out infinite}
+.tap-cta .tap-arrow{margin-left:auto;font-size:1.3rem;font-weight:900;line-height:1}
+@keyframes ctaBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes handTap{0%,100%{transform:scale(1) rotate(-8deg)}50%{transform:scale(1.25) rotate(6deg)}}
+button.day{transition:transform .12s ease}
+button.day:hover{transform:translateY(-2px)}
+button.day:active{transform:scale(.97)}
+.day.selected{box-shadow:inset 0 0 0 3px var(--accent-ink),0 4px 12px rgba(0,0,0,.25)}
+.detail-card.day-active{border:2px solid var(--accent);box-shadow:0 0 0 3px rgba(232,89,12,.25),var(--shadow)}
+.view-state.on-day{background:var(--accent);color:#fff;border-radius:99px;padding:4px 12px}
+.viewbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.view-btn{min-height:48px;padding:10px 20px;border-radius:12px;border:2px solid var(--accent);
+font-weight:900;font-size:.95rem;color:var(--accent-ink);background:var(--surface);cursor:pointer}
+.view-btn[aria-pressed="true"]{background:var(--accent);color:#fff;box-shadow:0 4px 0 var(--accent-ink)}
+.view-state{font-size:.85rem;color:var(--muted);font-weight:700}
+.day-group{margin-top:18px;font-weight:900;font-size:1rem;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+border-bottom:2px solid var(--line);padding-bottom:6px}
+.badge{font-size:1.05rem;padding:7px 14px;border:2px solid transparent}
+.badge.win{border-color:var(--up);animation:pnlFlash 1.1s ease-in-out infinite}
+.badge.loss{border-color:var(--down)}
+.badge.pend{border-color:var(--gold)}
+@keyframes pnlFlash{0%,100%{transform:scale(1);box-shadow:0 0 0 0 transparent}50%{transform:scale(1.1);box-shadow:0 0 0 6px var(--up-bg)}}
+@media (prefers-reduced-motion: reduce){
+.tap-cta,.tap-cta .tap-hand,.badge.win{animation:none}
+button.day{transition:none}
+}
+
+/* ---------- upcoming ---------- */
+.up-list{display:flex;flex-direction:column;gap:10px}
+.up-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+padding:12px 14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;width:100%;text-align:left;cursor:pointer;align-items:center}
+.up-item:hover{border-color:var(--accent)}
+.up-item.m{font-weight:900}
+.up-item.mm{color:var(--muted);font-size:.8rem}
+.up-item.r{text-align:right}
+.up-item.r.pick{font-weight:900;color:var(--accent-ink)}
+.up-item.r.stake{color:var(--muted);font-size:.82rem}
+
+.load-note{color:var(--muted);font-size:.9rem;padding:18px 4px 6px}
+.fallback-note{margin-top:8px;color:var(--gold);font-size:.8rem;font-weight:700}
+.empty-state{padding:22px 8px 18px;text-align:center}
+.empty-title{margin:0 0 6px;font-size:1.15rem;font-weight:900}
+.empty-state p{margin:0;color:var(--muted);font-size:.9rem}
+.sum-big.is-empty,.chart-big.is-empty,.v.is-empty{font-family:"Noto Sans TC",system-ui,sans-serif;font-size:1.45rem;font-weight:700;color:var(--muted);letter-spacing:0}
+
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:.82rem}
+footer a{color:var(--accent-ink);display:inline-flex;align-items:center;min-height:32px}
+
+@media (max-width:720px){
+.stat-strip{grid-template-columns:repeat(2,1fr)}
+.tile-grid{grid-template-columns:repeat(2,1fr)}
+.split{grid-template-columns:1fr}
+.sum-big{font-size:2.7rem}
+.day{min-height:66px;padding:6px 4px 8px}
+.day.p{font-size:.85rem}
+.day.c{font-size:.64rem}
+.bar-row{grid-template-columns:52px 1fr 76px}
+.page-switch{padding:8px 10px;font-size:.78rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ===== Summary (Futu-style asset header) ===== -->
+<div class="summary">
+<div class="sum-top">
+<div class="sum-cell">
+<div class="sum-label">預測命中率</div>
+<div class="sum-big num hit" id="sumHit">—</div>
+<div class="sum-meta" id="sumHitMeta"></div>
+</div>
+<div class="sum-cell">
+<div class="sum-label">已結算回報率 ROI</div>
+<div class="sum-big num" id="sumRoi">—</div>
+<div class="sum-meta" id="sumRoiMeta"></div>
+</div>
+</div>
+
+<div class="chart-card">
+<div class="chart-head">
+<h2>累計盈虧走勢</h2>
+<a class="page-switch" href="index.html" aria-label="返回馬會推介頁">← 馬會推介</a>
+<div class="chart-big num" id="chartBig">—</div>
+<div class="chart-sub" id="chartMeta"></div>
+<div class="chart-range" id="chartRange"></div>
+</div>
+<div class="chart-wrap" id="chart">
+<div class="empty-state">
+<p class="empty-title">暫未有 Polymarket 推薦</p>
+<p>未有紀錄，亦未接入試算表，所以唔會顯示馬會追蹤嘅數字。有推介之後，聯賽同開賽時間嗰行會連去該場 Polymarket 報價。</p>
+</div>
+</div>
+</div>
+
+<div class="stat-strip">
+<div class="stat"><div class="k">實際落注</div><div class="v num" id="statTotal">—</div><div class="s" id="statTotalSub"></div></div>
+<div class="stat"><div class="k">待開賽</div><div class="v num" id="statPend">—</div><div class="s" id="statPendSub"></div></div>
+<div class="stat"><div class="k">最佳賽日</div><div class="v num up" id="statBest">—</div><div class="s" id="statBestSub"></div></div>
+<div class="stat"><div class="k">最差賽日</div><div class="v num down" id="statWorst">—</div><div class="s" id="statWorstSub"></div></div>
+</div>
+<div class="quest">
+<div class="quest-top"><span>🏆 本月任務進度 · 命中率挑戰</span><span class="qxp num" id="questXp"></span></div>
+<div class="quest-bar"><div class="quest-fill" id="questFill"></div></div>
+<div class="quest-cap" id="questCap"></div>
+</div>
+</div>
+
+<!-- ===== Calendar ===== -->
+<section class="block" aria-label="收益日曆">
+<div class="sec-head">
+<h2>收益日曆</h2>
+<span class="hint">有推介之後可以撳日曆睇當日詳情</span>
+</div>
+<div class="cal-card">
+<div class="cal-top">
+<div class="cal-nav">
+<button type="button" class="cal-nav-btn" id="btnPrevMonth" aria-label="上個月">‹</button>
+<div class="cal-month" id="calMonth">—</div>
+<button type="button" class="cal-nav-btn" id="btnNextMonth" aria-label="下個月">›</button>
+</div>
+<div class="cal-total">
+<div class="k">本月已結算淨盈虧</div>
+<div class="v num" id="calTotal">—</div>
+</div>
+</div>
+<div class="week-head" aria-hidden="true"><div>日</div><div>一</div><div>二</div><div>三</div><div>四</div><div>五</div><div>六</div></div>
+<div class="cal-grid" id="calGrid"></div>
+<div class="legend">
+<span><span class="dot"></span>有待開賽推介</span>
+<span>綠色 = 當日賺 · 紅色 = 當日蝕</span>
+<span>空白日子 = 當日冇推介</span>
+<span>🏅 = 當日全中</span>
+<span>🔥 = 連中 3 場或以上</span>
+</div>
+</div>
+</section>
+
+<!-- ===== Day detail ===== -->
+<section class="block" aria-label="賽日推介詳情">
+<div class="detail-card">
+<div class="detail-head">
+<div>
+<h3 id="detailTitle">賽日推介</h3>
+<div class="sub" id="detailSub"></div>
+</div>
+<div class="day-pnl">
+<div class="k" id="detailPnlLabel">已結算淨盈虧</div>
+<div class="v num" id="detailPnl">—</div>
+</div>
+</div>
+<div class="viewbar" role="group" aria-label="推介顯示範圍">
+<button type="button" class="view-btn" id="btnAll" aria-pressed="false">🏆 本月全部推介</button>
+<button type="button" class="view-btn" id="btnDay" aria-pressed="true">今日推介</button>
+<span class="view-state" id="viewState"></span>
+</div>
+<div class="bets" id="betList"><div class="empty-state"><p class="empty-title">暫未有 Polymarket 推薦</p><p>未有賽日推介、注碼或賽果。</p></div></div>
+</div>
+</section>
+
+<!-- ===== Monthly stats ===== -->
+<section class="block" aria-label="月度統計">
+<div class="sec-head">
+<h2 id="statsTitle">月度統計</h2>
+<span class="hint" id="statsRange"></span>
+</div>
+<div class="tile-grid">
+<div class="tile"><div class="k">預測命中率</div><div class="v num" id="tileHit">—</div><div class="s" id="tileHitSub"></div></div>
+<div class="tile"><div class="k">累計淨盈虧</div><div class="v num" id="tileNet">—</div><div class="s" id="tileNetSub"></div></div>
+<div class="tile"><div class="k">總投入注碼</div><div class="v num" id="tileStake">—</div><div class="s" id="tileStakeSub"></div></div>
+<div class="tile"><div class="k">整體 ROI</div><div class="v num" id="tileRoi">—</div><div class="s" id="tileRoiSub"></div></div>
+</div>
+
+<div class="split">
+<div class="panel">
+<h3>按信心評級</h3>
+<table>
+<thead><tr><th>評級</th><th>已結算</th><th>命中率</th><th>已結算注碼</th><th>淨盈虧</th><th>ROI</th></tr></thead>
+<tbody id="confBody"></tbody>
+</table>
+<div class="wl-cap" style="margin-top:12px" id="confCap"></div>
+</div>
+<div class="panel">
+<h3>按聯賽淨盈虧（已結算 · 單位）</h3>
+<div id="leagueBars"></div>
+<h3 style="margin-top:18px" id="wlTitle">贏輸分佈</h3>
+<div class="wl"><div class="w" id="wlW"></div><div class="l" id="wlL"></div></div>
+<div class="wl-cap" id="wlCap"></div>
+</div>
+</div>
+</section>
+
+<!-- ===== Upcoming ===== -->
+<section class="block" aria-label="待開賽推介">
+<div class="sec-head">
+<h2>待開賽推介</h2>
+<span class="hint" id="upHint"></span>
+</div>
+<div class="up-list" id="upList"><div class="empty-state"><p class="empty-title">暫未有 Polymarket 推薦</p></div></div>
+</section>
+
+<footer>
+<span id="footUpdated">最後更新 —</span>
+<div class="fallback-note" id="fallbackNote" hidden></div>
+</footer>
+</div>
+
+<script src="./quote-links.js"></script>
+<script>
+/* Live data: Cloudflare Worker first, bundled predictions.json as fallback. */
+var FEED_URL = "./polymarket.json";
+var PHRASE = "根據預測模型";
+
+/* Defence-in-depth: strip method/tool/source terms from displayed reasoning. */
+function sanitiseReasoning(s){
+var t = String(s == null? "": s);
+var KEEP = "\u0001";
+t = t.split(PHRASE).join(KEEP);
+t = t.replace(/AI\s*模型/g, KEEP);
+t = t.replace(/根據模型/g, KEEP);
+t = t.replace(/泊松/g, KEEP).replace(/Poisson/gi, KEEP)
+.replace(/Stats\s*Perform/gi, KEEP).replace(/SofaScore/gi, KEEP)
+.replace(/Understat/gi, KEEP).replace(/FBref/gi, KEEP)
+.replace(/Pinnacle/gi, KEEP).replace(/Gemini/gi, KEEP)
+.replace(/Opta/gi, KEEP).replace(/HxG/g, KEEP).replace(/xG/g, KEEP)
+.replace(/λ/g, KEEP).replace(/70\/30/g, KEEP).replace(/100\/0/g, KEEP)
+.replace(/\bEV\b/g, KEEP).replace(/\bATS\b/g, KEEP)
+.replace(/馬會/g, KEEP).replace(/hkjc/gi, KEEP);
+t = t.replace(/模型/g, KEEP);
+t = t.split(KEEP).join(PHRASE);
+return t;
+}
+
+var DATA = null, BETS = [], ALL_BETS = [], DAILY = [];
+var MONTHS = [], CUR = null, curMonth = "";
+var WEEK = ["日","一","二","三","四","五","六"];
+var viewMode = "all";
+var selectedDate = "";
+var TODAY = "";
+
+function fmt(n, dec){
+var d = (dec === undefined)? 2: dec;
+var s = Math.abs(n).toFixed(d);
+if (n > 0) return "+" + s;
+if (n < 0) return "−" + s;
+return s;
+}
+function fmtPct(n){ return fmt(n, 1) + "%";}
+function fmtStake(n){ return (Math.round(n * 10) / 10).toFixed(1);}
+function esc(s){ return String(s == null? "": s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function escAttr(s){ return esc(s).replace(/"/g,"&quot;");}
+function dayBets(date){ return BETS.filter(function(b){ return b.date === date;});}
+function sortNear(list){
+var _now = Date.now();
+function _dist(b){
+var _p = String(b.time || "00:00").split(":");
+var _t = Date.parse(b.date + "T" + _p[0] + ":" + (_p[1] || "00") + ":00+08:00");
+return isNaN(_t)? 0 : Math.abs(_t - _now);
+}
+return list.slice().sort(function(a,b){ return _dist(a) - _dist(b);});
+}
+function daySettledPnl(date){
+return dayBets(date).filter(function(b){ return b.status === "settled";})
+.reduce(function(a,b){ return a + b.pnl;}, 0);
+}
+function mdLabel(ds){ var p = ds.split("-"); return Number(p[1]) + "月" + Number(p[2]) + "日";}
+function slashLabel(ds){ return ds.replace(/-/g, "/");}
+
+/* ---------- month navigation (option A: switcher, all months kept, per-month stats, default latest) ---------- */
+function getMonths(d){
+if (d && Object.prototype.toString.call(d.months) === "[object Array]" && d.months.length){
+return d.months.slice().sort(function(a,b){ return a.month < b.month? -1: 1;});
+}
+return [{month: d.month, stats: d.stats, bets: d.bets}];
+}
+function monthIndex(m){
+for (var i = 0; i < MONTHS.length; i++) if (MONTHS[i].month === m) return i;
+return -1;
+}
+function setMonth(m){
+var idx = monthIndex(m);
+if (idx < 0) return;
+CUR = MONTHS[idx]; curMonth = m;
+BETS = CUR.bets.map(mapBet);
+DAILY = ((CUR.stats && CUR.stats.daily) || []).slice().sort(function(a,b){ return a.date < b.date? -1: 1;});
+var prev = document.getElementById("btnPrevMonth"), next = document.getElementById("btnNextMonth");
+if (prev) prev.disabled = idx <= 0;
+if (next) next.disabled = idx >= MONTHS.length - 1;
+renderSummary(); buildChart(); buildCalendar(); renderBreakdowns(); renderUpcoming();
+}
+function defaultDayForMonth(scroll){
+var _dates = [];
+BETS.forEach(function(b){ if (_dates.indexOf(b.date) < 0) _dates.push(b.date);});
+_dates.sort();
+var _def = TODAY;
+if (_dates.indexOf(TODAY) < 0){
+var _future = _dates.filter(function(d){ return d >= TODAY;});
+_def = _future.length? _future[0]: (_dates[_dates.length - 1] || "");
+}
+if (_def) selectDay(_def, scroll); else showAll(scroll);
+}
+
+function mapBet(b){
+var quote = (typeof QuoteLinks !== "undefined") ? QuoteLinks.resolveQuoteUrl(b, QUOTE_LINKS) : "";
+return {
+id: b.id || "",
+home: b.home || "",
+away: b.away || "",
+polymarketUrl: quote,
+date: b.date, time: b.kickoff_hkt || "", league: b.league || "",
+match: b.fixture || ((b.home || "") + " vs " + (b.away || "")),
+pick: b.pick || "", line: (b.handicap == null? "": String(b.handicap)),
+odds: Number(b.odds) || 0,
+implied: (b.implied_probability_pct == null? "": Number(b.implied_probability_pct).toFixed(1) + "%"),
+evalPct: (b.assessed_probability_pct == null? "": Number(b.assessed_probability_pct).toFixed(1) + "%"),
+conf: b.confidence || "", stake: Number(b.stake_units) || 0,
+score: b.score || "", result: b.result || "",
+pnl: (b.profit_units == null? 0: Number(b.profit_units)),
+status: b.status || "pending",
+reason: sanitiseReasoning(b.reasoning_display)
+};
+}
+
+function validData(d){
+return !!d && typeof d === "object" && !!d.stats && typeof d.stats === "object" &&
+Object.prototype.toString.call(d.bets) === "[object Array]" && d.bets.length > 0 &&
+typeof d.stats.net_profit_units === "number";
+}
+function isEmptyFeed(d){
+return !!d && typeof d === "object" && Object.prototype.toString.call(d.bets) === "[object Array]" && d.bets.length === 0;
+}
+function fetchAny(url){
+return fetch(url, {cache: "no-store"}).then(function(r){
+if (!r.ok) throw new Error("HTTP " + r.status);
+return r.json();
+});
+}
+function loadData(){
+return fetchAny(FEED_URL + "?v=" + Date.now()).then(function(d){
+if (validData(d)) return {data: d, empty: false};
+if (isEmptyFeed(d)) return {data: d, empty: true};
+throw new Error("invalid data");
+}, function(){ return {data: null, empty: true, missing: true}; });
+}
+var QUOTE_LINKS = [];
+function loadQuoteLinks(){
+return fetch("./polymarket-links.json", {cache: "no-store"}).then(function(r){
+if (!r.ok) throw new Error("no links");
+return r.json();
+}).then(function(d){
+QUOTE_LINKS = (d && Object.prototype.toString.call(d.links) === "[object Array]") ? d.links : [];
+}, function(){ QUOTE_LINKS = []; });
+}
+
+/* ---------- summary + chart + tiles ---------- */
+function renderSummary(){
+var st = CUR.stats;
+var mp = String(CUR.month || "").split("-");
+var mLabel = mp.length === 2? Number(mp[0]) + "年" + Number(mp[1]) + "月": "";
+var big = document.getElementById("chartBig");
+big.innerHTML = fmt(st.net_profit_units) + "<small>單位</small>";
+big.className = "chart-big num " + (st.net_profit_units >= 0? "up": "down");
+document.getElementById("chartMeta").textContent = "累計淨盈虧" + (mLabel? " · " + mLabel: "") + " · 已結算 " + st.settled + " 場";
+var roi = document.getElementById("sumRoi");
+roi.textContent = st.roi_settled_pct == null? "—": fmtPct(st.roi_settled_pct);
+roi.className = "sum-big num " + ((st.roi_settled_pct || 0) >= 0? "up": "down");
+document.getElementById("sumRoiMeta").textContent = "已結算注碼 " + fmtStake(st.settled_stake_units) + " 注";
+var hit = document.getElementById("sumHit");
+hit.textContent = st.hit_rate_pct == null? "—": st.hit_rate_pct.toFixed(1) + "%";
+document.getElementById("sumHitMeta").textContent = st.wins + " 贏 / " + st.losses + " 輸";
+
+document.getElementById("statTotal").innerHTML = st.total_bets + ' <span style="font-size:.9rem;color:var(--muted)">場</span>';
+document.getElementById("statTotalSub").textContent = "已結算 " + st.settled + " · 待開賽 " + st.pending;
+document.getElementById("statPend").innerHTML = st.pending + ' <span style="font-size:.9rem;color:var(--muted)">場</span>';
+document.getElementById("statPendSub").textContent = "注碼 " + fmtStake(st.pending_stake_units) + " 注待結算";
+
+var settledDays = DAILY.filter(function(x){ return x.settled > 0;});
+var best = null, worst = null;
+settledDays.forEach(function(x){
+if (!best || x.net_profit_units > best.net_profit_units) best = x;
+if (!worst || x.net_profit_units < worst.net_profit_units) worst = x;
+});
+function dayResultText(ds){
+var sb = dayBets(ds).filter(function(b){ return b.status === "settled";});
+var wins = sb.filter(function(b){ return b.result === "贏" || b.result === "贏半";}).length;
+if (sb.length && wins === sb.length) return sb.length + " 場全贏";
+var order = ["贏","贏半","走","輸半","輸"], parts = [];
+order.forEach(function(r){
+var c = sb.filter(function(b){ return b.result === r;}).length;
+if (c) parts.push(c + " " + r);
+});
+return parts.join(" ");
+}
+if (best){
+document.getElementById("statBest").textContent = fmt(best.net_profit_units);
+document.getElementById("statBestSub").textContent = mdLabel(best.date) + " · " + dayResultText(best.date);
+}
+if (worst){
+document.getElementById("statWorst").textContent = fmt(worst.net_profit_units);
+document.getElementById("statWorstSub").textContent = mdLabel(worst.date) + " · " + dayResultText(worst.date);
+}
+
+document.getElementById("questXp").textContent = st.wins + " / " + st.settled + " 命中";
+document.getElementById("questFill").style.width = (st.hit_rate_pct || 0) + "%";
+document.getElementById("questCap").textContent = best
+? "命中率 " + (st.hit_rate_pct == null? "—": st.hit_rate_pct.toFixed(1) + "%") + " · " + mdLabel(best.date) + " " + dayResultText(best.date) + "，單日 " + fmt(best.net_profit_units) + " 單位 — 全月最佳賽日"
+: "命中率 " + (st.hit_rate_pct == null? "—": st.hit_rate_pct.toFixed(1) + "%");
+
+document.getElementById("statsTitle").textContent = "月度統計" + (mLabel? " · " + mLabel: "");
+if (DAILY.length) document.getElementById("statsRange").textContent = "統計範圍：" + mdLabel(DAILY[0].date) + " – " + mdLabel(DAILY[DAILY.length-1].date);
+
+document.getElementById("tileHit").textContent = st.hit_rate_pct == null? "—": st.hit_rate_pct.toFixed(1) + "%";
+document.getElementById("tileHitSub").textContent = "贏盤／贏半 " + st.wins + " 場 ÷ 已結算 " + st.settled + " 場";
+var tn = document.getElementById("tileNet");
+tn.textContent = fmt(st.net_profit_units);
+tn.className = "v num " + (st.net_profit_units >= 0? "up": "down");
+document.getElementById("tileNetSub").textContent = "單位 · 走盤 " + (st.pushes || 0) + " 場";
+document.getElementById("tileStake").textContent = fmtStake(st.total_stake_units);
+document.getElementById("tileStakeSub").textContent = "單位 · 已結算 " + fmtStake(st.settled_stake_units) + " / 待開賽 " + fmtStake(st.pending_stake_units);
+var tr = document.getElementById("tileRoi");
+tr.textContent = st.roi_all_pct == null? "—": fmtPct(st.roi_all_pct);
+tr.className = "v num " + ((st.roi_all_pct || 0) >= 0? "up": "down");
+document.getElementById("tileRoiSub").textContent = "計埋待開賽注碼；已結算口徑 " + (st.roi_settled_pct == null? "—": fmtPct(st.roi_settled_pct));
+}
+
+function buildChart(){
+var days = DAILY.filter(function(x){ return x.settled > 0;});
+var el = document.getElementById("chart");
+if (!days.length){ el.innerHTML = ""; document.getElementById("chartRange").textContent = ""; return; }
+document.getElementById("chartRange").textContent = slashLabel(days[0].date) + " – " + slashLabel(days[days.length-1].date) + " · 按賽日結算";
+var cum = days.map(function(x){ return x.cumulative_profit_units;});
+var W = 720, H = 210, PL = 44, PR = 14, PT = 18, PB = 28;
+var min = Math.min(0, Math.min.apply(null, cum)) - 0.4;
+var max = Math.max.apply(null, cum) + 0.5;
+var iw = W - PL - PR, ih = H - PT - PB;
+function Y(v){ return PT + ih * (1 - (v - min) / (max - min));}
+var coords = [{x: PL, y: Y(0), v: 0, label: "期初"}];
+days.forEach(function(d, i){ coords.push({x: PL + iw * ((i + 1) / days.length), y: Y(cum[i]), v: cum[i], label: d.date.slice(5).replace("-", "/")});});
+var line = coords.map(function(c){ return c.x.toFixed(1) + "," + c.y.toFixed(1);}).join(" ");
+var area = line + " " + coords[coords.length-1].x.toFixed(1) + "," + Y(min).toFixed(1) + " " + PL + "," + Y(min).toFixed(1);
+var grid = "";
+[0, cum[cum.length-1]].forEach(function(v){
+grid += '<line x1="'+PL+'" y1="'+Y(v)+'" x2="'+(W-PR)+'" y2="'+Y(v)+'" stroke="var(--line)" stroke-dasharray="3 4"/>' +
+'<text x="'+(PL-6)+'" y="'+(Y(v)+4)+'" text-anchor="end" font-size="11" fill="var(--muted)">'+v.toFixed(2)+'</text>';
+});
+var dots = "", labels = "";
+coords.forEach(function(c, i){
+if (i === 0) return;
+dots += '<circle cx="'+c.x+'" cy="'+c.y+'" r="4.5" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>';
+labels += '<text x="'+c.x+'" y="'+(c.y-10)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">'+fmt(c.v)+'</text>' +
+'<text x="'+c.x+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" fill="var(--muted)">'+c.label+'</text>';
+});
+el.innerHTML =
+'<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="累計盈虧走勢圖：由 0 升至 '+fmt(cum[cum.length-1])+' 單位">' +
+'<polygon points="'+area+'" fill="var(--accent)" opacity="0.12"/>' + grid +
+'<polyline points="'+line+'" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>' +
+dots + labels + '</svg>';
+}
+
+/* ---------- calendar (month from data) ---------- */
+function buildCalendar(){
+var st = CUR.stats;
+var mp = String(CUR.month || "").split("-");
+var year = Number(mp[0]), month = Number(mp[1]);
+var streakByDay = {};
+(function(){
+var all = ALL_BETS.filter(function(b){ return b.status === "settled";}).slice().sort(function(a,b){ return (a.date + a.time) < (b.date + b.time)? -1: 1;});
+var run = 0;
+all.forEach(function(b){
+if (b.result === "贏" || b.result === "贏半"){ run++; } else { run = 0; }
+if (run > (streakByDay[b.date] || 0)) streakByDay[b.date] = run;
+});
+})();
+document.getElementById("calMonth").innerHTML = year + " / " + (month < 10? "0" + month: month) + "<small>月收益 · 單位</small>";
+var ct = document.getElementById("calTotal");
+ct.textContent = fmt(st.net_profit_units) + " 單位";
+ct.className = "v num " + (st.net_profit_units >= 0? "up": "down");
+var grid = document.getElementById("calGrid");
+var firstDow = new Date(year, month - 1, 1).getDay();
+var daysInMonth = new Date(year, month, 0).getDate();
+var prevDays = new Date(year, month - 1, 0).getDate();
+var html = "";
+for (var b = firstDow - 1; b >= 0; b--){
+html += '<div class="day empty other"><span class="d num">'+(prevDays - b)+'</span></div>';
+}
+for (var d = 1; d <= daysInMonth; d++){
+var ds = year + "-" + (month < 10? "0" + month: month) + "-" + (d < 10? "0" + d: d);
+var bets = dayBets(ds);
+var settled = bets.filter(function(x){ return x.status === "settled";});
+var pend = bets.filter(function(x){ return x.status === "pending";}).length;
+if (!bets.length){
+html += '<div class="day empty"><span class="d num">'+d+'</span></div>';
+continue;
+}
+var pnl = daySettledPnl(ds);
+var won = settled.filter(function(x){ return x.result === "贏" || x.result === "贏半";}).length;
+var allWin = bets.length > 0 && settled.length === bets.length && won === settled.length;
+var streak = streakByDay[ds] || 0;
+var medalHtml = "";
+if (allWin) medalHtml = '<span class="medal" aria-label="' + settled.length + '場全中"><span class="m-ico">🏅</span><span class="m-txt">' + settled.length + '場全中</span></span>';
+else if (streak >= 3) medalHtml = '<span class="medal streak" aria-label="' + streak + '連中"><span class="m-ico">🔥</span><span class="m-txt">' + streak + '連中</span></span>';
+var pnlHtml = settled.length
+? '<span class="p num '+(pnl >= 0? "up": "down")+'">'+fmt(pnl)+'</span>'
+: '<span class="p" style="color:var(--gold);font-size:.8rem">待開賽</span>';
+var countHtml = '<span class="tot">' + bets.length + '注</span>' + (pend? '<span class="pend"><span class="dot"></span>' + pend + ' 待開</span>': '');
+html += '<button type="button" class="day'+(ds === selectedDate? " selected": "")+(ds === TODAY? " today": "")+'" data-date="'+ds+'" aria-label="'+month+'月'+d+'日，'+bets.length+'注'+(pend? "，" + pend + "場待開": "")+(allWin? "，" + settled.length + "場全中": (streak >= 3? "，" + streak + "連中": ""))+'">' +
+'<span class="d num">'+d+'</span>' + medalHtml + pnlHtml +
+'<span class="c">'+countHtml+'</span></button>';
+}
+grid.innerHTML = html;
+grid.addEventListener("click", function(e){
+var btn = e.target.closest("button.day");
+if (!btn) return;
+selectDay(btn.getAttribute("data-date"), true);
+});
+}
+
+function badgeFor(b){
+if (b.status === "pending") return '<span class="badge pend">待開賽</span>';
+if (b.result === "贏" || b.result === "贏半") return '<span class="badge win">'+esc(b.result)+' '+fmt(b.pnl)+'</span>';
+return '<span class="badge loss">'+esc(b.result)+' '+fmt(b.pnl)+'</span>';
+}
+function stars(conf){
+if (conf === "4星") return '<span class="stars">★★★★</span> 4星';
+if (conf === "3星") return '<span class="stars">★★★</span> 3星';
+return esc(conf);
+}
+
+function metaLine(b){
+var text = (b.league ? b.league + " · " : "") + "開賽 " + (b.time || "—") + " HKT";
+if (!b.polymarketUrl) return '<div class="bet-meta">'+esc(text)+'</div>';
+return '<a class="bet-meta" href="'+escAttr(b.polymarketUrl)+'" target="_blank" rel="noopener noreferrer" aria-label="'+escAttr(text)+'，開啟 Polymarket 報價"><span class="meta-label">'+esc(text)+'<span class="meta-ext" aria-hidden="true">↗</span></span></a>';
+}
+function betCard(b){
+var foot = b.status === "settled"
+? '<span>賽果 <b>'+esc(b.score)+'</b></span><span>盤路 <b>'+esc(b.result)+'</b></span><span>淨盈虧 <b class="'+(b.pnl>=0?"up":"down")+'">'+fmt(b.pnl)+' 單位</b></span>'
+: '<span>狀態 <b>待開賽</b></span><span>注碼 <b>'+b.stake+' 注</b></span>';
+return '<article class="bet">' +
+'<div class="bet-top"><div><div class="bet-match">'+esc(b.match)+'</div>' +
+metaLine(b) + '</div>' + badgeFor(b) + '</div>' +
+'<div class="bet-rec">' +
+'<span class="rec-pick">'+esc(b.pick)+' '+esc(b.line)+'</span>' +
+'<span class="rec-item"><span class="k">注碼（注大小）</span><span class="val num">'+b.stake+' 注</span></span>' +
+'<span class="rec-item"><span class="k">參考賠率</span><span class="val num">'+b.odds.toFixed(2)+'</span></span>' +
+'<span class="rec-item"><span class="k">信心</span><span class="val">'+stars(b.conf)+'</span></span>' +
+'<span class="rec-item"><span class="k">評估勝率 / 盤口隱含</span><span class="val num">'+b.evalPct+' / '+b.implied+'</span></span>' +
+'</div>' +
+'<div class="reason"><div class="rk">推介依據</div>'+esc(b.reason)+'</div>' +
+'<div class="bet-foot">'+foot+'</div>' +
+'</article>';
+}
+
+function setPnl(total, has){
+var pnlEl = document.getElementById("detailPnl");
+if (has){
+pnlEl.textContent = fmt(total) + " 單位";
+pnlEl.className = "v num " + (total >= 0? "up": "down");
+} else { pnlEl.textContent = "—"; pnlEl.className = "v num";}
+}
+
+function renderView(scroll){
+var cells = document.querySelectorAll(".cal-grid .day");
+cells.forEach(function(c){ c.classList.toggle("selected", viewMode === "day" && c.getAttribute("data-date") === selectedDate);});
+document.getElementById("btnAll").setAttribute("aria-pressed", viewMode === "all"? "true": "false");
+document.getElementById("btnDay").setAttribute("aria-pressed", viewMode === "day"? "true": "false");
+document.querySelector(".detail-card").classList.toggle("day-active", viewMode === "day");
+document.getElementById("viewState").classList.toggle("on-day", viewMode === "day");
+var list = document.getElementById("betList");
+if (viewMode === "all"){
+var settledAll = BETS.filter(function(b){ return b.status === "settled";});
+var pendAll = BETS.filter(function(b){ return b.status === "pending";}).length;
+var total = settledAll.reduce(function(a,b){ return a + b.pnl;}, 0);
+var mp = String(CUR.month || "").split("-");
+document.getElementById("detailTitle").textContent = "本月全部推介 · " + Number(mp[1]) + "月";
+document.getElementById("detailSub").textContent = BETS.length + " 場推介 · " + settledAll.length + " 場已結算 · " + pendAll + " 場待開賽";
+document.getElementById("detailPnlLabel").textContent = "本月已結算淨盈虧";
+document.getElementById("viewState").textContent = "而家顯示緊：本月全部 " + BETS.length + " 場";
+setPnl(total, settledAll.length > 0);
+var dates = [];
+BETS.forEach(function(b){ if (dates.indexOf(b.date) < 0) dates.push(b.date);});
+dates.sort();
+list.innerHTML = dates.map(function(ds){
+var dt = new Date(ds + "T00:00:00");
+var db = sortNear(dayBets(ds));
+var hasS = db.some(function(b){ return b.status === "settled";});
+var dp = daySettledPnl(ds);
+return '<div class="day-group"><span>'+mdLabel(ds)+'（星期'+WEEK[dt.getDay()]+'）</span>' +
+'<span class="num '+(hasS? (dp >= 0? "up": "down"): "")+'">'+(hasS? fmt(dp)+" 單位": "待開賽")+'</span></div>' +
+db.map(betCard).join("");
+}).join("");
+} else {
+var bets = sortNear(dayBets(selectedDate));
+var dt2 = new Date(selectedDate + "T00:00:00");
+var settled2 = bets.filter(function(b){ return b.status === "settled";});
+var pend2 = bets.filter(function(b){ return b.status === "pending";}).length;
+document.getElementById("detailTitle").textContent = mdLabel(selectedDate) + "（星期" + WEEK[dt2.getDay()] + "）推介";
+document.getElementById("detailSub").textContent = bets.length + " 場推介" + (settled2.length? " · " + settled2.length + " 場已結算": "") + (pend2? " · " + pend2 + " 場待開賽": "");
+document.getElementById("detailPnlLabel").textContent = "當日已結算淨盈虧";
+document.getElementById("viewState").textContent = "而家顯示緊：" + mdLabel(selectedDate);
+setPnl(daySettledPnl(selectedDate), settled2.length > 0);
+list.innerHTML = bets.length? bets.map(betCard).join("") : '<div class="empty-day">呢日冇推介紀錄。</div>';
+}
+if (scroll){
+document.getElementById("detailTitle").scrollIntoView({behavior:"smooth", block:"start"});
+}
+}
+
+function selectDay(ds, scroll){ selectedDate = ds; viewMode = "day"; renderView(scroll);}
+function showAll(scroll){ viewMode = "all"; renderView(scroll);}
+
+document.getElementById("btnAll").addEventListener("click", function(){ if (!CUR) return; showAll(true);});
+document.getElementById("btnDay").addEventListener("click", function(){ if (!CUR || !TODAY) return; selectDay(TODAY, true);});
+
+/* ---------- monthly breakdowns ---------- */
+function renderBreakdowns(){
+var st = CUR.stats;
+var bc = st.by_confidence || {};
+var rows = [["4_star","★★★★","4星"],["3_star","★★★","3星"]].filter(function(r){ return bc[r[0]];});
+document.getElementById("confBody").innerHTML = rows.map(function(r){
+var c = bc[r[0]];
+return '<tr><td><span class="stars">'+r[1]+'</span> '+r[2]+'</td><td class="num">'+c.settled+'</td>' +
+'<td class="num">'+(c.hit_rate_pct == null? "—": c.hit_rate_pct.toFixed(1)+'%')+'</td><td class="num">'+fmtStake(c.settled_stake_units)+'</td>' +
+'<td class="num '+(c.net_profit_units>=0?"up":"down")+'">'+fmt(c.net_profit_units)+'</td>' +
+'<td class="num '+((c.roi_settled_pct || 0)>=0?"up":"down")+'">'+(c.roi_settled_pct == null? "—": fmtPct(c.roi_settled_pct))+'</td></tr>';
+}).join("");
+document.getElementById("confCap").textContent = "ROI 以已結算注碼計。連待開賽在內，總注碼為 " +
+rows.map(function(r){ return r[2] + " " + fmtStake(bc[r[0]].stake_units) + " 注";}).join("、") + "。";
+
+var SHORT = {"歐洲國家聯賽":"歐國聯","英格蘭超級聯賽":"英超","西班牙甲組聯賽":"西甲","德國甲組聯賽":"德甲","法國甲組聯賽":"法甲","意大利甲組聯賽":"意甲"};
+var bl = st.by_league || {};
+var keys = Object.keys(bl).filter(function(k){ return bl[k].settled > 0;})
+.sort(function(a,b){ return bl[b].net_profit_units - bl[a].net_profit_units;});
+var maxAbs = 2.6;
+keys.forEach(function(k){ maxAbs = Math.max(maxAbs, Math.abs(bl[k].net_profit_units));});
+document.getElementById("leagueBars").innerHTML = keys.map(function(k){
+var v = bl[k].net_profit_units;
+var w = Math.min(100, Math.abs(v) / maxAbs * 100);
+return '<div class="bar-row"><span>'+esc(SHORT[k] || k)+'</span><div class="bar-track"><div class="bar-fill'+(v<0?" neg":"")+'" style="width:'+w+'%"></div></div>' +
+'<span class="bar-val num '+(v>=0?"up":"down")+'">'+fmt(v)+'</span></div>';
+}).join("");
+
+document.getElementById("wlTitle").textContent = "贏輸分佈（已結算 " + st.settled + " 場）";
+var wp = st.settled? st.wins / st.settled * 100: 0;
+var lp = st.settled? st.losses / st.settled * 100: 0;
+document.getElementById("wlW").style.width = wp + "%";
+document.getElementById("wlL").style.width = lp + "%";
+document.getElementById("wlCap").textContent = "贏／贏半 " + st.wins + " 場（" + wp.toFixed(1) + "%）· 輸／輸半 " + st.losses + " 場（" + lp.toFixed(1) + "%）· 走盤 " + (st.pushes || 0) + " 場";
+}
+
+/* ---------- upcoming list ---------- */
+function renderUpcoming(){
+var st = DATA.stats;
+document.getElementById("upHint").textContent = st.pending + " 場 · 合共 " + fmtStake(st.pending_stake_units) + " 注 · 撳入跳去該賽日";
+var pend = ALL_BETS.filter(function(b){ return b.status === "pending";})
+.sort(function(a,b){ return (a.date + a.time) < (b.date + b.time)? -1: 1;});
+document.getElementById("upList").innerHTML = pend.map(function(b){
+var dt = new Date(b.date + "T00:00:00");
+return '<button type="button" class="up-item" data-date="'+b.date+'">' +
+'<span><span class="m">'+esc(b.match)+'</span><br><span class="mm">'+mdLabel(b.date)+'（星期'+WEEK[dt.getDay()]+'）'+esc(b.time)+' · '+esc(b.league)+'</span></span>' +
+'<span class="r"><span class="pick">'+esc(b.pick)+' '+esc(b.line)+' @'+b.odds.toFixed(2)+'</span><br><span class="stake">'+stars(b.conf)+' · '+b.stake+' 注</span></span>' +
+'</button>';
+}).join("");
+document.getElementById("upList").addEventListener("click", function(e){
+var btn = e.target.closest("button.up-item");
+if (btn) selectDay(btn.getAttribute("data-date"), true);
+});
+}
+
+function buildEmptyCalendar(){
+var todayStr = new Date().toLocaleDateString("en-CA", {timeZone: "Asia/Hong_Kong"});
+var parts = todayStr.split("-");
+var year = Number(parts[0]), month = Number(parts[1]);
+document.getElementById("calMonth").innerHTML = year + " / " + (month < 10? "0" + month: month) + "<small>月收益 · 單位</small>";
+var ct = document.getElementById("calTotal");
+ct.textContent = "—";
+ct.className = "v num";
+var firstDow = new Date(year, month - 1, 1).getDay();
+var daysInMonth = new Date(year, month, 0).getDate();
+var prevDays = new Date(year, month - 1, 0).getDate();
+var html = "";
+for (var b = firstDow - 1; b >= 0; b--){
+html += '<div class="day empty other"><span class="d num">'+(prevDays - b)+'</span></div>';
+}
+for (var d = 1; d <= daysInMonth; d++){
+html += '<div class="day empty"><span class="d num">'+d+'</span></div>';
+}
+document.getElementById("calGrid").innerHTML = html;
+document.getElementById("statsTitle").textContent = "月度統計 · " + year + "年" + month + "月";
+document.getElementById("statsRange").textContent = "未有 Polymarket 紀錄";
+}
+function renderEmpty(res){
+var hit = document.getElementById("sumHit");
+hit.textContent = "暫無";
+hit.className = "sum-big is-empty";
+document.getElementById("sumHitMeta").textContent = "未有已結算紀錄";
+var roi = document.getElementById("sumRoi");
+roi.textContent = "暫無";
+roi.className = "sum-big is-empty";
+document.getElementById("sumRoiMeta").textContent = "未有已結算紀錄";
+var big = document.getElementById("chartBig");
+big.textContent = "暫無";
+big.className = "chart-big is-empty";
+document.getElementById("chartMeta").textContent = "暫未有 Polymarket 推薦";
+document.getElementById("chartRange").textContent = "";
+["statTotal","statPend","statBest","statWorst","tileHit","tileNet","tileStake","tileRoi"].forEach(function(id){
+var el = document.getElementById(id);
+el.textContent = "暫無";
+el.className = "v is-empty";
+});
+document.getElementById("statTotalSub").textContent = "未有紀錄";
+document.getElementById("statPendSub").textContent = "未有紀錄";
+document.getElementById("statBestSub").textContent = "未有紀錄";
+document.getElementById("statWorstSub").textContent = "未有紀錄";
+document.getElementById("questXp").textContent = "未有紀錄";
+document.getElementById("questFill").style.width = "0";
+document.getElementById("questCap").textContent = "暫未有 Polymarket 推薦";
+document.getElementById("tileHitSub").textContent = "未有已結算紀錄";
+document.getElementById("tileNetSub").textContent = "未有紀錄";
+document.getElementById("tileStakeSub").textContent = "未有紀錄";
+document.getElementById("tileRoiSub").textContent = "未有紀錄";
+document.getElementById("confBody").innerHTML = '<tr><td colspan="6">暫未有紀錄</td></tr>';
+document.getElementById("confCap").textContent = "";
+document.getElementById("leagueBars").innerHTML = '<div class="empty-day">暫未有紀錄</div>';
+document.getElementById("wlTitle").textContent = "贏輸分佈";
+document.getElementById("wlW").style.width = "0";
+document.getElementById("wlL").style.width = "0";
+document.getElementById("wlCap").textContent = "暫未有已結算紀錄";
+document.getElementById("upHint").textContent = "未有紀錄";
+document.getElementById("detailTitle").textContent = "賽日推介";
+document.getElementById("detailSub").textContent = "未有紀錄";
+document.getElementById("detailPnl").textContent = "—";
+document.getElementById("detailPnl").className = "v num";
+document.getElementById("viewState").textContent = "";
+document.getElementById("footUpdated").textContent = "最後更新 " + ((res && res.data && res.data.last_updated) || "—");
+var miss = document.getElementById("fallbackNote");
+if (miss){
+if (res && res.missing){
+miss.hidden = false;
+miss.textContent = "Polymarket 數據檔暫時未能載入。如果已經有推介，請稍後再試。";
+} else miss.hidden = true;
+}
+buildEmptyCalendar();
+var prev = document.getElementById("btnPrevMonth"), next = document.getElementById("btnNextMonth");
+if (prev) prev.disabled = true;
+if (next) next.disabled = true;
+}
+
+/* ---------- boot ---------- */
+Promise.all([loadData(), loadQuoteLinks()]).then(function(pair){
+var res = pair[0];
+if (res.empty){ renderEmpty(res); return; }
+DATA = res.data;
+MONTHS = getMonths(DATA);
+ALL_BETS = DATA.bets.map(mapBet);
+TODAY = new Date().toLocaleDateString("en-CA", {timeZone: "Asia/Hong_Kong"});
+if (res.bundled) document.getElementById("fallbackNote").hidden = false;
+document.getElementById("footUpdated").textContent = "最後更新 " + (DATA.last_updated || "—");
+document.getElementById("btnPrevMonth").addEventListener("click", function(){
+var i = monthIndex(curMonth); if (i > 0){ setMonth(MONTHS[i-1].month); defaultDayForMonth(false); }
+});
+document.getElementById("btnNextMonth").addEventListener("click", function(){
+var i = monthIndex(curMonth); if (i >= 0 && i < MONTHS.length - 1){ setMonth(MONTHS[i+1].month); defaultDayForMonth(false); }
+});
+setMonth(MONTHS[MONTHS.length-1].month);
+defaultDayForMonth(false);
+}, function(){
+document.getElementById("betList").innerHTML = '<div class="empty-day">數據暫時未能載入，請稍後重新整理頁面再試。</div>';
+document.getElementById("chartMeta").textContent = "數據暫時未能載入。";
+});
+</script>
+</body>
+</html>

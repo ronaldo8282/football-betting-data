@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "title": "Polymarket",
+  "source": "",
+  "last_updated": null,
+  "month": null,
+  "stats": null,
+  "bets": [],
+  "feed": {
+    "wired": false,
+    "storage": "Polymarket recommendations will live in a new Google Sheet. That sheet is not created yet, and this page does not read the HKJC tracker.",
+    "bet_polymarket_url": "Optional https://polymarket.com/event/<event-slug>. Spread lines usually use https://polymarket.com/event/<event-slug>-more-markets. The page prefers the more-markets URL when both are present."
+  }
+}

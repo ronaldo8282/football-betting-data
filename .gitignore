@@ -5,3 +5,5 @@ venv/
 *.json
 !package.json
 !web/predictions.json
+!web/polymarket.json
+!web/polymarket-links.json
