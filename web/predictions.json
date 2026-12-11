@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-11 03:38 HKT",
+  "last_updated": "2026-12-11 08:21 HKT",
   "date_range": "2026-11-17 to 2026-12-11",
   "month": "2026-12",
   "months": [
@@ -1529,18 +1529,18 @@
       "month": "2026-12",
       "stats": {
         "total_bets": 26,
-        "settled": 23,
-        "pending": 3,
-        "wins": 11,
+        "settled": 26,
+        "pending": 0,
+        "wins": 12,
         "pushes": 0,
-        "losses": 11,
-        "hit_rate_pct": 47.83,
+        "losses": 13,
+        "hit_rate_pct": 46.15,
         "total_stake_units": 26.0,
-        "settled_stake_units": 23.0,
-        "pending_stake_units": 3.0,
-        "net_profit_units": 0.83,
-        "roi_all_pct": 3.19,
-        "roi_settled_pct": 3.61,
+        "settled_stake_units": 26.0,
+        "pending_stake_units": 0,
+        "net_profit_units": -0.27,
+        "roi_all_pct": -1.04,
+        "roi_settled_pct": -1.04,
         "by_confidence": {
           "4_star": {
             "bets": 2,
@@ -1554,13 +1554,13 @@
           },
           "3_star": {
             "bets": 24,
-            "settled": 21,
-            "wins": 9,
-            "hit_rate_pct": 42.86,
+            "settled": 24,
+            "wins": 10,
+            "hit_rate_pct": 41.67,
             "stake_units": 23.0,
-            "settled_stake_units": 20.0,
-            "net_profit_units": -1.705,
-            "roi_settled_pct": -8.53
+            "settled_stake_units": 23.0,
+            "net_profit_units": -2.805,
+            "roi_settled_pct": -12.2
           }
         },
         "by_league": {
@@ -1608,10 +1608,10 @@
           },
           "歐霸盃": {
             "bets": 3,
-            "settled": 0,
-            "wins": 0,
+            "settled": 3,
+            "wins": 1,
             "stake_units": 3.0,
-            "net_profit_units": 0.0
+            "net_profit_units": -1.1
           }
         },
         "daily": [
@@ -1690,10 +1690,10 @@
           {
             "date": "2026-12-11",
             "bets": 3,
-            "settled": 0,
+            "settled": 3,
             "stake_units": 3.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": 0.83
+            "net_profit_units": -1.1,
+            "cumulative_profit_units": -0.27
           }
         ]
       },
@@ -2408,14 +2408,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "1-1",
+          "result": "輸",
+          "profit_units": -1.0,
+          "status": "settled",
           "reasoning": "【UEC Elo交叉驗證＋對手傷停】馬賽Elo 1775(#54) vs 切爾達Elo 1729(#79)，含主場+111（1X2隱含50.3%/23.1%/26.6%）。切爾達5連敗且作客西甲場均僅入0.33球，缺隊長伊亞高·艾斯巴斯(Iago Aspas腿筋撕裂)及艾華路·紐涅斯(Álvaro Núñez闌尾炎)；馬賽近8戰7勝兼近3場零封。泊松λ=(1.70,0.85)，馬會主勝2.02(去水44.1%) vs 綜合56.0%，EV+13.1%。",
           "reasoning_display": "【根據預測模型】馬賽勝率模型 1775(#54) vs 切爾達勝率模型 1729(#79)，含主場+111（隱含50.3%/23.1%/26.6%）。切爾達5連敗且作客西甲場均僅入0.33球，缺隊長伊亞高·艾斯巴斯(Iago Aspas腿筋撕裂)及艾華路·紐涅斯(Álvaro Núñez闌尾炎)；馬賽近8戰7勝兼近3場零封。根據預測模型預期入球總數=1.70,0.85主勝2.02(去水44.1%) vs 綜合56.0%，期望值+13.1%。",
-          "settlement_note": null,
-          "updated_at": "2026-12-09 18:55 HKT",
+          "settlement_note": "馬賽主場1-1賽和切爾達（雨果·艾華利斯 Hugo Álvarez 70'破網，伊戈爾·派尚 Igor Paixão 74'十二碼扳平；無紅牌），主勝HAD賽和全輸（-1.00單位）。",
+          "updated_at": "2026-12-11 08:21 HKT",
           "model": "Gemini"
         },
         {
@@ -2438,15 +2438,15 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "3-0",
+          "result": "贏",
+          "profit_units": 0.9,
+          "status": "settled",
           "reasoning": "【初盤分注/等03:15首發確認】AC米蘭意甲5連勝且主場場均入3.00球（意甲CSV截至2026-11-30，ATS全季7贏3贏半1輸半2輸、主場4贏1贏半1輸）；新特蘭傷兵極度嚴重，加列·沙卡（Granit Xhaka）、恩素·拿菲（Enzo Le Fee）、巴拿特（Dan Ballard）、布羅比（Brian Brobbey）等7名主力傷停疑陣，英超作客場均失2.17球且近5戰僅入3球。Elo交叉驗證：AC米蘭 1837（#24）vs 新特蘭 1720（#91），主場+65修正後Elo隱含主勝63.7%、和20.6%、客勝15.7%；70/30泊松（λH=2.05, λA=0.78）主勝66.9%、贏2球以上42.2%、贏1球24.7%，折算-0.5/-1勝率54.6%（EV +16.1%，觸發R3煞車制封頂3星）。\n\n💲💲💲【臨場首發覆核 2026-12-11 03:38 HKT｜決定：維持持有（不建議補第二注）】馬會 -0.5/-1 由 1.90 升至 2.09（去水隱含勝率由 49.5% 降至 45.1%，跌幅 4.4 百分點；主客和主勝 1.72）。官方 11 人首發確認 AC米蘭大幅輪換，普列錫（Christian Pulisic）、莫德里奇（Luka Modrić）、托莫里（Fikayo Tomori）及艾斯圖皮尼昂（Pervis Estupiñán）全列後備，改由拉莫斯（Gonçalo Ramos）夥拍卡馬爾達（Francesco Camarda）及施斯（Alphadjo Cisse）攻堅；新特蘭方面沙卡、拿費爾、巴拉特及布羅比續缺，穆基埃萊列後備。輪換後重算 λ=(1.75, 0.85)，原 1.90 邊際降至 +0.1%（現價 2.09 具 +8.9% EV），因對手同樣殘陣且後備席留有普列錫／莫德里奇下半場提速，維持原有 1.0 注持有，不額外補注。",
           "reasoning_display": "【根據預測模型】AC米蘭意甲5連勝且主場場均入3.00球（意甲CSV截至2026-11-30，讓球往績全季7贏3贏半1輸半2輸、主場4贏1贏半1輸）；新特蘭傷兵極度嚴重，加列·沙卡（Granit Xhaka）、恩素·拿菲（Enzo Le Fee）、巴拿特（Dan Ballard）、布羅比（Brian Brobbey）等7名主力傷停疑陣，英超作客場均失2.17球且近5戰僅入3球。勝率模型交叉驗證：AC米蘭 1837（#24）vs 新特蘭 1720（#91），主場+65修正後勝率模型隱含主勝63.7%、和20.6%、客勝15.7%；根據預測模型根據預測模型（預期入球總數H=2.05, 預期入球總數A=0.78）主勝66.9%、贏2球以上42.2%、贏1球24.7%，折算-0.5/-1勝率54.6%（期望值 +16.1%，觸發R3煞車制封頂3星）。 💲💲💲【臨場首發覆核 2026-12-11 03:38 HKT｜決定：維持持有（不建議補第二注）】 -0.5/-1 由 1.90 升至 2.09（去水隱含勝率由 49.5% 降至 45.1%，跌幅 4.4 百分點；主客和主勝 1.72）。官方 11 人首發確認 AC米蘭大幅輪換，普列錫（Christian Pulisic）、莫德里奇（Luka Modrić）、托莫里（Fikayo Tomori）及艾斯圖皮尼昂（Pervis Estupiñán）全列後備，改由拉莫斯（Gonçalo Ramos）夥拍卡馬爾達（Francesco Camarda）及施斯（Alphadjo Cisse）攻堅；新特蘭方面沙卡、拿費爾、巴拉特及布羅比續缺，穆基埃萊列後備。輪換後重算 預期入球總數=1.75, 0.85原 1.90 邊際降至 +0.1%（現價 2.09 具 +8.9% 期望值），因對手同樣殘陣且後備席留有普列錫／莫德里奇下半場提速，維持原有 1.0 注持有，不額外補注。",
-          "settlement_note": null,
-          "updated_at": "2026-12-11 03:38 HKT",
-          "model": "Gemini 3.1 Pro"
+          "settlement_note": "AC米蘭主場3-0大勝新特蘭（干卡路·拉莫斯 Gonçalo Ramos、阿頓·查沙里 Ardon Jashari 及法蘭西斯科·卡馬爾達 Francesco Camarda 上半場連入三球；無紅牌），讓半/一-0.5/-1淨勝3球全贏（+0.90單位）。",
+          "updated_at": "2026-12-11 08:21 HKT",
+          "model": "Gemini"
         },
         {
           "id": "2026-12-11-181",
@@ -2468,33 +2468,33 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": "",
-          "result": "",
-          "profit_units": null,
-          "status": "pending",
+          "score": "2-3",
+          "result": "輸",
+          "profit_units": -1.0,
+          "status": "settled",
           "reasoning": "【初盤直接落注／細盤封頂3星】般尼茅夫歐霸5戰全勝排第1，英超主場場均僅失0.67球（近7個主場6次零封、近8個主場均至少一方未能入球），今仗前有迪亞基迪（Bafodé Diakité）停賽且主帥馬高·路斯（Marco Rose）預計為週日對阿仙奴輕微輪換；柏辛域陀尼亞雖上輪4-0爆冷勝賓菲加，但近16次作客有11場未能入球。Elo交叉驗證：般尼茅夫 1886（#13）vs 柏辛域陀尼亞 1648（#223），Elo隱含主勝78.7%、和12.8%、客勝8.5%、贏2球以上48.1%；70/30泊松（λH=2.15, λA=0.62）3.5細機率69.9%（EV +18.8%，觸發R3及R4細盤封頂3星，保守折讓至63.7%／EV +8.3%）。\n\n💲💲💲【臨場首發覆核 2026-12-11 03:38 HKT｜決定：維持持有（鎖定 CLV）】馬會 3.5 細由 1.70 跌水至 1.64（3.5 大升至 2.12，去水隱含勝率由 54.3% 升至 56.4%，市場資金完全同向確認）。官方 11 人首發完全印證輪換預測：般尼茅夫將伊雲尼爾遜（Evanilson）、克魯伊維特（Justin Kluivert）、泰雲尼亞（Marcus Tavernier）、賴恩（Rayan）及阿歷斯·史葛（Alex Scott）等核心主力全數列作後備，改以古魯比（Junior Kroupi）及艾華路·洛迪古斯（Álvaro Rodríguez）掛帥；柏辛域陀尼亞排出 3-4-3 穩守。首發利好 3.5 細，原 1.70 初盤成功鎖定收盤價值（CLV），維持 1.0 注持有。",
           "reasoning_display": "【根據預測模型】般尼茅夫歐霸5戰全勝排第1，英超主場場均僅失0.67球（近7個主場6次零封、近8個主場均至少一方未能入球），今仗前有迪亞基迪（Bafodé Diakité）停賽且主帥馬高·路斯（Marco Rose）預計為週日對阿仙奴輕微輪換；柏辛域陀尼亞雖上輪4-0爆冷勝賓菲加，但近16次作客有11場未能入球。勝率模型交叉驗證：般尼茅夫 1886（#13）vs 柏辛域陀尼亞 1648（#223），勝率模型隱含主勝78.7%、和12.8%、客勝8.5%、贏2球以上48.1%；根據預測模型根據預測模型（預期入球總數H=2.15, 預期入球總數A=0.62）3.5細機率69.9%（期望值 +18.8%，觸發R3及R4細盤封頂3星，保守折讓至63.7%／期望值 +8.3%）。 💲💲💲【臨場首發覆核 2026-12-11 03:38 HKT｜決定：維持持有（鎖定 CLV）】 3.5 細由 1.70 跌水至 1.64（3.5 大升至 2.12，去水隱含勝率由 54.3% 升至 56.4%，市場資金完全同向確認）。官方 11 人首發完全印證輪換預測：般尼茅夫將伊雲尼爾遜（Evanilson）、克魯伊維特（Justin Kluivert）、泰雲尼亞（Marcus Tavernier）、賴恩（Rayan）及阿歷斯·史葛（Alex Scott）等核心主力全數列作後備，改以古魯比（Junior Kroupi）及艾華路·洛迪古斯（Álvaro Rodríguez）掛帥；柏辛域陀尼亞排出 3-4-3 穩守。首發利好 3.5 細，原 1.70 初盤成功鎖定收盤價值（CLV），維持 1.0 注持有。",
-          "settlement_note": null,
-          "updated_at": "2026-12-11 03:38 HKT",
-          "model": "Gemini 3.1 Pro"
+          "settlement_note": "般尼茅夫主場2-3負柏辛域陀尼亞（半場2-1，全場總入球5球；無紅牌），大幅輪換後防守失穩，3.5細全輸（-1.00單位）。",
+          "updated_at": "2026-12-11 08:21 HKT",
+          "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
     "total_bets": 70,
-    "settled": 67,
-    "pending": 3,
-    "wins": 31,
+    "settled": 70,
+    "pending": 0,
+    "wins": 32,
     "pushes": 2,
-    "losses": 32,
-    "hit_rate_pct": 46.27,
+    "losses": 34,
+    "hit_rate_pct": 45.71,
     "total_stake_units": 76.0,
-    "settled_stake_units": 73.0,
-    "pending_stake_units": 3.0,
-    "net_profit_units": 0.7775,
-    "roi_all_pct": 1.02,
-    "roi_settled_pct": 1.07,
+    "settled_stake_units": 76.0,
+    "pending_stake_units": 0,
+    "net_profit_units": -0.3225,
+    "roi_all_pct": -0.42,
+    "roi_settled_pct": -0.42,
     "by_confidence": {
       "4_star": {
         "bets": 14,
@@ -2508,13 +2508,13 @@
       },
       "3_star": {
         "bets": 56,
-        "settled": 53,
-        "wins": 22,
-        "hit_rate_pct": 41.51,
+        "settled": 56,
+        "wins": 23,
+        "hit_rate_pct": 41.07,
         "stake_units": 55.0,
-        "settled_stake_units": 52.0,
-        "net_profit_units": -5.545,
-        "roi_settled_pct": -10.66
+        "settled_stake_units": 55.0,
+        "net_profit_units": -6.645,
+        "roi_settled_pct": -12.08
       }
     },
     "by_league": {
@@ -2583,10 +2583,10 @@
       },
       "歐霸盃": {
         "bets": 3,
-        "settled": 0,
-        "wins": 0,
+        "settled": 3,
+        "wins": 1,
         "stake_units": 3.0,
-        "net_profit_units": 0.0
+        "net_profit_units": -1.1
       }
     },
     "daily": [
@@ -2761,10 +2761,10 @@
       {
         "date": "2026-12-11",
         "bets": 3,
-        "settled": 0,
+        "settled": 3,
         "stake_units": 3.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 0.7775
+        "net_profit_units": -1.1,
+        "cumulative_profit_units": -0.3225
       }
     ]
   },
@@ -4799,14 +4799,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "1-1",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "【UEC Elo交叉驗證＋對手傷停】馬賽Elo 1775(#54) vs 切爾達Elo 1729(#79)，含主場+111（1X2隱含50.3%/23.1%/26.6%）。切爾達5連敗且作客西甲場均僅入0.33球，缺隊長伊亞高·艾斯巴斯(Iago Aspas腿筋撕裂)及艾華路·紐涅斯(Álvaro Núñez闌尾炎)；馬賽近8戰7勝兼近3場零封。泊松λ=(1.70,0.85)，馬會主勝2.02(去水44.1%) vs 綜合56.0%，EV+13.1%。",
       "reasoning_display": "【根據預測模型】馬賽勝率模型 1775(#54) vs 切爾達勝率模型 1729(#79)，含主場+111（隱含50.3%/23.1%/26.6%）。切爾達5連敗且作客西甲場均僅入0.33球，缺隊長伊亞高·艾斯巴斯(Iago Aspas腿筋撕裂)及艾華路·紐涅斯(Álvaro Núñez闌尾炎)；馬賽近8戰7勝兼近3場零封。根據預測模型預期入球總數=1.70,0.85主勝2.02(去水44.1%) vs 綜合56.0%，期望值+13.1%。",
-      "settlement_note": null,
-      "updated_at": "2026-12-09 18:55 HKT",
+      "settlement_note": "馬賽主場1-1賽和切爾達（雨果·艾華利斯 Hugo Álvarez 70'破網，伊戈爾·派尚 Igor Paixão 74'十二碼扳平；無紅牌），主勝HAD賽和全輸（-1.00單位）。",
+      "updated_at": "2026-12-11 08:21 HKT",
       "model": "Gemini"
     },
     {
@@ -4829,15 +4829,15 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "3-0",
+      "result": "贏",
+      "profit_units": 0.9,
+      "status": "settled",
       "reasoning": "【初盤分注/等03:15首發確認】AC米蘭意甲5連勝且主場場均入3.00球（意甲CSV截至2026-11-30，ATS全季7贏3贏半1輸半2輸、主場4贏1贏半1輸）；新特蘭傷兵極度嚴重，加列·沙卡（Granit Xhaka）、恩素·拿菲（Enzo Le Fee）、巴拿特（Dan Ballard）、布羅比（Brian Brobbey）等7名主力傷停疑陣，英超作客場均失2.17球且近5戰僅入3球。Elo交叉驗證：AC米蘭 1837（#24）vs 新特蘭 1720（#91），主場+65修正後Elo隱含主勝63.7%、和20.6%、客勝15.7%；70/30泊松（λH=2.05, λA=0.78）主勝66.9%、贏2球以上42.2%、贏1球24.7%，折算-0.5/-1勝率54.6%（EV +16.1%，觸發R3煞車制封頂3星）。\n\n💲💲💲【臨場首發覆核 2026-12-11 03:38 HKT｜決定：維持持有（不建議補第二注）】馬會 -0.5/-1 由 1.90 升至 2.09（去水隱含勝率由 49.5% 降至 45.1%，跌幅 4.4 百分點；主客和主勝 1.72）。官方 11 人首發確認 AC米蘭大幅輪換，普列錫（Christian Pulisic）、莫德里奇（Luka Modrić）、托莫里（Fikayo Tomori）及艾斯圖皮尼昂（Pervis Estupiñán）全列後備，改由拉莫斯（Gonçalo Ramos）夥拍卡馬爾達（Francesco Camarda）及施斯（Alphadjo Cisse）攻堅；新特蘭方面沙卡、拿費爾、巴拉特及布羅比續缺，穆基埃萊列後備。輪換後重算 λ=(1.75, 0.85)，原 1.90 邊際降至 +0.1%（現價 2.09 具 +8.9% EV），因對手同樣殘陣且後備席留有普列錫／莫德里奇下半場提速，維持原有 1.0 注持有，不額外補注。",
       "reasoning_display": "【根據預測模型】AC米蘭意甲5連勝且主場場均入3.00球（意甲CSV截至2026-11-30，讓球往績全季7贏3贏半1輸半2輸、主場4贏1贏半1輸）；新特蘭傷兵極度嚴重，加列·沙卡（Granit Xhaka）、恩素·拿菲（Enzo Le Fee）、巴拿特（Dan Ballard）、布羅比（Brian Brobbey）等7名主力傷停疑陣，英超作客場均失2.17球且近5戰僅入3球。勝率模型交叉驗證：AC米蘭 1837（#24）vs 新特蘭 1720（#91），主場+65修正後勝率模型隱含主勝63.7%、和20.6%、客勝15.7%；根據預測模型根據預測模型（預期入球總數H=2.05, 預期入球總數A=0.78）主勝66.9%、贏2球以上42.2%、贏1球24.7%，折算-0.5/-1勝率54.6%（期望值 +16.1%，觸發R3煞車制封頂3星）。 💲💲💲【臨場首發覆核 2026-12-11 03:38 HKT｜決定：維持持有（不建議補第二注）】 -0.5/-1 由 1.90 升至 2.09（去水隱含勝率由 49.5% 降至 45.1%，跌幅 4.4 百分點；主客和主勝 1.72）。官方 11 人首發確認 AC米蘭大幅輪換，普列錫（Christian Pulisic）、莫德里奇（Luka Modrić）、托莫里（Fikayo Tomori）及艾斯圖皮尼昂（Pervis Estupiñán）全列後備，改由拉莫斯（Gonçalo Ramos）夥拍卡馬爾達（Francesco Camarda）及施斯（Alphadjo Cisse）攻堅；新特蘭方面沙卡、拿費爾、巴拉特及布羅比續缺，穆基埃萊列後備。輪換後重算 預期入球總數=1.75, 0.85原 1.90 邊際降至 +0.1%（現價 2.09 具 +8.9% 期望值），因對手同樣殘陣且後備席留有普列錫／莫德里奇下半場提速，維持原有 1.0 注持有，不額外補注。",
-      "settlement_note": null,
-      "updated_at": "2026-12-11 03:38 HKT",
-      "model": "Gemini 3.1 Pro"
+      "settlement_note": "AC米蘭主場3-0大勝新特蘭（干卡路·拉莫斯 Gonçalo Ramos、阿頓·查沙里 Ardon Jashari 及法蘭西斯科·卡馬爾達 Francesco Camarda 上半場連入三球；無紅牌），讓半/一-0.5/-1淨勝3球全贏（+0.90單位）。",
+      "updated_at": "2026-12-11 08:21 HKT",
+      "model": "Gemini"
     },
     {
       "id": "2026-12-11-181",
@@ -4859,15 +4859,15 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": "",
-      "result": "",
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-3",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "【初盤直接落注／細盤封頂3星】般尼茅夫歐霸5戰全勝排第1，英超主場場均僅失0.67球（近7個主場6次零封、近8個主場均至少一方未能入球），今仗前有迪亞基迪（Bafodé Diakité）停賽且主帥馬高·路斯（Marco Rose）預計為週日對阿仙奴輕微輪換；柏辛域陀尼亞雖上輪4-0爆冷勝賓菲加，但近16次作客有11場未能入球。Elo交叉驗證：般尼茅夫 1886（#13）vs 柏辛域陀尼亞 1648（#223），Elo隱含主勝78.7%、和12.8%、客勝8.5%、贏2球以上48.1%；70/30泊松（λH=2.15, λA=0.62）3.5細機率69.9%（EV +18.8%，觸發R3及R4細盤封頂3星，保守折讓至63.7%／EV +8.3%）。\n\n💲💲💲【臨場首發覆核 2026-12-11 03:38 HKT｜決定：維持持有（鎖定 CLV）】馬會 3.5 細由 1.70 跌水至 1.64（3.5 大升至 2.12，去水隱含勝率由 54.3% 升至 56.4%，市場資金完全同向確認）。官方 11 人首發完全印證輪換預測：般尼茅夫將伊雲尼爾遜（Evanilson）、克魯伊維特（Justin Kluivert）、泰雲尼亞（Marcus Tavernier）、賴恩（Rayan）及阿歷斯·史葛（Alex Scott）等核心主力全數列作後備，改以古魯比（Junior Kroupi）及艾華路·洛迪古斯（Álvaro Rodríguez）掛帥；柏辛域陀尼亞排出 3-4-3 穩守。首發利好 3.5 細，原 1.70 初盤成功鎖定收盤價值（CLV），維持 1.0 注持有。",
       "reasoning_display": "【根據預測模型】般尼茅夫歐霸5戰全勝排第1，英超主場場均僅失0.67球（近7個主場6次零封、近8個主場均至少一方未能入球），今仗前有迪亞基迪（Bafodé Diakité）停賽且主帥馬高·路斯（Marco Rose）預計為週日對阿仙奴輕微輪換；柏辛域陀尼亞雖上輪4-0爆冷勝賓菲加，但近16次作客有11場未能入球。勝率模型交叉驗證：般尼茅夫 1886（#13）vs 柏辛域陀尼亞 1648（#223），勝率模型隱含主勝78.7%、和12.8%、客勝8.5%、贏2球以上48.1%；根據預測模型根據預測模型（預期入球總數H=2.15, 預期入球總數A=0.62）3.5細機率69.9%（期望值 +18.8%，觸發R3及R4細盤封頂3星，保守折讓至63.7%／期望值 +8.3%）。 💲💲💲【臨場首發覆核 2026-12-11 03:38 HKT｜決定：維持持有（鎖定 CLV）】 3.5 細由 1.70 跌水至 1.64（3.5 大升至 2.12，去水隱含勝率由 54.3% 升至 56.4%，市場資金完全同向確認）。官方 11 人首發完全印證輪換預測：般尼茅夫將伊雲尼爾遜（Evanilson）、克魯伊維特（Justin Kluivert）、泰雲尼亞（Marcus Tavernier）、賴恩（Rayan）及阿歷斯·史葛（Alex Scott）等核心主力全數列作後備，改以古魯比（Junior Kroupi）及艾華路·洛迪古斯（Álvaro Rodríguez）掛帥；柏辛域陀尼亞排出 3-4-3 穩守。首發利好 3.5 細，原 1.70 初盤成功鎖定收盤價值（CLV），維持 1.0 注持有。",
-      "settlement_note": null,
-      "updated_at": "2026-12-11 03:38 HKT",
-      "model": "Gemini 3.1 Pro"
+      "settlement_note": "般尼茅夫主場2-3負柏辛域陀尼亞（半場2-1，全場總入球5球；無紅牌），大幅輪換後防守失穩，3.5細全輸（-1.00單位）。",
+      "updated_at": "2026-12-11 08:21 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -5664,7 +5664,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 53 of 67 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 56 of 70 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
