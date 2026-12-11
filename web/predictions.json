@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-11 18:38 HKT",
+  "last_updated": "2026-12-12 02:39 HKT",
   "date_range": "2026-11-17 to 2026-12-13",
   "month": "2026-12",
   "months": [
@@ -2567,10 +2567,10 @@
           "result": null,
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【初盤直接落注／R3封頂3星】馬會0/-0.5主勝由2.00跌水至1.93（去水隱含49.1%），資金明顯流向主隊。漢堡迎回洛孔加（Albert Sambi Lokonga）及托魯納里加（Jordan Torunarigha），僅普爾森（Yussuf Poulsen）及倫貝格（Nicolai Remberg）傷缺；史浩克04作客德甲場均失2.67球（xGA 2.34），且田中碧（Ao Tanaka）、沙倫堡（Ron Schallenberg）、韋伯（Maximilian Wöber）等主力缺陣。ClubElo漢堡1686(#153) vs 史浩克1614(#294)（+65後主勝59%），70/30泊松（λH=1.72, λA=0.99）主盤勝率54.6%（EV +17.2%，觸發R3封頂3星）。",
-          "reasoning_display": "【根據預測模型】0/-0.5主勝由2.00跌水至1.93（去水隱含49.1%），資金明顯流向主隊。漢堡迎回洛孔加（Albert Sambi Lokonga）及托魯納里加（Jordan Torunarigha），僅普爾森（Yussuf Poulsen）及倫貝格（Nicolai Remberg）傷缺；史浩克04作客德甲場均失2.67球（預期入球A 2.34），且田中碧（Ao Tanaka）、沙倫堡（Ron Schallenberg）、韋伯（Maximilian Wöber）等主力缺陣。球會評分漢堡1686(#153) vs 史浩克1614(#294)（+65後主勝59%），根據預測模型根據預測模型（預期入球總數H=1.72, 預期入球總數A=0.99）主盤勝率54.6%（期望值 +17.2%，觸發R3封頂3星）。",
+          "reasoning": "【初盤直接落注／R3封頂3星】馬會0/-0.5主勝由2.00跌水至1.93（去水隱含49.1%），資金明顯流向主隊。漢堡迎回洛孔加（Albert Sambi Lokonga）及托魯納里加（Jordan Torunarigha），僅普爾森（Yussuf Poulsen）及倫貝格（Nicolai Remberg）傷缺；史浩克04作客德甲場均失2.67球（xGA 2.34），且田中碧（Ao Tanaka）、沙倫堡（Ron Schallenberg）、韋伯（Maximilian Wöber）等主力缺陣。ClubElo漢堡1686(#153) vs 史浩克1614(#294)（+65後主勝59%），70/30泊松（λH=1.72, λA=0.99）主盤勝率54.6%（EV +17.2%，觸發R3封頂3星）。\n\n💲💲💲【臨場首發覆核 2026-12-12 02:39 HKT｜決定：維持持有】馬會 0/-0.5 主勝由 1.93 微跌至 1.91（去水隱含勝率由 49.1% 升至 49.7%，客勝升至 1.89），市場資金進一步確認主隊並成功鎖定 CLV。官方 11 人首發確認：漢堡（3-4-2-1）費南迪斯（Daniel Heuer Fernandes）；波爾瑙（Sebastiaan Bornauw）、武什科維奇（Mario Vušković）、卡柏度（Nicolás Capaldo）；奧亞迪（Zakaria El Ouahdi）、阿德萊恩（Martin Adeline）、格朗拜克（Albert Grønbæk）、慕拿·禾夫（David Møller Wolfe）；勒辛-萊萊西特（Alexander Røssing-Lelesiit）、法比奧·韋拉（Fábio Vieira）；史坦治（Otto Stange，頂替達卡 Patson Daka 任單箭頭，奧馬里 Warmed Omari 傷缺由卡柏度補位）。史浩克04（3-4-2-1）卡利奧斯（Loris Karius）；艾漢（Mertcan Ayhan）、卡迪奇（Nikola Katić）、古魯查伊（Hasan Kuruçay）；貝克爾（Vitalie Becker）、艾法奧斯（Soufiane El-Faouzi）、柳比西奇（Dejan Ljubičić）、高辛斯（Robin Gosens）；黃喜燦（Hwang Hee-chan）、卡拉文（Kenan Karaman）；施拿（Moussa Sylla，迪斯高 Edin Džeko 列後備，韋伯 Maximilian Wöber、沙倫堡 Ron Schallenberg 及田中碧 Ao Tanaka 續缺）。陣容與賽前預期吻合，現價 1.91 仍具 +16.0% EV，維持 1.0 單位持有。",
+          "reasoning_display": "【根據預測模型】0/-0.5主勝由2.00跌水至1.93（去水隱含49.1%），資金明顯流向主隊。漢堡迎回洛孔加（Albert Sambi Lokonga）及托魯納里加（Jordan Torunarigha），僅普爾森（Yussuf Poulsen）及倫貝格（Nicolai Remberg）傷缺；史浩克04作客德甲場均失2.67球（預期入球A 2.34），且田中碧（Ao Tanaka）、沙倫堡（Ron Schallenberg）、韋伯（Maximilian Wöber）等主力缺陣。球會評分漢堡1686(#153) vs 史浩克1614(#294)（+65後主勝59%），根據預測模型根據預測模型（預期入球總數H=1.72, 預期入球總數A=0.99）主盤勝率54.6%（期望值 +17.2%，觸發R3封頂3星）。 💲💲💲【臨場首發覆核 2026-12-12 02:39 HKT｜決定：維持持有】 0/-0.5 主勝由 1.93 微跌至 1.91（去水隱含勝率由 49.1% 升至 49.7%，客勝升至 1.89），市場資金進一步確認主隊並成功鎖定 CLV。官方 11 人首發確認：漢堡（3-4-2-1）費南迪斯（Daniel Heuer Fernandes）；波爾瑙（Sebastiaan Bornauw）、武什科維奇（Mario Vušković）、卡柏度（Nicolás Capaldo）；奧亞迪（Zakaria El Ouahdi）、阿德萊恩（Martin Adeline）、格朗拜克（Albert Grønbæk）、慕拿·禾夫（David Møller Wolfe）；勒辛-萊萊西特（Alexander Røssing-Lelesiit）、法比奧·韋拉（Fábio Vieira）；史坦治（Otto Stange，頂替達卡 Patson Daka 任單箭頭，奧馬里 Warmed Omari 傷缺由卡柏度補位）。史浩克04（3-4-2-1）卡利奧斯（Loris Karius）；艾漢（Mertcan Ayhan）、卡迪奇（Nikola Katić）、古魯查伊（Hasan Kuruçay）；貝克爾（Vitalie Becker）、艾法奧斯（Soufiane El-Faouzi）、柳比西奇（Dejan Ljubičić）、高辛斯（Robin Gosens）；黃喜燦（Hwang Hee-chan）、卡拉文（Kenan Karaman）；施拿（Moussa Sylla，迪斯高 Edin Džeko 列後備，韋伯 Maximilian Wöber、沙倫堡 Ron Schallenberg 及田中碧 Ao Tanaka 續缺）。陣容與賽前預期吻合，現價 1.91 仍具 +16.0% 期望值，維持 1.0 單位持有。",
           "settlement_note": null,
-          "updated_at": "2026-12-11 18:38 HKT",
+          "updated_at": "2026-12-12 02:39 HKT",
           "model": "Gemini"
         },
         {
@@ -5233,10 +5233,10 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【初盤直接落注／R3封頂3星】馬會0/-0.5主勝由2.00跌水至1.93（去水隱含49.1%），資金明顯流向主隊。漢堡迎回洛孔加（Albert Sambi Lokonga）及托魯納里加（Jordan Torunarigha），僅普爾森（Yussuf Poulsen）及倫貝格（Nicolai Remberg）傷缺；史浩克04作客德甲場均失2.67球（xGA 2.34），且田中碧（Ao Tanaka）、沙倫堡（Ron Schallenberg）、韋伯（Maximilian Wöber）等主力缺陣。ClubElo漢堡1686(#153) vs 史浩克1614(#294)（+65後主勝59%），70/30泊松（λH=1.72, λA=0.99）主盤勝率54.6%（EV +17.2%，觸發R3封頂3星）。",
-      "reasoning_display": "【根據預測模型】0/-0.5主勝由2.00跌水至1.93（去水隱含49.1%），資金明顯流向主隊。漢堡迎回洛孔加（Albert Sambi Lokonga）及托魯納里加（Jordan Torunarigha），僅普爾森（Yussuf Poulsen）及倫貝格（Nicolai Remberg）傷缺；史浩克04作客德甲場均失2.67球（預期入球A 2.34），且田中碧（Ao Tanaka）、沙倫堡（Ron Schallenberg）、韋伯（Maximilian Wöber）等主力缺陣。球會評分漢堡1686(#153) vs 史浩克1614(#294)（+65後主勝59%），根據預測模型根據預測模型（預期入球總數H=1.72, 預期入球總數A=0.99）主盤勝率54.6%（期望值 +17.2%，觸發R3封頂3星）。",
+      "reasoning": "【初盤直接落注／R3封頂3星】馬會0/-0.5主勝由2.00跌水至1.93（去水隱含49.1%），資金明顯流向主隊。漢堡迎回洛孔加（Albert Sambi Lokonga）及托魯納里加（Jordan Torunarigha），僅普爾森（Yussuf Poulsen）及倫貝格（Nicolai Remberg）傷缺；史浩克04作客德甲場均失2.67球（xGA 2.34），且田中碧（Ao Tanaka）、沙倫堡（Ron Schallenberg）、韋伯（Maximilian Wöber）等主力缺陣。ClubElo漢堡1686(#153) vs 史浩克1614(#294)（+65後主勝59%），70/30泊松（λH=1.72, λA=0.99）主盤勝率54.6%（EV +17.2%，觸發R3封頂3星）。\n\n💲💲💲【臨場首發覆核 2026-12-12 02:39 HKT｜決定：維持持有】馬會 0/-0.5 主勝由 1.93 微跌至 1.91（去水隱含勝率由 49.1% 升至 49.7%，客勝升至 1.89），市場資金進一步確認主隊並成功鎖定 CLV。官方 11 人首發確認：漢堡（3-4-2-1）費南迪斯（Daniel Heuer Fernandes）；波爾瑙（Sebastiaan Bornauw）、武什科維奇（Mario Vušković）、卡柏度（Nicolás Capaldo）；奧亞迪（Zakaria El Ouahdi）、阿德萊恩（Martin Adeline）、格朗拜克（Albert Grønbæk）、慕拿·禾夫（David Møller Wolfe）；勒辛-萊萊西特（Alexander Røssing-Lelesiit）、法比奧·韋拉（Fábio Vieira）；史坦治（Otto Stange，頂替達卡 Patson Daka 任單箭頭，奧馬里 Warmed Omari 傷缺由卡柏度補位）。史浩克04（3-4-2-1）卡利奧斯（Loris Karius）；艾漢（Mertcan Ayhan）、卡迪奇（Nikola Katić）、古魯查伊（Hasan Kuruçay）；貝克爾（Vitalie Becker）、艾法奧斯（Soufiane El-Faouzi）、柳比西奇（Dejan Ljubičić）、高辛斯（Robin Gosens）；黃喜燦（Hwang Hee-chan）、卡拉文（Kenan Karaman）；施拿（Moussa Sylla，迪斯高 Edin Džeko 列後備，韋伯 Maximilian Wöber、沙倫堡 Ron Schallenberg 及田中碧 Ao Tanaka 續缺）。陣容與賽前預期吻合，現價 1.91 仍具 +16.0% EV，維持 1.0 單位持有。",
+      "reasoning_display": "【根據預測模型】0/-0.5主勝由2.00跌水至1.93（去水隱含49.1%），資金明顯流向主隊。漢堡迎回洛孔加（Albert Sambi Lokonga）及托魯納里加（Jordan Torunarigha），僅普爾森（Yussuf Poulsen）及倫貝格（Nicolai Remberg）傷缺；史浩克04作客德甲場均失2.67球（預期入球A 2.34），且田中碧（Ao Tanaka）、沙倫堡（Ron Schallenberg）、韋伯（Maximilian Wöber）等主力缺陣。球會評分漢堡1686(#153) vs 史浩克1614(#294)（+65後主勝59%），根據預測模型根據預測模型（預期入球總數H=1.72, 預期入球總數A=0.99）主盤勝率54.6%（期望值 +17.2%，觸發R3封頂3星）。 💲💲💲【臨場首發覆核 2026-12-12 02:39 HKT｜決定：維持持有】 0/-0.5 主勝由 1.93 微跌至 1.91（去水隱含勝率由 49.1% 升至 49.7%，客勝升至 1.89），市場資金進一步確認主隊並成功鎖定 CLV。官方 11 人首發確認：漢堡（3-4-2-1）費南迪斯（Daniel Heuer Fernandes）；波爾瑙（Sebastiaan Bornauw）、武什科維奇（Mario Vušković）、卡柏度（Nicolás Capaldo）；奧亞迪（Zakaria El Ouahdi）、阿德萊恩（Martin Adeline）、格朗拜克（Albert Grønbæk）、慕拿·禾夫（David Møller Wolfe）；勒辛-萊萊西特（Alexander Røssing-Lelesiit）、法比奧·韋拉（Fábio Vieira）；史坦治（Otto Stange，頂替達卡 Patson Daka 任單箭頭，奧馬里 Warmed Omari 傷缺由卡柏度補位）。史浩克04（3-4-2-1）卡利奧斯（Loris Karius）；艾漢（Mertcan Ayhan）、卡迪奇（Nikola Katić）、古魯查伊（Hasan Kuruçay）；貝克爾（Vitalie Becker）、艾法奧斯（Soufiane El-Faouzi）、柳比西奇（Dejan Ljubičić）、高辛斯（Robin Gosens）；黃喜燦（Hwang Hee-chan）、卡拉文（Kenan Karaman）；施拿（Moussa Sylla，迪斯高 Edin Džeko 列後備，韋伯 Maximilian Wöber、沙倫堡 Ron Schallenberg 及田中碧 Ao Tanaka 續缺）。陣容與賽前預期吻合，現價 1.91 仍具 +16.0% 期望值，維持 1.0 單位持有。",
       "settlement_note": null,
-      "updated_at": "2026-12-11 18:38 HKT",
+      "updated_at": "2026-12-12 02:39 HKT",
       "model": "Gemini"
     },
     {
