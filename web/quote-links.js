@@ -1,11 +1,10 @@
 /* Resolve a Polymarket quote URL for one recommendation.
-   The tracker Sheet does not store these URLs. A bet may carry
-   polymarket_url (or polymarket_slug) itself, and/or match an entry in
-   polymarket-links.json. When both a moneyline event and a
-   "<slug>-more-markets" event are known, the more-markets page is used
-   because that is where the spread lines live. Anything that is not an
-   https polymarket.com/event/<slug> URL is ignored so the line stays
-   plain text instead of becoming a broken or off-site link. */
+   A bet may carry polymarket_url (or polymarket_slug) itself, and/or
+   match an entry in polymarket-links.json. When both a moneyline event
+   and a "<slug>-more-markets" event are known, the more-markets page is
+   used because that is where the spread lines live. Stored https URLs on
+   polymarket.com and polymarket.us are kept, including polymarket.us
+   sports links. Anything else is ignored so the line stays plain text. */
 (function (root) {
   var EVENT_BASE = "https://polymarket.com/event/";
   var SLUG = /^[A-Za-z0-9][A-Za-z0-9-]{0,180}$/;
@@ -21,12 +20,18 @@
     try { u = new URL(s); } catch (e) { return ""; }
     if (u.protocol !== "https:") return "";
     var host = u.hostname.toLowerCase();
-    if (host !== "polymarket.com" && host !== "www.polymarket.com") return "";
+    var apex = "";
+    if (host === "polymarket.com" || host === "www.polymarket.com") apex = "polymarket.com";
+    else if (host === "polymarket.us" || host === "www.polymarket.us") apex = "polymarket.us";
+    else return "";
     if (u.username || u.password) return "";
     var parts = u.pathname.split("/").filter(function (p) { return p; });
-    if (parts.length !== 2 || parts[0] !== "event") return "";
-    if (!SLUG.test(parts[1])) return "";
-    return EVENT_BASE + parts[1];
+    if (!parts.length) return "";
+    if (apex === "polymarket.com" && parts.length === 2 && parts[0] === "event") {
+      if (!SLUG.test(parts[1])) return "";
+      return EVENT_BASE + parts[1];
+    }
+    return "https://" + apex + "/" + parts.join("/");
   }
 
   function isMoreMarkets(url) {
