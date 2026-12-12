@@ -135,6 +135,7 @@ class SyncPolymarketTests(unittest.TestCase):
         self.assertIn("SofaScore", settled["reasoning_display"])
         self.assertNotIn("Elo", settled["reasoning_display"])
         self.assertNotIn("泊松", settled["reasoning_display"])
+        self.assertNotIn("根據預測模型根據預測模型", settled["reasoning_display"])
 
         pending = data["bets"][1]
         self.assertEqual(pending["status"], "pending")
@@ -146,6 +147,24 @@ class SyncPolymarketTests(unittest.TestCase):
         self.assertEqual(data["bets"][2]["polymarket_url"], "")
         self.assertNotIn("馬賽", picks)
         self.assertNotIn("曼城 主勝", picks)
+
+    def test_display_keeps_separators_and_does_not_repeat_the_phrase(self):
+        doubled = (
+            "【賽前大名單階段｜Polymarket半盤】Elo 1837 vs 1720（Elo主勝64.7%）；"
+            "70/30泊松λ=1.78/0.75（主勝66.9%）。"
+        )
+        glued = "70/30泊松λ=1.80/0.65（總λ=2.45，3.5細69.9%）。SofaScore 仍在。馬會刪去。"
+        first, _ = pm.display_reasoning(doubled, "doubled")
+        second, _ = pm.display_reasoning(glued, "glued")
+        self.assertNotIn("根據預測模型根據預測模型", first)
+        self.assertIn("預期入球總數=1.78/0.75", first)
+        self.assertNotIn("根據預測模型根據預測模型", second)
+        self.assertIn("預期入球總數=2.45，3.5細", second)
+        self.assertNotIn("2.453.5", second)
+        self.assertIn("SofaScore", second)
+        self.assertNotIn("馬會", second)
+        self.assertNotIn("Elo", first)
+        self.assertNotIn("泊松", first)
 
     def test_quote_url_does_not_invent_an_event(self):
         us = "https://polymarket.us/sports/bun/bun-hsv-s04-2026-12-11"

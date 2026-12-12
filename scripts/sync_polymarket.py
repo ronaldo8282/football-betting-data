@@ -49,6 +49,46 @@ QUOTE_HOSTS = {
 }
 EVENT_SLUG = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]{0,180}$")
 STAR_LABEL = re.compile(r"^(\d+(?:\.\d+)?)[★星]$")
+PHRASE = "根據預測模型"
+# Home/away split such as 1.78/0.75 stays one value. The following comma is
+# kept, so 「總λ=2.45，3.5細」 does not become 「2.453.5細」.
+LAMBDA_EXPR = re.compile(
+    r"總?\s*λ\s*=\s*"
+    r"(?:"
+    r"\(([^)]+)\)"
+    r"|"
+    r"([0-9]+(?:\.[0-9]+)?(?:\s*/\s*[0-9]+(?:\.[0-9]+)?)?)"
+    r")"
+)
+BARE_LAMBDA = re.compile(r"總?\s*λ")
+REPEAT_PHRASE = re.compile(rf"(?:{PHRASE}){{2,}}")
+TAG_THEN_PHRASE = re.compile(rf"【{PHRASE}】\s*{PHRASE}")
+# Longer method names first, so 70/30泊松 becomes the phrase once.
+POLY_DISPLAY_RULES = (
+    ("Elo勝率", "勝率模型"),
+    ("ClubElo", "球會評分"),
+    ("Club Elo", "球會評分"),
+    ("Elo 1X2", "勝率模型"),
+    ("Elo1X2", "勝率模型"),
+    ("Elo", "勝率模型"),
+    ("1X2", ""),
+    ("馬會", ""),
+    ("70/30泊松模型", PHRASE),
+    ("100/0泊松模型", PHRASE),
+    ("70/30泊松", PHRASE),
+    ("100/0泊松", PHRASE),
+    ("泊松算出", PHRASE + "算出"),
+    ("Poisson", PHRASE),
+    ("poisson", PHRASE),
+    ("泊松", PHRASE),
+    ("根據模型", PHRASE),
+    ("70/30", PHRASE),
+    ("100/0", PHRASE),
+    ("HxG", "主場預期入球"),
+    ("xG", "預期入球"),
+    ("EV", "期望值"),
+    ("ATS", "讓球往績"),
+)
 
 HEADER_NAMES = (
     "日期",
@@ -130,6 +170,49 @@ def canonical_quote_url(raw: str) -> str:
     return "https://" + apex + "/" + "/".join(parts)
 
 
+def display_reasoning(text: str, row_id: int):
+    """Plain wording for the Polymarket page.
+
+    Same bans as the HKJC feed: method names become ordinary words, 馬會 is
+    removed, SofaScore is left as written. A method mentioned once stays one
+    「根據預測模型」, and a lambda keeps the comma before the next number.
+    """
+    changes = []
+    out = text or ""
+    tag = hkjc.LEADING_TAG.match(out)
+    if tag and PHRASE not in tag.group(0):
+        out = f"【{PHRASE}】" + out[tag.end():]
+        changes.append(f"leading tag {tag.group(0)!r} -> 【{PHRASE}】")
+
+    def _lambda_repl(match):
+        value = match.group(1) or match.group(2)
+        return f"預期入球總數={value}"
+
+    rewritten = LAMBDA_EXPR.sub(_lambda_repl, out)
+    if rewritten != out:
+        changes.append("λ=... -> 預期入球總數=... (comma kept)")
+        out = rewritten
+    if "λ" in out:
+        out = BARE_LAMBDA.sub("預期入球總數", out)
+        changes.append("λ -> 預期入球總數")
+    for old, new in POLY_DISPLAY_RULES:
+        if old in out:
+            out = out.replace(old, new)
+            changes.append(f"{old!r} -> {new!r}")
+    bare = hkjc.BARE_MODEL.sub(PHRASE, out)
+    if bare != out:
+        changes.append("bare 模型 -> 根據預測模型")
+        out = bare
+    collapsed = REPEAT_PHRASE.sub(PHRASE, out)
+    collapsed = TAG_THEN_PHRASE.sub(f"【{PHRASE}】", collapsed)
+    if collapsed != out:
+        changes.append("collapsed repeated 根據預測模型")
+        out = collapsed
+    out = re.sub(r"\s{2,}", " ", out).strip()
+    hkjc.check_display(out, row_id)
+    return out, changes
+
+
 def is_watch(status: str, pick: str) -> bool:
     if status == "觀望不計":
         return True
@@ -208,8 +291,7 @@ def build_data(log: list[list[str]]) -> OrderedDict:
         row_ts = hkjc.parse_hkt(updated_at)
         if row_ts and (latest_row_ts is None or row_ts > latest_row_ts):
             latest_row_ts = row_ts
-        disp, changes = hkjc.display_reasoning(reasoning, sheet_row)
-        hkjc.check_display(disp, f"{date}-{sheet_row:02d}")
+        disp, changes = display_reasoning(reasoning, f"{date}-{sheet_row:02d}")
         if changes:
             display_log.append({
                 "id": f"{date}-{sheet_row:02d}",
@@ -267,11 +349,14 @@ def build_data(log: list[list[str]]) -> OrderedDict:
         "tracker is not read.",
         "Rows with status 觀望不計, or whose 推薦方向 starts with 觀望, "
         "stay in the Sheet only and are omitted from this file.",
-        "reasoning_display uses the HKJC rewrite in scripts/sync_predictions.py. "
-        "SofaScore is kept. 馬會 is removed. polymarket_url is column "
-        "Polymarket 報價頁 when that cell is an https polymarket.com or "
-        "polymarket.us URL. A more-markets event URL is kept as stored. "
-        "This file does not invent quote URLs.",
+        "reasoning_display uses the Polymarket wording pass in "
+        "scripts/sync_polymarket.py. Method names become ordinary words, "
+        "馬會 is removed, and SofaScore is kept. The phrase 根據預測模型 is "
+        "not repeated, and a lambda keeps the comma before the next number.",
+        "polymarket_url is column Polymarket 報價頁 when that cell is an "
+        "https polymarket.com or polymarket.us URL. A stored more-markets "
+        "event URL is kept. A stored league listing page is also kept. "
+        "This file does not invent a match quote URL.",
     ]
     return OrderedDict([
         ("schema_version", 1),

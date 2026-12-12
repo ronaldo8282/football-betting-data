@@ -438,6 +438,8 @@ t = t.replace(/泊松/g, KEEP).replace(/Poisson/gi, KEEP)
 t = t.replace(/模型/g, KEEP);
 t = t.split(KEEP).join(PHRASE);
 t = t.split(RATE).join(RATE_MODEL);
+while (t.indexOf(PHRASE + PHRASE) >= 0) t = t.split(PHRASE + PHRASE).join(PHRASE);
+t = t.split("【" + PHRASE + "】" + PHRASE).join("【" + PHRASE + "】");
 return t;
 }
 
