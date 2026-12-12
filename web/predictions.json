@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-12 18:20 HKT",
+  "last_updated": "2026-12-12 21:24 HKT",
   "date_range": "2026-11-17 to 2026-12-14",
   "month": "2026-12",
   "months": [
@@ -2633,10 +2633,10 @@
           "result": null,
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【初盤直接落注】馬會3.5大賠率1.90（去水隱含48.6%），讓球盤多蒙特由1.89升水至1.96反映防線隱憂。多蒙特正選門將高貝爾（Gregor Kobel）膝傷手術缺陣，中堅安東（Waldemar Anton）病缺、斯文松（Daniel Svensson）及安利·簡（Emre Can）傷缺；奧格斯堡亦缺中堅馬斯馬（Chrislain Matsima）及古維利奧（Jeffrey Gouweleeuw），且本季德甲攻力強勁（場均入2.45球、xGF 2.22、近5場總入球4.00）。70/30泊松（λH=2.52, λA=1.52，總λ=4.04）3.5大機率57.4%（EV +9.1%）。",
-          "reasoning_display": "【根據預測模型】3.5大賠率1.90（去水隱含48.6%），讓球盤多蒙特由1.89升水至1.96反映防線隱憂。多蒙特正選門將高貝爾（Gregor Kobel）膝傷手術缺陣，中堅安東（Waldemar Anton）病缺、斯文松（Daniel Svensson）及安利·簡（Emre Can）傷缺；奧格斯堡亦缺中堅馬斯馬（Chrislain Matsima）及古維利奧（Jeffrey Gouweleeuw），且本季德甲攻力強勁（場均入2.45球、預期入球F 2.22、近5場總入球4.00）。根據預測模型根據預測模型（預期入球總數H=2.52, 預期入球總數A=1.52，總預期入球總數=4.04）3.5大機率57.4%（期望值 +9.1%）。",
+          "reasoning": "【初盤直接落注】馬會3.5大賠率1.90（去水隱含48.6%），讓球盤多蒙特由1.89升水至1.96反映防線隱憂。多蒙特正選門將高貝爾（Gregor Kobel）膝傷手術缺陣，中堅安東（Waldemar Anton）病缺、斯文松（Daniel Svensson）及安利·簡（Emre Can）傷缺；奧格斯堡亦缺中堅馬斯馬（Chrislain Matsima）及古維利奧（Jeffrey Gouweleeuw），且本季德甲攻力強勁（場均入2.45球、xGF 2.22、近5場總入球4.00）。70/30泊松（λH=2.52, λA=1.52，總λ=4.04）3.5大機率57.4%（EV +9.1%）。\n\n💲💲💲【臨場首發覆核 2026-12-12 21:24 HKT｜決定：維持持有】馬會 3.5 大由初盤 1.90 微跌至 1.87（去水隱含機率由 48.6% 升至 49.5%，3.5 細 1.83；讓球多蒙特 -1 報 1.85／奧格斯堡 +1 報 1.95），市場資金持續流向大球並成功鎖定初盤 CLV。截至開賽前 66 分鐘賽前大名單及預計首發（Bundesliga.com／WhoScored，官方 11 人於 21:30 HKT 公佈）：多蒙特正選門將高貝爾（Gregor Kobel）、安利·簡（Emre Can）及斯文松（Daniel Svensson）確定傷缺，安東（Waldemar Anton）病疑，預計由阿歷山大·邁爾（Alexander Meyer）把關，小將加杜（Joane Gadou）／文尼（Filippo Mané）夥拍舒洛達碧克（Nico Schlotterbeck）鎮守三中堅，前線古拿斯（Serhou Guirassy）、法比奧·施華（Fábio Silva）及比亞（Maximilian Beier）全數候命；奧格斯堡前線洛迪高·列比路（Rodrigo Ribeiro）、卡迪（Anton Kade）及列達（Fabian Rieder）完整，後防古維利奧（Jeffrey Gouweleeuw）及班克斯（Noahkai Banks）上陣成疑。防線缺員與前場火力均吻合賽前大球劇本，現價 1.87 仍具 +7.3% EV，維持 1.0 單位持有（建議 21:30 HKT 官方名單出爐後確認無突發前鋒輪休即可）。",
+          "reasoning_display": "【根據預測模型】3.5大賠率1.90（去水隱含48.6%），讓球盤多蒙特由1.89升水至1.96反映防線隱憂。多蒙特正選門將高貝爾（Gregor Kobel）膝傷手術缺陣，中堅安東（Waldemar Anton）病缺、斯文松（Daniel Svensson）及安利·簡（Emre Can）傷缺；奧格斯堡亦缺中堅馬斯馬（Chrislain Matsima）及古維利奧（Jeffrey Gouweleeuw），且本季德甲攻力強勁（場均入2.45球、預期入球F 2.22、近5場總入球4.00）。根據預測模型根據預測模型（預期入球總數H=2.52, 預期入球總數A=1.52，總預期入球總數=4.04）3.5大機率57.4%（期望值 +9.1%）。 💲💲💲【臨場首發覆核 2026-12-12 21:24 HKT｜決定：維持持有】 3.5 大由初盤 1.90 微跌至 1.87（去水隱含機率由 48.6% 升至 49.5%，3.5 細 1.83；讓球多蒙特 -1 報 1.85／奧格斯堡 +1 報 1.95），市場資金持續流向大球並成功鎖定初盤 CLV。截至開賽前 66 分鐘賽前大名單及預計首發（Bundesliga.com／WhoScored，官方 11 人於 21:30 HKT 公佈）：多蒙特正選門將高貝爾（Gregor Kobel）、安利·簡（Emre Can）及斯文松（Daniel Svensson）確定傷缺，安東（Waldemar Anton）病疑，預計由阿歷山大·邁爾（Alexander Meyer）把關，小將加杜（Joane Gadou）／文尼（Filippo Mané）夥拍舒洛達碧克（Nico Schlotterbeck）鎮守三中堅，前線古拿斯（Serhou Guirassy）、法比奧·施華（Fábio Silva）及比亞（Maximilian Beier）全數候命；奧格斯堡前線洛迪高·列比路（Rodrigo Ribeiro）、卡迪（Anton Kade）及列達（Fabian Rieder）完整，後防古維利奧（Jeffrey Gouweleeuw）及班克斯（Noahkai Banks）上陣成疑。防線缺員與前場火力均吻合賽前大球劇本，現價 1.87 仍具 +7.3% 期望值，維持 1.0 單位持有（建議 21:30 HKT 官方名單出爐後確認無突發前鋒輪休即可）。",
           "settlement_note": null,
-          "updated_at": "2026-12-11 18:38 HKT",
+          "updated_at": "2026-12-12 21:24 HKT",
           "model": "Gemini"
         },
         {
@@ -5455,10 +5455,10 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【初盤直接落注】馬會3.5大賠率1.90（去水隱含48.6%），讓球盤多蒙特由1.89升水至1.96反映防線隱憂。多蒙特正選門將高貝爾（Gregor Kobel）膝傷手術缺陣，中堅安東（Waldemar Anton）病缺、斯文松（Daniel Svensson）及安利·簡（Emre Can）傷缺；奧格斯堡亦缺中堅馬斯馬（Chrislain Matsima）及古維利奧（Jeffrey Gouweleeuw），且本季德甲攻力強勁（場均入2.45球、xGF 2.22、近5場總入球4.00）。70/30泊松（λH=2.52, λA=1.52，總λ=4.04）3.5大機率57.4%（EV +9.1%）。",
-      "reasoning_display": "【根據預測模型】3.5大賠率1.90（去水隱含48.6%），讓球盤多蒙特由1.89升水至1.96反映防線隱憂。多蒙特正選門將高貝爾（Gregor Kobel）膝傷手術缺陣，中堅安東（Waldemar Anton）病缺、斯文松（Daniel Svensson）及安利·簡（Emre Can）傷缺；奧格斯堡亦缺中堅馬斯馬（Chrislain Matsima）及古維利奧（Jeffrey Gouweleeuw），且本季德甲攻力強勁（場均入2.45球、預期入球F 2.22、近5場總入球4.00）。根據預測模型根據預測模型（預期入球總數H=2.52, 預期入球總數A=1.52，總預期入球總數=4.04）3.5大機率57.4%（期望值 +9.1%）。",
+      "reasoning": "【初盤直接落注】馬會3.5大賠率1.90（去水隱含48.6%），讓球盤多蒙特由1.89升水至1.96反映防線隱憂。多蒙特正選門將高貝爾（Gregor Kobel）膝傷手術缺陣，中堅安東（Waldemar Anton）病缺、斯文松（Daniel Svensson）及安利·簡（Emre Can）傷缺；奧格斯堡亦缺中堅馬斯馬（Chrislain Matsima）及古維利奧（Jeffrey Gouweleeuw），且本季德甲攻力強勁（場均入2.45球、xGF 2.22、近5場總入球4.00）。70/30泊松（λH=2.52, λA=1.52，總λ=4.04）3.5大機率57.4%（EV +9.1%）。\n\n💲💲💲【臨場首發覆核 2026-12-12 21:24 HKT｜決定：維持持有】馬會 3.5 大由初盤 1.90 微跌至 1.87（去水隱含機率由 48.6% 升至 49.5%，3.5 細 1.83；讓球多蒙特 -1 報 1.85／奧格斯堡 +1 報 1.95），市場資金持續流向大球並成功鎖定初盤 CLV。截至開賽前 66 分鐘賽前大名單及預計首發（Bundesliga.com／WhoScored，官方 11 人於 21:30 HKT 公佈）：多蒙特正選門將高貝爾（Gregor Kobel）、安利·簡（Emre Can）及斯文松（Daniel Svensson）確定傷缺，安東（Waldemar Anton）病疑，預計由阿歷山大·邁爾（Alexander Meyer）把關，小將加杜（Joane Gadou）／文尼（Filippo Mané）夥拍舒洛達碧克（Nico Schlotterbeck）鎮守三中堅，前線古拿斯（Serhou Guirassy）、法比奧·施華（Fábio Silva）及比亞（Maximilian Beier）全數候命；奧格斯堡前線洛迪高·列比路（Rodrigo Ribeiro）、卡迪（Anton Kade）及列達（Fabian Rieder）完整，後防古維利奧（Jeffrey Gouweleeuw）及班克斯（Noahkai Banks）上陣成疑。防線缺員與前場火力均吻合賽前大球劇本，現價 1.87 仍具 +7.3% EV，維持 1.0 單位持有（建議 21:30 HKT 官方名單出爐後確認無突發前鋒輪休即可）。",
+      "reasoning_display": "【根據預測模型】3.5大賠率1.90（去水隱含48.6%），讓球盤多蒙特由1.89升水至1.96反映防線隱憂。多蒙特正選門將高貝爾（Gregor Kobel）膝傷手術缺陣，中堅安東（Waldemar Anton）病缺、斯文松（Daniel Svensson）及安利·簡（Emre Can）傷缺；奧格斯堡亦缺中堅馬斯馬（Chrislain Matsima）及古維利奧（Jeffrey Gouweleeuw），且本季德甲攻力強勁（場均入2.45球、預期入球F 2.22、近5場總入球4.00）。根據預測模型根據預測模型（預期入球總數H=2.52, 預期入球總數A=1.52，總預期入球總數=4.04）3.5大機率57.4%（期望值 +9.1%）。 💲💲💲【臨場首發覆核 2026-12-12 21:24 HKT｜決定：維持持有】 3.5 大由初盤 1.90 微跌至 1.87（去水隱含機率由 48.6% 升至 49.5%，3.5 細 1.83；讓球多蒙特 -1 報 1.85／奧格斯堡 +1 報 1.95），市場資金持續流向大球並成功鎖定初盤 CLV。截至開賽前 66 分鐘賽前大名單及預計首發（Bundesliga.com／WhoScored，官方 11 人於 21:30 HKT 公佈）：多蒙特正選門將高貝爾（Gregor Kobel）、安利·簡（Emre Can）及斯文松（Daniel Svensson）確定傷缺，安東（Waldemar Anton）病疑，預計由阿歷山大·邁爾（Alexander Meyer）把關，小將加杜（Joane Gadou）／文尼（Filippo Mané）夥拍舒洛達碧克（Nico Schlotterbeck）鎮守三中堅，前線古拿斯（Serhou Guirassy）、法比奧·施華（Fábio Silva）及比亞（Maximilian Beier）全數候命；奧格斯堡前線洛迪高·列比路（Rodrigo Ribeiro）、卡迪（Anton Kade）及列達（Fabian Rieder）完整，後防古維利奧（Jeffrey Gouweleeuw）及班克斯（Noahkai Banks）上陣成疑。防線缺員與前場火力均吻合賽前大球劇本，現價 1.87 仍具 +7.3% 期望值，維持 1.0 單位持有（建議 21:30 HKT 官方名單出爐後確認無突發前鋒輪休即可）。",
       "settlement_note": null,
-      "updated_at": "2026-12-11 18:38 HKT",
+      "updated_at": "2026-12-12 21:24 HKT",
       "model": "Gemini"
     },
     {
