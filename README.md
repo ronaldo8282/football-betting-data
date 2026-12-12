@@ -40,7 +40,7 @@ The HKJC endpoint is unofficial and may change; a fetch or append failure exits 
 
 **Sync Polymarket spreads** reads soccer spread (讓球) quotes from the public gamma API `https://gamma-api.polymarket.com` and **appends** them to [`Polymarket 足球推介追蹤資料庫 (Polymarket Betting Tracker)`](https://docs.google.com/spreadsheets/d/1ltKtdutd5CQa6rOISUM7ogYFAKM9TFewG--NyQsE-gA/edit), tab `盤口快照 (Odds Snapshots)`. Each run adds a new snapshot. Earlier rows stay. The job does not write `投注追蹤記錄 (Betting Log)` or `策略績效總覽 (Performance Summary)`, and it does not touch the HKJC tracker or `HKJC_Odds_History`.
 
-The call is read-only. It does not log in and does not place Polymarket orders.
+The call is read-only. It does not log in and does not place Polymarket orders. Each snapshot row is append-only history of a spread price. Snapshots are not recommendations, and the Polymarket page does not read this tab.
 
 Leagues match the HKJC odds allow-list: English Premier League, Spanish La Liga, German Bundesliga, Italian Serie A, French Ligue 1, UEFA Champions League, and UEFA Europa League. UEFA Conference League is excluded. Polymarket series ids are 10188, 10193, 10194, 10203, 10195, 10204, and 10209. Spread lines are taken from the `<event-slug>-more-markets` event (`sportsMarketType` `spreads`). First-half spreads and totals are not stored. The quote link is `https://polymarket.com/event/<slug>-more-markets`.
 
@@ -71,13 +71,47 @@ It can also be started manually with **Run workflow**. It reuses `GOOGLE_SERVICE
 
 ## Sync predictions.json
 
-**Sync predictions.json** regenerates `web/predictions.json` from the Google Sheets betting tracker and commits it when the file changed. The schedule is Hong Kong time (HKT, UTC+8). GitHub cron uses UTC days, and the weekend window crosses midnight UTC, so the 08:10 HKT slot is a separate cron on the next UTC day:
+**Sync predictions.json** regenerates two feeds and commits when either file changed:
+
+- `web/predictions.json` from the HKJC tracker [`足球投注追蹤資料庫`](https://docs.google.com/spreadsheets/d/1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94/edit). The HKJC page reads this feed (Worker first, then the file).
+- `web/polymarket.json` from [`Polymarket 足球推介追蹤資料庫`](https://docs.google.com/spreadsheets/d/1ltKtdutd5CQa6rOISUM7ogYFAKM9TFewG--NyQsE-gA/edit), tab `投注追蹤記錄 (Betting Log)` only. The Polymarket page reads this file and nothing from the HKJC tracker.
+
+Rows whose status is `觀望不計`, or whose 推薦方向 starts with `觀望`, stay in the Polymarket sheet. They are not written into `web/polymarket.json`. The two logs are not mixed: HKJC rows never enter the Polymarket feed, and Polymarket rows never enter `web/predictions.json`.
+
+The schedule is Hong Kong time (HKT, UTC+8). GitHub cron uses UTC days, and the weekend window crosses midnight UTC, so the 08:10 HKT slot is a separate cron on the next UTC day:
 
 - Friday, Saturday, and Sunday nights, hourly from 19:10 through 08:10 the next morning (`cron: "10 11-23 * * 5,6,0"` and `cron: "10 0 * * 6,0,1"` in UTC)
 - Weekdays at 03:10 HKT. Monday 03:10 HKT is the Sunday-night 03:10 slot (Sunday 19:10 UTC), so the weekday cron is Tuesday–Friday only (`cron: "10 19 * * 1,2,3,4"` in UTC)
 - Every day at 06:40, 08:30, 12:00, and 18:00 HKT (`cron: "40 22 * * *"`, `cron: "30 0 * * *"`, and `cron: "0 4,10 * * *"` in UTC)
 
-It can also be started manually with **Run workflow**. About 320 scheduled runs per month. Recent runs finish in under a minute, so each bills 1 Actions minute, about 320 of the 2,000 free minutes on a private repo.
+It can also be started manually with **Run workflow**. About 320 scheduled runs per month. Recent runs finish in under a minute, so each bills 1 Actions minute, about 320 of the 2,000 free minutes on a private repo. It reuses `GOOGLE_SERVICE_ACCOUNT_JSON`. No new secret.
+
+### Manual run
+
+1. Confirm the repository secret `GOOGLE_SERVICE_ACCOUNT_JSON` is set (never commit this file).
+2. Open [Actions](https://github.com/ronaldo8282/football-betting-data/actions/workflows/sync-predictions.yml) and run **Sync predictions.json**.
+3. Check the log for both feeds. A local dry look at the Polymarket feed, with no Sheet write, is `python scripts/sync_polymarket.py` once the service-account JSON is in the environment. Do not expect tokens in the log.
+
+## Match prediction site
+
+The site is [https://match-prediction.pages.dev/](https://match-prediction.pages.dev/). Two pages, two sheets:
+
+| Page | What it shows | Where the rows come from |
+| --- | --- | --- |
+| [HKJC page](https://match-prediction.pages.dev/) | HKJC recommendations, settled results, and pending picks | HKJC tracker, via `web/predictions.json` |
+| [Polymarket page](https://match-prediction.pages.dev/polymarket) | Polymarket recommendations, settled results, and pending picks | Polymarket tab `投注追蹤記錄 (Betting Log)`, via `web/polymarket.json` |
+
+The Polymarket page shows recommendations. It does not show `盤口快照 (Odds Snapshots)`. That tab is the append-only price history written by **Sync Polymarket spreads**, kept so odds movement can be read in the Sheet. A snapshot row is not a pick.
+
+`/polymarket.html` redirects to `/polymarket`. The deploy check follows that redirect. It still fails the job if the Polymarket page points at the HKJC worker.
+
+How a Sheet edit reaches the site:
+
+1. **Sync football data** keeps the league CSVs current. **Sync HKJC odds** appends HKJC prices to `HKJC_Odds_History`. **Sync Polymarket spreads** appends spread quotes to `盤口快照 (Odds Snapshots)`. None of these three jobs writes a recommendation, and the spread job does not place orders.
+2. **Sync predictions.json** rebuilds `web/predictions.json` and `web/polymarket.json` on the schedule above and pushes when a file changed. Quote links on the Polymarket page are the URL stored in column `Polymarket 報價頁` when it is an https link on polymarket.com or polymarket.us. A stored `https://polymarket.com/event/<slug>-more-markets` link is the one opened. A stored `https://polymarket.us/...` link is used as written. Some cells are a league listing page, such as `https://polymarket.com/zh-hant/sports/soccer/sidebar/leagues/epl/games`, rather than that match's quote page. The page still opens the stored URL. The sync does not invent a match quote URL. Displayed reasoning uses ordinary words for method names, drops 馬會, and keeps SofaScore. The phrase 根據預測模型 is written once, and numbers keep the comma between them. The switch buttons stay.
+3. **Deploy Match Prediction to Cloudflare Pages** publishes the `web/` directory. It runs when `main` changes one of the page files or either JSON feed, when **Sync predictions.json** finishes, and from **Run workflow**. A push made by the sync uses the built-in token, which does not start the deploy by itself, so the deploy listens for the sync workflow. If both JSON files already match the live site, that deploy is skipped. Merging a change to `web/polymarket.json` publishes on the push. Later Sheet edits publish on the next sync.
+
+Both the sync and the deploy use secrets that are already on the repository (`GOOGLE_SERVICE_ACCOUNT_JSON` and `CLOUDFLARE_API_TOKEN`). The service account already has writer access on the Polymarket sheet. Sharing is not changed by these jobs.
 
 ## Out of scope for now
 

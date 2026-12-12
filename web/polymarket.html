@@ -1,11 +1,11 @@
 <!doctype html>
 <!--
-  Polymarket predictions page. No Google Sheet is wired: Polymarket
-  recommendations will use a separate sheet that does not exist yet.
-  This page reads only ./polymarket.json (empty until that feed exists)
-  and never reads the HKJC tracker. Each future bet may set polymarket_url
-  or polymarket_slug. The league and kickoff line opens that quote page in
-  a new tab, preferring a more-markets URL when one is known.
+  Polymarket predictions page. Reads only ./polymarket.json, which Sync
+  predictions.json builds from the Polymarket betting log. It does not
+  read the HKJC tracker, predictions.json, or the HKJC worker. 觀望 rows
+  are omitted. The league and kickoff line opens the stored Polymarket
+  quote URL in a new tab, preferring a more-markets URL when that is the
+  stored link.
 -->
 <html lang="zh-Hant">
 <head>
@@ -294,7 +294,7 @@ footer a{color:var(--accent-ink);display:inline-flex;align-items:center;min-heig
 <div class="chart-wrap" id="chart">
 <div class="empty-state">
 <p class="empty-title">暫未有 Polymarket 推薦</p>
-<p>未有紀錄，亦未接入試算表，所以唔會顯示馬會追蹤嘅數字。有推介之後，聯賽同開賽時間嗰行會連去該場 Polymarket 報價。</p>
+<p>未有可顯示的推介。觀望紀錄只留在試算表。有推介之後，聯賽同開賽時間嗰行會連去該場 Polymarket 報價。</p>
 </div>
 </div>
 </div>
@@ -413,7 +413,7 @@ footer a{color:var(--accent-ink);display:inline-flex;align-items:center;min-heig
 
 <script src="./quote-links.js"></script>
 <script>
-/* Live data: Cloudflare Worker first, bundled predictions.json as fallback. */
+/* This page reads only ./polymarket.json. It does not call the HKJC worker. */
 var FEED_URL = "./polymarket.json";
 var PHRASE = "根據預測模型";
 
@@ -421,11 +421,14 @@ var PHRASE = "根據預測模型";
 function sanitiseReasoning(s){
 var t = String(s == null? "": s);
 var KEEP = "\u0001";
+var RATE = "\u0002";
+var RATE_MODEL = "勝率模型";
 t = t.split(PHRASE).join(KEEP);
+t = t.split(RATE_MODEL).join(RATE);
 t = t.replace(/AI\s*模型/g, KEEP);
 t = t.replace(/根據模型/g, KEEP);
 t = t.replace(/泊松/g, KEEP).replace(/Poisson/gi, KEEP)
-.replace(/Stats\s*Perform/gi, KEEP).replace(/SofaScore/gi, KEEP)
+.replace(/Stats\s*Perform/gi, KEEP)
 .replace(/Understat/gi, KEEP).replace(/FBref/gi, KEEP)
 .replace(/Pinnacle/gi, KEEP).replace(/Gemini/gi, KEEP)
 .replace(/Opta/gi, KEEP).replace(/HxG/g, KEEP).replace(/xG/g, KEEP)
@@ -434,6 +437,9 @@ t = t.replace(/泊松/g, KEEP).replace(/Poisson/gi, KEEP)
 .replace(/馬會/g, KEEP).replace(/hkjc/gi, KEEP);
 t = t.replace(/模型/g, KEEP);
 t = t.split(KEEP).join(PHRASE);
+t = t.split(RATE).join(RATE_MODEL);
+while (t.indexOf(PHRASE + PHRASE) >= 0) t = t.split(PHRASE + PHRASE).join(PHRASE);
+t = t.split("【" + PHRASE + "】" + PHRASE).join("【" + PHRASE + "】");
 return t;
 }
 
@@ -487,7 +493,7 @@ function setMonth(m){
 var idx = monthIndex(m);
 if (idx < 0) return;
 CUR = MONTHS[idx]; curMonth = m;
-BETS = CUR.bets.map(mapBet);
+BETS = CUR.bets.filter(isShownBet).map(mapBet);
 DAILY = ((CUR.stats && CUR.stats.daily) || []).slice().sort(function(a,b){ return a.date < b.date? -1: 1;});
 var prev = document.getElementById("btnPrevMonth"), next = document.getElementById("btnNextMonth");
 if (prev) prev.disabled = idx <= 0;
@@ -506,6 +512,17 @@ _def = _future.length? _future[0]: (_dates[_dates.length - 1] || "");
 if (_def) selectDay(_def, scroll); else showAll(scroll);
 }
 
+function leagueLabel(code){
+var FULL = {"EPL":"英超","SFL":"西甲","GSL":"德甲","ISA":"意甲","FFL":"法甲","UCL":"歐聯","UEC":"歐霸盃","UEL":"歐霸盃"};
+return FULL[code] || code || "";
+}
+function isShownBet(b){
+var pick = String((b && b.pick) || "");
+var status = String((b && b.status) || "");
+if (pick.indexOf("觀望") === 0) return false;
+if (status === "觀望不計" || status.indexOf("觀望") === 0) return false;
+return true;
+}
 function mapBet(b){
 var quote = (typeof QuoteLinks !== "undefined") ? QuoteLinks.resolveQuoteUrl(b, QUOTE_LINKS) : "";
 return {
@@ -513,7 +530,7 @@ id: b.id || "",
 home: b.home || "",
 away: b.away || "",
 polymarketUrl: quote,
-date: b.date, time: b.kickoff_hkt || "", league: b.league || "",
+date: b.date, time: b.kickoff_hkt || "", league: leagueLabel(b.league || ""),
 match: b.fixture || ((b.home || "") + " vs " + (b.away || "")),
 pick: b.pick || "", line: (b.handicap == null? "": String(b.handicap)),
 odds: Number(b.odds) || 0,
@@ -726,10 +743,20 @@ if (b.status === "pending") return '<span class="badge pend">待開賽</span>';
 if (b.result === "贏" || b.result === "贏半") return '<span class="badge win">'+esc(b.result)+' '+fmt(b.pnl)+'</span>';
 return '<span class="badge loss">'+esc(b.result)+' '+fmt(b.pnl)+'</span>';
 }
+function starRank(conf){
+var m = String(conf || "").match(/(\d+(?:\.\d+)?)\s*[★星]/);
+return m ? Number(m[1]) : 0;
+}
 function stars(conf){
-if (conf === "4星") return '<span class="stars">★★★★</span> 4星';
-if (conf === "3星") return '<span class="stars">★★★</span> 3星';
-return esc(conf);
+var rank = starRank(conf);
+if (!rank) return esc(conf);
+var full = Math.floor(rank);
+var half = rank - full >= 0.5;
+var glyphs = "";
+var i;
+for (i = 0; i < full; i++) glyphs += "★";
+if (half) glyphs += "☆";
+return '<span class="stars">'+glyphs+'</span> '+esc(conf);
 }
 
 function metaLine(b){
@@ -822,19 +849,34 @@ document.getElementById("btnDay").addEventListener("click", function(){ if (!CUR
 /* ---------- monthly breakdowns ---------- */
 function renderBreakdowns(){
 var st = CUR.stats;
-var bc = st.by_confidence || {};
-var rows = [["4_star","★★★★","4星"],["3_star","★★★","3星"]].filter(function(r){ return bc[r[0]];});
-document.getElementById("confBody").innerHTML = rows.map(function(r){
-var c = bc[r[0]];
-return '<tr><td><span class="stars">'+r[1]+'</span> '+r[2]+'</td><td class="num">'+c.settled+'</td>' +
-'<td class="num">'+(c.hit_rate_pct == null? "—": c.hit_rate_pct.toFixed(1)+'%')+'</td><td class="num">'+fmtStake(c.settled_stake_units)+'</td>' +
-'<td class="num '+(c.net_profit_units>=0?"up":"down")+'">'+fmt(c.net_profit_units)+'</td>' +
-'<td class="num '+((c.roi_settled_pct || 0)>=0?"up":"down")+'">'+(c.roi_settled_pct == null? "—": fmtPct(c.roi_settled_pct))+'</td></tr>';
-}).join("");
-document.getElementById("confCap").textContent = "ROI 以已結算注碼計。連待開賽在內，總注碼為 " +
-rows.map(function(r){ return r[2] + " " + fmtStake(bc[r[0]].stake_units) + " 注";}).join("、") + "。";
+var groups = {};
+BETS.forEach(function(b){
+var key = b.conf || "—";
+if (!groups[key]) groups[key] = [];
+groups[key].push(b);
+});
+var confKeys = Object.keys(groups).sort(function(a, b){ return starRank(b) - starRank(a); });
+document.getElementById("confBody").innerHTML = confKeys.map(function(key){
+var list = groups[key];
+var settled = list.filter(function(b){ return b.status === "settled"; });
+var wins = settled.filter(function(b){ return b.result === "贏" || b.result === "贏半"; }).length;
+var ss = settled.reduce(function(a, b){ return a + b.stake; }, 0);
+var pf = settled.reduce(function(a, b){ return a + (b.pnl || 0); }, 0);
+var hit = settled.length ? (100 * wins / settled.length) : null;
+var roi = ss ? (100 * pf / ss) : null;
+return '<tr><td>'+stars(key)+'</td><td class="num">'+settled.length+'</td>' +
+'<td class="num">'+(hit == null? "—": hit.toFixed(1)+'%')+'</td><td class="num">'+fmtStake(ss)+'</td>' +
+'<td class="num '+(pf>=0?"up":"down")+'">'+fmt(pf)+'</td>' +
+'<td class="num '+((roi || 0)>=0?"up":"down")+'">'+(roi == null? "—": fmtPct(roi))+'</td></tr>';
+}).join("") || '<tr><td colspan="6">暫未有紀錄</td></tr>';
+document.getElementById("confCap").textContent = confKeys.length
+? ("ROI 以已結算注碼計。連待開賽在內，總注碼為 " + confKeys.map(function(key){
+var stakeAll = groups[key].reduce(function(a, b){ return a + b.stake; }, 0);
+return key + " " + fmtStake(stakeAll) + " 注";
+}).join("、") + "。")
+: "";
 
-var SHORT = {"歐洲國家聯賽":"歐國聯","英格蘭超級聯賽":"英超","西班牙甲組聯賽":"西甲","德國甲組聯賽":"德甲","法國甲組聯賽":"法甲","意大利甲組聯賽":"意甲"};
+var SHORT = {"歐洲國家聯賽":"歐國聯","英格蘭超級聯賽":"英超","西班牙甲組聯賽":"西甲","德國甲組聯賽":"德甲","法國甲組聯賽":"法甲","意大利甲組聯賽":"意甲","EPL":"英超","SFL":"西甲","GSL":"德甲","ISA":"意甲","FFL":"法甲","UCL":"歐聯","UEC":"歐霸","UEL":"歐霸"};
 var bl = st.by_league || {};
 var keys = Object.keys(bl).filter(function(k){ return bl[k].settled > 0;})
 .sort(function(a,b){ return bl[b].net_profit_units - bl[a].net_profit_units;});
@@ -959,7 +1001,7 @@ var res = pair[0];
 if (res.empty){ renderEmpty(res); return; }
 DATA = res.data;
 MONTHS = getMonths(DATA);
-ALL_BETS = DATA.bets.map(mapBet);
+ALL_BETS = DATA.bets.filter(isShownBet).map(mapBet);
 TODAY = new Date().toLocaleDateString("en-CA", {timeZone: "Asia/Hong_Kong"});
 if (res.bundled) document.getElementById("fallbackNote").hidden = false;
 document.getElementById("footUpdated").textContent = "最後更新 " + (DATA.last_updated || "—");

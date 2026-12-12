@@ -25,10 +25,10 @@
 #   so push alone would never fire after a sync — workflow_run is required)
 # - manual workflow_dispatch from the Actions tab
 #
-# The bundled predictions.json is only a fallback: the page fetches live data
-# from the match-prediction-api Worker first. The deploy keeps the fallback
-# fresh so a Worker outage never shows days-old data. The freshness guard
-# skips the deploy when a sync run changed nothing.
+# The HKJC page tries the match-prediction-api Worker first and falls back
+# to predictions.json. The Polymarket page reads only polymarket.json.
+# The freshness guard skips the deploy when a sync run changed neither file.
+# /polymarket.html is a 308 to /polymarket, so live checks follow redirects.
 #
 # First run after setup: trigger manually via workflow_dispatch and watch it.
 
@@ -68,15 +68,30 @@ jobs:
         id: freshness
         if: github.event_name == 'workflow_run'
         run: |
-          REPO_UPDATED=$(python3 -c "import json;print(json.load(open('web/predictions.json'))['last_updated'])")
-          LIVE_UPDATED=$(curl -s https://match-prediction.pages.dev/predictions.json | python3 -c "import json,sys;print(json.load(sys.stdin)['last_updated'])")
-          echo "repo=$REPO_UPDATED live=$LIVE_UPDATED"
-          if [ "$REPO_UPDATED" = "$LIVE_UPDATED" ]; then
-            echo "current=true" >> "$GITHUB_OUTPUT"
-            echo "Live bundle already current — skipping deploy."
-          else
-            echo "current=false" >> "$GITHUB_OUTPUT"
-          fi
+          python3 - <<'PY'
+          import json, os, urllib.request
+          pairs = [
+              ("web/predictions.json", "https://match-prediction.pages.dev/predictions.json"),
+              ("web/polymarket.json", "https://match-prediction.pages.dev/polymarket.json"),
+          ]
+          current = True
+          for path, url in pairs:
+              with open(path, encoding="utf-8") as fh:
+                  repo = json.load(fh).get("last_updated")
+              try:
+                  with urllib.request.urlopen(url, timeout=30) as resp:
+                      live = json.load(resp).get("last_updated")
+              except Exception as exc:
+                  print(f"{path}: live read failed ({exc}); will deploy")
+                  current = False
+                  continue
+              print(f"{path}: repo={repo!r} live={live!r}")
+              if repo != live:
+                  current = False
+          print("Live bundle already current — skipping deploy." if current else "Live bundle is stale — deploying.")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write("current=" + ("true" if current else "false") + "\n")
+          PY
 
       - name: Deploy with wrangler
         if: steps.freshness.outputs.current != 'true'
@@ -92,9 +107,13 @@ jobs:
           curl -s https://match-prediction.pages.dev/predictions.json | python3 -c "import json,sys;d=json.load(sys.stdin);print('live last_updated:',d['last_updated'],'bets:',len(d['bets']))"
           curl -s https://match-prediction.pages.dev/ | grep -q 'match-prediction-api' || { echo "FAIL: served page has no Worker URL"; exit 1; }
           curl -s https://match-prediction.pages.dev/ | grep -q 'polymarket.html' || { echo "FAIL: home page has no Polymarket switch"; exit 1; }
-          curl -sf -o /dev/null https://match-prediction.pages.dev/polymarket.html || { echo "FAIL: polymarket page did not return 200"; exit 1; }
-          curl -s https://match-prediction.pages.dev/polymarket.html | grep -q '暫未有 Polymarket 推薦' || { echo "FAIL: polymarket empty state missing"; exit 1; }
-          if curl -s https://match-prediction.pages.dev/polymarket.html | grep -q 'match-prediction-api'; then echo "FAIL: polymarket page points at the HKJC worker"; exit 1; fi
+          # /polymarket.html returns 308 to /polymarket. Follow it. The body
+          # is empty until the redirect is followed, so -f without -L fails
+          # a good deploy. The worker check must follow too, or an empty
+          # redirect body would hide a page that points at the HKJC worker.
+          curl -sfL --max-redirs 5 -o /dev/null https://match-prediction.pages.dev/polymarket.html || { echo "FAIL: polymarket page did not return 200"; exit 1; }
+          curl -sL --max-redirs 5 https://match-prediction.pages.dev/polymarket.html | grep -q '暫未有 Polymarket 推薦' || { echo "FAIL: polymarket empty state missing"; exit 1; }
+          if curl -sL --max-redirs 5 https://match-prediction.pages.dev/polymarket.html | grep -q 'match-prediction-api'; then echo "FAIL: polymarket page points at the HKJC worker"; exit 1; fi
           curl -sf -o /dev/null https://match-prediction.pages.dev/polymarket-links.json || { echo "FAIL: polymarket link file missing"; exit 1; }
           curl -sf -o /dev/null https://match-prediction.pages.dev/quote-links.js || { echo "FAIL: quote-links.js missing"; exit 1; }
           echo "Live verification passed"

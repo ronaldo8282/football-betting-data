@@ -1,10 +1,12 @@
 name: Sync predictions.json
 
-# Regenerates web/predictions.json from the Google Sheets betting tracker
-# and commits it when it changed, so the Cloudflare Pages site always
-# shows fresh data without manual work. The Worker serves this file via
+# Regenerates web/predictions.json from the HKJC betting tracker and
+# web/polymarket.json from the Polymarket betting log, then commits when
+# either file changed. The HKJC Worker serves predictions.json via
 # https://match-prediction-api.ronaldo8282.workers.dev/predictions.json
-# (15-min edge cache).
+# (15-min edge cache). The Polymarket page reads polymarket.json only.
+# 觀望 rows are left in the Polymarket sheet and are not written to the feed.
+# 盤口快照 is not read here.
 #
 # Weekend nights: hourly 19:10-08:10 HKT Fri/Sat/Sun (through 08:10
 # the next morning). Weekdays Mon-Fri 03:10 HKT; Monday 03:10 is the
@@ -50,18 +52,22 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Regenerate predictions.json from tracker
+      - name: Regenerate predictions.json from the HKJC tracker
         env:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: python scripts/sync_predictions.py
+      - name: Regenerate polymarket.json from the Polymarket betting log
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: python scripts/sync_polymarket.py
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add web/predictions.json
+          git add web/predictions.json web/polymarket.json
           if git diff --cached --quiet; then
-            echo "No changes to predictions.json"
+            echo "No changes to prediction feeds"
           else
-            git commit -m "Sync predictions.json from betting tracker"
+            git commit -m "Sync prediction feeds from the betting trackers"
             git push
           fi
