@@ -1,0 +1,41 @@
+name: Sync Polymarket spreads
+
+on:
+  schedule:
+    # Same clocks as hkjc-odds.yml. HKT is UTC+8.
+    # Weekend peak: Fri 19:00–Sat 06:30, Sat 19:00–Sun 06:30, Sun 19:00–Mon 06:30 HKT.
+    # UTC hours 11–22 stay on Fri/Sat/Sun; 22:30 UTC is 06:30 HKT the next morning.
+    - cron: "*/30 11-22 * * 5,6,0"
+    # Midweek UCL/UEL: Wed, Thu, Fri 01:00–06:30 HKT.
+    # 01:00 HKT is 17:00 UTC on the previous weekday, so the cron days are Tue/Wed/Thu.
+    - cron: "*/30 17-22 * * 2,3,4"
+    # Weekday checks: Mon–Fri 12:00 and 18:00 HKT (04:00 and 10:00 UTC, same calendar day).
+    - cron: "0 4,10 * * 1-5"
+  workflow_dispatch:
+
+concurrency:
+  group: sync-polymarket-spreads
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch Polymarket spreads and append to Google Sheet
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: python scripts/fetch_polymarket_spreads.py
