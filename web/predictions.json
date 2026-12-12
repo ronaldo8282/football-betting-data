@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-12 21:24 HKT",
+  "last_updated": "2026-12-12 22:28 HKT",
   "date_range": "2026-11-17 to 2026-12-14",
   "month": "2026-12",
   "months": [
@@ -2663,10 +2663,10 @@
           "result": null,
           "profit_units": null,
           "status": "pending",
-          "reasoning": "【分注法：50%初盤鎖盤 + 50%賽前45分鐘首發確認雲迪克】利物浦傷停極為嚴重：巴高拿（Bradley Barcola）及麥亞里士打（Alexis Mac Allister）停賽，加普（Cody Gakpo）、格拉芬貝赫（Ryan Gravenberch）及艾傑迪基（Hugo Ekitike）傷缺，隊長雲迪克（Virgil van Dijk）膝腫上陣成疑（75%疑陣）。列斯聯英超防守穩健（全季場均僅失0.75球、xGA 1.14，ATS 6贏1贏半2走1輸半2輸），受讓+0.5/+1容錯極高。70/30泊松（λH=1.20, λA=0.94）受讓+0.5/+1不敗/輸半折算勝率58.0%（EV +14.5%）。",
-          "reasoning_display": "【根據預測模型】利物浦傷停極為嚴重：巴高拿（Bradley Barcola）及麥亞里士打（Alexis Mac Allister）停賽，加普（Cody Gakpo）、格拉芬貝赫（Ryan Gravenberch）及艾傑迪基（Hugo Ekitike）傷缺，隊長雲迪克（Virgil van Dijk）膝腫上陣成疑（75%疑陣）。列斯聯英超防守穩健（全季場均僅失0.75球、預期入球A 1.14，讓球往績 6贏1贏半2走1輸半2輸），受讓+0.5/+1容錯極高。根據預測模型根據預測模型（預期入球總數H=1.20, 預期入球總數A=0.94）受讓+0.5/+1不敗/輸半折算勝率58.0%（期望值 +14.5%）。",
+          "reasoning": "【分注法：50%初盤鎖盤 + 50%賽前45分鐘首發確認雲迪克】利物浦傷停極為嚴重：巴高拿（Bradley Barcola）及麥亞里士打（Alexis Mac Allister）停賽，加普（Cody Gakpo）、格拉芬貝赫（Ryan Gravenberch）及艾傑迪基（Hugo Ekitike）傷缺，隊長雲迪克（Virgil van Dijk）膝腫上陣成疑（75%疑陣）。列斯聯英超防守穩健（全季場均僅失0.75球、xGA 1.14，ATS 6贏1贏半2走1輸半2輸），受讓+0.5/+1容錯極高。70/30泊松（λH=1.20, λA=0.94）受讓+0.5/+1不敗/輸半折算勝率58.0%（EV +14.5%）。\n\n💲💲💲【臨場首發覆核 2026-12-12 22:28 HKT｜決定：維持持有（鎖定 CLV）】馬會列斯聯 +0.5/+1 由初盤 1.77 跌水至 1.69（去水隱含機率由 53.1% 升至 55.6%，利物浦 -0.5/-1 升至 2.15），成功鎖定初盤 CLV。官方 11 人首發確認（WhoScored／This Is Anfield）：利物浦隊長雲迪克（Virgil van Dijk）膝傷徹底落選大名單，由久疏戰陣的祖·高美斯（Joe Gomez，本季首度英超正選）夥拍謝路美·查基特（Jérémy Jacquet）及朗奴·阿拿奧祖（Ronald Araújo）鎮守後防，門將艾利臣（Alisson），中場蘇保斯拉爾（Dominik Szoboszlai）配小將尼奧尼（Trey Nyoni，麥亞里士打停賽、格拉芬貝赫傷缺），前線加普（Cody Gakpo）、域斯（Florian Wirtz）、域陀·蒙路斯（Víctor Muñoz）支援伊沙克（Alexander Isak）；列斯聯（3-4-2-1）強陣出擊，查福特（James Trafford）把關，艾維迪（Nico Elvedi）、梅哈雷莫維奇（Tarik Muharemović）、占士·積斯汀（James Justin）組三中堅，田中碧（Ao Tanaka）與岩柏度（Ethan Ampadu）坐鎮中場，哈利·威爾遜（Harry Wilson）支援卡維特-利雲（Dominic Calvert-Lewin）。雲迪克缺陣完全兌現，現價 1.69 仍具 +10.0% EV（初盤 1.77 具 +14.6% EV），維持 1.0 單位持有（未補齊餘下 50% 者可待開賽初段走地回升至 1.70+ 再補）。",
+          "reasoning_display": "【根據預測模型】利物浦傷停極為嚴重：巴高拿（Bradley Barcola）及麥亞里士打（Alexis Mac Allister）停賽，加普（Cody Gakpo）、格拉芬貝赫（Ryan Gravenberch）及艾傑迪基（Hugo Ekitike）傷缺，隊長雲迪克（Virgil van Dijk）膝腫上陣成疑（75%疑陣）。列斯聯英超防守穩健（全季場均僅失0.75球、預期入球A 1.14，讓球往績 6贏1贏半2走1輸半2輸），受讓+0.5/+1容錯極高。根據預測模型根據預測模型（預期入球總數H=1.20, 預期入球總數A=0.94）受讓+0.5/+1不敗/輸半折算勝率58.0%（期望值 +14.5%）。 💲💲💲【臨場首發覆核 2026-12-12 22:28 HKT｜決定：維持持有（鎖定 CLV）】列斯聯 +0.5/+1 由初盤 1.77 跌水至 1.69（去水隱含機率由 53.1% 升至 55.6%，利物浦 -0.5/-1 升至 2.15），成功鎖定初盤 CLV。官方 11 人首發確認（WhoScored／This Is Anfield）：利物浦隊長雲迪克（Virgil van Dijk）膝傷徹底落選大名單，由久疏戰陣的祖·高美斯（Joe Gomez，本季首度英超正選）夥拍謝路美·查基特（Jérémy Jacquet）及朗奴·阿拿奧祖（Ronald Araújo）鎮守後防，門將艾利臣（Alisson），中場蘇保斯拉爾（Dominik Szoboszlai）配小將尼奧尼（Trey Nyoni，麥亞里士打停賽、格拉芬貝赫傷缺），前線加普（Cody Gakpo）、域斯（Florian Wirtz）、域陀·蒙路斯（Víctor Muñoz）支援伊沙克（Alexander Isak）；列斯聯（3-4-2-1）強陣出擊，查福特（James Trafford）把關，艾維迪（Nico Elvedi）、梅哈雷莫維奇（Tarik Muharemović）、占士·積斯汀（James Justin）組三中堅，田中碧（Ao Tanaka）與岩柏度（Ethan Ampadu）坐鎮中場，哈利·威爾遜（Harry Wilson）支援卡維特-利雲（Dominic Calvert-Lewin）。雲迪克缺陣完全兌現，現價 1.69 仍具 +10.0% 期望值（初盤 1.77 具 +14.6% 期望值），維持 1.0 單位持有（未補齊餘下 50% 者可待開賽初段走地回升至 1.70+ 再補）。",
           "settlement_note": null,
-          "updated_at": "2026-12-11 18:38 HKT",
+          "updated_at": "2026-12-12 22:28 HKT",
           "model": "Gemini"
         },
         {
@@ -5485,10 +5485,10 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "【分注法：50%初盤鎖盤 + 50%賽前45分鐘首發確認雲迪克】利物浦傷停極為嚴重：巴高拿（Bradley Barcola）及麥亞里士打（Alexis Mac Allister）停賽，加普（Cody Gakpo）、格拉芬貝赫（Ryan Gravenberch）及艾傑迪基（Hugo Ekitike）傷缺，隊長雲迪克（Virgil van Dijk）膝腫上陣成疑（75%疑陣）。列斯聯英超防守穩健（全季場均僅失0.75球、xGA 1.14，ATS 6贏1贏半2走1輸半2輸），受讓+0.5/+1容錯極高。70/30泊松（λH=1.20, λA=0.94）受讓+0.5/+1不敗/輸半折算勝率58.0%（EV +14.5%）。",
-      "reasoning_display": "【根據預測模型】利物浦傷停極為嚴重：巴高拿（Bradley Barcola）及麥亞里士打（Alexis Mac Allister）停賽，加普（Cody Gakpo）、格拉芬貝赫（Ryan Gravenberch）及艾傑迪基（Hugo Ekitike）傷缺，隊長雲迪克（Virgil van Dijk）膝腫上陣成疑（75%疑陣）。列斯聯英超防守穩健（全季場均僅失0.75球、預期入球A 1.14，讓球往績 6贏1贏半2走1輸半2輸），受讓+0.5/+1容錯極高。根據預測模型根據預測模型（預期入球總數H=1.20, 預期入球總數A=0.94）受讓+0.5/+1不敗/輸半折算勝率58.0%（期望值 +14.5%）。",
+      "reasoning": "【分注法：50%初盤鎖盤 + 50%賽前45分鐘首發確認雲迪克】利物浦傷停極為嚴重：巴高拿（Bradley Barcola）及麥亞里士打（Alexis Mac Allister）停賽，加普（Cody Gakpo）、格拉芬貝赫（Ryan Gravenberch）及艾傑迪基（Hugo Ekitike）傷缺，隊長雲迪克（Virgil van Dijk）膝腫上陣成疑（75%疑陣）。列斯聯英超防守穩健（全季場均僅失0.75球、xGA 1.14，ATS 6贏1贏半2走1輸半2輸），受讓+0.5/+1容錯極高。70/30泊松（λH=1.20, λA=0.94）受讓+0.5/+1不敗/輸半折算勝率58.0%（EV +14.5%）。\n\n💲💲💲【臨場首發覆核 2026-12-12 22:28 HKT｜決定：維持持有（鎖定 CLV）】馬會列斯聯 +0.5/+1 由初盤 1.77 跌水至 1.69（去水隱含機率由 53.1% 升至 55.6%，利物浦 -0.5/-1 升至 2.15），成功鎖定初盤 CLV。官方 11 人首發確認（WhoScored／This Is Anfield）：利物浦隊長雲迪克（Virgil van Dijk）膝傷徹底落選大名單，由久疏戰陣的祖·高美斯（Joe Gomez，本季首度英超正選）夥拍謝路美·查基特（Jérémy Jacquet）及朗奴·阿拿奧祖（Ronald Araújo）鎮守後防，門將艾利臣（Alisson），中場蘇保斯拉爾（Dominik Szoboszlai）配小將尼奧尼（Trey Nyoni，麥亞里士打停賽、格拉芬貝赫傷缺），前線加普（Cody Gakpo）、域斯（Florian Wirtz）、域陀·蒙路斯（Víctor Muñoz）支援伊沙克（Alexander Isak）；列斯聯（3-4-2-1）強陣出擊，查福特（James Trafford）把關，艾維迪（Nico Elvedi）、梅哈雷莫維奇（Tarik Muharemović）、占士·積斯汀（James Justin）組三中堅，田中碧（Ao Tanaka）與岩柏度（Ethan Ampadu）坐鎮中場，哈利·威爾遜（Harry Wilson）支援卡維特-利雲（Dominic Calvert-Lewin）。雲迪克缺陣完全兌現，現價 1.69 仍具 +10.0% EV（初盤 1.77 具 +14.6% EV），維持 1.0 單位持有（未補齊餘下 50% 者可待開賽初段走地回升至 1.70+ 再補）。",
+      "reasoning_display": "【根據預測模型】利物浦傷停極為嚴重：巴高拿（Bradley Barcola）及麥亞里士打（Alexis Mac Allister）停賽，加普（Cody Gakpo）、格拉芬貝赫（Ryan Gravenberch）及艾傑迪基（Hugo Ekitike）傷缺，隊長雲迪克（Virgil van Dijk）膝腫上陣成疑（75%疑陣）。列斯聯英超防守穩健（全季場均僅失0.75球、預期入球A 1.14，讓球往績 6贏1贏半2走1輸半2輸），受讓+0.5/+1容錯極高。根據預測模型根據預測模型（預期入球總數H=1.20, 預期入球總數A=0.94）受讓+0.5/+1不敗/輸半折算勝率58.0%（期望值 +14.5%）。 💲💲💲【臨場首發覆核 2026-12-12 22:28 HKT｜決定：維持持有（鎖定 CLV）】列斯聯 +0.5/+1 由初盤 1.77 跌水至 1.69（去水隱含機率由 53.1% 升至 55.6%，利物浦 -0.5/-1 升至 2.15），成功鎖定初盤 CLV。官方 11 人首發確認（WhoScored／This Is Anfield）：利物浦隊長雲迪克（Virgil van Dijk）膝傷徹底落選大名單，由久疏戰陣的祖·高美斯（Joe Gomez，本季首度英超正選）夥拍謝路美·查基特（Jérémy Jacquet）及朗奴·阿拿奧祖（Ronald Araújo）鎮守後防，門將艾利臣（Alisson），中場蘇保斯拉爾（Dominik Szoboszlai）配小將尼奧尼（Trey Nyoni，麥亞里士打停賽、格拉芬貝赫傷缺），前線加普（Cody Gakpo）、域斯（Florian Wirtz）、域陀·蒙路斯（Víctor Muñoz）支援伊沙克（Alexander Isak）；列斯聯（3-4-2-1）強陣出擊，查福特（James Trafford）把關，艾維迪（Nico Elvedi）、梅哈雷莫維奇（Tarik Muharemović）、占士·積斯汀（James Justin）組三中堅，田中碧（Ao Tanaka）與岩柏度（Ethan Ampadu）坐鎮中場，哈利·威爾遜（Harry Wilson）支援卡維特-利雲（Dominic Calvert-Lewin）。雲迪克缺陣完全兌現，現價 1.69 仍具 +10.0% 期望值（初盤 1.77 具 +14.6% 期望值），維持 1.0 單位持有（未補齊餘下 50% 者可待開賽初段走地回升至 1.70+ 再補）。",
       "settlement_note": null,
-      "updated_at": "2026-12-11 18:38 HKT",
+      "updated_at": "2026-12-12 22:28 HKT",
       "model": "Gemini"
     },
     {
@@ -7438,6 +7438,7 @@
       "changes": [
         "leading tag '【分注法：50%初盤鎖盤 + 50%賽前45分鐘首發確認雲迪克】' -> 【根據預測模型】",
         "λ -> 預期入球總數",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'70/30' -> '根據預測模型'",
         "'xG' -> '預期入球'",
