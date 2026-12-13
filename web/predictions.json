@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-13 04:21 HKT",
+  "last_updated": "2026-12-13 22:13 HKT",
   "date_range": "2026-11-17 to 2026-12-14",
   "month": "2026-12",
   "months": [
@@ -1529,18 +1529,18 @@
       "month": "2026-12",
       "stats": {
         "total_bets": 37,
-        "settled": 30,
-        "pending": 7,
-        "wins": 15,
+        "settled": 33,
+        "pending": 4,
+        "wins": 16,
         "pushes": 0,
-        "losses": 14,
-        "hit_rate_pct": 50.0,
+        "losses": 16,
+        "hit_rate_pct": 48.48,
         "total_stake_units": 37.0,
-        "settled_stake_units": 30.0,
-        "pending_stake_units": 7.0,
-        "net_profit_units": 1.28,
-        "roi_all_pct": 3.46,
-        "roi_settled_pct": 4.27,
+        "settled_stake_units": 33.0,
+        "pending_stake_units": 4.0,
+        "net_profit_units": -0.14,
+        "roi_all_pct": -0.38,
+        "roi_settled_pct": -0.42,
         "by_confidence": {
           "4_star": {
             "bets": 2,
@@ -1554,13 +1554,13 @@
           },
           "3_star": {
             "bets": 35,
-            "settled": 28,
-            "wins": 13,
-            "hit_rate_pct": 46.43,
+            "settled": 31,
+            "wins": 14,
+            "hit_rate_pct": 45.16,
             "stake_units": 34.0,
-            "settled_stake_units": 27.0,
-            "net_profit_units": -1.255,
-            "roi_settled_pct": -4.65
+            "settled_stake_units": 30.0,
+            "net_profit_units": -2.675,
+            "roi_settled_pct": -8.92
           }
         },
         "by_league": {
@@ -1643,24 +1643,24 @@
           },
           "法甲 (FB0402)": {
             "bets": 1,
-            "settled": 0,
+            "settled": 1,
             "wins": 0,
             "stake_units": 1.0,
-            "net_profit_units": 0.0
+            "net_profit_units": -1.0
           },
           "意甲 (FB0429)": {
             "bets": 1,
-            "settled": 0,
+            "settled": 1,
             "wins": 0,
             "stake_units": 1.0,
-            "net_profit_units": 0.0
+            "net_profit_units": -1.0
           },
           "法甲 (FB0400)": {
             "bets": 1,
-            "settled": 0,
-            "wins": 0,
+            "settled": 1,
+            "wins": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0.0
+            "net_profit_units": 0.58
           },
           "英超 (FB0491)": {
             "bets": 1,
@@ -1783,10 +1783,10 @@
           {
             "date": "2026-12-13",
             "bets": 5,
-            "settled": 1,
+            "settled": 4,
             "stake_units": 5.0,
-            "net_profit_units": 0.88,
-            "cumulative_profit_units": 1.28
+            "net_profit_units": -0.54,
+            "cumulative_profit_units": -0.14
           },
           {
             "date": "2026-12-14",
@@ -1794,7 +1794,7 @@
             "settled": 0,
             "stake_units": 3.0,
             "net_profit_units": 0,
-            "cumulative_profit_units": 1.28
+            "cumulative_profit_units": -0.14
           }
         ]
       },
@@ -2719,14 +2719,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
+          "score": "0-1",
+          "result": "輸",
+          "profit_units": -1.0,
+          "status": "settled",
           "reasoning": "【初盤直接落注／R3封頂3星】比斯特法甲主場場均僅失1.00球（通過R5防線門檻），全季ATS高達8贏0贏半2走0輸半2輸，前鋒阿佐基（Ludovic Ajorque）近6場入4球；特魯瓦為升班馬作客場均失1.67球且左閘布拉（Ismael Boura）疑陣。ClubElo比斯特1706(#115) vs 特魯瓦1600(#333)（+65後主勝64%）。70/30泊松（λH=1.83, λA=0.42）原始勝率71.9%（EV +20.6%），經特魯瓦xGF 1.27保守修正後仍具約61.0%勝率（EV +12%），依R3封頂3星。\n\n💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：比斯特（4-2-3-1）由阿佐基（Ludovic Ajorque）掛帥，配維爾西尼（Giovani Versini）、朗格（Joseph Nonge）及巴爾德（Mama Baldé），雙防中馬涅蒂（Hugo Magnetti）及舒達特（Joris Chotard）正選（敦比亞 Kamory Doumbia 列後備）；特魯瓦（4-1-4-1）確定缺布拉（Ismael Boura）、高茲（Paolo Gozzi）及迪迪（Yvann Titi）等多名守將，只能以奧澤納吉（Anis Ouzenadji）頂上左閘。主流亞盤維持主讓半/一（-0.5/-1）且主隊水位約 1.97-2.03（優於鎖定 1.84），維持 3 星 1.0 單位持有。",
           "reasoning_display": "【根據預測模型】比斯特法甲主場場均僅失1.00球（通過R5防線門檻），全季讓球往績高達8贏0贏半2走0輸半2輸，前鋒阿佐基（Ludovic Ajorque）近6場入4球；特魯瓦為升班馬作客場均失1.67球且左閘布拉（Ismael Boura）疑陣。球會評分比斯特1706(#115) vs 特魯瓦1600(#333)（+65後主勝64%）。根據預測模型根據預測模型（預期入球總數H=1.83, 預期入球總數A=0.42）原始勝率71.9%（期望值 +20.6%），經特魯瓦預期入球F 1.27保守修正後仍具約61.0%勝率（期望值 +12%），依R3封頂3星。 💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：比斯特（4-2-3-1）由阿佐基（Ludovic Ajorque）掛帥，配維爾西尼（Giovani Versini）、朗格（Joseph Nonge）及巴爾德（Mama Baldé），雙防中馬涅蒂（Hugo Magnetti）及舒達特（Joris Chotard）正選（敦比亞 Kamory Doumbia 列後備）；特魯瓦（4-1-4-1）確定缺布拉（Ismael Boura）、高茲（Paolo Gozzi）及迪迪（Yvann Titi）等多名守將，只能以奧澤納吉（Anis Ouzenadji）頂上左閘。主流亞盤維持主讓半/一（-0.5/-1）且主隊水位約 1.97-2.03（優於鎖定 1.84），維持 3 星 1.0 單位持有。",
-          "settlement_note": null,
-          "updated_at": "2026-12-13 03:31 HKT",
+          "settlement_note": "【賽前預期vs完場】賽前預期比斯特主讓-0.5/-1（λH=1.83, λA=0.42），完場0-1負特魯瓦（淨勝-1球），臨場主隊水位升至1.97-2.03。｜【比賽進程】HT 0-0，90+10' 迪亞華拉（Kandet Diawara）射入補時十二碼絕殺（90+7' VAR判罰）。｜【完場數據與定性】FotMob xG 1.49 vs 1.69，射門13(7中目標) vs 11(2中目標)，控球50%-50%；主隊創造力與xG未達主導級別且補時失極刑，定性：【過程合理／欠運輸】。（來源：https://www.fotmob.com/matches/brest-vs-troyes/2wt7mz）",
+          "updated_at": "2026-12-13 22:13 HKT",
           "model": "Gemini"
         },
         {
@@ -2749,14 +2749,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
+          "score": "2-1",
+          "result": "輸",
+          "profit_units": -1.0,
+          "status": "settled",
           "reasoning": "【初盤直接落注／R4細盤封頂3星】馬會2.5細賠率1.91（去水隱含48.4%），大盤1.79未觸及1.68警號。科木主場防線極為嚴密（6戰僅失1球，場均H_GA 0.17），同時頭號射手摩斯·堅恩（Moise Kean）大腿傷缺至新年，洛迪古斯（Jesús Rodríguez）及米拿（Luis Milla）亦料缺陣；博洛尼亞作客場均僅失0.86球。70/30泊松（λH=1.22, λA=0.46，總λ=1.67）原始2.5細76.4%，考慮博洛尼亞xGF 1.64微調後仍具約68.0%勝率（EV +29%），依R3/R4封頂3星。\n\n💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：科木（4-2-3-1）確定缺摩斯·堅恩（Moise Kean），由杜維卡斯（Tasos Douvikas）掛帥，並以中堅查洛巴（Trevoh Chalobah）客串右閘強化防守；博洛尼亞（3-4-2-1）更將正選中鋒多夫比克（Artem Dovbyk）及皮哥利（Roberto Piccoli）列作後備，改以奧德加特（Jens Odgaard）踢偽九號。主流 2.5 細水位維持 1.95-2.05（大盤未跌穿 1.68 警號），完全吻合細盤劇本，維持 3 星 1.0 單位持有。",
           "reasoning_display": "【根據預測模型】2.5細賠率1.91（去水隱含48.4%），大盤1.79未觸及1.68警號。科木主場防線極為嚴密（6戰僅失1球，場均H_GA 0.17），同時頭號射手摩斯·堅恩（Moise Kean）大腿傷缺至新年，洛迪古斯（Jesús Rodríguez）及米拿（Luis Milla）亦料缺陣；博洛尼亞作客場均僅失0.86球。根據預測模型根據預測模型（預期入球總數H=1.22, 預期入球總數A=0.46，總預期入球總數=1.67）原始2.5細76.4%，考慮博洛尼亞預期入球F 1.64微調後仍具約68.0%勝率（期望值 +29%），依R3/R4封頂3星。 💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：科木（4-2-3-1）確定缺摩斯·堅恩（Moise Kean），由杜維卡斯（Tasos Douvikas）掛帥，並以中堅查洛巴（Trevoh Chalobah）客串右閘強化防守；博洛尼亞（3-4-2-1）更將正選中鋒多夫比克（Artem Dovbyk）及皮哥利（Roberto Piccoli）列作後備，改以奧德加特（Jens Odgaard）踢偽九號。主流 2.5 細水位維持 1.95-2.05（大盤未跌穿 1.68 警號），完全吻合細盤劇本，維持 3 星 1.0 單位持有。",
-          "settlement_note": null,
-          "updated_at": "2026-12-13 03:31 HKT",
+          "settlement_note": "【賽前預期vs完場】賽前預期2.5細（總λ=1.67），完場2-1總入3球破細，臨場2.5細維持1.95-2.05。｜【比賽進程】HT 0-1（31' 費格遜 Lewis Ferguson 先開紀錄）；下半場科木70' 拉蒙（Jacobo Ramón）及76' 華利（Álex Valle）6分鐘內連入兩球反勝。｜【完場數據與定性】xG 1.62 vs 1.33（總xG 2.95），射門16(4) vs 11(3)，控球68%-32%，黃牌1-3、紅牌0-0；科木主場反撲節奏遠超賽前低λ預期，定性：【判斷偏差輸】。（來源：https://www.foxsports.com/soccer/serie-a-como-1907-vs-bologna-dec-12-2026-game-boxscore-869527?tab=boxscore）",
+          "updated_at": "2026-12-13 22:13 HKT",
           "model": "Gemini"
         },
         {
@@ -2779,14 +2779,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
+          "score": "1-2",
+          "result": "贏",
+          "profit_units": 0.58,
+          "status": "settled",
           "reasoning": "【初盤直接落注／R3封頂3星】馬會2.5大賠率1.58（去水隱含58.4%）。尼斯近5場總入球高達4.40球（主場近5戰全開2.5大），防線缺安東尼·文迪（Antoine Mendy）及邦比圖（Moïse Bombito）疑陣，前線瓦希（Elye Wahi）及阿莫拉（Mohamed Amoura）火力強勁；朗斯近10場作客8次開2.5大（近5場總入球3.20），泰奧雲（Florian Thauvin）及施馬（Abdallah Sima）狀態火熱。70/30泊松（λH=1.86, λA=2.09，總λ=3.95）2.5大機率75.5%（EV +19.3%，觸發R3封頂3星）。\n\n💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：尼斯（3-4-2-1）前線瓦希（Elye Wahi）、阿莫拉（Mohammed Amoura）及海恩（Gauthier Hein）悉數正選；朗斯（3-4-2-1）由泰奧雲（Florian Thauvin）、蘇托卡（Florian Sotoca）及伊雲奴域（Franjo Ivanović）攻堅（施馬 Abdallah Sima 列後備）。市場大小球已由 2.5/3 升盤至 3 球，2.5 大維持 1.60 左右（已鎖定 1.58），大球資金流向一致，維持 3 星 1.0 單位持有。",
           "reasoning_display": "【根據預測模型】2.5大賠率1.58（去水隱含58.4%）。尼斯近5場總入球高達4.40球（主場近5戰全開2.5大），防線缺安東尼·文迪（Antoine Mendy）及邦比圖（Moïse Bombito）疑陣，前線瓦希（Elye Wahi）及阿莫拉（Mohamed Amoura）火力強勁；朗斯近10場作客8次開2.5大（近5場總入球3.20），泰奧雲（Florian Thauvin）及施馬（Abdallah Sima）狀態火熱。根據預測模型根據預測模型（預期入球總數H=1.86, 預期入球總數A=2.09，總預期入球總數=3.95）2.5大機率75.5%（期望值 +19.3%，觸發R3封頂3星）。 💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：尼斯（3-4-2-1）前線瓦希（Elye Wahi）、阿莫拉（Mohammed Amoura）及海恩（Gauthier Hein）悉數正選；朗斯（3-4-2-1）由泰奧雲（Florian Thauvin）、蘇托卡（Florian Sotoca）及伊雲奴域（Franjo Ivanović）攻堅（施馬 Abdallah Sima 列後備）。市場大小球已由 2.5/3 升盤至 3 球，2.5 大維持 1.60 左右（已鎖定 1.58），大球資金流向一致，維持 3 星 1.0 單位持有。",
-          "settlement_note": null,
-          "updated_at": "2026-12-13 03:31 HKT",
+          "settlement_note": "【賽前預期vs完場】賽前預期2.5大（總λ=3.95），完場1-2總入3球順利過關，臨場大球升盤至3球（正CLV）。｜【比賽進程】HT 0-1（13' 蘇托卡 Florian Sotoca）；53' 拜度（Samson Baidoo）擴至0-2，64' 高奧斯（Jonathan Clauss）破蛋追成1-2。｜【完場數據與定性】FotMob xG 1.28 vs 2.04（總xG 3.32），射門16(3) vs 14(5)，控球69%-31%；實戰攻勢與預期模型完全脗合，定性：【模型準＋中】。（來源：https://www.fotmob.com/matches/lens-vs-nice/2t05v9）",
+          "updated_at": "2026-12-13 22:13 HKT",
           "model": "Gemini"
         },
         {
@@ -2914,18 +2914,18 @@
   ],
   "stats": {
     "total_bets": 81,
-    "settled": 74,
-    "pending": 7,
-    "wins": 35,
+    "settled": 77,
+    "pending": 4,
+    "wins": 36,
     "pushes": 2,
-    "losses": 35,
-    "hit_rate_pct": 47.3,
+    "losses": 37,
+    "hit_rate_pct": 46.75,
     "total_stake_units": 87.0,
-    "settled_stake_units": 80.0,
-    "pending_stake_units": 7.0,
-    "net_profit_units": 1.2275,
-    "roi_all_pct": 1.41,
-    "roi_settled_pct": 1.53,
+    "settled_stake_units": 83.0,
+    "pending_stake_units": 4.0,
+    "net_profit_units": -0.1925,
+    "roi_all_pct": -0.22,
+    "roi_settled_pct": -0.23,
     "by_confidence": {
       "4_star": {
         "bets": 14,
@@ -2939,13 +2939,13 @@
       },
       "3_star": {
         "bets": 67,
-        "settled": 60,
-        "wins": 26,
-        "hit_rate_pct": 43.33,
+        "settled": 63,
+        "wins": 27,
+        "hit_rate_pct": 42.86,
         "stake_units": 66.0,
-        "settled_stake_units": 59.0,
-        "net_profit_units": -5.095,
-        "roi_settled_pct": -8.64
+        "settled_stake_units": 62.0,
+        "net_profit_units": -6.515,
+        "roi_settled_pct": -10.51
       }
     },
     "by_league": {
@@ -3049,24 +3049,24 @@
       },
       "法甲 (FB0402)": {
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "wins": 0,
         "stake_units": 1.0,
-        "net_profit_units": 0.0
+        "net_profit_units": -1.0
       },
       "意甲 (FB0429)": {
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "wins": 0,
         "stake_units": 1.0,
-        "net_profit_units": 0.0
+        "net_profit_units": -1.0
       },
       "法甲 (FB0400)": {
         "bets": 1,
-        "settled": 0,
-        "wins": 0,
+        "settled": 1,
+        "wins": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0.0
+        "net_profit_units": 0.58
       },
       "英超 (FB0491)": {
         "bets": 1,
@@ -3285,10 +3285,10 @@
       {
         "date": "2026-12-13",
         "bets": 5,
-        "settled": 1,
+        "settled": 4,
         "stake_units": 5.0,
-        "net_profit_units": 0.88,
-        "cumulative_profit_units": 1.2275
+        "net_profit_units": -0.54,
+        "cumulative_profit_units": -0.1925
       },
       {
         "date": "2026-12-14",
@@ -3296,7 +3296,7 @@
         "settled": 0,
         "stake_units": 3.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 1.2275
+        "cumulative_profit_units": -0.1925
       }
     ]
   },
@@ -5541,14 +5541,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "0-1",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "【初盤直接落注／R3封頂3星】比斯特法甲主場場均僅失1.00球（通過R5防線門檻），全季ATS高達8贏0贏半2走0輸半2輸，前鋒阿佐基（Ludovic Ajorque）近6場入4球；特魯瓦為升班馬作客場均失1.67球且左閘布拉（Ismael Boura）疑陣。ClubElo比斯特1706(#115) vs 特魯瓦1600(#333)（+65後主勝64%）。70/30泊松（λH=1.83, λA=0.42）原始勝率71.9%（EV +20.6%），經特魯瓦xGF 1.27保守修正後仍具約61.0%勝率（EV +12%），依R3封頂3星。\n\n💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：比斯特（4-2-3-1）由阿佐基（Ludovic Ajorque）掛帥，配維爾西尼（Giovani Versini）、朗格（Joseph Nonge）及巴爾德（Mama Baldé），雙防中馬涅蒂（Hugo Magnetti）及舒達特（Joris Chotard）正選（敦比亞 Kamory Doumbia 列後備）；特魯瓦（4-1-4-1）確定缺布拉（Ismael Boura）、高茲（Paolo Gozzi）及迪迪（Yvann Titi）等多名守將，只能以奧澤納吉（Anis Ouzenadji）頂上左閘。主流亞盤維持主讓半/一（-0.5/-1）且主隊水位約 1.97-2.03（優於鎖定 1.84），維持 3 星 1.0 單位持有。",
       "reasoning_display": "【根據預測模型】比斯特法甲主場場均僅失1.00球（通過R5防線門檻），全季讓球往績高達8贏0贏半2走0輸半2輸，前鋒阿佐基（Ludovic Ajorque）近6場入4球；特魯瓦為升班馬作客場均失1.67球且左閘布拉（Ismael Boura）疑陣。球會評分比斯特1706(#115) vs 特魯瓦1600(#333)（+65後主勝64%）。根據預測模型根據預測模型（預期入球總數H=1.83, 預期入球總數A=0.42）原始勝率71.9%（期望值 +20.6%），經特魯瓦預期入球F 1.27保守修正後仍具約61.0%勝率（期望值 +12%），依R3封頂3星。 💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：比斯特（4-2-3-1）由阿佐基（Ludovic Ajorque）掛帥，配維爾西尼（Giovani Versini）、朗格（Joseph Nonge）及巴爾德（Mama Baldé），雙防中馬涅蒂（Hugo Magnetti）及舒達特（Joris Chotard）正選（敦比亞 Kamory Doumbia 列後備）；特魯瓦（4-1-4-1）確定缺布拉（Ismael Boura）、高茲（Paolo Gozzi）及迪迪（Yvann Titi）等多名守將，只能以奧澤納吉（Anis Ouzenadji）頂上左閘。主流亞盤維持主讓半/一（-0.5/-1）且主隊水位約 1.97-2.03（優於鎖定 1.84），維持 3 星 1.0 單位持有。",
-      "settlement_note": null,
-      "updated_at": "2026-12-13 03:31 HKT",
+      "settlement_note": "【賽前預期vs完場】賽前預期比斯特主讓-0.5/-1（λH=1.83, λA=0.42），完場0-1負特魯瓦（淨勝-1球），臨場主隊水位升至1.97-2.03。｜【比賽進程】HT 0-0，90+10' 迪亞華拉（Kandet Diawara）射入補時十二碼絕殺（90+7' VAR判罰）。｜【完場數據與定性】FotMob xG 1.49 vs 1.69，射門13(7中目標) vs 11(2中目標)，控球50%-50%；主隊創造力與xG未達主導級別且補時失極刑，定性：【過程合理／欠運輸】。（來源：https://www.fotmob.com/matches/brest-vs-troyes/2wt7mz）",
+      "updated_at": "2026-12-13 22:13 HKT",
       "model": "Gemini"
     },
     {
@@ -5571,14 +5571,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-1",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "【初盤直接落注／R4細盤封頂3星】馬會2.5細賠率1.91（去水隱含48.4%），大盤1.79未觸及1.68警號。科木主場防線極為嚴密（6戰僅失1球，場均H_GA 0.17），同時頭號射手摩斯·堅恩（Moise Kean）大腿傷缺至新年，洛迪古斯（Jesús Rodríguez）及米拿（Luis Milla）亦料缺陣；博洛尼亞作客場均僅失0.86球。70/30泊松（λH=1.22, λA=0.46，總λ=1.67）原始2.5細76.4%，考慮博洛尼亞xGF 1.64微調後仍具約68.0%勝率（EV +29%），依R3/R4封頂3星。\n\n💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：科木（4-2-3-1）確定缺摩斯·堅恩（Moise Kean），由杜維卡斯（Tasos Douvikas）掛帥，並以中堅查洛巴（Trevoh Chalobah）客串右閘強化防守；博洛尼亞（3-4-2-1）更將正選中鋒多夫比克（Artem Dovbyk）及皮哥利（Roberto Piccoli）列作後備，改以奧德加特（Jens Odgaard）踢偽九號。主流 2.5 細水位維持 1.95-2.05（大盤未跌穿 1.68 警號），完全吻合細盤劇本，維持 3 星 1.0 單位持有。",
       "reasoning_display": "【根據預測模型】2.5細賠率1.91（去水隱含48.4%），大盤1.79未觸及1.68警號。科木主場防線極為嚴密（6戰僅失1球，場均H_GA 0.17），同時頭號射手摩斯·堅恩（Moise Kean）大腿傷缺至新年，洛迪古斯（Jesús Rodríguez）及米拿（Luis Milla）亦料缺陣；博洛尼亞作客場均僅失0.86球。根據預測模型根據預測模型（預期入球總數H=1.22, 預期入球總數A=0.46，總預期入球總數=1.67）原始2.5細76.4%，考慮博洛尼亞預期入球F 1.64微調後仍具約68.0%勝率（期望值 +29%），依R3/R4封頂3星。 💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：科木（4-2-3-1）確定缺摩斯·堅恩（Moise Kean），由杜維卡斯（Tasos Douvikas）掛帥，並以中堅查洛巴（Trevoh Chalobah）客串右閘強化防守；博洛尼亞（3-4-2-1）更將正選中鋒多夫比克（Artem Dovbyk）及皮哥利（Roberto Piccoli）列作後備，改以奧德加特（Jens Odgaard）踢偽九號。主流 2.5 細水位維持 1.95-2.05（大盤未跌穿 1.68 警號），完全吻合細盤劇本，維持 3 星 1.0 單位持有。",
-      "settlement_note": null,
-      "updated_at": "2026-12-13 03:31 HKT",
+      "settlement_note": "【賽前預期vs完場】賽前預期2.5細（總λ=1.67），完場2-1總入3球破細，臨場2.5細維持1.95-2.05。｜【比賽進程】HT 0-1（31' 費格遜 Lewis Ferguson 先開紀錄）；下半場科木70' 拉蒙（Jacobo Ramón）及76' 華利（Álex Valle）6分鐘內連入兩球反勝。｜【完場數據與定性】xG 1.62 vs 1.33（總xG 2.95），射門16(4) vs 11(3)，控球68%-32%，黃牌1-3、紅牌0-0；科木主場反撲節奏遠超賽前低λ預期，定性：【判斷偏差輸】。（來源：https://www.foxsports.com/soccer/serie-a-como-1907-vs-bologna-dec-12-2026-game-boxscore-869527?tab=boxscore）",
+      "updated_at": "2026-12-13 22:13 HKT",
       "model": "Gemini"
     },
     {
@@ -5601,14 +5601,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "1-2",
+      "result": "贏",
+      "profit_units": 0.58,
+      "status": "settled",
       "reasoning": "【初盤直接落注／R3封頂3星】馬會2.5大賠率1.58（去水隱含58.4%）。尼斯近5場總入球高達4.40球（主場近5戰全開2.5大），防線缺安東尼·文迪（Antoine Mendy）及邦比圖（Moïse Bombito）疑陣，前線瓦希（Elye Wahi）及阿莫拉（Mohamed Amoura）火力強勁；朗斯近10場作客8次開2.5大（近5場總入球3.20），泰奧雲（Florian Thauvin）及施馬（Abdallah Sima）狀態火熱。70/30泊松（λH=1.86, λA=2.09，總λ=3.95）2.5大機率75.5%（EV +19.3%，觸發R3封頂3星）。\n\n💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：尼斯（3-4-2-1）前線瓦希（Elye Wahi）、阿莫拉（Mohammed Amoura）及海恩（Gauthier Hein）悉數正選；朗斯（3-4-2-1）由泰奧雲（Florian Thauvin）、蘇托卡（Florian Sotoca）及伊雲奴域（Franjo Ivanović）攻堅（施馬 Abdallah Sima 列後備）。市場大小球已由 2.5/3 升盤至 3 球，2.5 大維持 1.60 左右（已鎖定 1.58），大球資金流向一致，維持 3 星 1.0 單位持有。",
       "reasoning_display": "【根據預測模型】2.5大賠率1.58（去水隱含58.4%）。尼斯近5場總入球高達4.40球（主場近5戰全開2.5大），防線缺安東尼·文迪（Antoine Mendy）及邦比圖（Moïse Bombito）疑陣，前線瓦希（Elye Wahi）及阿莫拉（Mohamed Amoura）火力強勁；朗斯近10場作客8次開2.5大（近5場總入球3.20），泰奧雲（Florian Thauvin）及施馬（Abdallah Sima）狀態火熱。根據預測模型根據預測模型（預期入球總數H=1.86, 預期入球總數A=2.09，總預期入球總數=3.95）2.5大機率75.5%（期望值 +19.3%，觸發R3封頂3星）。 💲💲💲【臨場首發覆核 2026-12-13 03:31 HKT】雙方官方 11 人首發已公佈：尼斯（3-4-2-1）前線瓦希（Elye Wahi）、阿莫拉（Mohammed Amoura）及海恩（Gauthier Hein）悉數正選；朗斯（3-4-2-1）由泰奧雲（Florian Thauvin）、蘇托卡（Florian Sotoca）及伊雲奴域（Franjo Ivanović）攻堅（施馬 Abdallah Sima 列後備）。市場大小球已由 2.5/3 升盤至 3 球，2.5 大維持 1.60 左右（已鎖定 1.58），大球資金流向一致，維持 3 星 1.0 單位持有。",
-      "settlement_note": null,
-      "updated_at": "2026-12-13 03:31 HKT",
+      "settlement_note": "【賽前預期vs完場】賽前預期2.5大（總λ=3.95），完場1-2總入3球順利過關，臨場大球升盤至3球（正CLV）。｜【比賽進程】HT 0-1（13' 蘇托卡 Florian Sotoca）；53' 拜度（Samson Baidoo）擴至0-2，64' 高奧斯（Jonathan Clauss）破蛋追成1-2。｜【完場數據與定性】FotMob xG 1.28 vs 2.04（總xG 3.32），射門16(3) vs 14(5)，控球69%-31%；實戰攻勢與預期模型完全脗合，定性：【模型準＋中】。（來源：https://www.fotmob.com/matches/lens-vs-nice/2t05v9）",
+      "updated_at": "2026-12-13 22:13 HKT",
       "model": "Gemini"
     },
     {
@@ -6740,10 +6740,38 @@
       "league": "法甲 (FB0515)",
       "sheet_row": 225,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-15",
+      "fixture": "阿特蘭大 vs 熱拿亞",
+      "league": "意甲 (FB0543)",
+      "sheet_row": 227,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-15",
+      "fixture": "祖雲達斯 vs 蒙沙",
+      "league": "意甲 (FB0512)",
+      "sheet_row": 228,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-15",
+      "fixture": "侯城 vs 熱刺",
+      "league": "英超 (FB0467)",
+      "sheet_row": 229,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-15",
+      "fixture": "愛斯賓奴 vs 切爾達",
+      "league": "西甲 (FB0510)",
+      "sheet_row": 230,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 60 of 74 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 63 of 77 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
