@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-13 22:13 HKT",
+  "last_updated": "2026-12-14 11:52 HKT",
   "date_range": "2026-11-17 to 2026-12-14",
   "month": "2026-12",
   "months": [
@@ -1529,18 +1529,18 @@
       "month": "2026-12",
       "stats": {
         "total_bets": 37,
-        "settled": 33,
-        "pending": 4,
-        "wins": 16,
+        "settled": 37,
+        "pending": 0,
+        "wins": 19,
         "pushes": 0,
-        "losses": 16,
-        "hit_rate_pct": 48.48,
+        "losses": 17,
+        "hit_rate_pct": 51.35,
         "total_stake_units": 37.0,
-        "settled_stake_units": 33.0,
-        "pending_stake_units": 4.0,
-        "net_profit_units": -0.14,
-        "roi_all_pct": -0.38,
-        "roi_settled_pct": -0.42,
+        "settled_stake_units": 37.0,
+        "pending_stake_units": 0,
+        "net_profit_units": 1.27,
+        "roi_all_pct": 3.43,
+        "roi_settled_pct": 3.43,
         "by_confidence": {
           "4_star": {
             "bets": 2,
@@ -1554,13 +1554,13 @@
           },
           "3_star": {
             "bets": 35,
-            "settled": 31,
-            "wins": 14,
-            "hit_rate_pct": 45.16,
+            "settled": 35,
+            "wins": 17,
+            "hit_rate_pct": 48.57,
             "stake_units": 34.0,
-            "settled_stake_units": 30.0,
-            "net_profit_units": -2.675,
-            "roi_settled_pct": -8.92
+            "settled_stake_units": 34.0,
+            "net_profit_units": -1.265,
+            "roi_settled_pct": -3.72
           }
         },
         "by_league": {
@@ -1664,31 +1664,31 @@
           },
           "英超 (FB0491)": {
             "bets": 1,
-            "settled": 0,
-            "wins": 0,
+            "settled": 1,
+            "wins": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0.0
+            "net_profit_units": 0.45
           },
           "英超 (FB0436)": {
             "bets": 1,
-            "settled": 0,
-            "wins": 0,
+            "settled": 1,
+            "wins": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0.0
+            "net_profit_units": 1.1
           },
           "意甲 (FB0513)": {
             "bets": 1,
-            "settled": 0,
-            "wins": 0,
+            "settled": 1,
+            "wins": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0.0
+            "net_profit_units": 0.86
           },
           "西甲 (FB0426)": {
             "bets": 1,
-            "settled": 0,
+            "settled": 1,
             "wins": 0,
             "stake_units": 1.0,
-            "net_profit_units": 0.0
+            "net_profit_units": -1.0
           }
         },
         "daily": [
@@ -1783,18 +1783,18 @@
           {
             "date": "2026-12-13",
             "bets": 5,
-            "settled": 4,
+            "settled": 5,
             "stake_units": 5.0,
-            "net_profit_units": -0.54,
-            "cumulative_profit_units": -0.14
+            "net_profit_units": -0.09,
+            "cumulative_profit_units": 0.31
           },
           {
             "date": "2026-12-14",
             "bets": 3,
-            "settled": 0,
+            "settled": 3,
             "stake_units": 3.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": -0.14
+            "net_profit_units": 0.96,
+            "cumulative_profit_units": 1.27
           }
         ]
       },
@@ -2809,14 +2809,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
+          "score": "2-1",
+          "result": "贏半",
+          "profit_units": 0.45,
+          "status": "settled",
           "reasoning": "【初盤直接落注／R3封頂3星】白禮頓主場防守極穩（H_GA 0.33<=1.2過關R5），近10主場7勝且近6主場4場xG>=2.0；愛華頓主力中堅占士·達高斯基（James Tarkowski）停賽、洛加特（Christian Nørgaard）傷缺且作客A_GA 1.57。ClubElo 1893(#11) vs 1822(#34)含主場+136分，70/30泊松（λH=2.11, λA=0.37）全贏+贏半78.3%（EV +37.2%），保守折讓（λH=1.75, λA=0.55）仍達66.7%過關率（EV +14.3%），觸發R3封頂3星1.0注；2.5/3細@1.83觸發R6正回歸風險不取。",
           "reasoning_display": "【根據預測模型】白禮頓主場防守極穩（H_GA 0.33<=1.2過關R5），近10主場7勝且近6主場4場預期入球>=2.0；愛華頓主力中堅占士·達高斯基（James Tarkowski）停賽、洛加特（Christian Nørgaard）傷缺且作客A_GA 1.57。球會評分 1893(#11) vs 1822(#34)含主場+136分，根據預測模型根據預測模型（預期入球總數H=2.11, 預期入球總數A=0.37）全贏+贏半78.3%（期望值 +37.2%），保守折讓（預期入球總數H=1.75, 預期入球總數A=0.55）仍達66.7%過關率（期望值 +14.3%），觸發R3封頂3星1.0注；2.5/3細@1.83觸發R6正回歸風險不取。",
-          "settlement_note": null,
-          "updated_at": "2026-12-12 18:20 HKT",
+          "settlement_note": "【賽前預期vs完場】賽前推介白禮頓讓-0.5/-1，完場2-1小勝一球贏半；臨場覆核曾見鄧克（Lewis Dunk）缺陣而愛華頓達高斯基（James Tarkowski）復出、梅連·羅爾（Merlin Röhl）客串右閘。｜【比賽進程】HT 1-0、FT 2-1；21' 格羅斯（Pascal Groß）接應迪亞高·高美斯（Diego Gómez）助攻先開紀錄，61' 高斯杜拉斯（Charalampos Kostoulas）再由迪亞高·高美斯助攻拉開至2-0，72' 迪布寧（Tyler Dibling）接應梅連·羅爾助攻追回一球。｜【完場數據與定性】控球 45.7% vs 54.3%，xG 1.83 vs 0.76，射門 18(6中目標) vs 13(3中目標)，角球 1-6，黃牌 2-2，無紅牌。白禮頓創造明顯較佳預期入球並順利取勝。定性：【模型準＋中】。來源：https://www.skysports.com/football/brighton-vs-everton/stats/6340859074955926232 、 https://m.dongqiudi.com/en/match/54483721",
+          "updated_at": "2026-12-14 11:52 HKT",
           "model": "Gemini"
         },
         {
@@ -2839,14 +2839,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
+          "score": "0-6",
+          "result": "贏",
+          "profit_units": 1.1,
+          "status": "settled",
           "reasoning": "【分注法：60%初盤+40%首發補注】高雲地利主場H_GA 1.57、維拉作客A_GA 2.00，雙方防線俱開放；維拉近戰3-3和水晶宮、2-1勝愛華頓且剛踢完歐聯1-1巴黎聖日耳門，體能消耗令防守更易出現漏洞，前線尼古拉斯·積遜（Nicolas Jackson）及布恩迪亞（Emiliano Buendía）攻力足。70/30泊松（λH=2.03, λA=2.01, 總4.04）3/3.5大EV +30.3%（保守λ=1.75+1.85=3.60仍+12.4% EV），予3星1.0注；讓球+0/+0.5觸發R2不取。",
           "reasoning_display": "【根據預測模型】高雲地利主場H_GA 1.57、維拉作客A_GA 2.00，雙方防線俱開放；維拉近戰3-3和水晶宮、2-1勝愛華頓且剛踢完歐聯1-1巴黎聖日耳門，體能消耗令防守更易出現漏洞，前線尼古拉斯·積遜（Nicolas Jackson）及布恩迪亞（Emiliano Buendía）攻力足。根據預測模型根據預測模型（預期入球總數H=2.03, 預期入球總數A=2.01, 總4.04）3/3.5大期望值 +30.3%（保守預期入球總數=1.75+1.85=3.60仍+12.4% 期望值），予3星1.0注；讓球+0/+0.5觸發R2不取。",
-          "settlement_note": null,
-          "updated_at": "2026-12-12 18:20 HKT",
+          "settlement_note": "【賽前預期vs完場】賽前推介3/3.5大，完場維拉作客0-6大勝輕鬆全贏（註：00:10 HKT 臨場覆核曾擬提示 Cash Out 但因排程中斷未寫入追蹤表，實際仍維持待開賽並按全場結果結算）。｜【比賽進程】13'、49'、89' 尼高拉斯·積遜（Nicolas Jackson）大演帽子戲法，18' 贊·文森比（Johan Manzambi）建功，78'、80' 阿利臣（Alysson）梅開二度。｜【完場數據與定性】控球 53.8% vs 46.2%，xG 1.00 vs 3.39，射門 14(0中目標) vs 17(8中目標)，角球 4-6，黃牌 2-2，無紅牌。維拉把握力極佳（3.39 xG 轉化 6 球），高雲地利 14 射 0 中目標。定性：【模型準＋中】。來源：https://www.skysports.com/football/coventry-vs-aston-villa/stats/7639191650982603232",
+          "updated_at": "2026-12-14 11:52 HKT",
           "model": "Gemini"
         },
         {
@@ -2869,14 +2869,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
+          "score": "1-1",
+          "result": "贏",
+          "profit_units": 0.86,
+          "status": "settled",
           "reasoning": "【初盤直接落注／R4細盤封頂3星】拿玻里近5場3次食白果（0-1負萊切、1-0勝拖連奴），缺翼鋒大衛·尼利斯（David Neres）及中堅邦佐奴（Alessandro Buongiorno）；AC米蘭作客A_GA 0.86且連3場作客失xG<1.0，近戰連贏1-0卡利亞里及帕爾馬，沙利美卡斯（Alexis Saelemaekers）等長傷且拉比奧特（Adrien Rabiot）上陣成疑。70/30泊松（λH=0.89, λA=1.23, 總2.12）2.5細機率64.5%（EV +20.0%，保守λ=2.25仍60.9%、EV +13.3%），依R4封頂3星1.0注；米蘭0/+0.5觸發R2不取。",
           "reasoning_display": "【根據預測模型】拿玻里近5場3次食白果（0-1負萊切、1-0勝拖連奴），缺翼鋒大衛·尼利斯（David Neres）及中堅邦佐奴（Alessandro Buongiorno）；AC米蘭作客A_GA 0.86且連3場作客失預期入球<1.0，近戰連贏1-0卡利亞里及帕爾馬，沙利美卡斯（Alexis Saelemaekers）等長傷且拉比奧特（Adrien Rabiot）上陣成疑。根據預測模型根據預測模型（預期入球總數H=0.89, 預期入球總數A=1.23, 總2.12）2.5細機率64.5%（期望值 +20.0%，保守預期入球總數=2.25仍60.9%、期望值 +13.3%），依R4封頂3星1.0注；米蘭0/+0.5觸發R2不取。",
-          "settlement_note": null,
-          "updated_at": "2026-12-12 18:20 HKT",
+          "settlement_note": "【賽前預期vs完場】賽前推介2.5細，完場1-1總入球2球順利贏盤。｜【比賽進程】HT 0-0、FT 1-1；21' 拿玻里中堅貝克馬（Sam Beukema）傷退由巴迪亞舒尼（Benoît Badiashile）入替，46' 普利西奇（Christian Pulišić）為米蘭破僵，52' 麥湯文尼（Scott McTominay）接應迪布尼（Kevin De Bruyne）反擊助攻追平。｜【完場數據與定性】全場雙方各 13 次射門；拿玻里半場 xG 1.11 vs 0.23（4 次中目標均被邁治蘭 Mike Maignan 救出，凱倫 Rasmus Højlund 中柱），雲查·米連高域-沙域（Vanja Milinković-Savić）全場作出 6 次撲救（全場完整 xG 數據未有公開紀錄）。雙方門將發揮穩健守住細盤。定性：【模型準＋中】。來源：https://www.sofascore.com/news/milinkovic-savic-makes-six-saves-as-napoli-and-ac-milan-draw-1-1",
+          "updated_at": "2026-12-14 11:52 HKT",
           "model": "Gemini"
         },
         {
@@ -2899,14 +2899,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
+          "score": "5-0",
+          "result": "輸",
+          "profit_units": -1.0,
+          "status": "settled",
           "reasoning": "【初盤直接落注／R1深盤受讓優先＋R3封頂3星】皇馬剛於週中歐聯4-2勝阿仙奴體能消耗大，防中祖亞文尼（Aurélien Tchouaméni）停賽、華維迪（Federico Valverde）傷缺、麥巴比（Kylian Mbappé）腿傷或先列後備；奧沙辛拿近4輪不敗且射手布迪米爾（Ante Budimir，10球）具反擊威脅。按實時16輪數據（皇馬2.44GF/0.88GA、奧沙1.07GF/1.60GA）修正泊松（λH=2.55, λA=0.65），奧沙辛拿+2.5/+3@1.73過關率65.5%（EV +21.8%，觸發R3封頂3星1.0注），符合R1受讓+1.5以上深盤優先原則；3.5/4細@1.78亦具+16.2%理論EV但讓球深盤緩衝更佳。",
           "reasoning_display": "【根據預測模型】皇馬剛於週中歐聯4-2勝阿仙奴體能消耗大，防中祖亞文尼（Aurélien Tchouaméni）停賽、華維迪（Federico Valverde）傷缺、麥巴比（Kylian Mbappé）腿傷或先列後備；奧沙辛拿近4輪不敗且射手布迪米爾（Ante Budimir，10球）具反擊威脅。按實時16輪數據（皇馬2.44GF/0.88GA、奧沙1.07GF/1.60GA）修正根據預測模型（預期入球總數H=2.55, 預期入球總數A=0.65），奧沙辛拿+2.5/+3@1.73過關率65.5%（期望值 +21.8%，觸發R3封頂3星1.0注），符合R1受讓+1.5以上深盤優先原則；3.5/4細@1.78亦具+16.2%理論期望值但讓球深盤緩衝更佳。",
-          "settlement_note": null,
-          "updated_at": "2026-12-12 18:20 HKT",
+          "settlement_note": "【賽前預期vs完場】賽前推介奧沙辛拿受讓+2.5/+3，完場皇馬大勝5-0致下盤全輸；皇馬臨場官方首發派出雲尼斯奧斯（Vinícius Júnior）＋麥巴比（Kylian Mbappé）＋比寧咸（Jude Bellingham）進攻鐵三角及華維迪（Federico Valverde）全主力應戰（屬 v2.3.13 規則 8 警號範圍）。｜【比賽進程】HT 1-0、FT 5-0；23' 基利安·麥巴比（Kylian Mbappé）十二碼先拔頭籌，下半場皇馬提速連入四球：51' 貝拿度·施華（Bernardo Silva）、69' 阿達·居萊爾（Arda Güler）、77' 雲尼斯奧斯·祖利亞（Vinícius Júnior）、87' 卡路士·艾斯比（Carlos Espí）。｜【完場數據與定性】控球 64% vs 36%，xG 4.05 vs 0.89，射門 29(10中目標) vs 7(0中目標)，角球 10-0，黃牌 1-2。皇馬下半場強勢爆發印證進攻鐵三角全出時不宜逆買受讓。定性：【判斷偏差輸】。來源：https://www.101greatgoals.com/match-reports/real-madrid-5-0-osasuna-report-result-goals/ 、 https://www.sofascore.com/news/arda-guler-leads-real-madrid-to-a-5-0-win-over-osasuna",
+          "updated_at": "2026-12-14 11:52 HKT",
           "model": "Gemini"
         }
       ]
@@ -2914,18 +2914,18 @@
   ],
   "stats": {
     "total_bets": 81,
-    "settled": 77,
-    "pending": 4,
-    "wins": 36,
+    "settled": 81,
+    "pending": 0,
+    "wins": 39,
     "pushes": 2,
-    "losses": 37,
-    "hit_rate_pct": 46.75,
+    "losses": 38,
+    "hit_rate_pct": 48.15,
     "total_stake_units": 87.0,
-    "settled_stake_units": 83.0,
-    "pending_stake_units": 4.0,
-    "net_profit_units": -0.1925,
-    "roi_all_pct": -0.22,
-    "roi_settled_pct": -0.23,
+    "settled_stake_units": 87.0,
+    "pending_stake_units": 0,
+    "net_profit_units": 1.2175,
+    "roi_all_pct": 1.4,
+    "roi_settled_pct": 1.4,
     "by_confidence": {
       "4_star": {
         "bets": 14,
@@ -2939,13 +2939,13 @@
       },
       "3_star": {
         "bets": 67,
-        "settled": 63,
-        "wins": 27,
-        "hit_rate_pct": 42.86,
+        "settled": 67,
+        "wins": 30,
+        "hit_rate_pct": 44.78,
         "stake_units": 66.0,
-        "settled_stake_units": 62.0,
-        "net_profit_units": -6.515,
-        "roi_settled_pct": -10.51
+        "settled_stake_units": 66.0,
+        "net_profit_units": -5.105,
+        "roi_settled_pct": -7.73
       }
     },
     "by_league": {
@@ -3070,31 +3070,31 @@
       },
       "英超 (FB0491)": {
         "bets": 1,
-        "settled": 0,
-        "wins": 0,
+        "settled": 1,
+        "wins": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0.0
+        "net_profit_units": 0.45
       },
       "英超 (FB0436)": {
         "bets": 1,
-        "settled": 0,
-        "wins": 0,
+        "settled": 1,
+        "wins": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0.0
+        "net_profit_units": 1.1
       },
       "意甲 (FB0513)": {
         "bets": 1,
-        "settled": 0,
-        "wins": 0,
+        "settled": 1,
+        "wins": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0.0
+        "net_profit_units": 0.86
       },
       "西甲 (FB0426)": {
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "wins": 0,
         "stake_units": 1.0,
-        "net_profit_units": 0.0
+        "net_profit_units": -1.0
       }
     },
     "daily": [
@@ -3285,18 +3285,18 @@
       {
         "date": "2026-12-13",
         "bets": 5,
-        "settled": 4,
+        "settled": 5,
         "stake_units": 5.0,
-        "net_profit_units": -0.54,
-        "cumulative_profit_units": -0.1925
+        "net_profit_units": -0.09,
+        "cumulative_profit_units": 0.2575
       },
       {
         "date": "2026-12-14",
         "bets": 3,
-        "settled": 0,
+        "settled": 3,
         "stake_units": 3.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": -0.1925
+        "net_profit_units": 0.96,
+        "cumulative_profit_units": 1.2175
       }
     ]
   },
@@ -5631,14 +5631,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "2-1",
+      "result": "贏半",
+      "profit_units": 0.45,
+      "status": "settled",
       "reasoning": "【初盤直接落注／R3封頂3星】白禮頓主場防守極穩（H_GA 0.33<=1.2過關R5），近10主場7勝且近6主場4場xG>=2.0；愛華頓主力中堅占士·達高斯基（James Tarkowski）停賽、洛加特（Christian Nørgaard）傷缺且作客A_GA 1.57。ClubElo 1893(#11) vs 1822(#34)含主場+136分，70/30泊松（λH=2.11, λA=0.37）全贏+贏半78.3%（EV +37.2%），保守折讓（λH=1.75, λA=0.55）仍達66.7%過關率（EV +14.3%），觸發R3封頂3星1.0注；2.5/3細@1.83觸發R6正回歸風險不取。",
       "reasoning_display": "【根據預測模型】白禮頓主場防守極穩（H_GA 0.33<=1.2過關R5），近10主場7勝且近6主場4場預期入球>=2.0；愛華頓主力中堅占士·達高斯基（James Tarkowski）停賽、洛加特（Christian Nørgaard）傷缺且作客A_GA 1.57。球會評分 1893(#11) vs 1822(#34)含主場+136分，根據預測模型根據預測模型（預期入球總數H=2.11, 預期入球總數A=0.37）全贏+贏半78.3%（期望值 +37.2%），保守折讓（預期入球總數H=1.75, 預期入球總數A=0.55）仍達66.7%過關率（期望值 +14.3%），觸發R3封頂3星1.0注；2.5/3細@1.83觸發R6正回歸風險不取。",
-      "settlement_note": null,
-      "updated_at": "2026-12-12 18:20 HKT",
+      "settlement_note": "【賽前預期vs完場】賽前推介白禮頓讓-0.5/-1，完場2-1小勝一球贏半；臨場覆核曾見鄧克（Lewis Dunk）缺陣而愛華頓達高斯基（James Tarkowski）復出、梅連·羅爾（Merlin Röhl）客串右閘。｜【比賽進程】HT 1-0、FT 2-1；21' 格羅斯（Pascal Groß）接應迪亞高·高美斯（Diego Gómez）助攻先開紀錄，61' 高斯杜拉斯（Charalampos Kostoulas）再由迪亞高·高美斯助攻拉開至2-0，72' 迪布寧（Tyler Dibling）接應梅連·羅爾助攻追回一球。｜【完場數據與定性】控球 45.7% vs 54.3%，xG 1.83 vs 0.76，射門 18(6中目標) vs 13(3中目標)，角球 1-6，黃牌 2-2，無紅牌。白禮頓創造明顯較佳預期入球並順利取勝。定性：【模型準＋中】。來源：https://www.skysports.com/football/brighton-vs-everton/stats/6340859074955926232 、 https://m.dongqiudi.com/en/match/54483721",
+      "updated_at": "2026-12-14 11:52 HKT",
       "model": "Gemini"
     },
     {
@@ -5661,14 +5661,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "0-6",
+      "result": "贏",
+      "profit_units": 1.1,
+      "status": "settled",
       "reasoning": "【分注法：60%初盤+40%首發補注】高雲地利主場H_GA 1.57、維拉作客A_GA 2.00，雙方防線俱開放；維拉近戰3-3和水晶宮、2-1勝愛華頓且剛踢完歐聯1-1巴黎聖日耳門，體能消耗令防守更易出現漏洞，前線尼古拉斯·積遜（Nicolas Jackson）及布恩迪亞（Emiliano Buendía）攻力足。70/30泊松（λH=2.03, λA=2.01, 總4.04）3/3.5大EV +30.3%（保守λ=1.75+1.85=3.60仍+12.4% EV），予3星1.0注；讓球+0/+0.5觸發R2不取。",
       "reasoning_display": "【根據預測模型】高雲地利主場H_GA 1.57、維拉作客A_GA 2.00，雙方防線俱開放；維拉近戰3-3和水晶宮、2-1勝愛華頓且剛踢完歐聯1-1巴黎聖日耳門，體能消耗令防守更易出現漏洞，前線尼古拉斯·積遜（Nicolas Jackson）及布恩迪亞（Emiliano Buendía）攻力足。根據預測模型根據預測模型（預期入球總數H=2.03, 預期入球總數A=2.01, 總4.04）3/3.5大期望值 +30.3%（保守預期入球總數=1.75+1.85=3.60仍+12.4% 期望值），予3星1.0注；讓球+0/+0.5觸發R2不取。",
-      "settlement_note": null,
-      "updated_at": "2026-12-12 18:20 HKT",
+      "settlement_note": "【賽前預期vs完場】賽前推介3/3.5大，完場維拉作客0-6大勝輕鬆全贏（註：00:10 HKT 臨場覆核曾擬提示 Cash Out 但因排程中斷未寫入追蹤表，實際仍維持待開賽並按全場結果結算）。｜【比賽進程】13'、49'、89' 尼高拉斯·積遜（Nicolas Jackson）大演帽子戲法，18' 贊·文森比（Johan Manzambi）建功，78'、80' 阿利臣（Alysson）梅開二度。｜【完場數據與定性】控球 53.8% vs 46.2%，xG 1.00 vs 3.39，射門 14(0中目標) vs 17(8中目標)，角球 4-6，黃牌 2-2，無紅牌。維拉把握力極佳（3.39 xG 轉化 6 球），高雲地利 14 射 0 中目標。定性：【模型準＋中】。來源：https://www.skysports.com/football/coventry-vs-aston-villa/stats/7639191650982603232",
+      "updated_at": "2026-12-14 11:52 HKT",
       "model": "Gemini"
     },
     {
@@ -5691,14 +5691,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "1-1",
+      "result": "贏",
+      "profit_units": 0.86,
+      "status": "settled",
       "reasoning": "【初盤直接落注／R4細盤封頂3星】拿玻里近5場3次食白果（0-1負萊切、1-0勝拖連奴），缺翼鋒大衛·尼利斯（David Neres）及中堅邦佐奴（Alessandro Buongiorno）；AC米蘭作客A_GA 0.86且連3場作客失xG<1.0，近戰連贏1-0卡利亞里及帕爾馬，沙利美卡斯（Alexis Saelemaekers）等長傷且拉比奧特（Adrien Rabiot）上陣成疑。70/30泊松（λH=0.89, λA=1.23, 總2.12）2.5細機率64.5%（EV +20.0%，保守λ=2.25仍60.9%、EV +13.3%），依R4封頂3星1.0注；米蘭0/+0.5觸發R2不取。",
       "reasoning_display": "【根據預測模型】拿玻里近5場3次食白果（0-1負萊切、1-0勝拖連奴），缺翼鋒大衛·尼利斯（David Neres）及中堅邦佐奴（Alessandro Buongiorno）；AC米蘭作客A_GA 0.86且連3場作客失預期入球<1.0，近戰連贏1-0卡利亞里及帕爾馬，沙利美卡斯（Alexis Saelemaekers）等長傷且拉比奧特（Adrien Rabiot）上陣成疑。根據預測模型根據預測模型（預期入球總數H=0.89, 預期入球總數A=1.23, 總2.12）2.5細機率64.5%（期望值 +20.0%，保守預期入球總數=2.25仍60.9%、期望值 +13.3%），依R4封頂3星1.0注；米蘭0/+0.5觸發R2不取。",
-      "settlement_note": null,
-      "updated_at": "2026-12-12 18:20 HKT",
+      "settlement_note": "【賽前預期vs完場】賽前推介2.5細，完場1-1總入球2球順利贏盤。｜【比賽進程】HT 0-0、FT 1-1；21' 拿玻里中堅貝克馬（Sam Beukema）傷退由巴迪亞舒尼（Benoît Badiashile）入替，46' 普利西奇（Christian Pulišić）為米蘭破僵，52' 麥湯文尼（Scott McTominay）接應迪布尼（Kevin De Bruyne）反擊助攻追平。｜【完場數據與定性】全場雙方各 13 次射門；拿玻里半場 xG 1.11 vs 0.23（4 次中目標均被邁治蘭 Mike Maignan 救出，凱倫 Rasmus Højlund 中柱），雲查·米連高域-沙域（Vanja Milinković-Savić）全場作出 6 次撲救（全場完整 xG 數據未有公開紀錄）。雙方門將發揮穩健守住細盤。定性：【模型準＋中】。來源：https://www.sofascore.com/news/milinkovic-savic-makes-six-saves-as-napoli-and-ac-milan-draw-1-1",
+      "updated_at": "2026-12-14 11:52 HKT",
       "model": "Gemini"
     },
     {
@@ -5721,14 +5721,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "5-0",
+      "result": "輸",
+      "profit_units": -1.0,
+      "status": "settled",
       "reasoning": "【初盤直接落注／R1深盤受讓優先＋R3封頂3星】皇馬剛於週中歐聯4-2勝阿仙奴體能消耗大，防中祖亞文尼（Aurélien Tchouaméni）停賽、華維迪（Federico Valverde）傷缺、麥巴比（Kylian Mbappé）腿傷或先列後備；奧沙辛拿近4輪不敗且射手布迪米爾（Ante Budimir，10球）具反擊威脅。按實時16輪數據（皇馬2.44GF/0.88GA、奧沙1.07GF/1.60GA）修正泊松（λH=2.55, λA=0.65），奧沙辛拿+2.5/+3@1.73過關率65.5%（EV +21.8%，觸發R3封頂3星1.0注），符合R1受讓+1.5以上深盤優先原則；3.5/4細@1.78亦具+16.2%理論EV但讓球深盤緩衝更佳。",
       "reasoning_display": "【根據預測模型】皇馬剛於週中歐聯4-2勝阿仙奴體能消耗大，防中祖亞文尼（Aurélien Tchouaméni）停賽、華維迪（Federico Valverde）傷缺、麥巴比（Kylian Mbappé）腿傷或先列後備；奧沙辛拿近4輪不敗且射手布迪米爾（Ante Budimir，10球）具反擊威脅。按實時16輪數據（皇馬2.44GF/0.88GA、奧沙1.07GF/1.60GA）修正根據預測模型（預期入球總數H=2.55, 預期入球總數A=0.65），奧沙辛拿+2.5/+3@1.73過關率65.5%（期望值 +21.8%，觸發R3封頂3星1.0注），符合R1受讓+1.5以上深盤優先原則；3.5/4細@1.78亦具+16.2%理論期望值但讓球深盤緩衝更佳。",
-      "settlement_note": null,
-      "updated_at": "2026-12-12 18:20 HKT",
+      "settlement_note": "【賽前預期vs完場】賽前推介奧沙辛拿受讓+2.5/+3，完場皇馬大勝5-0致下盤全輸；皇馬臨場官方首發派出雲尼斯奧斯（Vinícius Júnior）＋麥巴比（Kylian Mbappé）＋比寧咸（Jude Bellingham）進攻鐵三角及華維迪（Federico Valverde）全主力應戰（屬 v2.3.13 規則 8 警號範圍）。｜【比賽進程】HT 1-0、FT 5-0；23' 基利安·麥巴比（Kylian Mbappé）十二碼先拔頭籌，下半場皇馬提速連入四球：51' 貝拿度·施華（Bernardo Silva）、69' 阿達·居萊爾（Arda Güler）、77' 雲尼斯奧斯·祖利亞（Vinícius Júnior）、87' 卡路士·艾斯比（Carlos Espí）。｜【完場數據與定性】控球 64% vs 36%，xG 4.05 vs 0.89，射門 29(10中目標) vs 7(0中目標)，角球 10-0，黃牌 1-2。皇馬下半場強勢爆發印證進攻鐵三角全出時不宜逆買受讓。定性：【判斷偏差輸】。來源：https://www.101greatgoals.com/match-reports/real-madrid-5-0-osasuna-report-result-goals/ 、 https://www.sofascore.com/news/arda-guler-leads-real-madrid-to-a-5-0-win-over-osasuna",
+      "updated_at": "2026-12-14 11:52 HKT",
       "model": "Gemini"
     }
   ],
@@ -6771,7 +6771,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 63 of 77 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 67 of 81 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
