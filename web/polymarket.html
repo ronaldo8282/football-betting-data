@@ -412,6 +412,7 @@ footer a{color:var(--accent-ink);display:inline-flex;align-items:center;min-heig
 </div>
 
 <script src="./quote-links.js"></script>
+<script src="./live-scores.js"></script>
 <script>
 /* This page reads only ./polymarket.json. It does not call the HKJC worker. */
 var FEED_URL = "./polymarket.json";
@@ -532,7 +533,7 @@ away: b.away || "",
 polymarketUrl: quote,
 date: b.date, time: b.kickoff_hkt || "", league: leagueLabel(b.league || ""),
 match: b.fixture || ((b.home || "") + " vs " + (b.away || "")),
-pick: b.pick || "", line: (b.handicap == null? "": String(b.handicap)),
+pick: b.pick || "", line: (b.handicap == null? "": String(b.handicap)), market: b.market || "",
 odds: Number(b.odds) || 0,
 implied: (b.implied_probability_pct == null? "": Number(b.implied_probability_pct).toFixed(1) + "%"),
 evalPct: (b.assessed_probability_pct == null? "": Number(b.assessed_probability_pct).toFixed(1) + "%"),
@@ -755,7 +756,12 @@ selectDay(btn.getAttribute("data-date"), true);
 }
 
 function badgeFor(b){
-if (b.status === "pending") return '<span class="badge pend">待開賽</span>';
+if (b.status === "pending"){
+var li = (typeof LiveScores !== "undefined") ? LiveScores.infoFor(b) : null;
+if (li && li.state === "in") return '<span class="badge pend">進行中'+(li.clock? " "+esc(li.clock): "")+'</span>';
+if (li && li.state === "post") return '<span class="badge pend">已完場 · 暫計</span>';
+return '<span class="badge pend">待開賽</span>';
+}
 if (b.result === "贏" || b.result === "贏半") return '<span class="badge win">'+esc(b.result)+' '+fmt(b.pnl)+'</span>';
 return '<span class="badge loss">'+esc(b.result)+' '+fmt(b.pnl)+'</span>';
 }
@@ -782,10 +788,22 @@ var text = (b.league ? b.league + " · " : "") + "開賽 " + (b.time || "—") +
 if (!b.polymarketUrl) return '<div class="bet-meta">'+esc(text)+'</div>';
 return '<a class="bet-meta" href="'+escAttr(b.polymarketUrl)+'" target="_blank" rel="noopener noreferrer" aria-label="'+escAttr(text)+'，開啟 Polymarket 報價"><span class="meta-label">'+league+'</span><span class="meta-tail"><span class="meta-label">'+tail+'</span><span class="meta-ext" aria-hidden="true">↗</span></span></a>';
 }
+function liveFoot(b){
+var li = (typeof LiveScores !== "undefined") ? LiveScores.infoFor(b) : null;
+if (!li) return '<span>狀態 <b>待開賽</b></span><span>注碼 <b>'+b.stake+' 注</b></span>';
+var scoreLabel = li.state === "in" ? "即時比分" : "完場比分";
+var html = '<span>'+scoreLabel+' <b>'+li.homeScore+'-'+li.awayScore+'</b>'+(li.state === "in" && li.clock? "（"+esc(li.clock)+"）": "")+'</span>';
+if (li.label != null && li.profit != null){
+var cls = li.profit > 0? "up": (li.profit < 0? "down": "");
+html += '<span>暫計盤路 <b>'+esc(li.label)+'</b></span><span>暫計預期回報 <b class="'+cls+'">'+fmt(li.profit)+' 單位</b></span>';
+}
+html += '<span>注碼 <b>'+b.stake+' 注</b></span>';
+return html;
+}
 function betCard(b){
 var foot = b.status === "settled"
 ? '<span>賽果 <b>'+esc(b.score)+'</b></span><span>盤路 <b>'+esc(b.result)+'</b></span><span>淨盈虧 <b class="'+(b.pnl>=0?"up":"down")+'">'+fmt(b.pnl)+' 單位</b></span>'
-: '<span>狀態 <b>待開賽</b></span><span>注碼 <b>'+b.stake+' 注</b></span>';
+: liveFoot(b);
 return '<article class="bet">' +
 '<div class="bet-top"><div><div class="bet-match">'+esc(b.match)+'</div>' +
 metaLine(b) + '</div>' + badgeFor(b) + '</div>' +
@@ -1029,6 +1047,7 @@ var i = monthIndex(curMonth); if (i >= 0 && i < MONTHS.length - 1){ setMonth(MON
 });
 setMonth(MONTHS[MONTHS.length-1].month);
 defaultDayForMonth(false);
+if (typeof LiveScores !== "undefined") LiveScores.start(function(){ return ALL_BETS; }, function(){ renderView(false); });
 }, function(){
 document.getElementById("betList").innerHTML = '<div class="empty-day">數據暫時未能載入，請稍後重新整理頁面再試。</div>';
 document.getElementById("chartMeta").textContent = "數據暫時未能載入。";
