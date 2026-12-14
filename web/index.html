@@ -630,7 +630,23 @@ function Y(v){ return PT + ih * (1 - (v - min) / (max - min));}
 var coords = [{x: PL, y: Y(0), v: 0, label: "期初"}];
 days.forEach(function(d, i){ coords.push({x: PL + iw * ((i + 1) / days.length), y: Y(cum[i]), v: cum[i], label: d.date.slice(5).replace("-", "/")});});
 var line = coords.map(function(c){ return c.x.toFixed(1) + "," + c.y.toFixed(1);}).join(" ");
-var area = line + " " + coords[coords.length-1].x.toFixed(1) + "," + Y(min).toFixed(1) + " " + PL + "," + Y(min).toFixed(1);
+var zeroY = Y(0), areas = "";
+function areaPoly(points, v){
+if (!v) return "";
+var pts = points.map(function(p){ return p.x.toFixed(1) + "," + p.y.toFixed(1);}).join(" ");
+areas += '<polygon points="' + pts + '" fill="var(' + (v > 0? "--up": "--down") + ')" opacity="0.12"/>';
+}
+for (var si = 0; si < coords.length - 1; si++){
+var a = coords[si], b = coords[si + 1];
+if (!a.v && !b.v) continue;
+if (a.v * b.v < 0){
+var cross = {x: a.x + (b.x - a.x) * (a.v / (a.v - b.v)), y: zeroY};
+areaPoly([a, cross, {x: a.x, y: zeroY}], a.v);
+areaPoly([cross, b, {x: b.x, y: zeroY}], b.v);
+} else {
+areaPoly([a, b, {x: b.x, y: zeroY}, {x: a.x, y: zeroY}], a.v || b.v);
+}
+}
 var grid = "";
 [0, cum[cum.length-1]].forEach(function(v){
 grid += '<line x1="'+PL+'" y1="'+Y(v)+'" x2="'+(W-PR)+'" y2="'+Y(v)+'" stroke="var(--line)" stroke-dasharray="3 4"/>' +
@@ -640,12 +656,12 @@ var dots = "", labels = "";
 coords.forEach(function(c, i){
 if (i === 0) return;
 dots += '<circle cx="'+c.x+'" cy="'+c.y+'" r="4.5" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>';
-labels += '<text x="'+c.x+'" y="'+(c.y-10)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">'+fmt(c.v)+'</text>' +
+labels += '<text x="'+c.x+'" y="'+(c.y-10)+'" text-anchor="middle" font-size="11.5" font-weight="700" fill="var('+(c.v > 0? "--up": c.v < 0? "--down": "--ink")+')">'+fmt(c.v)+'</text>' +
 '<text x="'+c.x+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" fill="var(--muted)">'+c.label+'</text>';
 });
 el.innerHTML =
 '<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="累計盈虧走勢圖：由 0 升至 '+fmt(cum[cum.length-1])+' 單位">' +
-'<polygon points="'+area+'" fill="var(--accent)" opacity="0.12"/>' + grid +
+areas + grid +
 '<polyline points="'+line+'" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>' +
 dots + labels + '</svg>';
 }
