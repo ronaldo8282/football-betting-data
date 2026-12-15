@@ -675,8 +675,9 @@ var year = Number(mp[0]), month = Number(mp[1]);
 var streakByDay = {};
 (function(){
 var all = ALL_BETS.filter(function(b){ return b.status === "settled";}).slice().sort(function(a,b){ return (a.date + a.time) < (b.date + b.time)? -1: 1;});
-var run = 0;
+var run = 0, runDate = "";
 all.forEach(function(b){
+if (b.date !== runDate){ runDate = b.date; run = 0; }
 if (b.result === "贏" || b.result === "贏半"){ run++; } else { run = 0; }
 if (run > (streakByDay[b.date] || 0)) streakByDay[b.date] = run;
 });
