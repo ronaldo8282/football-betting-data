@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-15 14:16 HKT",
+  "last_updated": "2026-12-17 18:45 HKT",
   "date_range": "2026-11-17 to 2026-12-14",
   "month": "2026-12",
   "months": [
@@ -6767,6 +6767,27 @@
       "fixture": "愛斯賓奴 vs 切爾達",
       "league": "西甲 (FB0510)",
       "sheet_row": 230,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "費辛隆尼 vs 拉素",
+      "league": "意甲 第16輪 (ISA)",
+      "sheet_row": 231,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "拜仁慕尼黑 vs 雲達不來梅",
+      "league": "德甲 第14輪 (GSL)",
+      "sheet_row": 232,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "萊切 vs 國際米蘭",
+      "league": "意甲 第16輪 (ISA)",
+      "sheet_row": 233,
       "status": "觀望不計"
     }
   ],
