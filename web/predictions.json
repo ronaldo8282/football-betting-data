@@ -3,8 +3,8 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-17 18:45 HKT",
-  "date_range": "2026-11-17 to 2026-12-14",
+  "last_updated": "2026-12-18 18:05 HKT",
+  "date_range": "2026-11-17 to 2026-12-19",
   "month": "2026-12",
   "months": [
     {
@@ -1528,18 +1528,18 @@
     {
       "month": "2026-12",
       "stats": {
-        "total_bets": 37,
+        "total_bets": 38,
         "settled": 37,
-        "pending": 0,
+        "pending": 1,
         "wins": 19,
         "pushes": 0,
         "losses": 17,
         "hit_rate_pct": 51.35,
-        "total_stake_units": 37.0,
+        "total_stake_units": 38.0,
         "settled_stake_units": 37.0,
-        "pending_stake_units": 0,
+        "pending_stake_units": 1.0,
         "net_profit_units": 1.27,
-        "roi_all_pct": 3.43,
+        "roi_all_pct": 3.34,
         "roi_settled_pct": 3.43,
         "by_confidence": {
           "4_star": {
@@ -1553,11 +1553,11 @@
             "roi_settled_pct": 84.5
           },
           "3_star": {
-            "bets": 35,
+            "bets": 36,
             "settled": 35,
             "wins": 17,
             "hit_rate_pct": 48.57,
-            "stake_units": 34.0,
+            "stake_units": 35.0,
             "settled_stake_units": 34.0,
             "net_profit_units": -1.265,
             "roi_settled_pct": -3.72
@@ -1689,6 +1689,13 @@
             "wins": 0,
             "stake_units": 1.0,
             "net_profit_units": -1.0
+          },
+          "德甲": {
+            "bets": 1,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0.0
           }
         },
         "daily": [
@@ -1794,6 +1801,14 @@
             "settled": 3,
             "stake_units": 3.0,
             "net_profit_units": 0.96,
+            "cumulative_profit_units": 1.27
+          },
+          {
+            "date": "2026-12-19",
+            "bets": 1,
+            "settled": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0,
             "cumulative_profit_units": 1.27
           }
         ]
@@ -2908,23 +2923,53 @@
           "settlement_note": "【賽前預期vs完場】賽前推介奧沙辛拿受讓+2.5/+3，完場皇馬大勝5-0致下盤全輸；皇馬臨場官方首發派出雲尼斯奧斯（Vinícius Júnior）＋麥巴比（Kylian Mbappé）＋比寧咸（Jude Bellingham）進攻鐵三角及華維迪（Federico Valverde）全主力應戰（屬 v2.3.13 規則 8 警號範圍）。｜【比賽進程】HT 1-0、FT 5-0；23' 基利安·麥巴比（Kylian Mbappé）十二碼先拔頭籌，下半場皇馬提速連入四球：51' 貝拿度·施華（Bernardo Silva）、69' 阿達·居萊爾（Arda Güler）、77' 雲尼斯奧斯·祖利亞（Vinícius Júnior）、87' 卡路士·艾斯比（Carlos Espí）。｜【完場數據與定性】控球 64% vs 36%，xG 4.05 vs 0.89，射門 29(10中目標) vs 7(0中目標)，角球 10-0，黃牌 1-2。皇馬下半場強勢爆發印證進攻鐵三角全出時不宜逆買受讓。定性：【判斷偏差輸】。來源：https://www.101greatgoals.com/match-reports/real-madrid-5-0-osasuna-report-result-goals/ 、 https://www.sofascore.com/news/arda-guler-leads-real-madrid-to-a-5-0-win-over-osasuna",
           "updated_at": "2026-12-14 11:52 HKT",
           "model": "Gemini"
+        },
+        {
+          "id": "2026-12-19-237",
+          "sheet_row": 237,
+          "date": "2026-12-19",
+          "kickoff_hkt": "22:30",
+          "league": "德甲 第14輪 (FB0753)",
+          "league_group": "德甲",
+          "home": "利華古遜",
+          "away": "法蘭克福",
+          "fixture": "利華古遜 vs 法蘭克福",
+          "pick": "利華古遜",
+          "market": "asian_handicap",
+          "handicap": "-1/-1.5",
+          "handicap_raw": "-1/-1.5",
+          "odds": 1.83,
+          "implied_probability_pct": 0.513,
+          "assessed_probability_pct": 0.581,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": null,
+          "result": null,
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【初盤3星推介 | 建議分注或等45分鐘官方首發確認】Club Elo利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，HxG達2.96；法蘭克福作客失2.43球。70/30 xG泊松λ3.21/1.22，贏2球+機率58.1%，EV+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(EV+6.4%但盤口過深不追)。",
+          "reasoning_display": "【根據預測模型】球會評分利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，主場預期入球達2.96；法蘭克福作客失2.43球。根據預測模型 預期入球根據預測模型預期入球總數3.21/1.22，贏2球+機率58.1%，期望值+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(期望值+6.4%但盤口過深不追)。",
+          "settlement_note": null,
+          "updated_at": "2026-12-18 18:05 HKT",
+          "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 81,
+    "total_bets": 82,
     "settled": 81,
-    "pending": 0,
+    "pending": 1,
     "wins": 39,
     "pushes": 2,
     "losses": 38,
     "hit_rate_pct": 48.15,
-    "total_stake_units": 87.0,
+    "total_stake_units": 88.0,
     "settled_stake_units": 87.0,
-    "pending_stake_units": 0,
+    "pending_stake_units": 1.0,
     "net_profit_units": 1.2175,
-    "roi_all_pct": 1.4,
+    "roi_all_pct": 1.38,
     "roi_settled_pct": 1.4,
     "by_confidence": {
       "4_star": {
@@ -2938,11 +2983,11 @@
         "roi_settled_pct": 30.11
       },
       "3_star": {
-        "bets": 67,
+        "bets": 68,
         "settled": 67,
         "wins": 30,
         "hit_rate_pct": 44.78,
-        "stake_units": 66.0,
+        "stake_units": 67.0,
         "settled_stake_units": 66.0,
         "net_profit_units": -5.105,
         "roi_settled_pct": -7.73
@@ -3095,6 +3140,13 @@
         "wins": 0,
         "stake_units": 1.0,
         "net_profit_units": -1.0
+      },
+      "德甲": {
+        "bets": 1,
+        "settled": 0,
+        "wins": 0,
+        "stake_units": 1.0,
+        "net_profit_units": 0.0
       }
     },
     "daily": [
@@ -3296,6 +3348,14 @@
         "settled": 3,
         "stake_units": 3.0,
         "net_profit_units": 0.96,
+        "cumulative_profit_units": 1.2175
+      },
+      {
+        "date": "2026-12-19",
+        "bets": 1,
+        "settled": 0,
+        "stake_units": 1.0,
+        "net_profit_units": 0,
         "cumulative_profit_units": 1.2175
       }
     ]
@@ -5730,6 +5790,36 @@
       "settlement_note": "【賽前預期vs完場】賽前推介奧沙辛拿受讓+2.5/+3，完場皇馬大勝5-0致下盤全輸；皇馬臨場官方首發派出雲尼斯奧斯（Vinícius Júnior）＋麥巴比（Kylian Mbappé）＋比寧咸（Jude Bellingham）進攻鐵三角及華維迪（Federico Valverde）全主力應戰（屬 v2.3.13 規則 8 警號範圍）。｜【比賽進程】HT 1-0、FT 5-0；23' 基利安·麥巴比（Kylian Mbappé）十二碼先拔頭籌，下半場皇馬提速連入四球：51' 貝拿度·施華（Bernardo Silva）、69' 阿達·居萊爾（Arda Güler）、77' 雲尼斯奧斯·祖利亞（Vinícius Júnior）、87' 卡路士·艾斯比（Carlos Espí）。｜【完場數據與定性】控球 64% vs 36%，xG 4.05 vs 0.89，射門 29(10中目標) vs 7(0中目標)，角球 10-0，黃牌 1-2。皇馬下半場強勢爆發印證進攻鐵三角全出時不宜逆買受讓。定性：【判斷偏差輸】。來源：https://www.101greatgoals.com/match-reports/real-madrid-5-0-osasuna-report-result-goals/ 、 https://www.sofascore.com/news/arda-guler-leads-real-madrid-to-a-5-0-win-over-osasuna",
       "updated_at": "2026-12-14 11:52 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-12-19-237",
+      "sheet_row": 237,
+      "date": "2026-12-19",
+      "kickoff_hkt": "22:30",
+      "league": "德甲 第14輪 (FB0753)",
+      "league_group": "德甲",
+      "home": "利華古遜",
+      "away": "法蘭克福",
+      "fixture": "利華古遜 vs 法蘭克福",
+      "pick": "利華古遜",
+      "market": "asian_handicap",
+      "handicap": "-1/-1.5",
+      "handicap_raw": "-1/-1.5",
+      "odds": 1.83,
+      "implied_probability_pct": 0.513,
+      "assessed_probability_pct": 0.581,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": null,
+      "result": null,
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【初盤3星推介 | 建議分注或等45分鐘官方首發確認】Club Elo利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，HxG達2.96；法蘭克福作客失2.43球。70/30 xG泊松λ3.21/1.22，贏2球+機率58.1%，EV+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(EV+6.4%但盤口過深不追)。",
+      "reasoning_display": "【根據預測模型】球會評分利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，主場預期入球達2.96；法蘭克福作客失2.43球。根據預測模型 預期入球根據預測模型預期入球總數3.21/1.22，贏2球+機率58.1%，期望值+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(期望值+6.4%但盤口過深不追)。",
+      "settlement_note": null,
+      "updated_at": "2026-12-18 18:05 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -6789,6 +6879,118 @@
       "league": "意甲 第16輪 (ISA)",
       "sheet_row": 233,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "賓福特 vs 紐卡素",
+      "league": "英超 第16輪 (FB1002)",
+      "sheet_row": 234,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "西維爾 vs 桑坦德",
+      "league": "西甲 第17輪 (FB0715)",
+      "sheet_row": 235,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "薩斯索羅 vs 帕爾馬",
+      "league": "意甲 第16輪 (FB0716)",
+      "sheet_row": 236,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "艾華斯堡 vs 漢堡",
+      "league": "德甲 第14輪 (FB0752)",
+      "sheet_row": 238,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "緬恩斯 vs 科隆",
+      "league": "德甲 第14輪 (FB0755)",
+      "sheet_row": 239,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "奧格斯堡 vs 柏達邦",
+      "league": "德甲 第14輪 (FB0757)",
+      "sheet_row": 240,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "曼城 vs 侯城",
+      "league": "英超 第16輪 (FB1005)",
+      "sheet_row": 241,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "般尼茅夫 vs 高雲地利",
+      "league": "英超 第16輪 (FB1004)",
+      "sheet_row": 242,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "列斯聯 vs 富咸",
+      "league": "英超 第16輪 (FB1003)",
+      "sheet_row": 243,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-19",
+      "fixture": "華倫西亞 vs 愛斯賓奴",
+      "league": "西甲 第17輪 (FB0717)",
+      "sheet_row": 244,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "AC米蘭 vs 科木",
+      "league": "意甲 第16輪 (FB0725)",
+      "sheet_row": 245,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "利物浦 vs 熱刺",
+      "league": "英超 第16輪 (FB0727)",
+      "sheet_row": 246,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "奧沙辛拿 vs 維拉利爾",
+      "league": "西甲 第17輪 (FB0726)",
+      "sheet_row": 247,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "RB萊比錫 vs 多蒙特",
+      "league": "德甲 第14輪 (FB0756)",
+      "sheet_row": 248,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "羅馬 vs 祖雲達斯",
+      "league": "意甲 第16輪 (FB0734)",
+      "sheet_row": 249,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "巴塞隆拿 vs 皇家蘇斯達",
+      "league": "西甲 第17輪 (FB0736)",
+      "sheet_row": 250,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
@@ -7595,6 +7797,20 @@
         "leading tag '【初盤直接落注／R1深盤受讓優先＋R3封頂3星】' -> 【根據預測模型】",
         "λ -> 預期入球總數",
         "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-19-237",
+      "fixture": "利華古遜 vs 法蘭克福",
+      "changes": [
+        "leading tag '【初盤3星推介 | 建議分注或等45分鐘官方首發確認】' -> 【根據預測模型】",
+        "λ -> 預期入球總數",
+        "'Club Elo' -> '球會評分'",
+        "'泊松' -> '根據預測模型'",
+        "'70/30' -> '根據預測模型'",
+        "'HxG' -> '主場預期入球'",
+        "'xG' -> '預期入球'",
         "'EV' -> '期望值'"
       ]
     }
