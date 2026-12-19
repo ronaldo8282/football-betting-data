@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-18 18:05 HKT",
+  "last_updated": "2026-12-19 18:20 HKT",
   "date_range": "2026-11-17 to 2026-12-19",
   "month": "2026-12",
   "months": [
@@ -2049,7 +2049,7 @@
           "profit_units": -0.5,
           "status": "settled",
           "reasoning": "【70/30泊松＋主客防線反差】泊松λ=(2.59,0.83)，EV+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。Elo 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：列斯聯強陣出擊，原本停賽或傷疑的保高(Jayden Bogle)及古蒙臣(Gabriel Gudmundsson)齊齊正選，配卡維特-利雲(Dominic Calvert-Lewin)及田中碧(Ao Tanaka)；葉士域治前田大然(Daizen Maeda)先列後備。馬會臨場列斯聯-1/-1.5由2.02急跌至1.89(主勝1.38→1.30)，初盤鎖定高CLV，維持持有1.0注。",
-          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.59,0.83期望值+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。勝率模型 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：列斯聯強陣出擊，原本停賽或傷疑的保高(Jayden Bogle)及古蒙臣(Gabriel Gudmundsson)齊齊正選，配卡維特-利雲(Dominic Calvert-Lewin)及田中碧(Ao Tanaka)；葉士域治前田大然(Daizen Maeda)先列後備。臨場列斯聯-1/-1.5由2.02急跌至1.89(主勝1.38→1.30)，初盤鎖定高CLV，維持持有1.0注。",
+          "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.59,0.83期望值+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。勝率模型 1831 vs 1700(+65主場=+196)；根據預測模型主勝65%。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：列斯聯強陣出擊，原本停賽或傷疑的保高(Jayden Bogle)及古蒙臣(Gabriel Gudmundsson)齊齊正選，配卡維特-利雲(Dominic Calvert-Lewin)及田中碧(Ao Tanaka)；葉士域治前田大然(Daizen Maeda)先列後備。臨場列斯聯-1/-1.5由2.02急跌至1.89(主勝1.38→1.30)，初盤鎖定高CLV，維持持有1.0注。",
           "settlement_note": "列斯聯主場2-1險勝葉士域治（卡維特-利雲4分鐘閃電破門、費倫天奴68分鐘扳平、卡維特-利雲90+1分鐘絕殺），僅淨勝1球，讓-1/-1.5輸半（-0.5單位）。",
           "updated_at": "2026-12-06 05:13 HKT",
           "model": "Gemini"
@@ -4916,7 +4916,7 @@
       "profit_units": -0.5,
       "status": "settled",
       "reasoning": "【70/30泊松＋主客防線反差】泊松λ=(2.59,0.83)，EV+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。Elo 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：列斯聯強陣出擊，原本停賽或傷疑的保高(Jayden Bogle)及古蒙臣(Gabriel Gudmundsson)齊齊正選，配卡維特-利雲(Dominic Calvert-Lewin)及田中碧(Ao Tanaka)；葉士域治前田大然(Daizen Maeda)先列後備。馬會臨場列斯聯-1/-1.5由2.02急跌至1.89(主勝1.38→1.30)，初盤鎖定高CLV，維持持有1.0注。",
-      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.59,0.83期望值+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。勝率模型 1831 vs 1700(+65主場=+196)；SofaScore主勝65%。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：列斯聯強陣出擊，原本停賽或傷疑的保高(Jayden Bogle)及古蒙臣(Gabriel Gudmundsson)齊齊正選，配卡維特-利雲(Dominic Calvert-Lewin)及田中碧(Ao Tanaka)；葉士域治前田大然(Daizen Maeda)先列後備。臨場列斯聯-1/-1.5由2.02急跌至1.89(主勝1.38→1.30)，初盤鎖定高CLV，維持持有1.0注。",
+      "reasoning_display": "【根據預測模型】根據預測模型預期入球總數=2.59,0.83期望值+19.2%。列斯聯主場GA僅0.50(<=1.2)近3連勝；葉士域治5輪不勝作客GA2.50。勝率模型 1831 vs 1700(+65主場=+196)；根據預測模型主勝65%。\n💲💲💲【臨場首發覆核 2026-12-05 22:36 HKT】官方Starting XI已公佈：列斯聯強陣出擊，原本停賽或傷疑的保高(Jayden Bogle)及古蒙臣(Gabriel Gudmundsson)齊齊正選，配卡維特-利雲(Dominic Calvert-Lewin)及田中碧(Ao Tanaka)；葉士域治前田大然(Daizen Maeda)先列後備。臨場列斯聯-1/-1.5由2.02急跌至1.89(主勝1.38→1.30)，初盤鎖定高CLV，維持持有1.0注。",
       "settlement_note": "列斯聯主場2-1險勝葉士域治（卡維特-利雲4分鐘閃電破門、費倫天奴68分鐘扳平、卡維特-利雲90+1分鐘絕殺），僅淨勝1球，讓-1/-1.5輸半（-0.5單位）。",
       "updated_at": "2026-12-06 05:13 HKT",
       "model": "Gemini"
@@ -6991,6 +6991,125 @@
       "league": "西甲 第17輪 (FB0736)",
       "sheet_row": 250,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "費倫天拿 vs 博洛尼亞",
+      "league": "意甲 第16輪 (ISA)",
+      "sheet_row": 251,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "華歷簡奴 vs 馬拉加",
+      "league": "西甲 第17輪 (SFL)",
+      "sheet_row": 252,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "新特蘭 vs 水晶宮",
+      "league": "英超 第16輪 (EPL)",
+      "sheet_row": 253,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "白禮頓 vs 葉士域治",
+      "league": "英超 第16輪 (EPL)",
+      "sheet_row": 254,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "諾定咸森林 vs 愛華頓",
+      "league": "英超 第16輪 (EPL)",
+      "sheet_row": 255,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "威尼斯 vs 蒙沙",
+      "league": "意甲 第16輪 (ISA)",
+      "sheet_row": 256,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "拖連奴 vs 卡利亞里",
+      "league": "意甲 第16輪 (ISA)",
+      "sheet_row": 257,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "弗賴堡 vs 史特加",
+      "league": "德甲 第14輪 (GSL)",
+      "sheet_row": 258,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-20",
+      "fixture": "切爾達 vs 馬德里體育會",
+      "league": "西甲 第17輪 (SFL)",
+      "sheet_row": 259,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-21",
+      "fixture": "阿仙奴 vs 曼聯",
+      "league": "英超 第16輪 (EPL)",
+      "sheet_row": 260,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-21",
+      "fixture": "柏林聯 vs 賀芬咸",
+      "league": "德甲 第14輪 (GSL)",
+      "sheet_row": 261,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-21",
+      "fixture": "熱拿亞 vs 烏甸尼斯",
+      "league": "意甲 第16輪 (ISA)",
+      "sheet_row": 262,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-21",
+      "fixture": "基達菲 vs 利雲特",
+      "league": "西甲 第17輪 (SFL)",
+      "sheet_row": 263,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-21",
+      "fixture": "艾拉維斯 vs 艾爾切",
+      "league": "西甲 第17輪 (SFL)",
+      "sheet_row": 264,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-21",
+      "fixture": "史浩克04 vs 慕遜加柏",
+      "league": "德甲 第14輪 (GSL)",
+      "sheet_row": 265,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-21",
+      "fixture": "阿特蘭大 vs 拿玻里",
+      "league": "意甲 第16輪 (ISA)",
+      "sheet_row": 266,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-21",
+      "fixture": "拉科魯尼亞 vs 皇家馬德里",
+      "league": "西甲 第17輪 (SFL)",
+      "sheet_row": 267,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
@@ -7436,7 +7555,8 @@
         "'Elo' -> '勝率模型'",
         "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
-        "'EV' -> '期望值'"
+        "'EV' -> '期望值'",
+        "'SofaScore' -> '根據預測模型'"
       ]
     },
     {
