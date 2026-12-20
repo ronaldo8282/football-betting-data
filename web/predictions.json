@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-20 18:39 HKT",
+  "last_updated": "2026-12-20 22:06 HKT",
   "date_range": "2026-11-17 to 2026-12-20",
   "month": "2026-12",
   "months": [
@@ -1529,18 +1529,18 @@
       "month": "2026-12",
       "stats": {
         "total_bets": 41,
-        "settled": 38,
-        "pending": 3,
+        "settled": 39,
+        "pending": 2,
         "wins": 20,
         "pushes": 0,
         "losses": 17,
-        "hit_rate_pct": 52.63,
+        "hit_rate_pct": 51.28,
         "total_stake_units": 41.0,
-        "settled_stake_units": 38.0,
-        "pending_stake_units": 3.0,
-        "net_profit_units": 2.1,
-        "roi_all_pct": 5.12,
-        "roi_settled_pct": 5.53,
+        "settled_stake_units": 39.0,
+        "pending_stake_units": 2.0,
+        "net_profit_units": 1.9,
+        "roi_all_pct": 4.63,
+        "roi_settled_pct": 4.87,
         "by_confidence": {
           "4_star": {
             "bets": 2,
@@ -1554,13 +1554,13 @@
           },
           "3_star": {
             "bets": 39,
-            "settled": 36,
+            "settled": 37,
             "wins": 18,
-            "hit_rate_pct": 50.0,
+            "hit_rate_pct": 48.65,
             "stake_units": 38.0,
-            "settled_stake_units": 35.0,
-            "net_profit_units": -0.435,
-            "roi_settled_pct": -1.24
+            "settled_stake_units": 36.0,
+            "net_profit_units": -0.635,
+            "roi_settled_pct": -1.76
           }
         },
         "by_league": {
@@ -1699,10 +1699,10 @@
           },
           "英超": {
             "bets": 2,
-            "settled": 0,
+            "settled": 1,
             "wins": 0,
             "stake_units": 2.0,
-            "net_profit_units": 0.0
+            "net_profit_units": -0.2
           }
         },
         "daily": [
@@ -1821,10 +1821,10 @@
           {
             "date": "2026-12-20",
             "bets": 3,
-            "settled": 0,
+            "settled": 1,
             "stake_units": 3.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": 2.1
+            "net_profit_units": -0.2,
+            "cumulative_profit_units": 1.9
           }
         ]
       },
@@ -2993,10 +2993,10 @@
           "result": null,
           "profit_units": null,
           "status": "pending",
-          "reasoning": "[攔截規則: 待核實馬會實盤 / 邊際不足(外圍EV負)] Club Elo 1890 vs 1682（主+65修正差+273）。70/30泊松 λ=2.69/1.00（總3.69），1X2 73.2%/15.3%/11.5%，主淨勝2+ 52.3%（外圍-1.5約1.84隱含54.3%，暫無正EV）；2.5大71.2%。主場GA/g 0.43(n=7，過R5) / 客場2.38(n=8)。ATS 7.5W-2P-5.5L / 6W-2P-7L。傷停：白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）、費格遜（Evan Ferguson）；葉士域治缺柏拉斯奧斯（Exequiel Palacios）、費朗（Darnell Furlong）。來源：https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/ 及 https://khelnow.com/football/brighton-vs-ipswich-town-preview-premier-league-202612\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜分注或等21:15首發】HKJC即時大小球開3/3.5大1.93／細1.77（來源：https://bet.hkjc.com/ch/football/hil），讓球-1.5/-2主2.00(EV-5.72%)/客1.77(EV-5.29%)雙邊負EV。泊松總預期3.69球（λ2.69/1.00），3/3.5大EV+7.68%（3.5大2.17 EV+9.29%）；葉士域治作客場均失2.38球，白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）及費格遜（Evan Ferguson），建議3星1.0注並於21:15 HKT覆核官方11人首發。",
-          "reasoning_display": "[攔截規則: 待核實實盤 / 邊際不足(外圍期望值負)] 球會評分 1890 vs 1682（主+65修正差+273）。根據預測模型根據預測模型 預期入球總數=2.69/1.00（總3.69）， 73.2%/15.3%/11.5%，主淨勝2+ 52.3%（外圍-1.5約1.84隱含54.3%，暫無正期望值）；2.5大71.2%。主場GA/g 0.43(n=7，過R5) / 客場2.38(n=8)。讓球往績 7.5W-2P-5.5L / 6W-2P-7L。傷停：白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）、費格遜（Evan Ferguson）；葉士域治缺柏拉斯奧斯（Exequiel Palacios）、費朗（Darnell Furlong）。來源：https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/ 及 https://khelnow.com/football/brighton-vs-ipswich-town-preview-premier-league-202612 【實盤確認升級 | 2026-12-20 18:39 HKT｜分注或等21:15首發】HKJC即時大小球開3/3.5大1.93／細1.77（來源：https://bet.hkjc.com/ch/football/hil），讓球-1.5/-2主2.00(期望值-5.72%)/客1.77(期望值-5.29%)雙邊負期望值。根據預測模型總預期3.69球（預期入球總數2.69/1.00），3/3.5大期望值+7.68%（3.5大2.17 期望值+9.29%）；葉士域治作客場均失2.38球，白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）及費格遜（Evan Ferguson），建議3星1.0注並於21:15 HKT覆核官方11人首發。",
+          "reasoning": "[攔截規則: 待核實馬會實盤 / 邊際不足(外圍EV負)] Club Elo 1890 vs 1682（主+65修正差+273）。70/30泊松 λ=2.69/1.00（總3.69），1X2 73.2%/15.3%/11.5%，主淨勝2+ 52.3%（外圍-1.5約1.84隱含54.3%，暫無正EV）；2.5大71.2%。主場GA/g 0.43(n=7，過R5) / 客場2.38(n=8)。ATS 7.5W-2P-5.5L / 6W-2P-7L。傷停：白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）、費格遜（Evan Ferguson）；葉士域治缺柏拉斯奧斯（Exequiel Palacios）、費朗（Darnell Furlong）。來源：https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/ 及 https://khelnow.com/football/brighton-vs-ipswich-town-preview-premier-league-202612\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜分注或等21:15首發】HKJC即時大小球開3/3.5大1.93／細1.77（來源：https://bet.hkjc.com/ch/football/hil），讓球-1.5/-2主2.00(EV-5.72%)/客1.77(EV-5.29%)雙邊負EV。泊松總預期3.69球（λ2.69/1.00），3/3.5大EV+7.68%（3.5大2.17 EV+9.29%）；葉士域治作客場均失2.38球，白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）及費格遜（Evan Ferguson），建議3星1.0注並於21:15 HKT覆核官方11人首發。\n\n💲💲💲【臨場首發覆核 | 2026-12-20 20:46 HKT｜維持持有（待官方 11 人最終確認）】距開賽約 74 分鐘，完整官方 Starting XI 尚未被搜尋索引（英超通常於開賽前 60 分鐘發布），惟最新賽前情報確認兩項利好大球變化：葉士域治陣營本週爆發疾病潮，多名球員缺操（來源：https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261220-brighton-vs-ipswich-lineups-prediction-betting-picks-odds），同時右翼衛達尼爾·費朗（Darnell Furlong）及中場艾斯古爾·柏拉斯奧斯（Exequiel Palacios）續缺；白禮頓預計（4-2-3-1）華布魯根（Bart Verbruggen）；卡迪奧盧（Ferdi Kadıoğlu）、柏斯卡·史杜積克（Pascal Struijk）、盧卡·胡斯高域（Luka Vušković）、保斯卡利（Olivier Boscagli）；卓馬·安德烈斯（Chema Andrés）、柏斯卡·哥斯（Pascal Groß）；迪亞高·高美斯（Diego Gómez）、積克·軒舒爾活（Jack Hinshelwood）、馬克森·迪古柏（Maxim De Cuyper）；查拉藍保斯·哥斯度拉斯（Charalampos Kostoulas）（李維士·鄧克 Lewis Dunk、三笘薰 Kaoru Mitoma、伊雲·費格遜 Evan Ferguson 續傷缺）。馬會 3.5 大維持 2.17（https://bet.hkjc.com/ch/football/hil），無逆向警號，維持持有 3/3.5 大 1.0 注。",
+          "reasoning_display": "[攔截規則: 待核實實盤 / 邊際不足(外圍期望值負)] 球會評分 1890 vs 1682（主+65修正差+273）。根據預測模型根據預測模型 預期入球總數=2.69/1.00（總3.69）， 73.2%/15.3%/11.5%，主淨勝2+ 52.3%（外圍-1.5約1.84隱含54.3%，暫無正期望值）；2.5大71.2%。主場GA/g 0.43(n=7，過R5) / 客場2.38(n=8)。讓球往績 7.5W-2P-5.5L / 6W-2P-7L。傷停：白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）、費格遜（Evan Ferguson）；葉士域治缺柏拉斯奧斯（Exequiel Palacios）、費朗（Darnell Furlong）。來源：https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/ 及 https://khelnow.com/football/brighton-vs-ipswich-town-preview-premier-league-202612 【實盤確認升級 | 2026-12-20 18:39 HKT｜分注或等21:15首發】HKJC即時大小球開3/3.5大1.93／細1.77（來源：https://bet.hkjc.com/ch/football/hil），讓球-1.5/-2主2.00(期望值-5.72%)/客1.77(期望值-5.29%)雙邊負期望值。根據預測模型總預期3.69球（預期入球總數2.69/1.00），3/3.5大期望值+7.68%（3.5大2.17 期望值+9.29%）；葉士域治作客場均失2.38球，白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）及費格遜（Evan Ferguson），建議3星1.0注並於21:15 HKT覆核官方11人首發。 💲💲💲【臨場首發覆核 | 2026-12-20 20:46 HKT｜維持持有（待官方 11 人最終確認）】距開賽約 74 分鐘，完整官方 Starting XI 尚未被搜尋索引（英超通常於開賽前 60 分鐘發布），惟最新賽前情報確認兩項利好大球變化：葉士域治陣營本週爆發疾病潮，多名球員缺操（來源：https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261220-brighton-vs-ipswich-lineups-prediction-betting-picks-odds），同時右翼衛達尼爾·費朗（Darnell Furlong）及中場艾斯古爾·柏拉斯奧斯（Exequiel Palacios）續缺；白禮頓預計（4-2-3-1）華布魯根（Bart Verbruggen）；卡迪奧盧（Ferdi Kadıoğlu）、柏斯卡·史杜積克（Pascal Struijk）、盧卡·胡斯高域（Luka Vušković）、保斯卡利（Olivier Boscagli）；卓馬·安德烈斯（Chema Andrés）、柏斯卡·哥斯（Pascal Groß）；迪亞高·高美斯（Diego Gómez）、積克·軒舒爾活（Jack Hinshelwood）、馬克森·迪古柏（Maxim De Cuyper）；查拉藍保斯·哥斯度拉斯（Charalampos Kostoulas）（李維士·鄧克 Lewis Dunk、三笘薰 Kaoru Mitoma、伊雲·費格遜 Evan Ferguson 續傷缺）。 3.5 大維持 2.17（https://bet.hkjc.com/ch/football/hil），無逆向警號，維持持有 3/3.5 大 1.0 注。",
           "settlement_note": null,
-          "updated_at": "2026-12-20 18:39 HKT",
+          "updated_at": "2026-12-20 20:46 HKT",
           "model": "Gemini"
         },
         {
@@ -3020,13 +3020,13 @@
           "confidence_stars": 3,
           "stake_units": 1.0,
           "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
-          "reasoning": "[攔截規則: 待核實馬會實盤 / R2平手平半] Club Elo 1799 vs 1813（主+65修正差+51）。70/30泊松 λ=1.09/1.13（總2.22），1X2 34.6%/28.9%/36.5%；2.5細61.7%（2.5大38.3%）。主場GA/g 0.86(n=7) / 客場1.62(n=8)。ATS 4.5W-3.5P-7L / 7W-2P-6L。待馬會實盤同步後覆核。\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜初盤3星封頂】HKJC即時大小球開2.5細1.79／大1.91（來源：https://bet.hkjc.com/ch/football/hil），讓球0/-0.5受R2攔截。泊松總預期2.22球（λ1.09/1.13），2.5細機率61.74%、EV+10.51%。通過R6/R8檢核：森林主場場均失0.86球且基斯·活特（Chris Wood）腿筋傷缺，愛華頓近5場3場xG<1.0、近3次對森林全贏且零失球（來源：https://www.whoscored.com/matches/1983715/preview/england-premier-league-2026-2027-nottingham-forest-everton）。依R4細盤封頂3星1.0注，若臨場大盤急跌穿1.68則棄追或Cash Out。",
-          "reasoning_display": "[攔截規則: 待核實實盤 / R2平手平半] 球會評分 1799 vs 1813（主+65修正差+51）。根據預測模型根據預測模型 預期入球總數=1.09/1.13（總2.22）， 34.6%/28.9%/36.5%；2.5細61.7%（2.5大38.3%）。主場GA/g 0.86(n=7) / 客場1.62(n=8)。讓球往績 4.5W-3.5P-7L / 7W-2P-6L。待實盤同步後覆核。 【實盤確認升級 | 2026-12-20 18:39 HKT｜初盤3星封頂】HKJC即時大小球開2.5細1.79／大1.91（來源：https://bet.hkjc.com/ch/football/hil），讓球0/-0.5受R2攔截。根據預測模型總預期2.22球（預期入球總數1.09/1.13），2.5細機率61.74%、期望值+10.51%。通過R6/R8檢核：森林主場場均失0.86球且基斯·活特（Chris Wood）腿筋傷缺，愛華頓近5場3場預期入球<1.0、近3次對森林全贏且零失球（來源：https://www.whoscored.com/matches/1983715/preview/england-premier-league-2026-2027-nottingham-forest-everton）。依R4細盤封頂3星1.0注，若臨場大盤急跌穿1.68則棄追或Cash Out。",
-          "settlement_note": null,
-          "updated_at": "2026-12-20 18:39 HKT",
+          "result": "投降",
+          "profit_units": -0.2,
+          "status": "settled",
+          "reasoning": "[攔截規則: 待核實馬會實盤 / R2平手平半] Club Elo 1799 vs 1813（主+65修正差+51）。70/30泊松 λ=1.09/1.13（總2.22），1X2 34.6%/28.9%/36.5%；2.5細61.7%（2.5大38.3%）。主場GA/g 0.86(n=7) / 客場1.62(n=8)。ATS 4.5W-3.5P-7L / 7W-2P-6L。待馬會實盤同步後覆核。\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜初盤3星封頂】HKJC即時大小球開2.5細1.79／大1.91（來源：https://bet.hkjc.com/ch/football/hil），讓球0/-0.5受R2攔截。泊松總預期2.22球（λ1.09/1.13），2.5細機率61.74%、EV+10.51%。通過R6/R8檢核：森林主場場均失0.86球且基斯·活特（Chris Wood）腿筋傷缺，愛華頓近5場3場xG<1.0、近3次對森林全贏且零失球（來源：https://www.whoscored.com/matches/1983715/preview/england-premier-league-2026-2027-nottingham-forest-everton）。依R4細盤封頂3星1.0注，若臨場大盤急跌穿1.68則棄追或Cash Out。\n\n⚠️⚠️⚠️【臨場首發覆核 | 2026-12-20 20:46 HKT｜投降 Cash Out（-0.2 單位）】經核實 Google Sports Data 數據及最新賽前名單（來源：https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261220-nottingham-forest-vs-everton-lineups-prediction-betting-picks-odds），諾定咸森林今季踢足全季 15 場 1,350 分鐘的絕對防線核心牟利羅（Murillo）因累積 5 面黃牌（含上輪對新特蘭領黃）確認停賽，中場尼古拉斯·杜明基斯（Nicolás Domínguez）續傷缺，三中堅防線被逼改派渣爾·古尼亞（Jair Cunha）頂替；愛華頓則迎回中堅謝列·布蘭夫韋特（Jarrad Branthwaite），並有積克·基亞利殊（Jack Grealish）及泰亞奴·巴利（Thierno Barry）攻堅。雖然基斯·活特（Chris Wood）缺陣仍利好細盤，惟森林失去全勤後防核心導致防守穩定度明顯下降，不符合 v2.3.15 細盤從嚴原則。決定：按規則提早投降 Cash Out（扣減初盤 1.0 注之 20%，淨盈虧記 -0.2 單位）。",
+          "reasoning_display": "[攔截規則: 待核實實盤 / R2平手平半] 球會評分 1799 vs 1813（主+65修正差+51）。根據預測模型根據預測模型 預期入球總數=1.09/1.13（總2.22）， 34.6%/28.9%/36.5%；2.5細61.7%（2.5大38.3%）。主場GA/g 0.86(n=7) / 客場1.62(n=8)。讓球往績 4.5W-3.5P-7L / 7W-2P-6L。待實盤同步後覆核。 【實盤確認升級 | 2026-12-20 18:39 HKT｜初盤3星封頂】HKJC即時大小球開2.5細1.79／大1.91（來源：https://bet.hkjc.com/ch/football/hil），讓球0/-0.5受R2攔截。根據預測模型總預期2.22球（預期入球總數1.09/1.13），2.5細機率61.74%、期望值+10.51%。通過R6/R8檢核：森林主場場均失0.86球且基斯·活特（Chris Wood）腿筋傷缺，愛華頓近5場3場預期入球<1.0、近3次對森林全贏且零失球（來源：https://www.whoscored.com/matches/1983715/preview/england-premier-league-2026-2027-nottingham-forest-everton）。依R4細盤封頂3星1.0注，若臨場大盤急跌穿1.68則棄追或Cash Out。 ⚠️⚠️⚠️【臨場首發覆核 | 2026-12-20 20:46 HKT｜投降 Cash Out（-0.2 單位）】經核實 Google Sports Data 數據及最新賽前名單（來源：https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261220-nottingham-forest-vs-everton-lineups-prediction-betting-picks-odds），諾定咸森林今季踢足全季 15 場 1,350 分鐘的絕對防線核心牟利羅（Murillo）因累積 5 面黃牌（含上輪對新特蘭領黃）確認停賽，中場尼古拉斯·杜明基斯（Nicolás Domínguez）續傷缺，三中堅防線被逼改派渣爾·古尼亞（Jair Cunha）頂替；愛華頓則迎回中堅謝列·布蘭夫韋特（Jarrad Branthwaite），並有積克·基亞利殊（Jack Grealish）及泰亞奴·巴利（Thierno Barry）攻堅。雖然基斯·活特（Chris Wood）缺陣仍利好細盤，惟森林失去全勤後防核心導致防守穩定度明顯下降，不符合 v2.3.15 細盤從嚴原則。決定：按規則提早投降 Cash Out（扣減初盤 1.0 注之 20%，淨盈虧記 -0.2 單位）。",
+          "settlement_note": "【臨場投降 Cash Out】森林絕對防線核心牟利羅（Murillo）累積 5 黃確認停賽，防線改由渣爾·古尼亞（Jair Cunha）頂替，不符合 v2.3.15 細盤從嚴標準，按規則於賽前扣減初盤 1.0 注之 20% 投降避險（-0.20 單位）。",
+          "updated_at": "2026-12-20 20:46 HKT",
           "model": "Gemini"
         },
         {
@@ -3053,10 +3053,10 @@
           "result": null,
           "profit_units": null,
           "status": "pending",
-          "reasoning": "[攔截規則: 待核實馬會實盤 / 預計大盤賠率偏低] Club Elo 1809 vs 1798（主+65修正差+76）。70/30泊松 λ=2.51/1.74（總4.25），1X2 54.6%/18.9%/26.5%；2.5大79.6%（預期開至3.5球深盤）。主場GA/g 1.14(n=7) / 客場2.14(n=7)。ATS 7.5W-3.5P-2L / 4W-0.5P-8.5L。待馬會實盤同步後覆核。\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜等21:45官方首發確認】HKJC即時大小球開3.5大2.19／細1.60（來源：https://bet.hkjc.com/ch/football/hil）。泊松總預期4.25球（λ2.51/1.74），3.5大理論EV+34.42%（觸R3極端EV煞車制，嚴禁升4星，封頂3星1.0注）。基本面支撐：弗賴堡近5場全開BTTS且連6場無零封，史特加連6場無零封失12球且缺守將傑夫·查博特（Jeff Chabot）與拉蒙·軒歷斯（Ramon Hendriks）（來源：https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0）；弗賴堡週四踢畢歐協聯且馬坦諾維奇（Igor Matanović）腳傷存疑，務必於21:45 HKT覆核官方首發再落注。",
-          "reasoning_display": "[攔截規則: 待核實實盤 / 預計大盤賠率偏低] 球會評分 1809 vs 1798（主+65修正差+76）。根據預測模型根據預測模型 預期入球總數=2.51/1.74（總4.25）， 54.6%/18.9%/26.5%；2.5大79.6%（預期開至3.5球深盤）。主場GA/g 1.14(n=7) / 客場2.14(n=7)。讓球往績 7.5W-3.5P-2L / 4W-0.5P-8.5L。待實盤同步後覆核。 【實盤確認升級 | 2026-12-20 18:39 HKT｜等21:45官方首發確認】HKJC即時大小球開3.5大2.19／細1.60（來源：https://bet.hkjc.com/ch/football/hil）。根據預測模型總預期4.25球（預期入球總數2.51/1.74），3.5大理論期望值+34.42%（觸R3極端期望值煞車制，嚴禁升4星，封頂3星1.0注）。基本面支撐：弗賴堡近5場全開BTTS且連6場無零封，史特加連6場無零封失12球且缺守將傑夫·查博特（Jeff Chabot）與拉蒙·軒歷斯（Ramon Hendriks）（來源：https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0）；弗賴堡週四踢畢歐協聯且馬坦諾維奇（Igor Matanović）腳傷存疑，務必於21:45 HKT覆核官方首發再落注。",
+          "reasoning": "[攔截規則: 待核實馬會實盤 / 預計大盤賠率偏低] Club Elo 1809 vs 1798（主+65修正差+76）。70/30泊松 λ=2.51/1.74（總4.25），1X2 54.6%/18.9%/26.5%；2.5大79.6%（預期開至3.5球深盤）。主場GA/g 1.14(n=7) / 客場2.14(n=7)。ATS 7.5W-3.5P-2L / 4W-0.5P-8.5L。待馬會實盤同步後覆核。\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜等21:45官方首發確認】HKJC即時大小球開3.5大2.19／細1.60（來源：https://bet.hkjc.com/ch/football/hil）。泊松總預期4.25球（λ2.51/1.74），3.5大理論EV+34.42%（觸R3極端EV煞車制，嚴禁升4星，封頂3星1.0注）。基本面支撐：弗賴堡近5場全開BTTS且連6場無零封，史特加連6場無零封失12球且缺守將傑夫·查博特（Jeff Chabot）與拉蒙·軒歷斯（Ramon Hendriks）（來源：https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0）；弗賴堡週四踢畢歐協聯且馬坦諾維奇（Igor Matanović）腳傷存疑，務必於21:45 HKT覆核官方首發再落注。\n\n💲💲💲【臨場首發覆核 | 2026-12-20 22:06 HKT｜維持持有（1.0 注）】已核實 WhoScored 官方 Starting XI（來源：https://www.whoscored.com/news/oxFdxY9nI0-9u38cB62Q7w/show/cng112-20261220-freiburg-vs-vfb-stuttgart-confirmed-lineup-1797773320）：\n弗賴堡（4-2-3-1）：米歐·巴克豪斯（Mio Backhaus）；盧卡斯·屈布勒（Lukas Kübler）、菲利普·杜奧（Philipp Treu）、菲利普·連赫特（Philipp Lienhart）、馬堤亞斯·金特（Matthias Ginter）；揚尼克·恩格哈特（Yannik Engelhardt）、馬克西米利安·艾格斯坦（Maximilian Eggestein）；揚-尼克拉斯·貝斯特（Jan-Niklas Beste）、鈴木唯人（Yuito Suzuki）、文森佐·格里弗（Vincenzo Grifo）；盧卡斯·賀拿（Lucas Höler）。馬坦諾維奇（Igor Matanović）列後備待命。\n史特加（4-2-3-1）：丹尼斯·塞門（Dennis Seimen）；羅倫斯·阿西尼翁（Lorenz Assignon）、芬恩·耶爾奇（Finn Jeltsch）、盧卡·查基斯（Luca Jaquez）、麥斯美利安·米圖斯達特（Maximilian Mittelstädt）；阿塔坎·卡拉佐爾（Atakan Karazor）、安傑洛·史迪拿（Angelo Stiller）；泰亞高·湯馬斯（Tiago Tomás）、比拉爾·艾簡路斯（Bilal El Khannouss）、基斯·富歷治（Chris Führich）；艾美甸·迪米洛域（Ermedin Demirović）。後備席留有安達夫（Deniz Undav）與利維寧（Jamie Leweling）。\n綜合評估：史特加兩大主力中堅查博特（Jeff Chabot）與軒歷斯（Ramon Hendriks）缺陣，薩加杜（Dan-Axel Zagadou）亦列後備，防線改由年輕組合耶爾奇（Finn Jeltsch）＋查基斯（Luca Jaquez）鎮守；同時對弗賴堡近 4 次交鋒場場入球的迪米洛域（Ermedin Demirović）正選領銜，弗賴堡則格里弗（Vincenzo Grifo）、鈴木唯人（Yuito Suzuki）及貝斯特（Jan-Niklas Beste）悉數正選且後備留有馬坦諾維奇（Igor Matanović）。攻強守弱對位明顯，維持持有 3.5 大（1.0 注）。",
+          "reasoning_display": "[攔截規則: 待核實實盤 / 預計大盤賠率偏低] 球會評分 1809 vs 1798（主+65修正差+76）。根據預測模型根據預測模型 預期入球總數=2.51/1.74（總4.25）， 54.6%/18.9%/26.5%；2.5大79.6%（預期開至3.5球深盤）。主場GA/g 1.14(n=7) / 客場2.14(n=7)。讓球往績 7.5W-3.5P-2L / 4W-0.5P-8.5L。待實盤同步後覆核。 【實盤確認升級 | 2026-12-20 18:39 HKT｜等21:45官方首發確認】HKJC即時大小球開3.5大2.19／細1.60（來源：https://bet.hkjc.com/ch/football/hil）。根據預測模型總預期4.25球（預期入球總數2.51/1.74），3.5大理論期望值+34.42%（觸R3極端期望值煞車制，嚴禁升4星，封頂3星1.0注）。基本面支撐：弗賴堡近5場全開BTTS且連6場無零封，史特加連6場無零封失12球且缺守將傑夫·查博特（Jeff Chabot）與拉蒙·軒歷斯（Ramon Hendriks）（來源：https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0）；弗賴堡週四踢畢歐協聯且馬坦諾維奇（Igor Matanović）腳傷存疑，務必於21:45 HKT覆核官方首發再落注。 💲💲💲【臨場首發覆核 | 2026-12-20 22:06 HKT｜維持持有（1.0 注）】已核實 WhoScored 官方 Starting XI（來源：https://www.whoscored.com/news/oxFdxY9nI0-9u38cB62Q7w/show/cng112-20261220-freiburg-vs-vfb-stuttgart-confirmed-lineup-1797773320）：\n弗賴堡（4-2-3-1）：米歐·巴克豪斯（Mio Backhaus）；盧卡斯·屈布勒（Lukas Kübler）、菲利普·杜奧（Philipp Treu）、菲利普·連赫特（Philipp Lienhart）、馬堤亞斯·金特（Matthias Ginter）；揚尼克·恩格哈特（Yannik Engelhardt）、馬克西米利安·艾格斯坦（Maximilian Eggestein）；揚-尼克拉斯·貝斯特（Jan-Niklas Beste）、鈴木唯人（Yuito Suzuki）、文森佐·格里弗（Vincenzo Grifo）；盧卡斯·賀拿（Lucas Höler）。馬坦諾維奇（Igor Matanović）列後備待命。\n史特加（4-2-3-1）：丹尼斯·塞門（Dennis Seimen）；羅倫斯·阿西尼翁（Lorenz Assignon）、芬恩·耶爾奇（Finn Jeltsch）、盧卡·查基斯（Luca Jaquez）、麥斯美利安·米圖斯達特（Maximilian Mittelstädt）；阿塔坎·卡拉佐爾（Atakan Karazor）、安傑洛·史迪拿（Angelo Stiller）；泰亞高·湯馬斯（Tiago Tomás）、比拉爾·艾簡路斯（Bilal El Khannouss）、基斯·富歷治（Chris Führich）；艾美甸·迪米洛域（Ermedin Demirović）。後備席留有安達夫（Deniz Undav）與利維寧（Jamie Leweling）。\n綜合評估：史特加兩大主力中堅查博特（Jeff Chabot）與軒歷斯（Ramon Hendriks）缺陣，薩加杜（Dan-Axel Zagadou）亦列後備，防線改由年輕組合耶爾奇（Finn Jeltsch）＋查基斯（Luca Jaquez）鎮守；同時對弗賴堡近 4 次交鋒場場入球的迪米洛域（Ermedin Demirović）正選領銜，弗賴堡則格里弗（Vincenzo Grifo）、鈴木唯人（Yuito Suzuki）及貝斯特（Jan-Niklas Beste）悉數正選且後備留有馬坦諾維奇（Igor Matanović）。攻強守弱對位明顯，維持持有 3.5 大（1.0 注）。",
           "settlement_note": null,
-          "updated_at": "2026-12-20 18:39 HKT",
+          "updated_at": "2026-12-20 22:06 HKT",
           "model": "Gemini"
         }
       ]
@@ -3064,18 +3064,18 @@
   ],
   "stats": {
     "total_bets": 85,
-    "settled": 82,
-    "pending": 3,
+    "settled": 83,
+    "pending": 2,
     "wins": 40,
     "pushes": 2,
     "losses": 38,
-    "hit_rate_pct": 48.78,
+    "hit_rate_pct": 48.19,
     "total_stake_units": 91.0,
-    "settled_stake_units": 88.0,
-    "pending_stake_units": 3.0,
-    "net_profit_units": 2.0475,
-    "roi_all_pct": 2.25,
-    "roi_settled_pct": 2.33,
+    "settled_stake_units": 89.0,
+    "pending_stake_units": 2.0,
+    "net_profit_units": 1.8475,
+    "roi_all_pct": 2.03,
+    "roi_settled_pct": 2.08,
     "by_confidence": {
       "4_star": {
         "bets": 14,
@@ -3089,13 +3089,13 @@
       },
       "3_star": {
         "bets": 71,
-        "settled": 68,
+        "settled": 69,
         "wins": 31,
-        "hit_rate_pct": 45.59,
+        "hit_rate_pct": 44.93,
         "stake_units": 70.0,
-        "settled_stake_units": 67.0,
-        "net_profit_units": -4.275,
-        "roi_settled_pct": -6.38
+        "settled_stake_units": 68.0,
+        "net_profit_units": -4.475,
+        "roi_settled_pct": -6.58
       }
     },
     "by_league": {
@@ -3255,10 +3255,10 @@
       },
       "英超": {
         "bets": 2,
-        "settled": 0,
+        "settled": 1,
         "wins": 0,
         "stake_units": 2.0,
-        "net_profit_units": 0.0
+        "net_profit_units": -0.2
       }
     },
     "daily": [
@@ -3473,10 +3473,10 @@
       {
         "date": "2026-12-20",
         "bets": 3,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 3.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 2.0475
+        "net_profit_units": -0.2,
+        "cumulative_profit_units": 1.8475
       }
     ]
   },
@@ -5965,10 +5965,10 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "[攔截規則: 待核實馬會實盤 / 邊際不足(外圍EV負)] Club Elo 1890 vs 1682（主+65修正差+273）。70/30泊松 λ=2.69/1.00（總3.69），1X2 73.2%/15.3%/11.5%，主淨勝2+ 52.3%（外圍-1.5約1.84隱含54.3%，暫無正EV）；2.5大71.2%。主場GA/g 0.43(n=7，過R5) / 客場2.38(n=8)。ATS 7.5W-2P-5.5L / 6W-2P-7L。傷停：白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）、費格遜（Evan Ferguson）；葉士域治缺柏拉斯奧斯（Exequiel Palacios）、費朗（Darnell Furlong）。來源：https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/ 及 https://khelnow.com/football/brighton-vs-ipswich-town-preview-premier-league-202612\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜分注或等21:15首發】HKJC即時大小球開3/3.5大1.93／細1.77（來源：https://bet.hkjc.com/ch/football/hil），讓球-1.5/-2主2.00(EV-5.72%)/客1.77(EV-5.29%)雙邊負EV。泊松總預期3.69球（λ2.69/1.00），3/3.5大EV+7.68%（3.5大2.17 EV+9.29%）；葉士域治作客場均失2.38球，白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）及費格遜（Evan Ferguson），建議3星1.0注並於21:15 HKT覆核官方11人首發。",
-      "reasoning_display": "[攔截規則: 待核實實盤 / 邊際不足(外圍期望值負)] 球會評分 1890 vs 1682（主+65修正差+273）。根據預測模型根據預測模型 預期入球總數=2.69/1.00（總3.69）， 73.2%/15.3%/11.5%，主淨勝2+ 52.3%（外圍-1.5約1.84隱含54.3%，暫無正期望值）；2.5大71.2%。主場GA/g 0.43(n=7，過R5) / 客場2.38(n=8)。讓球往績 7.5W-2P-5.5L / 6W-2P-7L。傷停：白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）、費格遜（Evan Ferguson）；葉士域治缺柏拉斯奧斯（Exequiel Palacios）、費朗（Darnell Furlong）。來源：https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/ 及 https://khelnow.com/football/brighton-vs-ipswich-town-preview-premier-league-202612 【實盤確認升級 | 2026-12-20 18:39 HKT｜分注或等21:15首發】HKJC即時大小球開3/3.5大1.93／細1.77（來源：https://bet.hkjc.com/ch/football/hil），讓球-1.5/-2主2.00(期望值-5.72%)/客1.77(期望值-5.29%)雙邊負期望值。根據預測模型總預期3.69球（預期入球總數2.69/1.00），3/3.5大期望值+7.68%（3.5大2.17 期望值+9.29%）；葉士域治作客場均失2.38球，白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）及費格遜（Evan Ferguson），建議3星1.0注並於21:15 HKT覆核官方11人首發。",
+      "reasoning": "[攔截規則: 待核實馬會實盤 / 邊際不足(外圍EV負)] Club Elo 1890 vs 1682（主+65修正差+273）。70/30泊松 λ=2.69/1.00（總3.69），1X2 73.2%/15.3%/11.5%，主淨勝2+ 52.3%（外圍-1.5約1.84隱含54.3%，暫無正EV）；2.5大71.2%。主場GA/g 0.43(n=7，過R5) / 客場2.38(n=8)。ATS 7.5W-2P-5.5L / 6W-2P-7L。傷停：白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）、費格遜（Evan Ferguson）；葉士域治缺柏拉斯奧斯（Exequiel Palacios）、費朗（Darnell Furlong）。來源：https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/ 及 https://khelnow.com/football/brighton-vs-ipswich-town-preview-premier-league-202612\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜分注或等21:15首發】HKJC即時大小球開3/3.5大1.93／細1.77（來源：https://bet.hkjc.com/ch/football/hil），讓球-1.5/-2主2.00(EV-5.72%)/客1.77(EV-5.29%)雙邊負EV。泊松總預期3.69球（λ2.69/1.00），3/3.5大EV+7.68%（3.5大2.17 EV+9.29%）；葉士域治作客場均失2.38球，白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）及費格遜（Evan Ferguson），建議3星1.0注並於21:15 HKT覆核官方11人首發。\n\n💲💲💲【臨場首發覆核 | 2026-12-20 20:46 HKT｜維持持有（待官方 11 人最終確認）】距開賽約 74 分鐘，完整官方 Starting XI 尚未被搜尋索引（英超通常於開賽前 60 分鐘發布），惟最新賽前情報確認兩項利好大球變化：葉士域治陣營本週爆發疾病潮，多名球員缺操（來源：https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261220-brighton-vs-ipswich-lineups-prediction-betting-picks-odds），同時右翼衛達尼爾·費朗（Darnell Furlong）及中場艾斯古爾·柏拉斯奧斯（Exequiel Palacios）續缺；白禮頓預計（4-2-3-1）華布魯根（Bart Verbruggen）；卡迪奧盧（Ferdi Kadıoğlu）、柏斯卡·史杜積克（Pascal Struijk）、盧卡·胡斯高域（Luka Vušković）、保斯卡利（Olivier Boscagli）；卓馬·安德烈斯（Chema Andrés）、柏斯卡·哥斯（Pascal Groß）；迪亞高·高美斯（Diego Gómez）、積克·軒舒爾活（Jack Hinshelwood）、馬克森·迪古柏（Maxim De Cuyper）；查拉藍保斯·哥斯度拉斯（Charalampos Kostoulas）（李維士·鄧克 Lewis Dunk、三笘薰 Kaoru Mitoma、伊雲·費格遜 Evan Ferguson 續傷缺）。馬會 3.5 大維持 2.17（https://bet.hkjc.com/ch/football/hil），無逆向警號，維持持有 3/3.5 大 1.0 注。",
+      "reasoning_display": "[攔截規則: 待核實實盤 / 邊際不足(外圍期望值負)] 球會評分 1890 vs 1682（主+65修正差+273）。根據預測模型根據預測模型 預期入球總數=2.69/1.00（總3.69）， 73.2%/15.3%/11.5%，主淨勝2+ 52.3%（外圍-1.5約1.84隱含54.3%，暫無正期望值）；2.5大71.2%。主場GA/g 0.43(n=7，過R5) / 客場2.38(n=8)。讓球往績 7.5W-2P-5.5L / 6W-2P-7L。傷停：白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）、費格遜（Evan Ferguson）；葉士域治缺柏拉斯奧斯（Exequiel Palacios）、費朗（Darnell Furlong）。來源：https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/ 及 https://khelnow.com/football/brighton-vs-ipswich-town-preview-premier-league-202612 【實盤確認升級 | 2026-12-20 18:39 HKT｜分注或等21:15首發】HKJC即時大小球開3/3.5大1.93／細1.77（來源：https://bet.hkjc.com/ch/football/hil），讓球-1.5/-2主2.00(期望值-5.72%)/客1.77(期望值-5.29%)雙邊負期望值。根據預測模型總預期3.69球（預期入球總數2.69/1.00），3/3.5大期望值+7.68%（3.5大2.17 期望值+9.29%）；葉士域治作客場均失2.38球，白禮頓缺鄧克（Lewis Dunk）、三笘薰（Kaoru Mitoma）及費格遜（Evan Ferguson），建議3星1.0注並於21:15 HKT覆核官方11人首發。 💲💲💲【臨場首發覆核 | 2026-12-20 20:46 HKT｜維持持有（待官方 11 人最終確認）】距開賽約 74 分鐘，完整官方 Starting XI 尚未被搜尋索引（英超通常於開賽前 60 分鐘發布），惟最新賽前情報確認兩項利好大球變化：葉士域治陣營本週爆發疾病潮，多名球員缺操（來源：https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261220-brighton-vs-ipswich-lineups-prediction-betting-picks-odds），同時右翼衛達尼爾·費朗（Darnell Furlong）及中場艾斯古爾·柏拉斯奧斯（Exequiel Palacios）續缺；白禮頓預計（4-2-3-1）華布魯根（Bart Verbruggen）；卡迪奧盧（Ferdi Kadıoğlu）、柏斯卡·史杜積克（Pascal Struijk）、盧卡·胡斯高域（Luka Vušković）、保斯卡利（Olivier Boscagli）；卓馬·安德烈斯（Chema Andrés）、柏斯卡·哥斯（Pascal Groß）；迪亞高·高美斯（Diego Gómez）、積克·軒舒爾活（Jack Hinshelwood）、馬克森·迪古柏（Maxim De Cuyper）；查拉藍保斯·哥斯度拉斯（Charalampos Kostoulas）（李維士·鄧克 Lewis Dunk、三笘薰 Kaoru Mitoma、伊雲·費格遜 Evan Ferguson 續傷缺）。 3.5 大維持 2.17（https://bet.hkjc.com/ch/football/hil），無逆向警號，維持持有 3/3.5 大 1.0 注。",
       "settlement_note": null,
-      "updated_at": "2026-12-20 18:39 HKT",
+      "updated_at": "2026-12-20 20:46 HKT",
       "model": "Gemini"
     },
     {
@@ -5992,13 +5992,13 @@
       "confidence_stars": 3,
       "stake_units": 1.0,
       "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
-      "reasoning": "[攔截規則: 待核實馬會實盤 / R2平手平半] Club Elo 1799 vs 1813（主+65修正差+51）。70/30泊松 λ=1.09/1.13（總2.22），1X2 34.6%/28.9%/36.5%；2.5細61.7%（2.5大38.3%）。主場GA/g 0.86(n=7) / 客場1.62(n=8)。ATS 4.5W-3.5P-7L / 7W-2P-6L。待馬會實盤同步後覆核。\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜初盤3星封頂】HKJC即時大小球開2.5細1.79／大1.91（來源：https://bet.hkjc.com/ch/football/hil），讓球0/-0.5受R2攔截。泊松總預期2.22球（λ1.09/1.13），2.5細機率61.74%、EV+10.51%。通過R6/R8檢核：森林主場場均失0.86球且基斯·活特（Chris Wood）腿筋傷缺，愛華頓近5場3場xG<1.0、近3次對森林全贏且零失球（來源：https://www.whoscored.com/matches/1983715/preview/england-premier-league-2026-2027-nottingham-forest-everton）。依R4細盤封頂3星1.0注，若臨場大盤急跌穿1.68則棄追或Cash Out。",
-      "reasoning_display": "[攔截規則: 待核實實盤 / R2平手平半] 球會評分 1799 vs 1813（主+65修正差+51）。根據預測模型根據預測模型 預期入球總數=1.09/1.13（總2.22）， 34.6%/28.9%/36.5%；2.5細61.7%（2.5大38.3%）。主場GA/g 0.86(n=7) / 客場1.62(n=8)。讓球往績 4.5W-3.5P-7L / 7W-2P-6L。待實盤同步後覆核。 【實盤確認升級 | 2026-12-20 18:39 HKT｜初盤3星封頂】HKJC即時大小球開2.5細1.79／大1.91（來源：https://bet.hkjc.com/ch/football/hil），讓球0/-0.5受R2攔截。根據預測模型總預期2.22球（預期入球總數1.09/1.13），2.5細機率61.74%、期望值+10.51%。通過R6/R8檢核：森林主場場均失0.86球且基斯·活特（Chris Wood）腿筋傷缺，愛華頓近5場3場預期入球<1.0、近3次對森林全贏且零失球（來源：https://www.whoscored.com/matches/1983715/preview/england-premier-league-2026-2027-nottingham-forest-everton）。依R4細盤封頂3星1.0注，若臨場大盤急跌穿1.68則棄追或Cash Out。",
-      "settlement_note": null,
-      "updated_at": "2026-12-20 18:39 HKT",
+      "result": "投降",
+      "profit_units": -0.2,
+      "status": "settled",
+      "reasoning": "[攔截規則: 待核實馬會實盤 / R2平手平半] Club Elo 1799 vs 1813（主+65修正差+51）。70/30泊松 λ=1.09/1.13（總2.22），1X2 34.6%/28.9%/36.5%；2.5細61.7%（2.5大38.3%）。主場GA/g 0.86(n=7) / 客場1.62(n=8)。ATS 4.5W-3.5P-7L / 7W-2P-6L。待馬會實盤同步後覆核。\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜初盤3星封頂】HKJC即時大小球開2.5細1.79／大1.91（來源：https://bet.hkjc.com/ch/football/hil），讓球0/-0.5受R2攔截。泊松總預期2.22球（λ1.09/1.13），2.5細機率61.74%、EV+10.51%。通過R6/R8檢核：森林主場場均失0.86球且基斯·活特（Chris Wood）腿筋傷缺，愛華頓近5場3場xG<1.0、近3次對森林全贏且零失球（來源：https://www.whoscored.com/matches/1983715/preview/england-premier-league-2026-2027-nottingham-forest-everton）。依R4細盤封頂3星1.0注，若臨場大盤急跌穿1.68則棄追或Cash Out。\n\n⚠️⚠️⚠️【臨場首發覆核 | 2026-12-20 20:46 HKT｜投降 Cash Out（-0.2 單位）】經核實 Google Sports Data 數據及最新賽前名單（來源：https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261220-nottingham-forest-vs-everton-lineups-prediction-betting-picks-odds），諾定咸森林今季踢足全季 15 場 1,350 分鐘的絕對防線核心牟利羅（Murillo）因累積 5 面黃牌（含上輪對新特蘭領黃）確認停賽，中場尼古拉斯·杜明基斯（Nicolás Domínguez）續傷缺，三中堅防線被逼改派渣爾·古尼亞（Jair Cunha）頂替；愛華頓則迎回中堅謝列·布蘭夫韋特（Jarrad Branthwaite），並有積克·基亞利殊（Jack Grealish）及泰亞奴·巴利（Thierno Barry）攻堅。雖然基斯·活特（Chris Wood）缺陣仍利好細盤，惟森林失去全勤後防核心導致防守穩定度明顯下降，不符合 v2.3.15 細盤從嚴原則。決定：按規則提早投降 Cash Out（扣減初盤 1.0 注之 20%，淨盈虧記 -0.2 單位）。",
+      "reasoning_display": "[攔截規則: 待核實實盤 / R2平手平半] 球會評分 1799 vs 1813（主+65修正差+51）。根據預測模型根據預測模型 預期入球總數=1.09/1.13（總2.22）， 34.6%/28.9%/36.5%；2.5細61.7%（2.5大38.3%）。主場GA/g 0.86(n=7) / 客場1.62(n=8)。讓球往績 4.5W-3.5P-7L / 7W-2P-6L。待實盤同步後覆核。 【實盤確認升級 | 2026-12-20 18:39 HKT｜初盤3星封頂】HKJC即時大小球開2.5細1.79／大1.91（來源：https://bet.hkjc.com/ch/football/hil），讓球0/-0.5受R2攔截。根據預測模型總預期2.22球（預期入球總數1.09/1.13），2.5細機率61.74%、期望值+10.51%。通過R6/R8檢核：森林主場場均失0.86球且基斯·活特（Chris Wood）腿筋傷缺，愛華頓近5場3場預期入球<1.0、近3次對森林全贏且零失球（來源：https://www.whoscored.com/matches/1983715/preview/england-premier-league-2026-2027-nottingham-forest-everton）。依R4細盤封頂3星1.0注，若臨場大盤急跌穿1.68則棄追或Cash Out。 ⚠️⚠️⚠️【臨場首發覆核 | 2026-12-20 20:46 HKT｜投降 Cash Out（-0.2 單位）】經核實 Google Sports Data 數據及最新賽前名單（來源：https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261220-nottingham-forest-vs-everton-lineups-prediction-betting-picks-odds），諾定咸森林今季踢足全季 15 場 1,350 分鐘的絕對防線核心牟利羅（Murillo）因累積 5 面黃牌（含上輪對新特蘭領黃）確認停賽，中場尼古拉斯·杜明基斯（Nicolás Domínguez）續傷缺，三中堅防線被逼改派渣爾·古尼亞（Jair Cunha）頂替；愛華頓則迎回中堅謝列·布蘭夫韋特（Jarrad Branthwaite），並有積克·基亞利殊（Jack Grealish）及泰亞奴·巴利（Thierno Barry）攻堅。雖然基斯·活特（Chris Wood）缺陣仍利好細盤，惟森林失去全勤後防核心導致防守穩定度明顯下降，不符合 v2.3.15 細盤從嚴原則。決定：按規則提早投降 Cash Out（扣減初盤 1.0 注之 20%，淨盈虧記 -0.2 單位）。",
+      "settlement_note": "【臨場投降 Cash Out】森林絕對防線核心牟利羅（Murillo）累積 5 黃確認停賽，防線改由渣爾·古尼亞（Jair Cunha）頂替，不符合 v2.3.15 細盤從嚴標準，按規則於賽前扣減初盤 1.0 注之 20% 投降避險（-0.20 單位）。",
+      "updated_at": "2026-12-20 20:46 HKT",
       "model": "Gemini"
     },
     {
@@ -6025,10 +6025,10 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "[攔截規則: 待核實馬會實盤 / 預計大盤賠率偏低] Club Elo 1809 vs 1798（主+65修正差+76）。70/30泊松 λ=2.51/1.74（總4.25），1X2 54.6%/18.9%/26.5%；2.5大79.6%（預期開至3.5球深盤）。主場GA/g 1.14(n=7) / 客場2.14(n=7)。ATS 7.5W-3.5P-2L / 4W-0.5P-8.5L。待馬會實盤同步後覆核。\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜等21:45官方首發確認】HKJC即時大小球開3.5大2.19／細1.60（來源：https://bet.hkjc.com/ch/football/hil）。泊松總預期4.25球（λ2.51/1.74），3.5大理論EV+34.42%（觸R3極端EV煞車制，嚴禁升4星，封頂3星1.0注）。基本面支撐：弗賴堡近5場全開BTTS且連6場無零封，史特加連6場無零封失12球且缺守將傑夫·查博特（Jeff Chabot）與拉蒙·軒歷斯（Ramon Hendriks）（來源：https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0）；弗賴堡週四踢畢歐協聯且馬坦諾維奇（Igor Matanović）腳傷存疑，務必於21:45 HKT覆核官方首發再落注。",
-      "reasoning_display": "[攔截規則: 待核實實盤 / 預計大盤賠率偏低] 球會評分 1809 vs 1798（主+65修正差+76）。根據預測模型根據預測模型 預期入球總數=2.51/1.74（總4.25）， 54.6%/18.9%/26.5%；2.5大79.6%（預期開至3.5球深盤）。主場GA/g 1.14(n=7) / 客場2.14(n=7)。讓球往績 7.5W-3.5P-2L / 4W-0.5P-8.5L。待實盤同步後覆核。 【實盤確認升級 | 2026-12-20 18:39 HKT｜等21:45官方首發確認】HKJC即時大小球開3.5大2.19／細1.60（來源：https://bet.hkjc.com/ch/football/hil）。根據預測模型總預期4.25球（預期入球總數2.51/1.74），3.5大理論期望值+34.42%（觸R3極端期望值煞車制，嚴禁升4星，封頂3星1.0注）。基本面支撐：弗賴堡近5場全開BTTS且連6場無零封，史特加連6場無零封失12球且缺守將傑夫·查博特（Jeff Chabot）與拉蒙·軒歷斯（Ramon Hendriks）（來源：https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0）；弗賴堡週四踢畢歐協聯且馬坦諾維奇（Igor Matanović）腳傷存疑，務必於21:45 HKT覆核官方首發再落注。",
+      "reasoning": "[攔截規則: 待核實馬會實盤 / 預計大盤賠率偏低] Club Elo 1809 vs 1798（主+65修正差+76）。70/30泊松 λ=2.51/1.74（總4.25），1X2 54.6%/18.9%/26.5%；2.5大79.6%（預期開至3.5球深盤）。主場GA/g 1.14(n=7) / 客場2.14(n=7)。ATS 7.5W-3.5P-2L / 4W-0.5P-8.5L。待馬會實盤同步後覆核。\n\n【馬會實盤確認升級 | 2026-12-20 18:39 HKT｜等21:45官方首發確認】HKJC即時大小球開3.5大2.19／細1.60（來源：https://bet.hkjc.com/ch/football/hil）。泊松總預期4.25球（λ2.51/1.74），3.5大理論EV+34.42%（觸R3極端EV煞車制，嚴禁升4星，封頂3星1.0注）。基本面支撐：弗賴堡近5場全開BTTS且連6場無零封，史特加連6場無零封失12球且缺守將傑夫·查博特（Jeff Chabot）與拉蒙·軒歷斯（Ramon Hendriks）（來源：https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0）；弗賴堡週四踢畢歐協聯且馬坦諾維奇（Igor Matanović）腳傷存疑，務必於21:45 HKT覆核官方首發再落注。\n\n💲💲💲【臨場首發覆核 | 2026-12-20 22:06 HKT｜維持持有（1.0 注）】已核實 WhoScored 官方 Starting XI（來源：https://www.whoscored.com/news/oxFdxY9nI0-9u38cB62Q7w/show/cng112-20261220-freiburg-vs-vfb-stuttgart-confirmed-lineup-1797773320）：\n弗賴堡（4-2-3-1）：米歐·巴克豪斯（Mio Backhaus）；盧卡斯·屈布勒（Lukas Kübler）、菲利普·杜奧（Philipp Treu）、菲利普·連赫特（Philipp Lienhart）、馬堤亞斯·金特（Matthias Ginter）；揚尼克·恩格哈特（Yannik Engelhardt）、馬克西米利安·艾格斯坦（Maximilian Eggestein）；揚-尼克拉斯·貝斯特（Jan-Niklas Beste）、鈴木唯人（Yuito Suzuki）、文森佐·格里弗（Vincenzo Grifo）；盧卡斯·賀拿（Lucas Höler）。馬坦諾維奇（Igor Matanović）列後備待命。\n史特加（4-2-3-1）：丹尼斯·塞門（Dennis Seimen）；羅倫斯·阿西尼翁（Lorenz Assignon）、芬恩·耶爾奇（Finn Jeltsch）、盧卡·查基斯（Luca Jaquez）、麥斯美利安·米圖斯達特（Maximilian Mittelstädt）；阿塔坎·卡拉佐爾（Atakan Karazor）、安傑洛·史迪拿（Angelo Stiller）；泰亞高·湯馬斯（Tiago Tomás）、比拉爾·艾簡路斯（Bilal El Khannouss）、基斯·富歷治（Chris Führich）；艾美甸·迪米洛域（Ermedin Demirović）。後備席留有安達夫（Deniz Undav）與利維寧（Jamie Leweling）。\n綜合評估：史特加兩大主力中堅查博特（Jeff Chabot）與軒歷斯（Ramon Hendriks）缺陣，薩加杜（Dan-Axel Zagadou）亦列後備，防線改由年輕組合耶爾奇（Finn Jeltsch）＋查基斯（Luca Jaquez）鎮守；同時對弗賴堡近 4 次交鋒場場入球的迪米洛域（Ermedin Demirović）正選領銜，弗賴堡則格里弗（Vincenzo Grifo）、鈴木唯人（Yuito Suzuki）及貝斯特（Jan-Niklas Beste）悉數正選且後備留有馬坦諾維奇（Igor Matanović）。攻強守弱對位明顯，維持持有 3.5 大（1.0 注）。",
+      "reasoning_display": "[攔截規則: 待核實實盤 / 預計大盤賠率偏低] 球會評分 1809 vs 1798（主+65修正差+76）。根據預測模型根據預測模型 預期入球總數=2.51/1.74（總4.25）， 54.6%/18.9%/26.5%；2.5大79.6%（預期開至3.5球深盤）。主場GA/g 1.14(n=7) / 客場2.14(n=7)。讓球往績 7.5W-3.5P-2L / 4W-0.5P-8.5L。待實盤同步後覆核。 【實盤確認升級 | 2026-12-20 18:39 HKT｜等21:45官方首發確認】HKJC即時大小球開3.5大2.19／細1.60（來源：https://bet.hkjc.com/ch/football/hil）。根據預測模型總預期4.25球（預期入球總數2.51/1.74），3.5大理論期望值+34.42%（觸R3極端期望值煞車制，嚴禁升4星，封頂3星1.0注）。基本面支撐：弗賴堡近5場全開BTTS且連6場無零封，史特加連6場無零封失12球且缺守將傑夫·查博特（Jeff Chabot）與拉蒙·軒歷斯（Ramon Hendriks）（來源：https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0）；弗賴堡週四踢畢歐協聯且馬坦諾維奇（Igor Matanović）腳傷存疑，務必於21:45 HKT覆核官方首發再落注。 💲💲💲【臨場首發覆核 | 2026-12-20 22:06 HKT｜維持持有（1.0 注）】已核實 WhoScored 官方 Starting XI（來源：https://www.whoscored.com/news/oxFdxY9nI0-9u38cB62Q7w/show/cng112-20261220-freiburg-vs-vfb-stuttgart-confirmed-lineup-1797773320）：\n弗賴堡（4-2-3-1）：米歐·巴克豪斯（Mio Backhaus）；盧卡斯·屈布勒（Lukas Kübler）、菲利普·杜奧（Philipp Treu）、菲利普·連赫特（Philipp Lienhart）、馬堤亞斯·金特（Matthias Ginter）；揚尼克·恩格哈特（Yannik Engelhardt）、馬克西米利安·艾格斯坦（Maximilian Eggestein）；揚-尼克拉斯·貝斯特（Jan-Niklas Beste）、鈴木唯人（Yuito Suzuki）、文森佐·格里弗（Vincenzo Grifo）；盧卡斯·賀拿（Lucas Höler）。馬坦諾維奇（Igor Matanović）列後備待命。\n史特加（4-2-3-1）：丹尼斯·塞門（Dennis Seimen）；羅倫斯·阿西尼翁（Lorenz Assignon）、芬恩·耶爾奇（Finn Jeltsch）、盧卡·查基斯（Luca Jaquez）、麥斯美利安·米圖斯達特（Maximilian Mittelstädt）；阿塔坎·卡拉佐爾（Atakan Karazor）、安傑洛·史迪拿（Angelo Stiller）；泰亞高·湯馬斯（Tiago Tomás）、比拉爾·艾簡路斯（Bilal El Khannouss）、基斯·富歷治（Chris Führich）；艾美甸·迪米洛域（Ermedin Demirović）。後備席留有安達夫（Deniz Undav）與利維寧（Jamie Leweling）。\n綜合評估：史特加兩大主力中堅查博特（Jeff Chabot）與軒歷斯（Ramon Hendriks）缺陣，薩加杜（Dan-Axel Zagadou）亦列後備，防線改由年輕組合耶爾奇（Finn Jeltsch）＋查基斯（Luca Jaquez）鎮守；同時對弗賴堡近 4 次交鋒場場入球的迪米洛域（Ermedin Demirović）正選領銜，弗賴堡則格里弗（Vincenzo Grifo）、鈴木唯人（Yuito Suzuki）及貝斯特（Jan-Niklas Beste）悉數正選且後備留有馬坦諾維奇（Igor Matanović）。攻強守弱對位明顯，維持持有 3.5 大（1.0 注）。",
       "settlement_note": null,
-      "updated_at": "2026-12-20 18:39 HKT",
+      "updated_at": "2026-12-20 22:06 HKT",
       "model": "Gemini"
     }
   ],
@@ -7302,7 +7302,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 68 of 82 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 69 of 83 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
