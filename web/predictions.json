@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-19 18:20 HKT",
+  "last_updated": "2026-12-20 17:52 HKT",
   "date_range": "2026-11-17 to 2026-12-19",
   "month": "2026-12",
   "months": [
@@ -1529,18 +1529,18 @@
       "month": "2026-12",
       "stats": {
         "total_bets": 38,
-        "settled": 37,
-        "pending": 1,
-        "wins": 19,
+        "settled": 38,
+        "pending": 0,
+        "wins": 20,
         "pushes": 0,
         "losses": 17,
-        "hit_rate_pct": 51.35,
+        "hit_rate_pct": 52.63,
         "total_stake_units": 38.0,
-        "settled_stake_units": 37.0,
-        "pending_stake_units": 1.0,
-        "net_profit_units": 1.27,
-        "roi_all_pct": 3.34,
-        "roi_settled_pct": 3.43,
+        "settled_stake_units": 38.0,
+        "pending_stake_units": 0,
+        "net_profit_units": 2.1,
+        "roi_all_pct": 5.53,
+        "roi_settled_pct": 5.53,
         "by_confidence": {
           "4_star": {
             "bets": 2,
@@ -1554,13 +1554,13 @@
           },
           "3_star": {
             "bets": 36,
-            "settled": 35,
-            "wins": 17,
-            "hit_rate_pct": 48.57,
+            "settled": 36,
+            "wins": 18,
+            "hit_rate_pct": 50.0,
             "stake_units": 35.0,
-            "settled_stake_units": 34.0,
-            "net_profit_units": -1.265,
-            "roi_settled_pct": -3.72
+            "settled_stake_units": 35.0,
+            "net_profit_units": -0.435,
+            "roi_settled_pct": -1.24
           }
         },
         "by_league": {
@@ -1692,10 +1692,10 @@
           },
           "德甲": {
             "bets": 1,
-            "settled": 0,
-            "wins": 0,
+            "settled": 1,
+            "wins": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0.0
+            "net_profit_units": 0.83
           }
         },
         "daily": [
@@ -1806,10 +1806,10 @@
           {
             "date": "2026-12-19",
             "bets": 1,
-            "settled": 0,
+            "settled": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": 1.27
+            "net_profit_units": 0.83,
+            "cumulative_profit_units": 2.1
           }
         ]
       },
@@ -2944,14 +2944,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
-          "reasoning": "【初盤3星推介 | 建議分注或等45分鐘官方首發確認】Club Elo利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，HxG達2.96；法蘭克福作客失2.43球。70/30 xG泊松λ3.21/1.22，贏2球+機率58.1%，EV+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(EV+6.4%但盤口過深不追)。",
-          "reasoning_display": "【根據預測模型】球會評分利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，主場預期入球達2.96；法蘭克福作客失2.43球。根據預測模型 預期入球根據預測模型預期入球總數3.21/1.22，贏2球+機率58.1%，期望值+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(期望值+6.4%但盤口過深不追)。",
-          "settlement_note": null,
-          "updated_at": "2026-12-18 18:05 HKT",
+          "score": "4-1",
+          "result": "贏",
+          "profit_units": 0.83,
+          "status": "settled",
+          "reasoning": "【初盤3星推介 | 建議分注或等45分鐘官方首發確認】Club Elo利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，HxG達2.96；法蘭克福作客失2.43球。70/30 xG泊松λ3.21/1.22，贏2球+機率58.1%，EV+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(EV+6.4%但盤口過深不追)。\n\n💲💲💲【臨場首發覆核 | 2026-12-19 22:00 HKT｜維持持有】官方11人首發已公佈（WhoScored確認，https://www.whoscored.com/news/tb3Cy6TsR0i0So3hMX1kqQ/show/cng112-20261219-bayer-leverkusen-vs-eintracht-frankfurt-confirmed-lineup-1797687625）。利華古遜（4-2-3-1）：費歷根（Mark Flekken）；美甸拿（Facundo Medina）、古迪利斯（Miguel Gutiérrez）、塔普蘇巴（Edmond Tapsoba）、昆沙（Jarell Quansah）；艾歷斯·加西亞（Aleix García）、艾基·費南迪斯（Equi Fernández）；穆薩·迪亞比（Moussa Diaby）、易卜拉欣·馬沙（Ibrahim Maza）、阿方素·摩利拉（Afonso Moreira）；舒希克（Patrik Schick）。巴迪（Loïc Badé）列後備，防線由昆沙、塔普蘇巴、美甸拿等正統守將組成（無中場客串），後備席尚有迪爾文（Malik Tillman）、泰拿（Nathan Tella）、賀夫曼（Jonas Hofmann）。法蘭克福（4-4-2）：卡奧亞·山度士（Kauã Santos）；馬魯斯（Jeremiaha Maluze）、巴斯亞（Lilian Brassier）、鮑姆（Elias Baum）、克瑙夫（Ansgar Knauff）；堂安律（Ritsu Doan）、查比（Farès Chaïbi）、阿錫高（Noël Aséko）、安耶迪卡（Raphael Onyedika）；簡·烏辛（Can Uzun）、貝卡特（Jonathan Burkardt）。馬會臨場讓球-1/-1.5主水位由初盤0.83（1.83）急跌至0.76（1.76，客1.06/2.06，來源：https://bogo.hk/hkjc-football/odds），資金強烈同向（CLV +3.98%）。依λ=3.21/1.22重算：初盤1.83 EV+15.20%，臨場1.76 EV仍達+11.14%（去水隱含53.93%），通過v2.3.13全部八項風控規則（主場GA/g 1.00過R5、無細盤/對手受讓衝突）。決定：維持持有原3星1.0注，禁止於1.76追更深盤口。",
+          "reasoning_display": "【根據預測模型】球會評分利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，主場預期入球達2.96；法蘭克福作客失2.43球。根據預測模型 預期入球根據預測模型預期入球總數3.21/1.22，贏2球+機率58.1%，期望值+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(期望值+6.4%但盤口過深不追)。 💲💲💲【臨場首發覆核 | 2026-12-19 22:00 HKT｜維持持有】官方11人首發已公佈（WhoScored確認，https://www.whoscored.com/news/tb3Cy6TsR0i0So3hMX1kqQ/show/cng112-20261219-bayer-leverkusen-vs-eintracht-frankfurt-confirmed-lineup-1797687625）。利華古遜（4-2-3-1）：費歷根（Mark Flekken）；美甸拿（Facundo Medina）、古迪利斯（Miguel Gutiérrez）、塔普蘇巴（Edmond Tapsoba）、昆沙（Jarell Quansah）；艾歷斯·加西亞（Aleix García）、艾基·費南迪斯（Equi Fernández）；穆薩·迪亞比（Moussa Diaby）、易卜拉欣·馬沙（Ibrahim Maza）、阿方素·摩利拉（Afonso Moreira）；舒希克（Patrik Schick）。巴迪（Loïc Badé）列後備，防線由昆沙、塔普蘇巴、美甸拿等正統守將組成（無中場客串），後備席尚有迪爾文（Malik Tillman）、泰拿（Nathan Tella）、賀夫曼（Jonas Hofmann）。法蘭克福（4-4-2）：卡奧亞·山度士（Kauã Santos）；馬魯斯（Jeremiaha Maluze）、巴斯亞（Lilian Brassier）、鮑姆（Elias Baum）、克瑙夫（Ansgar Knauff）；堂安律（Ritsu Doan）、查比（Farès Chaïbi）、阿錫高（Noël Aséko）、安耶迪卡（Raphael Onyedika）；簡·烏辛（Can Uzun）、貝卡特（Jonathan Burkardt）。臨場讓球-1/-1.5主水位由初盤0.83（1.83）急跌至0.76（1.76，客1.06/2.06，來源：https://bogo.hk/hkjc-football/odds），資金強烈同向（CLV +3.98%）。依預期入球總數=3.21/1.22重算：初盤1.83 期望值+15.20%，臨場1.76 期望值仍達+11.14%（去水隱含53.93%），通過v2.3.13全部八項風控規則（主場GA/g 1.00過R5、無細盤/對手受讓衝突）。決定：維持持有原3星1.0注，禁止於1.76追更深盤口。",
+          "settlement_note": "【模型準＋中】賽前主讓-1/-1.5（初1.83、臨場1.76，CLV+3.98%）→ 實際HT 1-0／FT 4-1淨勝3球全贏（+0.83單位）。入球：阿方素·摩利拉（Afonso Moreira）11'（穆薩·迪亞比 Moussa Diaby 助攻）及88'（馬歷克·迪爾文 Malik Tillman 助攻）、柏德列·舒希克（Patrik Schick）83'、尼敦·泰拿（Nathan Tella）90'+2（易卜拉欣·馬沙 Ibrahim Maza 助攻）；客隊艾利亞斯·鮑姆（Elias Baum）63'。數據：控球50%-50%、xG 1.99 vs 1.26、射門15-16、射正7-3。法蘭克福作客失球偏高脆弱性與主隊後段把握力完全兌現泊松λ=3.21/1.22預期。（來源：https://www.365scores.com/football/match/bundesliga-25/bayer-leverkusen-eintracht-frankfurt-333-337-25）",
+          "updated_at": "2026-12-20 17:52 HKT",
           "model": "Gemini"
         }
       ]
@@ -2959,18 +2959,18 @@
   ],
   "stats": {
     "total_bets": 82,
-    "settled": 81,
-    "pending": 1,
-    "wins": 39,
+    "settled": 82,
+    "pending": 0,
+    "wins": 40,
     "pushes": 2,
     "losses": 38,
-    "hit_rate_pct": 48.15,
+    "hit_rate_pct": 48.78,
     "total_stake_units": 88.0,
-    "settled_stake_units": 87.0,
-    "pending_stake_units": 1.0,
-    "net_profit_units": 1.2175,
-    "roi_all_pct": 1.38,
-    "roi_settled_pct": 1.4,
+    "settled_stake_units": 88.0,
+    "pending_stake_units": 0,
+    "net_profit_units": 2.0475,
+    "roi_all_pct": 2.33,
+    "roi_settled_pct": 2.33,
     "by_confidence": {
       "4_star": {
         "bets": 14,
@@ -2984,13 +2984,13 @@
       },
       "3_star": {
         "bets": 68,
-        "settled": 67,
-        "wins": 30,
-        "hit_rate_pct": 44.78,
+        "settled": 68,
+        "wins": 31,
+        "hit_rate_pct": 45.59,
         "stake_units": 67.0,
-        "settled_stake_units": 66.0,
-        "net_profit_units": -5.105,
-        "roi_settled_pct": -7.73
+        "settled_stake_units": 67.0,
+        "net_profit_units": -4.275,
+        "roi_settled_pct": -6.38
       }
     },
     "by_league": {
@@ -3143,10 +3143,10 @@
       },
       "德甲": {
         "bets": 1,
-        "settled": 0,
-        "wins": 0,
+        "settled": 1,
+        "wins": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0.0
+        "net_profit_units": 0.83
       }
     },
     "daily": [
@@ -3353,10 +3353,10 @@
       {
         "date": "2026-12-19",
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 1.2175
+        "net_profit_units": 0.83,
+        "cumulative_profit_units": 2.0475
       }
     ]
   },
@@ -5811,14 +5811,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
-      "reasoning": "【初盤3星推介 | 建議分注或等45分鐘官方首發確認】Club Elo利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，HxG達2.96；法蘭克福作客失2.43球。70/30 xG泊松λ3.21/1.22，贏2球+機率58.1%，EV+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(EV+6.4%但盤口過深不追)。",
-      "reasoning_display": "【根據預測模型】球會評分利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，主場預期入球達2.96；法蘭克福作客失2.43球。根據預測模型 預期入球根據預測模型預期入球總數3.21/1.22，贏2球+機率58.1%，期望值+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(期望值+6.4%但盤口過深不追)。",
-      "settlement_note": null,
-      "updated_at": "2026-12-18 18:05 HKT",
+      "score": "4-1",
+      "result": "贏",
+      "profit_units": 0.83,
+      "status": "settled",
+      "reasoning": "【初盤3星推介 | 建議分注或等45分鐘官方首發確認】Club Elo利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，HxG達2.96；法蘭克福作客失2.43球。70/30 xG泊松λ3.21/1.22，贏2球+機率58.1%，EV+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(EV+6.4%但盤口過深不追)。\n\n💲💲💲【臨場首發覆核 | 2026-12-19 22:00 HKT｜維持持有】官方11人首發已公佈（WhoScored確認，https://www.whoscored.com/news/tb3Cy6TsR0i0So3hMX1kqQ/show/cng112-20261219-bayer-leverkusen-vs-eintracht-frankfurt-confirmed-lineup-1797687625）。利華古遜（4-2-3-1）：費歷根（Mark Flekken）；美甸拿（Facundo Medina）、古迪利斯（Miguel Gutiérrez）、塔普蘇巴（Edmond Tapsoba）、昆沙（Jarell Quansah）；艾歷斯·加西亞（Aleix García）、艾基·費南迪斯（Equi Fernández）；穆薩·迪亞比（Moussa Diaby）、易卜拉欣·馬沙（Ibrahim Maza）、阿方素·摩利拉（Afonso Moreira）；舒希克（Patrik Schick）。巴迪（Loïc Badé）列後備，防線由昆沙、塔普蘇巴、美甸拿等正統守將組成（無中場客串），後備席尚有迪爾文（Malik Tillman）、泰拿（Nathan Tella）、賀夫曼（Jonas Hofmann）。法蘭克福（4-4-2）：卡奧亞·山度士（Kauã Santos）；馬魯斯（Jeremiaha Maluze）、巴斯亞（Lilian Brassier）、鮑姆（Elias Baum）、克瑙夫（Ansgar Knauff）；堂安律（Ritsu Doan）、查比（Farès Chaïbi）、阿錫高（Noël Aséko）、安耶迪卡（Raphael Onyedika）；簡·烏辛（Can Uzun）、貝卡特（Jonathan Burkardt）。馬會臨場讓球-1/-1.5主水位由初盤0.83（1.83）急跌至0.76（1.76，客1.06/2.06，來源：https://bogo.hk/hkjc-football/odds），資金強烈同向（CLV +3.98%）。依λ=3.21/1.22重算：初盤1.83 EV+15.20%，臨場1.76 EV仍達+11.14%（去水隱含53.93%），通過v2.3.13全部八項風控規則（主場GA/g 1.00過R5、無細盤/對手受讓衝突）。決定：維持持有原3星1.0注，禁止於1.76追更深盤口。",
+      "reasoning_display": "【根據預測模型】球會評分利華古遜1888(#13) vs 法蘭克福1755(#64)，主場修正分差+198(≈+0.94球)。R5主場失球防線過關：利華主場場均失1.00球(≤1.20)，主場預期入球達2.96；法蘭克福作客失2.43球。根據預測模型 預期入球根據預測模型預期入球總數3.21/1.22，贏2球+機率58.1%，期望值+15.2%(觸及R3邊界，嚴控封頂3星1.0注)。近7次對賽利華全勝且6次贏-1.25盤；主要陣容：舒希克(Patrik Schick)、艾歷斯·加西亞(Aleix García)、巴迪(Loïc Badé)。大小球3.5大1.58(<1.70)、4.0/4.5大2.13(期望值+6.4%但盤口過深不追)。 💲💲💲【臨場首發覆核 | 2026-12-19 22:00 HKT｜維持持有】官方11人首發已公佈（WhoScored確認，https://www.whoscored.com/news/tb3Cy6TsR0i0So3hMX1kqQ/show/cng112-20261219-bayer-leverkusen-vs-eintracht-frankfurt-confirmed-lineup-1797687625）。利華古遜（4-2-3-1）：費歷根（Mark Flekken）；美甸拿（Facundo Medina）、古迪利斯（Miguel Gutiérrez）、塔普蘇巴（Edmond Tapsoba）、昆沙（Jarell Quansah）；艾歷斯·加西亞（Aleix García）、艾基·費南迪斯（Equi Fernández）；穆薩·迪亞比（Moussa Diaby）、易卜拉欣·馬沙（Ibrahim Maza）、阿方素·摩利拉（Afonso Moreira）；舒希克（Patrik Schick）。巴迪（Loïc Badé）列後備，防線由昆沙、塔普蘇巴、美甸拿等正統守將組成（無中場客串），後備席尚有迪爾文（Malik Tillman）、泰拿（Nathan Tella）、賀夫曼（Jonas Hofmann）。法蘭克福（4-4-2）：卡奧亞·山度士（Kauã Santos）；馬魯斯（Jeremiaha Maluze）、巴斯亞（Lilian Brassier）、鮑姆（Elias Baum）、克瑙夫（Ansgar Knauff）；堂安律（Ritsu Doan）、查比（Farès Chaïbi）、阿錫高（Noël Aséko）、安耶迪卡（Raphael Onyedika）；簡·烏辛（Can Uzun）、貝卡特（Jonathan Burkardt）。臨場讓球-1/-1.5主水位由初盤0.83（1.83）急跌至0.76（1.76，客1.06/2.06，來源：https://bogo.hk/hkjc-football/odds），資金強烈同向（CLV +3.98%）。依預期入球總數=3.21/1.22重算：初盤1.83 期望值+15.20%，臨場1.76 期望值仍達+11.14%（去水隱含53.93%），通過v2.3.13全部八項風控規則（主場GA/g 1.00過R5、無細盤/對手受讓衝突）。決定：維持持有原3星1.0注，禁止於1.76追更深盤口。",
+      "settlement_note": "【模型準＋中】賽前主讓-1/-1.5（初1.83、臨場1.76，CLV+3.98%）→ 實際HT 1-0／FT 4-1淨勝3球全贏（+0.83單位）。入球：阿方素·摩利拉（Afonso Moreira）11'（穆薩·迪亞比 Moussa Diaby 助攻）及88'（馬歷克·迪爾文 Malik Tillman 助攻）、柏德列·舒希克（Patrik Schick）83'、尼敦·泰拿（Nathan Tella）90'+2（易卜拉欣·馬沙 Ibrahim Maza 助攻）；客隊艾利亞斯·鮑姆（Elias Baum）63'。數據：控球50%-50%、xG 1.99 vs 1.26、射門15-16、射正7-3。法蘭克福作客失球偏高脆弱性與主隊後段把握力完全兌現泊松λ=3.21/1.22預期。（來源：https://www.365scores.com/football/match/bundesliga-25/bayer-leverkusen-eintracht-frankfurt-333-337-25）",
+      "updated_at": "2026-12-20 17:52 HKT",
       "model": "Gemini"
     }
   ],
@@ -7113,7 +7113,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 67 of 81 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 68 of 82 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
@@ -7925,8 +7925,10 @@
       "fixture": "利華古遜 vs 法蘭克福",
       "changes": [
         "leading tag '【初盤3星推介 | 建議分注或等45分鐘官方首發確認】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
         "λ -> 預期入球總數",
         "'Club Elo' -> '球會評分'",
+        "'馬會' -> ''",
         "'泊松' -> '根據預測模型'",
         "'70/30' -> '根據預測模型'",
         "'HxG' -> '主場預期入球'",
