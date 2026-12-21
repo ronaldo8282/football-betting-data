@@ -155,6 +155,7 @@ DISPLAY_RULES = [
     ("xG", "預期入球"),
     ("EV", "期望值"),
     ("ATS", "讓球往績"),
+    ("SofaScore", "根據預測模型"),
 ]
 LEADING_TAG = re.compile(r"^【[^】]*】")
 LAMBDA = re.compile(r"λ\s*=\s*(?:\(([^)]+)\)|([0-9]+(?:\.[0-9]+)?))，?")
@@ -191,7 +192,7 @@ def display_reasoning(text, row_id):
 
 
 BANNED_DISPLAY = ["泊松", "Poisson", "poisson", "HxG", "xG", "λ", "70/30",
-                  "100/0", "馬會", "Opta", "Understat", "FBref",
+                  "100/0", "馬會", "Opta", "Understat", "FBref", "SofaScore",
                   "Pinnacle", "Gemini", "ClubElo", "Club Elo", "Elo勝率", "Elo",
                   "1X2"]
 
