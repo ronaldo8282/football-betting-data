@@ -3,8 +3,8 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-21 18:15 HKT",
-  "date_range": "2026-11-17 to 2026-12-20",
+  "last_updated": "2026-12-25 18:25 HKT",
+  "date_range": "2026-11-17 to 2026-12-27",
   "month": "2026-12",
   "months": [
     {
@@ -1528,18 +1528,18 @@
     {
       "month": "2026-12",
       "stats": {
-        "total_bets": 41,
+        "total_bets": 43,
         "settled": 41,
-        "pending": 0,
+        "pending": 2,
         "wins": 21,
         "pushes": 0,
         "losses": 18,
         "hit_rate_pct": 51.22,
-        "total_stake_units": 41.0,
+        "total_stake_units": 43.0,
         "settled_stake_units": 41.0,
-        "pending_stake_units": 0,
+        "pending_stake_units": 2.0,
         "net_profit_units": 1.83,
-        "roi_all_pct": 4.46,
+        "roi_all_pct": 4.26,
         "roi_settled_pct": 4.46,
         "by_confidence": {
           "4_star": {
@@ -1553,11 +1553,11 @@
             "roi_settled_pct": 84.5
           },
           "3_star": {
-            "bets": 39,
+            "bets": 41,
             "settled": 39,
             "wins": 19,
             "hit_rate_pct": 48.72,
-            "stake_units": 38.0,
+            "stake_units": 40.0,
             "settled_stake_units": 38.0,
             "net_profit_units": -0.705,
             "roi_settled_pct": -1.86
@@ -1703,6 +1703,13 @@
             "wins": 1,
             "stake_units": 2.0,
             "net_profit_units": 0.73
+          },
+          "英超 EPL": {
+            "bets": 2,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 2.0,
+            "net_profit_units": 0.0
           }
         },
         "daily": [
@@ -1824,6 +1831,22 @@
             "settled": 3,
             "stake_units": 3.0,
             "net_profit_units": -0.27,
+            "cumulative_profit_units": 1.83
+          },
+          {
+            "date": "2026-12-26",
+            "bets": 1,
+            "settled": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0,
+            "cumulative_profit_units": 1.83
+          },
+          {
+            "date": "2026-12-27",
+            "bets": 1,
+            "settled": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0,
             "cumulative_profit_units": 1.83
           }
         ]
@@ -3058,23 +3081,83 @@
           "settlement_note": "【賽前預期vs完場】賽前推介3.5大（泊松λ=2.51/1.74），完場2-1總入球3球差1球輸盤（-1.00單位）。｜【比賽進程】HT 1-0、FT 2-1；弗賴堡後段由後藤啟介（Keisuke Goto）接應恩格爾哈特（Yannik Engelhardt）傳中絕殺，全場無紅牌及黃牌。｜【完場數據與定性】控球47%-53%、xG 1.14 vs 1.05、射門16(4中目標) vs 13(5中目標)、角球4-9。雙方防守收緊致總xG僅2.19遠低於賽前λ=4.25，屬德甲高估節奏偏差，定性：【判斷偏差輸】。來源：https://www.foxsports.com/soccer/bundesliga-sc-freiburg-vs-vfb-stuttgart-dec-20-2026-game-boxscore-912666?tab=boxscore",
           "updated_at": "2026-12-21 18:15 HKT",
           "model": "Gemini"
+        },
+        {
+          "id": "2026-12-26-270",
+          "sheet_row": 270,
+          "date": "2026-12-26",
+          "kickoff_hkt": "23:00",
+          "league": "英超 EPL",
+          "league_group": "英超 EPL",
+          "home": "富咸",
+          "away": "白禮頓",
+          "fixture": "富咸 vs 白禮頓",
+          "pick": "大球",
+          "market": "asian_handicap",
+          "handicap": "2.5/3.0",
+          "handicap_raw": "2.5/3.0",
+          "odds": 1.93,
+          "implied_probability_pct": 47.8,
+          "assessed_probability_pct": 60.4,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": null,
+          "result": null,
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.60 + λ_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (EV +6.27%)｜富咸主xG 1.69/xGA 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%EV)觸發R3極端EV煞車制轉觀望，改推大球；建議分注法或等首發確認",
+          "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.60 + 預期入球總數_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (期望值 +6.27%)｜富咸主預期入球 1.69/預期入球A 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%期望值)觸發R3極端期望值煞車制轉觀望，改推大球；建議分注法或等首發確認",
+          "settlement_note": null,
+          "updated_at": "2026-12-25 18:25 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2026-12-27-271",
+          "sheet_row": 271,
+          "date": "2026-12-27",
+          "kickoff_hkt": "04:00",
+          "league": "英超 EPL",
+          "league_group": "英超 EPL",
+          "home": "紐卡素",
+          "away": "曼城",
+          "fixture": "紐卡素 vs 曼城",
+          "pick": "曼城",
+          "market": "asian_handicap",
+          "handicap": "-0.5/-1.0",
+          "handicap_raw": "-0.5/-1.0",
+          "odds": 2.03,
+          "implied_probability_pct": 46.3,
+          "assessed_probability_pct": 60.0,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": null,
+          "result": null,
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.15 / λ_A 2.14 (總3.30)，曼城-0.75全贏37.3%+贏半22.7% (EV +10.08%)｜Elo 1869 vs 1991 (主+65後-57)｜紐卡素約安·韋沙停賽、丹·般恩與利夫拉門托傷疑，近5主場輸3且對曼城4連敗；曼城艾寧·夏蘭特近5場場場入球(15球)，艾利奧特·安達臣倒戈｜R5檢核：曼城客場均失1.29球(非-1深盤，仍保守封頂3星1.0注)；建議等首發確認",
+          "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.15 / 預期入球總數_A 2.14 (總3.30)，曼城-0.75全贏37.3%+贏半22.7% (期望值 +10.08%)｜勝率模型 1869 vs 1991 (主+65後-57)｜紐卡素約安·韋沙停賽、丹·般恩與利夫拉門托傷疑，近5主場輸3且對曼城4連敗；曼城艾寧·夏蘭特近5場場場入球(15球)，艾利奧特·安達臣倒戈｜R5檢核：曼城客場均失1.29球(非-1深盤，仍保守封頂3星1.0注)；建議等首發確認",
+          "settlement_note": null,
+          "updated_at": "2026-12-25 18:25 HKT",
+          "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 85,
+    "total_bets": 87,
     "settled": 85,
-    "pending": 0,
+    "pending": 2,
     "wins": 41,
     "pushes": 2,
     "losses": 39,
     "hit_rate_pct": 48.24,
-    "total_stake_units": 91.0,
+    "total_stake_units": 93.0,
     "settled_stake_units": 91.0,
-    "pending_stake_units": 0,
+    "pending_stake_units": 2.0,
     "net_profit_units": 1.7775,
-    "roi_all_pct": 1.95,
+    "roi_all_pct": 1.91,
     "roi_settled_pct": 1.95,
     "by_confidence": {
       "4_star": {
@@ -3088,11 +3171,11 @@
         "roi_settled_pct": 30.11
       },
       "3_star": {
-        "bets": 71,
+        "bets": 73,
         "settled": 71,
         "wins": 32,
         "hit_rate_pct": 45.07,
-        "stake_units": 70.0,
+        "stake_units": 72.0,
         "settled_stake_units": 70.0,
         "net_profit_units": -4.545,
         "roi_settled_pct": -6.49
@@ -3259,6 +3342,13 @@
         "wins": 1,
         "stake_units": 2.0,
         "net_profit_units": 0.73
+      },
+      "英超 EPL": {
+        "bets": 2,
+        "settled": 0,
+        "wins": 0,
+        "stake_units": 2.0,
+        "net_profit_units": 0.0
       }
     },
     "daily": [
@@ -3476,6 +3566,22 @@
         "settled": 3,
         "stake_units": 3.0,
         "net_profit_units": -0.27,
+        "cumulative_profit_units": 1.7775
+      },
+      {
+        "date": "2026-12-26",
+        "bets": 1,
+        "settled": 0,
+        "stake_units": 1.0,
+        "net_profit_units": 0,
+        "cumulative_profit_units": 1.7775
+      },
+      {
+        "date": "2026-12-27",
+        "bets": 1,
+        "settled": 0,
+        "stake_units": 1.0,
+        "net_profit_units": 0,
         "cumulative_profit_units": 1.7775
       }
     ]
@@ -6030,6 +6136,66 @@
       "settlement_note": "【賽前預期vs完場】賽前推介3.5大（泊松λ=2.51/1.74），完場2-1總入球3球差1球輸盤（-1.00單位）。｜【比賽進程】HT 1-0、FT 2-1；弗賴堡後段由後藤啟介（Keisuke Goto）接應恩格爾哈特（Yannik Engelhardt）傳中絕殺，全場無紅牌及黃牌。｜【完場數據與定性】控球47%-53%、xG 1.14 vs 1.05、射門16(4中目標) vs 13(5中目標)、角球4-9。雙方防守收緊致總xG僅2.19遠低於賽前λ=4.25，屬德甲高估節奏偏差，定性：【判斷偏差輸】。來源：https://www.foxsports.com/soccer/bundesliga-sc-freiburg-vs-vfb-stuttgart-dec-20-2026-game-boxscore-912666?tab=boxscore",
       "updated_at": "2026-12-21 18:15 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-12-26-270",
+      "sheet_row": 270,
+      "date": "2026-12-26",
+      "kickoff_hkt": "23:00",
+      "league": "英超 EPL",
+      "league_group": "英超 EPL",
+      "home": "富咸",
+      "away": "白禮頓",
+      "fixture": "富咸 vs 白禮頓",
+      "pick": "大球",
+      "market": "asian_handicap",
+      "handicap": "2.5/3.0",
+      "handicap_raw": "2.5/3.0",
+      "odds": 1.93,
+      "implied_probability_pct": 47.8,
+      "assessed_probability_pct": 60.4,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": null,
+      "result": null,
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.60 + λ_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (EV +6.27%)｜富咸主xG 1.69/xGA 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%EV)觸發R3極端EV煞車制轉觀望，改推大球；建議分注法或等首發確認",
+      "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.60 + 預期入球總數_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (期望值 +6.27%)｜富咸主預期入球 1.69/預期入球A 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%期望值)觸發R3極端期望值煞車制轉觀望，改推大球；建議分注法或等首發確認",
+      "settlement_note": null,
+      "updated_at": "2026-12-25 18:25 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2026-12-27-271",
+      "sheet_row": 271,
+      "date": "2026-12-27",
+      "kickoff_hkt": "04:00",
+      "league": "英超 EPL",
+      "league_group": "英超 EPL",
+      "home": "紐卡素",
+      "away": "曼城",
+      "fixture": "紐卡素 vs 曼城",
+      "pick": "曼城",
+      "market": "asian_handicap",
+      "handicap": "-0.5/-1.0",
+      "handicap_raw": "-0.5/-1.0",
+      "odds": 2.03,
+      "implied_probability_pct": 46.3,
+      "assessed_probability_pct": 60.0,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": null,
+      "result": null,
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.15 / λ_A 2.14 (總3.30)，曼城-0.75全贏37.3%+贏半22.7% (EV +10.08%)｜Elo 1869 vs 1991 (主+65後-57)｜紐卡素約安·韋沙停賽、丹·般恩與利夫拉門托傷疑，近5主場輸3且對曼城4連敗；曼城艾寧·夏蘭特近5場場場入球(15球)，艾利奧特·安達臣倒戈｜R5檢核：曼城客場均失1.29球(非-1深盤，仍保守封頂3星1.0注)；建議等首發確認",
+      "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.15 / 預期入球總數_A 2.14 (總3.30)，曼城-0.75全贏37.3%+贏半22.7% (期望值 +10.08%)｜勝率模型 1869 vs 1991 (主+65後-57)｜紐卡素約安·韋沙停賽、丹·般恩與利夫拉門托傷疑，近5主場輸3且對曼城4連敗；曼城艾寧·夏蘭特近5場場場入球(15球)，艾利奧特·安達臣倒戈｜R5檢核：曼城客場均失1.29球(非-1深盤，仍保守封頂3星1.0注)；建議等首發確認",
+      "settlement_note": null,
+      "updated_at": "2026-12-25 18:25 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -7313,6 +7479,41 @@
       "league": "西甲 第17輪 (FB0843)",
       "sheet_row": 269,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-26",
+      "fixture": "阿士東維拉 vs 列斯聯",
+      "league": "英超 EPL",
+      "sheet_row": 272,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-26",
+      "fixture": "熱刺 vs 般尼茅夫",
+      "league": "英超 EPL",
+      "sheet_row": 273,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-26",
+      "fixture": "愛華頓 vs 新特蘭",
+      "league": "英超 EPL",
+      "sheet_row": 274,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-26",
+      "fixture": "葉士域治 vs 賓福特",
+      "league": "英超 EPL",
+      "sheet_row": 275,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-27",
+      "fixture": "侯城 vs 利物浦",
+      "league": "英超 EPL",
+      "sheet_row": 276,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
@@ -8183,6 +8384,28 @@
         "'70/30' -> '根據預測模型'",
         "'EV' -> '期望值'",
         "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2026-12-26-270",
+      "fixture": "富咸 vs 白禮頓",
+      "changes": [
+        "λ -> 預期入球總數",
+        "'泊松' -> '根據預測模型'",
+        "'70/30' -> '根據預測模型'",
+        "'xG' -> '預期入球'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-27-271",
+      "fixture": "紐卡素 vs 曼城",
+      "changes": [
+        "λ -> 預期入球總數",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'70/30' -> '根據預測模型'",
+        "'EV' -> '期望值'"
       ]
     }
   ]
