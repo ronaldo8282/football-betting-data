@@ -7514,6 +7514,27 @@
       "league": "英超 EPL",
       "sheet_row": 276,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-27",
+      "fixture": "高雲地利 vs 車路士",
+      "league": "英超 EPL",
+      "sheet_row": 277,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-28",
+      "fixture": "曼聯 vs 諾定咸森林",
+      "league": "英超 EPL",
+      "sheet_row": 278,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-28",
+      "fixture": "水晶宮 vs 阿仙奴",
+      "league": "英超 EPL",
+      "sheet_row": 279,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
