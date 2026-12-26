@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-25 18:25 HKT",
+  "last_updated": "2026-12-26 22:38 HKT",
   "date_range": "2026-11-17 to 2026-12-27",
   "month": "2026-12",
   "months": [
@@ -3106,10 +3106,10 @@
           "result": null,
           "profit_units": null,
           "status": "pending",
-          "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.60 + λ_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (EV +6.27%)｜富咸主xG 1.69/xGA 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%EV)觸發R3極端EV煞車制轉觀望，改推大球；建議分注法或等首發確認",
-          "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.60 + 預期入球總數_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (期望值 +6.27%)｜富咸主預期入球 1.69/預期入球A 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%期望值)觸發R3極端期望值煞車制轉觀望，改推大球；建議分注法或等首發確認",
+          "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.60 + λ_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (EV +6.27%)｜富咸主xG 1.69/xGA 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%EV)觸發R3極端EV煞車制轉觀望，改推大球；建議分注法或等首發確認\n💲💲💲【臨場首發覆核 2026-12-26 22:38 HKT｜維持持有】已核實雙方官方 11 人首發：富咸（3-4-2-1）比恩·利奴（Bernd Leno）；堅尼·迪迪（Kenny Tete）、大衛·阿芬古巴（David Affengruber）、加雲·巴斯（Calvin Bassey）；文奴爾·安祖（Manuel Ángel）、夏里遜·列特（Harrison Reed）、辛達·貝治（Sander Berge）、迪莫菲·卡斯泰尼（Timothy Castagne）；馬考萊·澤帕（Macaulay Zepa）、阿歷斯·伊禾比（Alex Iwobi）；洛迪高·梅尼斯（Rodrigo Muniz）。安東尼·羅賓遜及查理斯停賽，安達臣列後備。白禮頓（4-2-3-1）巴特·華布根（Bart Verbruggen）；費迪·卡迪奧古（Ferdi Kadıoğlu）、盧卡·胡斯高域（Luka Vušković）、柏斯高·史杜積克（Pascal Struijk）、奧利華·保斯卡利（Olivier Boscagli）；柏斯高·哥斯（Pascal Groß）、捷馬·安達斯（Chema Andrés）；迪亞高·高美斯（Diego Gómez）、積·軒舒活（Jack Hinshelwood）、麥森·迪古柏（Maxim De Cuyper）；查拉林波斯·哥斯杜拉斯（Charalampos Kostoulas）。鄧克如預期缺陣。外圍大球 2.5 賠率穩守 1.79–1.84（Bet365 1.80 / Cloudbet 1.84 / Marathonbet 1.79），未觸發急跌穿 1.68 或 v2.3.13 風控攔截，維持持有 1.0 注不變；惟須留意白禮頓近 6 場作客全細，不宜加注。來源：https://www.whoscored.com/news/fOAKmzvVoUulVaKNy8D4CA/show/cng112-20261226-fulham-vs-brighton-confirmed-lineup-1798293513 / https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833 / https://www.goonersguide.com/football-pick-60523-Fulham-vs-Brighton.htm",
+          "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.60 + 預期入球總數_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (期望值 +6.27%)｜富咸主預期入球 1.69/預期入球A 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%期望值)觸發R3極端期望值煞車制轉觀望，改推大球；建議分注法或等首發確認\n💲💲💲【臨場首發覆核 2026-12-26 22:38 HKT｜維持持有】已核實雙方官方 11 人首發：富咸（3-4-2-1）比恩·利奴（Bernd Leno）；堅尼·迪迪（Kenny Tete）、大衛·阿芬古巴（David Affengruber）、加雲·巴斯（Calvin Bassey）；文奴爾·安祖（Manuel Ángel）、夏里遜·列特（Harrison Reed）、辛達·貝治（Sander Berge）、迪莫菲·卡斯泰尼（Timothy Castagne）；馬考萊·澤帕（Macaulay Zepa）、阿歷斯·伊禾比（Alex Iwobi）；洛迪高·梅尼斯（Rodrigo Muniz）。安東尼·羅賓遜及查理斯停賽，安達臣列後備。白禮頓（4-2-3-1）巴特·華布根（Bart Verbruggen）；費迪·卡迪奧古（Ferdi Kadıoğlu）、盧卡·胡斯高域（Luka Vušković）、柏斯高·史杜積克（Pascal Struijk）、奧利華·保斯卡利（Olivier Boscagli）；柏斯高·哥斯（Pascal Groß）、捷馬·安達斯（Chema Andrés）；迪亞高·高美斯（Diego Gómez）、積·軒舒活（Jack Hinshelwood）、麥森·迪古柏（Maxim De Cuyper）；查拉林波斯·哥斯杜拉斯（Charalampos Kostoulas）。鄧克如預期缺陣。外圍大球 2.5 賠率穩守 1.79–1.84（Bet365 1.80 / Cloudbet 1.84 / Marathonbet 1.79），未觸發急跌穿 1.68 或 v2.3.13 風控攔截，維持持有 1.0 注不變；惟須留意白禮頓近 6 場作客全細，不宜加注。來源：https://www.whoscored.com/news/fOAKmzvVoUulVaKNy8D4CA/show/cng112-20261226-fulham-vs-brighton-confirmed-lineup-1798293513 / https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833 / https://www.goonersguide.com/football-pick-60523-Fulham-vs-Brighton.htm",
           "settlement_note": null,
-          "updated_at": "2026-12-25 18:25 HKT",
+          "updated_at": "2026-12-26 22:38 HKT",
           "model": "Gemini"
         },
         {
@@ -6161,10 +6161,10 @@
       "result": null,
       "profit_units": null,
       "status": "pending",
-      "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.60 + λ_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (EV +6.27%)｜富咸主xG 1.69/xGA 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%EV)觸發R3極端EV煞車制轉觀望，改推大球；建議分注法或等首發確認",
-      "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.60 + 預期入球總數_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (期望值 +6.27%)｜富咸主預期入球 1.69/預期入球A 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%期望值)觸發R3極端期望值煞車制轉觀望，改推大球；建議分注法或等首發確認",
+      "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.60 + λ_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (EV +6.27%)｜富咸主xG 1.69/xGA 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%EV)觸發R3極端EV煞車制轉觀望，改推大球；建議分注法或等首發確認\n💲💲💲【臨場首發覆核 2026-12-26 22:38 HKT｜維持持有】已核實雙方官方 11 人首發：富咸（3-4-2-1）比恩·利奴（Bernd Leno）；堅尼·迪迪（Kenny Tete）、大衛·阿芬古巴（David Affengruber）、加雲·巴斯（Calvin Bassey）；文奴爾·安祖（Manuel Ángel）、夏里遜·列特（Harrison Reed）、辛達·貝治（Sander Berge）、迪莫菲·卡斯泰尼（Timothy Castagne）；馬考萊·澤帕（Macaulay Zepa）、阿歷斯·伊禾比（Alex Iwobi）；洛迪高·梅尼斯（Rodrigo Muniz）。安東尼·羅賓遜及查理斯停賽，安達臣列後備。白禮頓（4-2-3-1）巴特·華布根（Bart Verbruggen）；費迪·卡迪奧古（Ferdi Kadıoğlu）、盧卡·胡斯高域（Luka Vušković）、柏斯高·史杜積克（Pascal Struijk）、奧利華·保斯卡利（Olivier Boscagli）；柏斯高·哥斯（Pascal Groß）、捷馬·安達斯（Chema Andrés）；迪亞高·高美斯（Diego Gómez）、積·軒舒活（Jack Hinshelwood）、麥森·迪古柏（Maxim De Cuyper）；查拉林波斯·哥斯杜拉斯（Charalampos Kostoulas）。鄧克如預期缺陣。外圍大球 2.5 賠率穩守 1.79–1.84（Bet365 1.80 / Cloudbet 1.84 / Marathonbet 1.79），未觸發急跌穿 1.68 或 v2.3.13 風控攔截，維持持有 1.0 注不變；惟須留意白禮頓近 6 場作客全細，不宜加注。來源：https://www.whoscored.com/news/fOAKmzvVoUulVaKNy8D4CA/show/cng112-20261226-fulham-vs-brighton-confirmed-lineup-1798293513 / https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833 / https://www.goonersguide.com/football-pick-60523-Fulham-vs-Brighton.htm",
+      "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.60 + 預期入球總數_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (期望值 +6.27%)｜富咸主預期入球 1.69/預期入球A 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%期望值)觸發R3極端期望值煞車制轉觀望，改推大球；建議分注法或等首發確認\n💲💲💲【臨場首發覆核 2026-12-26 22:38 HKT｜維持持有】已核實雙方官方 11 人首發：富咸（3-4-2-1）比恩·利奴（Bernd Leno）；堅尼·迪迪（Kenny Tete）、大衛·阿芬古巴（David Affengruber）、加雲·巴斯（Calvin Bassey）；文奴爾·安祖（Manuel Ángel）、夏里遜·列特（Harrison Reed）、辛達·貝治（Sander Berge）、迪莫菲·卡斯泰尼（Timothy Castagne）；馬考萊·澤帕（Macaulay Zepa）、阿歷斯·伊禾比（Alex Iwobi）；洛迪高·梅尼斯（Rodrigo Muniz）。安東尼·羅賓遜及查理斯停賽，安達臣列後備。白禮頓（4-2-3-1）巴特·華布根（Bart Verbruggen）；費迪·卡迪奧古（Ferdi Kadıoğlu）、盧卡·胡斯高域（Luka Vušković）、柏斯高·史杜積克（Pascal Struijk）、奧利華·保斯卡利（Olivier Boscagli）；柏斯高·哥斯（Pascal Groß）、捷馬·安達斯（Chema Andrés）；迪亞高·高美斯（Diego Gómez）、積·軒舒活（Jack Hinshelwood）、麥森·迪古柏（Maxim De Cuyper）；查拉林波斯·哥斯杜拉斯（Charalampos Kostoulas）。鄧克如預期缺陣。外圍大球 2.5 賠率穩守 1.79–1.84（Bet365 1.80 / Cloudbet 1.84 / Marathonbet 1.79），未觸發急跌穿 1.68 或 v2.3.13 風控攔截，維持持有 1.0 注不變；惟須留意白禮頓近 6 場作客全細，不宜加注。來源：https://www.whoscored.com/news/fOAKmzvVoUulVaKNy8D4CA/show/cng112-20261226-fulham-vs-brighton-confirmed-lineup-1798293513 / https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833 / https://www.goonersguide.com/football-pick-60523-Fulham-vs-Brighton.htm",
       "settlement_note": null,
-      "updated_at": "2026-12-25 18:25 HKT",
+      "updated_at": "2026-12-26 22:38 HKT",
       "model": "Gemini"
     },
     {
