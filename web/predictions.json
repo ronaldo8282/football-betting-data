@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-27 03:25 HKT",
+  "last_updated": "2026-12-27 18:38 HKT",
   "date_range": "2026-11-17 to 2026-12-27",
   "month": "2026-12",
   "months": [
@@ -1529,18 +1529,18 @@
       "month": "2026-12",
       "stats": {
         "total_bets": 43,
-        "settled": 41,
-        "pending": 2,
-        "wins": 21,
+        "settled": 43,
+        "pending": 0,
+        "wins": 23,
         "pushes": 0,
         "losses": 18,
-        "hit_rate_pct": 51.22,
+        "hit_rate_pct": 53.49,
         "total_stake_units": 43.0,
-        "settled_stake_units": 41.0,
-        "pending_stake_units": 2.0,
-        "net_profit_units": 1.83,
-        "roi_all_pct": 4.26,
-        "roi_settled_pct": 4.46,
+        "settled_stake_units": 43.0,
+        "pending_stake_units": 0,
+        "net_profit_units": 3.275,
+        "roi_all_pct": 7.62,
+        "roi_settled_pct": 7.62,
         "by_confidence": {
           "4_star": {
             "bets": 2,
@@ -1554,13 +1554,13 @@
           },
           "3_star": {
             "bets": 41,
-            "settled": 39,
-            "wins": 19,
-            "hit_rate_pct": 48.72,
+            "settled": 41,
+            "wins": 21,
+            "hit_rate_pct": 51.22,
             "stake_units": 40.0,
-            "settled_stake_units": 38.0,
-            "net_profit_units": -0.705,
-            "roi_settled_pct": -1.86
+            "settled_stake_units": 40.0,
+            "net_profit_units": 0.74,
+            "roi_settled_pct": 1.85
           }
         },
         "by_league": {
@@ -1706,10 +1706,10 @@
           },
           "英超 EPL": {
             "bets": 2,
-            "settled": 0,
-            "wins": 0,
+            "settled": 2,
+            "wins": 2,
             "stake_units": 2.0,
-            "net_profit_units": 0.0
+            "net_profit_units": 1.445
           }
         },
         "daily": [
@@ -1836,18 +1836,18 @@
           {
             "date": "2026-12-26",
             "bets": 1,
-            "settled": 0,
+            "settled": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": 1.83
+            "net_profit_units": 0.93,
+            "cumulative_profit_units": 2.76
           },
           {
             "date": "2026-12-27",
             "bets": 1,
-            "settled": 0,
+            "settled": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": 1.83
+            "net_profit_units": 0.515,
+            "cumulative_profit_units": 3.275
           }
         ]
       },
@@ -3102,14 +3102,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
+          "score": "0-4",
+          "result": "贏",
+          "profit_units": 0.93,
+          "status": "settled",
           "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.60 + λ_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (EV +6.27%)｜富咸主xG 1.69/xGA 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%EV)觸發R3極端EV煞車制轉觀望，改推大球；建議分注法或等首發確認\n💲💲💲【臨場首發覆核 2026-12-26 22:38 HKT｜維持持有】已核實雙方官方 11 人首發：富咸（3-4-2-1）比恩·利奴（Bernd Leno）；堅尼·迪迪（Kenny Tete）、大衛·阿芬古巴（David Affengruber）、加雲·巴斯（Calvin Bassey）；文奴爾·安祖（Manuel Ángel）、夏里遜·列特（Harrison Reed）、辛達·貝治（Sander Berge）、迪莫菲·卡斯泰尼（Timothy Castagne）；馬考萊·澤帕（Macaulay Zepa）、阿歷斯·伊禾比（Alex Iwobi）；洛迪高·梅尼斯（Rodrigo Muniz）。安東尼·羅賓遜及查理斯停賽，安達臣列後備。白禮頓（4-2-3-1）巴特·華布根（Bart Verbruggen）；費迪·卡迪奧古（Ferdi Kadıoğlu）、盧卡·胡斯高域（Luka Vušković）、柏斯高·史杜積克（Pascal Struijk）、奧利華·保斯卡利（Olivier Boscagli）；柏斯高·哥斯（Pascal Groß）、捷馬·安達斯（Chema Andrés）；迪亞高·高美斯（Diego Gómez）、積·軒舒活（Jack Hinshelwood）、麥森·迪古柏（Maxim De Cuyper）；查拉林波斯·哥斯杜拉斯（Charalampos Kostoulas）。鄧克如預期缺陣。外圍大球 2.5 賠率穩守 1.79–1.84（Bet365 1.80 / Cloudbet 1.84 / Marathonbet 1.79），未觸發急跌穿 1.68 或 v2.3.13 風控攔截，維持持有 1.0 注不變；惟須留意白禮頓近 6 場作客全細，不宜加注。來源：https://www.whoscored.com/news/fOAKmzvVoUulVaKNy8D4CA/show/cng112-20261226-fulham-vs-brighton-confirmed-lineup-1798293513 / https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833 / https://www.goonersguide.com/football-pick-60523-Fulham-vs-Brighton.htm",
           "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.60 + 預期入球總數_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (期望值 +6.27%)｜富咸主預期入球 1.69/預期入球A 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%期望值)觸發R3極端期望值煞車制轉觀望，改推大球；建議分注法或等首發確認\n💲💲💲【臨場首發覆核 2026-12-26 22:38 HKT｜維持持有】已核實雙方官方 11 人首發：富咸（3-4-2-1）比恩·利奴（Bernd Leno）；堅尼·迪迪（Kenny Tete）、大衛·阿芬古巴（David Affengruber）、加雲·巴斯（Calvin Bassey）；文奴爾·安祖（Manuel Ángel）、夏里遜·列特（Harrison Reed）、辛達·貝治（Sander Berge）、迪莫菲·卡斯泰尼（Timothy Castagne）；馬考萊·澤帕（Macaulay Zepa）、阿歷斯·伊禾比（Alex Iwobi）；洛迪高·梅尼斯（Rodrigo Muniz）。安東尼·羅賓遜及查理斯停賽，安達臣列後備。白禮頓（4-2-3-1）巴特·華布根（Bart Verbruggen）；費迪·卡迪奧古（Ferdi Kadıoğlu）、盧卡·胡斯高域（Luka Vušković）、柏斯高·史杜積克（Pascal Struijk）、奧利華·保斯卡利（Olivier Boscagli）；柏斯高·哥斯（Pascal Groß）、捷馬·安達斯（Chema Andrés）；迪亞高·高美斯（Diego Gómez）、積·軒舒活（Jack Hinshelwood）、麥森·迪古柏（Maxim De Cuyper）；查拉林波斯·哥斯杜拉斯（Charalampos Kostoulas）。鄧克如預期缺陣。外圍大球 2.5 賠率穩守 1.79–1.84（Bet365 1.80 / Cloudbet 1.84 / Marathonbet 1.79），未觸發急跌穿 1.68 或 v2.3.13 風控攔截，維持持有 1.0 注不變；惟須留意白禮頓近 6 場作客全細，不宜加注。來源：https://www.whoscored.com/news/fOAKmzvVoUulVaKNy8D4CA/show/cng112-20261226-fulham-vs-brighton-confirmed-lineup-1798293513 / https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833 / https://www.goonersguide.com/football-pick-60523-Fulham-vs-Brighton.htm",
-          "settlement_note": null,
-          "updated_at": "2026-12-26 22:38 HKT",
+          "settlement_note": "賽前預期 3.13 球，實際 4 球全贏（+0.93 單位）｜進程：HT 0-1 / FT 0-4；入球：積·軒舒活（Jack Hinshelwood）6'、50'，查拉林波斯·哥斯杜拉斯（Charalampos Kostoulas）57'，耶辛·艾耶利（Yasin Ayari）90'；無紅牌｜數據：控球 51%-49%、射門 3-11（射正 3-6）、xG 0.32-1.69、角球 4-11｜定性：【模型準＋中】｜來源：https://www.skysports.com/football/fulham-vs-brighton/report/559608 ; https://www.foxsports.com/soccer/premier-league-fulham-vs-brighton-dec-26-2026-game-boxscore-891230?tab=boxscore",
+          "updated_at": "2026-12-27 18:38 HKT",
           "model": "Gemini"
         },
         {
@@ -3132,14 +3132,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
+          "score": "1-2",
+          "result": "贏半",
+          "profit_units": 0.515,
+          "status": "settled",
           "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.15 / λ_A 2.14 (總3.30)，曼城-0.75全贏37.3%+贏半22.7% (EV +10.08%)｜Elo 1869 vs 1991 (主+65後-57)｜紐卡素約安·韋沙停賽、丹·般恩與利夫拉門托傷疑，近5主場輸3且對曼城4連敗；曼城艾寧·夏蘭特近5場場場入球(15球)，艾利奧特·安達臣倒戈｜R5檢核：曼城客場均失1.29球(非-1深盤，仍保守封頂3星1.0注)；建議等首發確認\n💲💲💲【臨場首發覆核 2026-12-27 03:25 HKT｜維持持有】已核實雙方官方 11 人首發：紐卡素（4-2-3-1）盧卡斯·荷尼錫（Lukáš Horníček）；路易斯·美利（Lewis Miley，客串右閘）、馬歷·查奧（Malick Thiaw）、丹·般恩（Dan Burn，傷疑復出正選）、路易斯·賀爾（Lewis Hall）；尼高·干沙利斯（Nico González）、積及·藍斯（Jacob Ramsey）；積及·梅菲（Jacob Murphy）、祖連頓（Joelinton）、夏菲·班尼斯（Harvey Barnes）；馬迪亞斯·費南迪斯-帕度（Matias Fernandez-Pardo）。利夫拉門托傷缺、約安·韋沙停賽，保文及尼克·普比列後備。曼城（4-3-3）基安盧基·當拿隆馬（Gianluigi Donnarumma）；阿卜杜高迪爾·胡沙諾夫（Abdukodir Khusanov）、魯賓·迪亞斯（Rúben Dias）、馬克·古希（Marc Guéhi）、祖斯高·加華度爾（Joško Gvardiol）；艾尤比·布亞迪（Ayyoub Bouaddi）、艾利奧特·安達臣（Elliot Anderson）、安素·費南迪斯（Enzo Fernández）；安托萬·施美尤（Antoine Semenyo）、謝利美·杜古（Jérémy Doku）、艾寧·夏蘭特（Erling Haaland）。菲爾·科頓及賴恩·卓基列後備。外圍曼城獨贏 1.84–2.00（SportsGambler 1.84 / 10bet 1.90 / Midnite 1.91）、讓 -0.5 為 1.82–1.89，未見急跌穿 1.68 或 v2.3.13 風控警號，夏蘭特、杜古、施美尤等核心悉數正選，維持持有 1.0 注不變（丹·般恩復出，不加碼）。來源：https://athlonsports.com/soccer/newcastle-vs-manchester-city-lineups-confirmed-team-news / https://www.whoscored.com/news/tfJcieTfPEaSCBzW_HhJKA/show/cng112-20261226-newcastle-vs-manchester-city-confirmed-lineup-1798311324 / https://www.sportsgambler.com/betting-tips/football/newcastle-vs-manchester-city-prediction-lineups-odds-2026-12-26/",
           "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.15 / 預期入球總數_A 2.14 (總3.30)，曼城-0.75全贏37.3%+贏半22.7% (期望值 +10.08%)｜勝率模型 1869 vs 1991 (主+65後-57)｜紐卡素約安·韋沙停賽、丹·般恩與利夫拉門托傷疑，近5主場輸3且對曼城4連敗；曼城艾寧·夏蘭特近5場場場入球(15球)，艾利奧特·安達臣倒戈｜R5檢核：曼城客場均失1.29球(非-1深盤，仍保守封頂3星1.0注)；建議等首發確認\n💲💲💲【臨場首發覆核 2026-12-27 03:25 HKT｜維持持有】已核實雙方官方 11 人首發：紐卡素（4-2-3-1）盧卡斯·荷尼錫（Lukáš Horníček）；路易斯·美利（Lewis Miley，客串右閘）、馬歷·查奧（Malick Thiaw）、丹·般恩（Dan Burn，傷疑復出正選）、路易斯·賀爾（Lewis Hall）；尼高·干沙利斯（Nico González）、積及·藍斯（Jacob Ramsey）；積及·梅菲（Jacob Murphy）、祖連頓（Joelinton）、夏菲·班尼斯（Harvey Barnes）；馬迪亞斯·費南迪斯-帕度（Matias Fernandez-Pardo）。利夫拉門托傷缺、約安·韋沙停賽，保文及尼克·普比列後備。曼城（4-3-3）基安盧基·當拿隆馬（Gianluigi Donnarumma）；阿卜杜高迪爾·胡沙諾夫（Abdukodir Khusanov）、魯賓·迪亞斯（Rúben Dias）、馬克·古希（Marc Guéhi）、祖斯高·加華度爾（Joško Gvardiol）；艾尤比·布亞迪（Ayyoub Bouaddi）、艾利奧特·安達臣（Elliot Anderson）、安素·費南迪斯（Enzo Fernández）；安托萬·施美尤（Antoine Semenyo）、謝利美·杜古（Jérémy Doku）、艾寧·夏蘭特（Erling Haaland）。菲爾·科頓及賴恩·卓基列後備。外圍曼城獨贏 1.84–2.00（SportsGambler 1.84 / 10bet 1.90 / Midnite 1.91）、讓 -0.5 為 1.82–1.89，未見急跌穿 1.68 或 v2.3.13 風控警號，夏蘭特、杜古、施美尤等核心悉數正選，維持持有 1.0 注不變（丹·般恩復出，不加碼）。來源：https://athlonsports.com/soccer/newcastle-vs-manchester-city-lineups-confirmed-team-news / https://www.whoscored.com/news/tfJcieTfPEaSCBzW_HhJKA/show/cng112-20261226-newcastle-vs-manchester-city-confirmed-lineup-1798311324 / https://www.sportsgambler.com/betting-tips/football/newcastle-vs-manchester-city-prediction-lineups-odds-2026-12-26/",
-          "settlement_note": null,
-          "updated_at": "2026-12-27 03:25 HKT",
+          "settlement_note": "賽前預期 λ 1.15-2.14，曼城淨勝 1 球贏半（+0.515 單位）｜進程：HT 1-2 / FT 1-2；入球：艾寧·夏蘭特（Erling Haaland）17'（祖斯高·加華度爾助攻）、積及·梅菲（Jacob Murphy）41'（基安盧基·當拿隆馬傳失）、謝利美·杜古（Jérémy Doku）44'（艾寧·夏蘭特助攻）；無紅牌｜數據：控球 50%-50%、射門 11-11（射正 5-6）、xG 1.00-1.40｜定性：【模型準＋中】｜來源：https://www.nbcsports.com/soccer/live/newcastle-vs-manchester-city-live-updates-score-goals-highlights-stats-2026-december-26 ; https://www.foxsports.com/soccer/premier-league-newcastle-vs-man-city-dec-26-2026-game-boxscore-891234?tab=boxscore",
+          "updated_at": "2026-12-27 18:38 HKT",
           "model": "Gemini"
         }
       ]
@@ -3147,18 +3147,18 @@
   ],
   "stats": {
     "total_bets": 87,
-    "settled": 85,
-    "pending": 2,
-    "wins": 41,
+    "settled": 87,
+    "pending": 0,
+    "wins": 43,
     "pushes": 2,
     "losses": 39,
-    "hit_rate_pct": 48.24,
+    "hit_rate_pct": 49.43,
     "total_stake_units": 93.0,
-    "settled_stake_units": 91.0,
-    "pending_stake_units": 2.0,
-    "net_profit_units": 1.7775,
-    "roi_all_pct": 1.91,
-    "roi_settled_pct": 1.95,
+    "settled_stake_units": 93.0,
+    "pending_stake_units": 0,
+    "net_profit_units": 3.2225,
+    "roi_all_pct": 3.47,
+    "roi_settled_pct": 3.47,
     "by_confidence": {
       "4_star": {
         "bets": 14,
@@ -3172,13 +3172,13 @@
       },
       "3_star": {
         "bets": 73,
-        "settled": 71,
-        "wins": 32,
-        "hit_rate_pct": 45.07,
+        "settled": 73,
+        "wins": 34,
+        "hit_rate_pct": 46.58,
         "stake_units": 72.0,
-        "settled_stake_units": 70.0,
-        "net_profit_units": -4.545,
-        "roi_settled_pct": -6.49
+        "settled_stake_units": 72.0,
+        "net_profit_units": -3.1,
+        "roi_settled_pct": -4.31
       }
     },
     "by_league": {
@@ -3345,10 +3345,10 @@
       },
       "英超 EPL": {
         "bets": 2,
-        "settled": 0,
-        "wins": 0,
+        "settled": 2,
+        "wins": 2,
         "stake_units": 2.0,
-        "net_profit_units": 0.0
+        "net_profit_units": 1.445
       }
     },
     "daily": [
@@ -3571,18 +3571,18 @@
       {
         "date": "2026-12-26",
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 1.7775
+        "net_profit_units": 0.93,
+        "cumulative_profit_units": 2.7075
       },
       {
         "date": "2026-12-27",
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 1.7775
+        "net_profit_units": 0.515,
+        "cumulative_profit_units": 3.2225
       }
     ]
   },
@@ -6157,14 +6157,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "0-4",
+      "result": "贏",
+      "profit_units": 0.93,
+      "status": "settled",
       "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.60 + λ_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (EV +6.27%)｜富咸主xG 1.69/xGA 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%EV)觸發R3極端EV煞車制轉觀望，改推大球；建議分注法或等首發確認\n💲💲💲【臨場首發覆核 2026-12-26 22:38 HKT｜維持持有】已核實雙方官方 11 人首發：富咸（3-4-2-1）比恩·利奴（Bernd Leno）；堅尼·迪迪（Kenny Tete）、大衛·阿芬古巴（David Affengruber）、加雲·巴斯（Calvin Bassey）；文奴爾·安祖（Manuel Ángel）、夏里遜·列特（Harrison Reed）、辛達·貝治（Sander Berge）、迪莫菲·卡斯泰尼（Timothy Castagne）；馬考萊·澤帕（Macaulay Zepa）、阿歷斯·伊禾比（Alex Iwobi）；洛迪高·梅尼斯（Rodrigo Muniz）。安東尼·羅賓遜及查理斯停賽，安達臣列後備。白禮頓（4-2-3-1）巴特·華布根（Bart Verbruggen）；費迪·卡迪奧古（Ferdi Kadıoğlu）、盧卡·胡斯高域（Luka Vušković）、柏斯高·史杜積克（Pascal Struijk）、奧利華·保斯卡利（Olivier Boscagli）；柏斯高·哥斯（Pascal Groß）、捷馬·安達斯（Chema Andrés）；迪亞高·高美斯（Diego Gómez）、積·軒舒活（Jack Hinshelwood）、麥森·迪古柏（Maxim De Cuyper）；查拉林波斯·哥斯杜拉斯（Charalampos Kostoulas）。鄧克如預期缺陣。外圍大球 2.5 賠率穩守 1.79–1.84（Bet365 1.80 / Cloudbet 1.84 / Marathonbet 1.79），未觸發急跌穿 1.68 或 v2.3.13 風控攔截，維持持有 1.0 注不變；惟須留意白禮頓近 6 場作客全細，不宜加注。來源：https://www.whoscored.com/news/fOAKmzvVoUulVaKNy8D4CA/show/cng112-20261226-fulham-vs-brighton-confirmed-lineup-1798293513 / https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833 / https://www.goonersguide.com/football-pick-60523-Fulham-vs-Brighton.htm",
       "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.60 + 預期入球總數_A 1.53 = 3.13球，2.5/3.0大球全贏38.1%+贏半22.3% (期望值 +6.27%)｜富咸主預期入球 1.69/預期入球A 1.46但近8場不勝兼安東尼·羅賓遜及查理斯停賽；白禮頓排第3攻力強勁(16場32球)，劉易斯·鄧克傷缺防線有缺口｜讓球富咸+0.75(+19.1%期望值)觸發R3極端期望值煞車制轉觀望，改推大球；建議分注法或等首發確認\n💲💲💲【臨場首發覆核 2026-12-26 22:38 HKT｜維持持有】已核實雙方官方 11 人首發：富咸（3-4-2-1）比恩·利奴（Bernd Leno）；堅尼·迪迪（Kenny Tete）、大衛·阿芬古巴（David Affengruber）、加雲·巴斯（Calvin Bassey）；文奴爾·安祖（Manuel Ángel）、夏里遜·列特（Harrison Reed）、辛達·貝治（Sander Berge）、迪莫菲·卡斯泰尼（Timothy Castagne）；馬考萊·澤帕（Macaulay Zepa）、阿歷斯·伊禾比（Alex Iwobi）；洛迪高·梅尼斯（Rodrigo Muniz）。安東尼·羅賓遜及查理斯停賽，安達臣列後備。白禮頓（4-2-3-1）巴特·華布根（Bart Verbruggen）；費迪·卡迪奧古（Ferdi Kadıoğlu）、盧卡·胡斯高域（Luka Vušković）、柏斯高·史杜積克（Pascal Struijk）、奧利華·保斯卡利（Olivier Boscagli）；柏斯高·哥斯（Pascal Groß）、捷馬·安達斯（Chema Andrés）；迪亞高·高美斯（Diego Gómez）、積·軒舒活（Jack Hinshelwood）、麥森·迪古柏（Maxim De Cuyper）；查拉林波斯·哥斯杜拉斯（Charalampos Kostoulas）。鄧克如預期缺陣。外圍大球 2.5 賠率穩守 1.79–1.84（Bet365 1.80 / Cloudbet 1.84 / Marathonbet 1.79），未觸發急跌穿 1.68 或 v2.3.13 風控攔截，維持持有 1.0 注不變；惟須留意白禮頓近 6 場作客全細，不宜加注。來源：https://www.whoscored.com/news/fOAKmzvVoUulVaKNy8D4CA/show/cng112-20261226-fulham-vs-brighton-confirmed-lineup-1798293513 / https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833 / https://www.goonersguide.com/football-pick-60523-Fulham-vs-Brighton.htm",
-      "settlement_note": null,
-      "updated_at": "2026-12-26 22:38 HKT",
+      "settlement_note": "賽前預期 3.13 球，實際 4 球全贏（+0.93 單位）｜進程：HT 0-1 / FT 0-4；入球：積·軒舒活（Jack Hinshelwood）6'、50'，查拉林波斯·哥斯杜拉斯（Charalampos Kostoulas）57'，耶辛·艾耶利（Yasin Ayari）90'；無紅牌｜數據：控球 51%-49%、射門 3-11（射正 3-6）、xG 0.32-1.69、角球 4-11｜定性：【模型準＋中】｜來源：https://www.skysports.com/football/fulham-vs-brighton/report/559608 ; https://www.foxsports.com/soccer/premier-league-fulham-vs-brighton-dec-26-2026-game-boxscore-891230?tab=boxscore",
+      "updated_at": "2026-12-27 18:38 HKT",
       "model": "Gemini"
     },
     {
@@ -6187,14 +6187,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "1-2",
+      "result": "贏半",
+      "profit_units": 0.515,
+      "status": "settled",
       "reasoning": "賽前大名單階段｜[70/30泊松] λ_H 1.15 / λ_A 2.14 (總3.30)，曼城-0.75全贏37.3%+贏半22.7% (EV +10.08%)｜Elo 1869 vs 1991 (主+65後-57)｜紐卡素約安·韋沙停賽、丹·般恩與利夫拉門托傷疑，近5主場輸3且對曼城4連敗；曼城艾寧·夏蘭特近5場場場入球(15球)，艾利奧特·安達臣倒戈｜R5檢核：曼城客場均失1.29球(非-1深盤，仍保守封頂3星1.0注)；建議等首發確認\n💲💲💲【臨場首發覆核 2026-12-27 03:25 HKT｜維持持有】已核實雙方官方 11 人首發：紐卡素（4-2-3-1）盧卡斯·荷尼錫（Lukáš Horníček）；路易斯·美利（Lewis Miley，客串右閘）、馬歷·查奧（Malick Thiaw）、丹·般恩（Dan Burn，傷疑復出正選）、路易斯·賀爾（Lewis Hall）；尼高·干沙利斯（Nico González）、積及·藍斯（Jacob Ramsey）；積及·梅菲（Jacob Murphy）、祖連頓（Joelinton）、夏菲·班尼斯（Harvey Barnes）；馬迪亞斯·費南迪斯-帕度（Matias Fernandez-Pardo）。利夫拉門托傷缺、約安·韋沙停賽，保文及尼克·普比列後備。曼城（4-3-3）基安盧基·當拿隆馬（Gianluigi Donnarumma）；阿卜杜高迪爾·胡沙諾夫（Abdukodir Khusanov）、魯賓·迪亞斯（Rúben Dias）、馬克·古希（Marc Guéhi）、祖斯高·加華度爾（Joško Gvardiol）；艾尤比·布亞迪（Ayyoub Bouaddi）、艾利奧特·安達臣（Elliot Anderson）、安素·費南迪斯（Enzo Fernández）；安托萬·施美尤（Antoine Semenyo）、謝利美·杜古（Jérémy Doku）、艾寧·夏蘭特（Erling Haaland）。菲爾·科頓及賴恩·卓基列後備。外圍曼城獨贏 1.84–2.00（SportsGambler 1.84 / 10bet 1.90 / Midnite 1.91）、讓 -0.5 為 1.82–1.89，未見急跌穿 1.68 或 v2.3.13 風控警號，夏蘭特、杜古、施美尤等核心悉數正選，維持持有 1.0 注不變（丹·般恩復出，不加碼）。來源：https://athlonsports.com/soccer/newcastle-vs-manchester-city-lineups-confirmed-team-news / https://www.whoscored.com/news/tfJcieTfPEaSCBzW_HhJKA/show/cng112-20261226-newcastle-vs-manchester-city-confirmed-lineup-1798311324 / https://www.sportsgambler.com/betting-tips/football/newcastle-vs-manchester-city-prediction-lineups-odds-2026-12-26/",
       "reasoning_display": "賽前大名單階段｜[根據預測模型根據預測模型] 預期入球總數_H 1.15 / 預期入球總數_A 2.14 (總3.30)，曼城-0.75全贏37.3%+贏半22.7% (期望值 +10.08%)｜勝率模型 1869 vs 1991 (主+65後-57)｜紐卡素約安·韋沙停賽、丹·般恩與利夫拉門托傷疑，近5主場輸3且對曼城4連敗；曼城艾寧·夏蘭特近5場場場入球(15球)，艾利奧特·安達臣倒戈｜R5檢核：曼城客場均失1.29球(非-1深盤，仍保守封頂3星1.0注)；建議等首發確認\n💲💲💲【臨場首發覆核 2026-12-27 03:25 HKT｜維持持有】已核實雙方官方 11 人首發：紐卡素（4-2-3-1）盧卡斯·荷尼錫（Lukáš Horníček）；路易斯·美利（Lewis Miley，客串右閘）、馬歷·查奧（Malick Thiaw）、丹·般恩（Dan Burn，傷疑復出正選）、路易斯·賀爾（Lewis Hall）；尼高·干沙利斯（Nico González）、積及·藍斯（Jacob Ramsey）；積及·梅菲（Jacob Murphy）、祖連頓（Joelinton）、夏菲·班尼斯（Harvey Barnes）；馬迪亞斯·費南迪斯-帕度（Matias Fernandez-Pardo）。利夫拉門托傷缺、約安·韋沙停賽，保文及尼克·普比列後備。曼城（4-3-3）基安盧基·當拿隆馬（Gianluigi Donnarumma）；阿卜杜高迪爾·胡沙諾夫（Abdukodir Khusanov）、魯賓·迪亞斯（Rúben Dias）、馬克·古希（Marc Guéhi）、祖斯高·加華度爾（Joško Gvardiol）；艾尤比·布亞迪（Ayyoub Bouaddi）、艾利奧特·安達臣（Elliot Anderson）、安素·費南迪斯（Enzo Fernández）；安托萬·施美尤（Antoine Semenyo）、謝利美·杜古（Jérémy Doku）、艾寧·夏蘭特（Erling Haaland）。菲爾·科頓及賴恩·卓基列後備。外圍曼城獨贏 1.84–2.00（SportsGambler 1.84 / 10bet 1.90 / Midnite 1.91）、讓 -0.5 為 1.82–1.89，未見急跌穿 1.68 或 v2.3.13 風控警號，夏蘭特、杜古、施美尤等核心悉數正選，維持持有 1.0 注不變（丹·般恩復出，不加碼）。來源：https://athlonsports.com/soccer/newcastle-vs-manchester-city-lineups-confirmed-team-news / https://www.whoscored.com/news/tfJcieTfPEaSCBzW_HhJKA/show/cng112-20261226-newcastle-vs-manchester-city-confirmed-lineup-1798311324 / https://www.sportsgambler.com/betting-tips/football/newcastle-vs-manchester-city-prediction-lineups-odds-2026-12-26/",
-      "settlement_note": null,
-      "updated_at": "2026-12-27 03:25 HKT",
+      "settlement_note": "賽前預期 λ 1.15-2.14，曼城淨勝 1 球贏半（+0.515 單位）｜進程：HT 1-2 / FT 1-2；入球：艾寧·夏蘭特（Erling Haaland）17'（祖斯高·加華度爾助攻）、積及·梅菲（Jacob Murphy）41'（基安盧基·當拿隆馬傳失）、謝利美·杜古（Jérémy Doku）44'（艾寧·夏蘭特助攻）；無紅牌｜數據：控球 50%-50%、射門 11-11（射正 5-6）、xG 1.00-1.40｜定性：【模型準＋中】｜來源：https://www.nbcsports.com/soccer/live/newcastle-vs-manchester-city-live-updates-score-goals-highlights-stats-2026-december-26 ; https://www.foxsports.com/soccer/premier-league-newcastle-vs-man-city-dec-26-2026-game-boxscore-891234?tab=boxscore",
+      "updated_at": "2026-12-27 18:38 HKT",
       "model": "Gemini"
     }
   ],
@@ -7538,7 +7538,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 71 of 85 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 73 of 87 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
