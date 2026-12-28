@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-27 18:38 HKT",
+  "last_updated": "2026-12-28 18:48 HKT",
   "date_range": "2026-11-17 to 2026-12-27",
   "month": "2026-12",
   "months": [
@@ -7534,6 +7534,27 @@
       "fixture": "水晶宮 vs 阿仙奴",
       "league": "英超 EPL",
       "sheet_row": 279,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-30",
+      "fixture": "侯城 vs 列斯聯",
+      "league": "英超 EPL",
+      "sheet_row": 280,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-30",
+      "fixture": "熱刺 vs 白禮頓",
+      "league": "英超 EPL",
+      "sheet_row": 281,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-30",
+      "fixture": "愛華頓 vs 曼城",
+      "league": "英超 EPL",
+      "sheet_row": 282,
       "status": "觀望不計"
     }
   ],
