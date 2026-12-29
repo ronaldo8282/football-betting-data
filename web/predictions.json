@@ -3,8 +3,8 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-28 18:48 HKT",
-  "date_range": "2026-11-17 to 2026-12-27",
+  "last_updated": "2026-12-29 19:00 HKT",
+  "date_range": "2026-11-17 to 2026-12-31",
   "month": "2026-12",
   "months": [
     {
@@ -1528,18 +1528,18 @@
     {
       "month": "2026-12",
       "stats": {
-        "total_bets": 43,
+        "total_bets": 44,
         "settled": 43,
-        "pending": 0,
+        "pending": 1,
         "wins": 23,
         "pushes": 0,
         "losses": 18,
         "hit_rate_pct": 53.49,
-        "total_stake_units": 43.0,
+        "total_stake_units": 44.0,
         "settled_stake_units": 43.0,
-        "pending_stake_units": 0,
+        "pending_stake_units": 1.0,
         "net_profit_units": 3.275,
-        "roi_all_pct": 7.62,
+        "roi_all_pct": 7.44,
         "roi_settled_pct": 7.62,
         "by_confidence": {
           "4_star": {
@@ -1553,11 +1553,11 @@
             "roi_settled_pct": 84.5
           },
           "3_star": {
-            "bets": 41,
+            "bets": 42,
             "settled": 41,
             "wins": 21,
             "hit_rate_pct": 51.22,
-            "stake_units": 40.0,
+            "stake_units": 41.0,
             "settled_stake_units": 40.0,
             "net_profit_units": 0.74,
             "roi_settled_pct": 1.85
@@ -1705,10 +1705,10 @@
             "net_profit_units": 0.73
           },
           "英超 EPL": {
-            "bets": 2,
+            "bets": 3,
             "settled": 2,
             "wins": 2,
-            "stake_units": 2.0,
+            "stake_units": 3.0,
             "net_profit_units": 1.445
           }
         },
@@ -1847,6 +1847,14 @@
             "settled": 1,
             "stake_units": 1.0,
             "net_profit_units": 0.515,
+            "cumulative_profit_units": 3.275
+          },
+          {
+            "date": "2026-12-31",
+            "bets": 1,
+            "settled": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0,
             "cumulative_profit_units": 3.275
           }
         ]
@@ -3141,23 +3149,53 @@
           "settlement_note": "賽前預期 λ 1.15-2.14，曼城淨勝 1 球贏半（+0.515 單位）｜進程：HT 1-2 / FT 1-2；入球：艾寧·夏蘭特（Erling Haaland）17'（祖斯高·加華度爾助攻）、積及·梅菲（Jacob Murphy）41'（基安盧基·當拿隆馬傳失）、謝利美·杜古（Jérémy Doku）44'（艾寧·夏蘭特助攻）；無紅牌｜數據：控球 50%-50%、射門 11-11（射正 5-6）、xG 1.00-1.40｜定性：【模型準＋中】｜來源：https://www.nbcsports.com/soccer/live/newcastle-vs-manchester-city-live-updates-score-goals-highlights-stats-2026-december-26 ; https://www.foxsports.com/soccer/premier-league-newcastle-vs-man-city-dec-26-2026-game-boxscore-891234?tab=boxscore",
           "updated_at": "2026-12-27 18:38 HKT",
           "model": "Gemini"
+        },
+        {
+          "id": "2026-12-31-286",
+          "sheet_row": 286,
+          "date": "2026-12-31",
+          "kickoff_hkt": "03:30",
+          "league": "英超 EPL",
+          "league_group": "英超 EPL",
+          "home": "富咸",
+          "away": "阿仙奴",
+          "fixture": "富咸 vs 阿仙奴",
+          "pick": "細",
+          "market": "over_under",
+          "handicap": "2.5/3.0",
+          "handicap_raw": "2.5/3.0",
+          "odds": 1.92,
+          "implied_probability_pct": 49.0,
+          "assessed_probability_pct": 54.8,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": null,
+          "result": null,
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【初盤正式推介｜R4封頂3★】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定70/30泊松λ=0.95/1.64(總2.59)，細盤EV+10.9%；按Elo分差校準(λ=0.85/1.75)仍維持EV+10.4%，嚴格基準(λ=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均xG/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且Elo落後249分(R1)不作正式推介。",
+          "reasoning_display": "【根據預測模型】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定根據預測模型根據預測模型預期入球總數=0.95/1.64(總2.59)，細盤期望值+10.9%；按勝率模型分差校準(預期入球總數=0.85/1.75)仍維持期望值+10.4%，嚴格基準(預期入球總數=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均預期入球/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且勝率模型落後249分(R1)不作正式推介。",
+          "settlement_note": null,
+          "updated_at": "2026-12-29 19:00 HKT",
+          "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 87,
+    "total_bets": 88,
     "settled": 87,
-    "pending": 0,
+    "pending": 1,
     "wins": 43,
     "pushes": 2,
     "losses": 39,
     "hit_rate_pct": 49.43,
-    "total_stake_units": 93.0,
+    "total_stake_units": 94.0,
     "settled_stake_units": 93.0,
-    "pending_stake_units": 0,
+    "pending_stake_units": 1.0,
     "net_profit_units": 3.2225,
-    "roi_all_pct": 3.47,
+    "roi_all_pct": 3.43,
     "roi_settled_pct": 3.47,
     "by_confidence": {
       "4_star": {
@@ -3171,11 +3209,11 @@
         "roi_settled_pct": 30.11
       },
       "3_star": {
-        "bets": 73,
+        "bets": 74,
         "settled": 73,
         "wins": 34,
         "hit_rate_pct": 46.58,
-        "stake_units": 72.0,
+        "stake_units": 73.0,
         "settled_stake_units": 72.0,
         "net_profit_units": -3.1,
         "roi_settled_pct": -4.31
@@ -3344,10 +3382,10 @@
         "net_profit_units": 0.73
       },
       "英超 EPL": {
-        "bets": 2,
+        "bets": 3,
         "settled": 2,
         "wins": 2,
-        "stake_units": 2.0,
+        "stake_units": 3.0,
         "net_profit_units": 1.445
       }
     },
@@ -3582,6 +3620,14 @@
         "settled": 1,
         "stake_units": 1.0,
         "net_profit_units": 0.515,
+        "cumulative_profit_units": 3.2225
+      },
+      {
+        "date": "2026-12-31",
+        "bets": 1,
+        "settled": 0,
+        "stake_units": 1.0,
+        "net_profit_units": 0,
         "cumulative_profit_units": 3.2225
       }
     ]
@@ -6196,6 +6242,36 @@
       "settlement_note": "賽前預期 λ 1.15-2.14，曼城淨勝 1 球贏半（+0.515 單位）｜進程：HT 1-2 / FT 1-2；入球：艾寧·夏蘭特（Erling Haaland）17'（祖斯高·加華度爾助攻）、積及·梅菲（Jacob Murphy）41'（基安盧基·當拿隆馬傳失）、謝利美·杜古（Jérémy Doku）44'（艾寧·夏蘭特助攻）；無紅牌｜數據：控球 50%-50%、射門 11-11（射正 5-6）、xG 1.00-1.40｜定性：【模型準＋中】｜來源：https://www.nbcsports.com/soccer/live/newcastle-vs-manchester-city-live-updates-score-goals-highlights-stats-2026-december-26 ; https://www.foxsports.com/soccer/premier-league-newcastle-vs-man-city-dec-26-2026-game-boxscore-891234?tab=boxscore",
       "updated_at": "2026-12-27 18:38 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2026-12-31-286",
+      "sheet_row": 286,
+      "date": "2026-12-31",
+      "kickoff_hkt": "03:30",
+      "league": "英超 EPL",
+      "league_group": "英超 EPL",
+      "home": "富咸",
+      "away": "阿仙奴",
+      "fixture": "富咸 vs 阿仙奴",
+      "pick": "細",
+      "market": "over_under",
+      "handicap": "2.5/3.0",
+      "handicap_raw": "2.5/3.0",
+      "odds": 1.92,
+      "implied_probability_pct": 49.0,
+      "assessed_probability_pct": 54.8,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": null,
+      "result": null,
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【初盤正式推介｜R4封頂3★】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定70/30泊松λ=0.95/1.64(總2.59)，細盤EV+10.9%；按Elo分差校準(λ=0.85/1.75)仍維持EV+10.4%，嚴格基準(λ=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均xG/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且Elo落後249分(R1)不作正式推介。",
+      "reasoning_display": "【根據預測模型】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定根據預測模型根據預測模型預期入球總數=0.95/1.64(總2.59)，細盤期望值+10.9%；按勝率模型分差校準(預期入球總數=0.85/1.75)仍維持期望值+10.4%，嚴格基準(預期入球總數=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均預期入球/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且勝率模型落後249分(R1)不作正式推介。",
+      "settlement_note": null,
+      "updated_at": "2026-12-29 19:00 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -7556,6 +7632,48 @@
       "league": "英超 EPL",
       "sheet_row": 282,
       "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-31",
+      "fixture": "曼聯 vs 新特蘭",
+      "league": "英超 EPL",
+      "sheet_row": 283,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-31",
+      "fixture": "高雲地利 vs 賓福特",
+      "league": "英超 EPL",
+      "sheet_row": 284,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-31",
+      "fixture": "水晶宮 vs 般尼茅夫",
+      "league": "英超 EPL",
+      "sheet_row": 285,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-31",
+      "fixture": "紐卡素 vs 諾定咸森林",
+      "league": "英超 EPL",
+      "sheet_row": 287,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-31",
+      "fixture": "阿士東維拉 vs 利物浦",
+      "league": "英超 EPL",
+      "sheet_row": 288,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2026-12-31",
+      "fixture": "葉士域治 vs 車路士",
+      "league": "英超 EPL",
+      "sheet_row": 289,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
@@ -8447,6 +8565,19 @@
         "'Elo' -> '勝率模型'",
         "'泊松' -> '根據預測模型'",
         "'70/30' -> '根據預測模型'",
+        "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2026-12-31-286",
+      "fixture": "富咸 vs 阿仙奴",
+      "changes": [
+        "leading tag '【初盤正式推介｜R4封頂3★】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=...",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'70/30' -> '根據預測模型'",
+        "'xG' -> '預期入球'",
         "'EV' -> '期望值'"
       ]
     }
