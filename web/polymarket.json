@@ -3,26 +3,26 @@
   "title": "Polymarket",
   "source": "Google Sheets tracker: Polymarket 足球推介追蹤資料庫 (Polymarket Betting Tracker)",
   "source_spreadsheet_id": "1ltKtdutd5CQa6rOISUM7ogYFAKM9TFewG--NyQsE-gA",
-  "last_updated": "2026-12-13 02:46 HKT",
-  "date_range": "2026-12-11 to 2026-12-13",
+  "last_updated": "2026-12-28 08:29 HKT",
+  "date_range": "2026-12-11 to 2026-12-28",
   "month": "2026-12",
   "months": [
     {
       "month": "2026-12",
       "stats": {
-        "total_bets": 7,
-        "settled": 7,
+        "total_bets": 8,
+        "settled": 8,
         "pending": 0,
         "wins": 3,
         "pushes": 0,
-        "losses": 4,
-        "hit_rate_pct": 42.86,
-        "total_stake_units": 7.0,
-        "settled_stake_units": 7.0,
+        "losses": 5,
+        "hit_rate_pct": 37.5,
+        "total_stake_units": 7.5,
+        "settled_stake_units": 7.5,
         "pending_stake_units": 0,
-        "net_profit_units": -2.36,
-        "roi_all_pct": -33.71,
-        "roi_settled_pct": -33.71,
+        "net_profit_units": -2.86,
+        "roi_all_pct": -38.13,
+        "roi_settled_pct": -38.13,
         "by_confidence": {
           "4_star": {
             "bets": 0,
@@ -73,6 +73,13 @@
             "wins": 1,
             "stake_units": 2.5,
             "net_profit_units": -0.78
+          },
+          "EPL": {
+            "bets": 1,
+            "settled": 1,
+            "wins": 0,
+            "stake_units": 0.5,
+            "net_profit_units": -0.5
           }
         },
         "daily": [
@@ -99,6 +106,14 @@
             "stake_units": 2.5,
             "net_profit_units": -0.78,
             "cumulative_profit_units": -2.36
+          },
+          {
+            "date": "2026-12-28",
+            "bets": 1,
+            "settled": 1,
+            "stake_units": 0.5,
+            "net_profit_units": -0.5,
+            "cumulative_profit_units": -2.86
           }
         ]
       },
@@ -319,24 +334,55 @@
           "updated_at": "2026-12-13 02:46 HKT",
           "model": "Gemini",
           "polymarket_url": "https://polymarket.com/zh-hant/sports/soccer/sidebar/leagues/ligue-1/games"
+        },
+        {
+          "id": "2026-12-28-54",
+          "sheet_row": 54,
+          "date": "2026-12-28",
+          "kickoff_hkt": "00:30",
+          "league": "EPL",
+          "league_group": "EPL",
+          "home": "曼聯",
+          "away": "諾定咸森林",
+          "fixture": "曼聯 vs 諾定咸森林",
+          "pick": "諾定咸森林 客勝 (Moneyline)",
+          "market": "asian_handicap",
+          "handicap": "-0.5",
+          "handicap_raw": "-0.5",
+          "odds": 3.45,
+          "implied_probability_pct": 29.0,
+          "assessed_probability_pct": 35.7,
+          "confidence": "2★",
+          "confidence_stars": 2,
+          "stake_units": 0.5,
+          "score": "2-0",
+          "result": "輸",
+          "profit_units": -0.5,
+          "status": "settled",
+          "reasoning": "【賽前大名單階段｜Polymarket Moneyline】成交量 $18,900（通過 $5,000 門檻）；Elo 1824 vs 1803（分差僅 +21）。70/30泊松λ=2.08/2.24（客勝42.7%），ClubElo+65主場客勝25.2%，加權60/40綜合35.7%（EV +23.1%）。曼聯今季2勝5和9負失球嚴重，缺塞斯科、巴列巴、烏加特，且約羅、利辛度·馬天尼斯、迪歷特成疑；森林4勝6和6負作客xG 2.03。依R3極端EV煞車制封頂2★（0.5u），限價單 ≤ 30¢，待賽前45分鐘官方首發核實曼聯防線陣容。\n\n💲💲💲【臨場首發覆核 2026-12-27 23:23 HKT｜維持持有】官方11人首發已核實（https://www.sportsmole.co.uk/football/man-utd/news/no-cunha-dalot-dropped-man-utd-forest-team-news-confirmed_611897.html ；https://thepeoplesperson.com/2026/12/27/man-united-xi-vs-nottingham-forest-326213/ ），即時Polymarket客勝維持29¢（3.45倍；主47¢／和26¢，來源：https://polymarket.us/sports/epl ，達≥1.70門檻）。曼聯（4-2-3-1）：拉文斯；馬沙奧爾、麥佳亞、勞基·梳爾（客串中堅）、多古；泰利文斯、美奴；蒙特、般奴·費南迪斯、拉舒福特；安保莫（三中堅迪歷特／馬天尼斯／約羅與雙防中巴列巴／烏加特全缺，達洛特貶後備，馬菲奧斯·古亞突發未入大名單，施斯高續缺）。森林（3-4-2-1）：素爾斯；查爾·古亞、迪奧文迪、梅里路（停賽復出）；蒙路斯、舒拉格、桑加尼、尼茨；尼度爾、傑斯-韋特；利安·戴納（全主力骨幹正選，麥艾迪復出後備）。首發對客勝更有利，保守修正λ=1.93/2.34（客勝47.8%），60/40綜合38.8%（EV +33.7%）。依R3煞車制不加注，維持2★（0.5u）限價≤30¢持有；R8檢核曼聯缺古亞與施斯高無進攻鐵三角全出風險。",
+          "reasoning_display": "【根據預測模型】成交量 $18,900（通過 $5,000 門檻）；勝率模型 1824 vs 1803（分差僅 +21）。根據預測模型預期入球總數=2.08/2.24（客勝42.7%），球會評分+65主場客勝25.2%，加權60/40綜合35.7%（期望值 +23.1%）。曼聯今季2勝5和9負失球嚴重，缺塞斯科、巴列巴、烏加特，且約羅、利辛度·馬天尼斯、迪歷特成疑；森林4勝6和6負作客預期入球 2.03。依R3極端期望值煞車制封頂2★（0.5u），限價單 ≤ 30¢，待賽前45分鐘官方首發核實曼聯防線陣容。 💲💲💲【臨場首發覆核 2026-12-27 23:23 HKT｜維持持有】官方11人首發已核實（https://www.sportsmole.co.uk/football/man-utd/news/no-cunha-dalot-dropped-man-utd-forest-team-news-confirmed_611897.html ；https://thepeoplesperson.com/2026/12/27/man-united-xi-vs-nottingham-forest-326213/ ），即時Polymarket客勝維持29¢（3.45倍；主47¢／和26¢，來源：https://polymarket.us/sports/epl ，達≥1.70門檻）。曼聯（4-2-3-1）：拉文斯；馬沙奧爾、麥佳亞、勞基·梳爾（客串中堅）、多古；泰利文斯、美奴；蒙特、般奴·費南迪斯、拉舒福特；安保莫（三中堅迪歷特／馬天尼斯／約羅與雙防中巴列巴／烏加特全缺，達洛特貶後備，馬菲奧斯·古亞突發未入大名單，施斯高續缺）。森林（3-4-2-1）：素爾斯；查爾·古亞、迪奧文迪、梅里路（停賽復出）；蒙路斯、舒拉格、桑加尼、尼茨；尼度爾、傑斯-韋特；利安·戴納（全主力骨幹正選，麥艾迪復出後備）。首發對客勝更有利，保守修正預期入球總數=1.93/2.34（客勝47.8%），60/40綜合38.8%（期望值 +33.7%）。依R3煞車制不加注，維持2★（0.5u）限價≤30¢持有；R8檢核曼聯缺古亞與施斯高無進攻鐵三角全出風險。",
+          "settlement_note": "【正式結算】90分鐘完場 2-0（半場 0-0），無紅牌。47' 尤里·泰利文斯（Youri Tielemans）及 51' 馬古斯·拉舒福特（Marcus Rashford）藉兩次角球戰術破網；諾定咸森林 xG 1.01 雖高於曼聯 0.58 但把握力欠奉。諾定咸森林客勝落空（輸 -0.50 單位）。",
+          "updated_at": "2026-12-28 08:29 HKT",
+          "model": "Gemini",
+          "polymarket_url": ""
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 7,
-    "settled": 7,
+    "total_bets": 8,
+    "settled": 8,
     "pending": 0,
     "wins": 3,
     "pushes": 0,
-    "losses": 4,
-    "hit_rate_pct": 42.86,
-    "total_stake_units": 7.0,
-    "settled_stake_units": 7.0,
+    "losses": 5,
+    "hit_rate_pct": 37.5,
+    "total_stake_units": 7.5,
+    "settled_stake_units": 7.5,
     "pending_stake_units": 0,
-    "net_profit_units": -2.36,
-    "roi_all_pct": -33.71,
-    "roi_settled_pct": -33.71,
+    "net_profit_units": -2.86,
+    "roi_all_pct": -38.13,
+    "roi_settled_pct": -38.13,
     "by_confidence": {
       "4_star": {
         "bets": 0,
@@ -387,6 +433,13 @@
         "wins": 1,
         "stake_units": 2.5,
         "net_profit_units": -0.78
+      },
+      "EPL": {
+        "bets": 1,
+        "settled": 1,
+        "wins": 0,
+        "stake_units": 0.5,
+        "net_profit_units": -0.5
       }
     },
     "daily": [
@@ -413,6 +466,14 @@
         "stake_units": 2.5,
         "net_profit_units": -0.78,
         "cumulative_profit_units": -2.36
+      },
+      {
+        "date": "2026-12-28",
+        "bets": 1,
+        "settled": 1,
+        "stake_units": 0.5,
+        "net_profit_units": -0.5,
+        "cumulative_profit_units": -2.86
       }
     ]
   },
@@ -633,6 +694,37 @@
       "updated_at": "2026-12-13 02:46 HKT",
       "model": "Gemini",
       "polymarket_url": "https://polymarket.com/zh-hant/sports/soccer/sidebar/leagues/ligue-1/games"
+    },
+    {
+      "id": "2026-12-28-54",
+      "sheet_row": 54,
+      "date": "2026-12-28",
+      "kickoff_hkt": "00:30",
+      "league": "EPL",
+      "league_group": "EPL",
+      "home": "曼聯",
+      "away": "諾定咸森林",
+      "fixture": "曼聯 vs 諾定咸森林",
+      "pick": "諾定咸森林 客勝 (Moneyline)",
+      "market": "asian_handicap",
+      "handicap": "-0.5",
+      "handicap_raw": "-0.5",
+      "odds": 3.45,
+      "implied_probability_pct": 29.0,
+      "assessed_probability_pct": 35.7,
+      "confidence": "2★",
+      "confidence_stars": 2,
+      "stake_units": 0.5,
+      "score": "2-0",
+      "result": "輸",
+      "profit_units": -0.5,
+      "status": "settled",
+      "reasoning": "【賽前大名單階段｜Polymarket Moneyline】成交量 $18,900（通過 $5,000 門檻）；Elo 1824 vs 1803（分差僅 +21）。70/30泊松λ=2.08/2.24（客勝42.7%），ClubElo+65主場客勝25.2%，加權60/40綜合35.7%（EV +23.1%）。曼聯今季2勝5和9負失球嚴重，缺塞斯科、巴列巴、烏加特，且約羅、利辛度·馬天尼斯、迪歷特成疑；森林4勝6和6負作客xG 2.03。依R3極端EV煞車制封頂2★（0.5u），限價單 ≤ 30¢，待賽前45分鐘官方首發核實曼聯防線陣容。\n\n💲💲💲【臨場首發覆核 2026-12-27 23:23 HKT｜維持持有】官方11人首發已核實（https://www.sportsmole.co.uk/football/man-utd/news/no-cunha-dalot-dropped-man-utd-forest-team-news-confirmed_611897.html ；https://thepeoplesperson.com/2026/12/27/man-united-xi-vs-nottingham-forest-326213/ ），即時Polymarket客勝維持29¢（3.45倍；主47¢／和26¢，來源：https://polymarket.us/sports/epl ，達≥1.70門檻）。曼聯（4-2-3-1）：拉文斯；馬沙奧爾、麥佳亞、勞基·梳爾（客串中堅）、多古；泰利文斯、美奴；蒙特、般奴·費南迪斯、拉舒福特；安保莫（三中堅迪歷特／馬天尼斯／約羅與雙防中巴列巴／烏加特全缺，達洛特貶後備，馬菲奧斯·古亞突發未入大名單，施斯高續缺）。森林（3-4-2-1）：素爾斯；查爾·古亞、迪奧文迪、梅里路（停賽復出）；蒙路斯、舒拉格、桑加尼、尼茨；尼度爾、傑斯-韋特；利安·戴納（全主力骨幹正選，麥艾迪復出後備）。首發對客勝更有利，保守修正λ=1.93/2.34（客勝47.8%），60/40綜合38.8%（EV +33.7%）。依R3煞車制不加注，維持2★（0.5u）限價≤30¢持有；R8檢核曼聯缺古亞與施斯高無進攻鐵三角全出風險。",
+      "reasoning_display": "【根據預測模型】成交量 $18,900（通過 $5,000 門檻）；勝率模型 1824 vs 1803（分差僅 +21）。根據預測模型預期入球總數=2.08/2.24（客勝42.7%），球會評分+65主場客勝25.2%，加權60/40綜合35.7%（期望值 +23.1%）。曼聯今季2勝5和9負失球嚴重，缺塞斯科、巴列巴、烏加特，且約羅、利辛度·馬天尼斯、迪歷特成疑；森林4勝6和6負作客預期入球 2.03。依R3極端期望值煞車制封頂2★（0.5u），限價單 ≤ 30¢，待賽前45分鐘官方首發核實曼聯防線陣容。 💲💲💲【臨場首發覆核 2026-12-27 23:23 HKT｜維持持有】官方11人首發已核實（https://www.sportsmole.co.uk/football/man-utd/news/no-cunha-dalot-dropped-man-utd-forest-team-news-confirmed_611897.html ；https://thepeoplesperson.com/2026/12/27/man-united-xi-vs-nottingham-forest-326213/ ），即時Polymarket客勝維持29¢（3.45倍；主47¢／和26¢，來源：https://polymarket.us/sports/epl ，達≥1.70門檻）。曼聯（4-2-3-1）：拉文斯；馬沙奧爾、麥佳亞、勞基·梳爾（客串中堅）、多古；泰利文斯、美奴；蒙特、般奴·費南迪斯、拉舒福特；安保莫（三中堅迪歷特／馬天尼斯／約羅與雙防中巴列巴／烏加特全缺，達洛特貶後備，馬菲奧斯·古亞突發未入大名單，施斯高續缺）。森林（3-4-2-1）：素爾斯；查爾·古亞、迪奧文迪、梅里路（停賽復出）；蒙路斯、舒拉格、桑加尼、尼茨；尼度爾、傑斯-韋特；利安·戴納（全主力骨幹正選，麥艾迪復出後備）。首發對客勝更有利，保守修正預期入球總數=1.93/2.34（客勝47.8%），60/40綜合38.8%（期望值 +33.7%）。依R3煞車制不加注，維持2★（0.5u）限價≤30¢持有；R8檢核曼聯缺古亞與施斯高無進攻鐵三角全出風險。",
+      "settlement_note": "【正式結算】90分鐘完場 2-0（半場 0-0），無紅牌。47' 尤里·泰利文斯（Youri Tielemans）及 51' 馬古斯·拉舒福特（Marcus Rashford）藉兩次角球戰術破網；諾定咸森林 xG 1.01 雖高於曼聯 0.58 但把握力欠奉。諾定咸森林客勝落空（輸 -0.50 單位）。",
+      "updated_at": "2026-12-28 08:29 HKT",
+      "model": "Gemini",
+      "polymarket_url": ""
     }
   ],
   "data_quality_notes": [
@@ -719,6 +811,19 @@
         "'70/30泊松' -> '根據預測模型'",
         "'EV' -> '期望值'",
         "collapsed repeated 根據預測模型"
+      ]
+    },
+    {
+      "id": "2026-12-28-54",
+      "fixture": "曼聯 vs 諾定咸森林",
+      "changes": [
+        "leading tag '【賽前大名單階段｜Polymarket Moneyline】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=... (comma kept)",
+        "'ClubElo' -> '球會評分'",
+        "'Elo' -> '勝率模型'",
+        "'70/30泊松' -> '根據預測模型'",
+        "'xG' -> '預期入球'",
+        "'EV' -> '期望值'"
       ]
     }
   ],
