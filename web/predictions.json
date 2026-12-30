@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-30 18:15 HKT",
+  "last_updated": "2026-12-31 03:19 HKT",
   "date_range": "2026-11-17 to 2026-12-31",
   "month": "2026-12",
   "months": [
@@ -1529,18 +1529,18 @@
       "month": "2026-12",
       "stats": {
         "total_bets": 44,
-        "settled": 43,
-        "pending": 1,
+        "settled": 44,
+        "pending": 0,
         "wins": 23,
         "pushes": 0,
         "losses": 18,
-        "hit_rate_pct": 53.49,
+        "hit_rate_pct": 52.27,
         "total_stake_units": 44.0,
-        "settled_stake_units": 43.0,
-        "pending_stake_units": 1.0,
-        "net_profit_units": 3.275,
-        "roi_all_pct": 7.44,
-        "roi_settled_pct": 7.62,
+        "settled_stake_units": 44.0,
+        "pending_stake_units": 0,
+        "net_profit_units": 3.075,
+        "roi_all_pct": 6.99,
+        "roi_settled_pct": 6.99,
         "by_confidence": {
           "4_star": {
             "bets": 2,
@@ -1554,13 +1554,13 @@
           },
           "3_star": {
             "bets": 42,
-            "settled": 41,
+            "settled": 42,
             "wins": 21,
-            "hit_rate_pct": 51.22,
+            "hit_rate_pct": 50.0,
             "stake_units": 41.0,
-            "settled_stake_units": 40.0,
-            "net_profit_units": 0.74,
-            "roi_settled_pct": 1.85
+            "settled_stake_units": 41.0,
+            "net_profit_units": 0.54,
+            "roi_settled_pct": 1.32
           }
         },
         "by_league": {
@@ -1706,10 +1706,10 @@
           },
           "英超 EPL": {
             "bets": 3,
-            "settled": 2,
+            "settled": 3,
             "wins": 2,
             "stake_units": 3.0,
-            "net_profit_units": 1.445
+            "net_profit_units": 1.245
           }
         },
         "daily": [
@@ -1852,10 +1852,10 @@
           {
             "date": "2026-12-31",
             "bets": 1,
-            "settled": 0,
+            "settled": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": 3.275
+            "net_profit_units": -0.2,
+            "cumulative_profit_units": 3.075
           }
         ]
       },
@@ -3171,13 +3171,13 @@
           "confidence_stars": 3,
           "stake_units": 1.0,
           "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
-          "reasoning": "【初盤正式推介｜R4封頂3★】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定70/30泊松λ=0.95/1.64(總2.59)，細盤EV+10.9%；按Elo分差校準(λ=0.85/1.75)仍維持EV+10.4%，嚴格基準(λ=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均xG/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且Elo落後249分(R1)不作正式推介。",
-          "reasoning_display": "【根據預測模型】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定根據預測模型根據預測模型預期入球總數=0.95/1.64(總2.59)，細盤期望值+10.9%；按勝率模型分差校準(預期入球總數=0.85/1.75)仍維持期望值+10.4%，嚴格基準(預期入球總數=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均預期入球/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且勝率模型落後249分(R1)不作正式推介。",
-          "settlement_note": null,
-          "updated_at": "2026-12-29 19:00 HKT",
+          "result": "投降",
+          "profit_units": -0.2,
+          "status": "settled",
+          "reasoning": "【初盤正式推介｜R4封頂3★】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定70/30泊松λ=0.95/1.64(總2.59)，細盤EV+10.9%；按Elo分差校準(λ=0.85/1.75)仍維持EV+10.4%，嚴格基準(λ=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均xG/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且Elo落後249分(R1)不作正式推介。\n\n⚠️⚠️⚠️【臨場首發覆核｜2026-12-31 03:19 HKT｜投降 Cash Out】官方 11 人已公佈：富咸 (4-2-3-1) Leno; Tete, Affengruber, Bassey, Robinson; Castagne, Berge, Charles, Cairney, Iwobi; Muniz（羅賓遜與查理斯停賽復出，波比 Oscar Bobb 續傷缺）；阿仙奴 (4-2-3-1) Raya; Timber, Saliba, Gabriel, Hincapié; Rice, Guimarães; Madueke, Ødegaard, Tzolis; Havertz（沙卡 Saka 續缺，R8 鐵三角未齊出；但古馬雷斯、馬杜亞基、添巴及軒卡比全部回歸正選，後備席有約基利斯 Gyökeres 及伊薩 Eze 隨時下半場提速）。觸發 R6 細盤急跌水警號：HKJC 最新 HIL 2.5 大由 1.61 升回 1.65 仍跌穿 1.68 紅線（細 2.5 企高 2.17→2.10），去水隱含大 2.5 機率達 56.0%（對應市場隱含總入球 λ≈2.93 球）；按修正後模型 λ=0.85/1.85（總 2.70）算原 2.5/3.0 細@1.92 雖尚有 +5.8% EV，但按市場隱含 λ=2.93 則跌至 -4.5%。疊加富咸剛 0-4 慘敗白禮頓、季均 xG/90=1.42 正回歸風險及阿仙奴近 7 場英超全開雙方入球（BTTS），決定嚴守 R6 警號執行「投降 Cash Out」（按 K 欄扣減 20% 記 -0.2 單位）；若賽前採「等 T-45m 首發才出手」未落注者，一律放棄落注（No Bet）。",
+          "reasoning_display": "【根據預測模型】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定根據預測模型根據預測模型預期入球總數=0.95/1.64(總2.59)，細盤期望值+10.9%；按勝率模型分差校準(預期入球總數=0.85/1.75)仍維持期望值+10.4%，嚴格基準(預期入球總數=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均預期入球/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且勝率模型落後249分(R1)不作正式推介。 ⚠️⚠️⚠️【臨場首發覆核｜2026-12-31 03:19 HKT｜投降 Cash Out】官方 11 人已公佈：富咸 (4-2-3-1) Leno; Tete, Affengruber, Bassey, Robinson; Castagne, Berge, Charles, Cairney, Iwobi; Muniz（羅賓遜與查理斯停賽復出，波比 Oscar Bobb 續傷缺）；阿仙奴 (4-2-3-1) Raya; Timber, Saliba, Gabriel, Hincapié; Rice, Guimarães; Madueke, Ødegaard, Tzolis; Havertz（沙卡 Saka 續缺，R8 鐵三角未齊出；但古馬雷斯、馬杜亞基、添巴及軒卡比全部回歸正選，後備席有約基利斯 Gyökeres 及伊薩 Eze 隨時下半場提速）。觸發 R6 細盤急跌水警號：HKJC 最新 HIL 2.5 大由 1.61 升回 1.65 仍跌穿 1.68 紅線（細 2.5 企高 2.17→2.10），去水隱含大 2.5 機率達 56.0%（對應市場隱含總入球 預期入球總數≈2.93 球）；按修正後根據預測模型 預期入球總數=0.85/1.85（總 2.70）算原 2.5/3.0 細@1.92 雖尚有 +5.8% 期望值，但按市場隱含 預期入球總數=2.93 則跌至 -4.5%。疊加富咸剛 0-4 慘敗白禮頓、季均 預期入球/90=1.42 正回歸風險及阿仙奴近 7 場英超全開雙方入球（BTTS），決定嚴守 R6 警號執行「投降 Cash Out」（按 K 欄扣減 20% 記 -0.2 單位）；若賽前採「等 T-45m 首發才出手」未落注者，一律放棄落注（No Bet）。",
+          "settlement_note": "【臨場避險投降 Cash Out】開賽前觸發 R6 警號（HKJC HIL 2.5 大 1.61→1.65 跌穿 1.68 紅線、細 2.17→2.10）及富咸剛 0-4 大敗＋阿仙奴古馬雷斯／馬杜亞基復出＋後備席約基利斯／伊薩變速風險，按 v2.3.9 規則扣減 20% 注碼（-0.2 單位）提早止蝕離場，待完場後補錄實際比分作避險檢討。",
+          "updated_at": "2026-12-31 03:19 HKT",
           "model": "Gemini"
         }
       ]
@@ -3185,18 +3185,18 @@
   ],
   "stats": {
     "total_bets": 88,
-    "settled": 87,
-    "pending": 1,
+    "settled": 88,
+    "pending": 0,
     "wins": 43,
     "pushes": 2,
     "losses": 39,
-    "hit_rate_pct": 49.43,
+    "hit_rate_pct": 48.86,
     "total_stake_units": 94.0,
-    "settled_stake_units": 93.0,
-    "pending_stake_units": 1.0,
-    "net_profit_units": 3.2225,
-    "roi_all_pct": 3.43,
-    "roi_settled_pct": 3.47,
+    "settled_stake_units": 94.0,
+    "pending_stake_units": 0,
+    "net_profit_units": 3.0225,
+    "roi_all_pct": 3.22,
+    "roi_settled_pct": 3.22,
     "by_confidence": {
       "4_star": {
         "bets": 14,
@@ -3210,13 +3210,13 @@
       },
       "3_star": {
         "bets": 74,
-        "settled": 73,
+        "settled": 74,
         "wins": 34,
-        "hit_rate_pct": 46.58,
+        "hit_rate_pct": 45.95,
         "stake_units": 73.0,
-        "settled_stake_units": 72.0,
-        "net_profit_units": -3.1,
-        "roi_settled_pct": -4.31
+        "settled_stake_units": 73.0,
+        "net_profit_units": -3.3,
+        "roi_settled_pct": -4.52
       }
     },
     "by_league": {
@@ -3383,10 +3383,10 @@
       },
       "英超 EPL": {
         "bets": 3,
-        "settled": 2,
+        "settled": 3,
         "wins": 2,
         "stake_units": 3.0,
-        "net_profit_units": 1.445
+        "net_profit_units": 1.245
       }
     },
     "daily": [
@@ -3625,10 +3625,10 @@
       {
         "date": "2026-12-31",
         "bets": 1,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 1.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 3.2225
+        "net_profit_units": -0.2,
+        "cumulative_profit_units": 3.0225
       }
     ]
   },
@@ -6264,13 +6264,13 @@
       "confidence_stars": 3,
       "stake_units": 1.0,
       "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
-      "reasoning": "【初盤正式推介｜R4封頂3★】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定70/30泊松λ=0.95/1.64(總2.59)，細盤EV+10.9%；按Elo分差校準(λ=0.85/1.75)仍維持EV+10.4%，嚴格基準(λ=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均xG/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且Elo落後249分(R1)不作正式推介。",
-      "reasoning_display": "【根據預測模型】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定根據預測模型根據預測模型預期入球總數=0.95/1.64(總2.59)，細盤期望值+10.9%；按勝率模型分差校準(預期入球總數=0.85/1.75)仍維持期望值+10.4%，嚴格基準(預期入球總數=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均預期入球/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且勝率模型落後249分(R1)不作正式推介。",
-      "settlement_note": null,
-      "updated_at": "2026-12-29 19:00 HKT",
+      "result": "投降",
+      "profit_units": -0.2,
+      "status": "settled",
+      "reasoning": "【初盤正式推介｜R4封頂3★】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定70/30泊松λ=0.95/1.64(總2.59)，細盤EV+10.9%；按Elo分差校準(λ=0.85/1.75)仍維持EV+10.4%，嚴格基準(λ=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均xG/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且Elo落後249分(R1)不作正式推介。\n\n⚠️⚠️⚠️【臨場首發覆核｜2026-12-31 03:19 HKT｜投降 Cash Out】官方 11 人已公佈：富咸 (4-2-3-1) Leno; Tete, Affengruber, Bassey, Robinson; Castagne, Berge, Charles, Cairney, Iwobi; Muniz（羅賓遜與查理斯停賽復出，波比 Oscar Bobb 續傷缺）；阿仙奴 (4-2-3-1) Raya; Timber, Saliba, Gabriel, Hincapié; Rice, Guimarães; Madueke, Ødegaard, Tzolis; Havertz（沙卡 Saka 續缺，R8 鐵三角未齊出；但古馬雷斯、馬杜亞基、添巴及軒卡比全部回歸正選，後備席有約基利斯 Gyökeres 及伊薩 Eze 隨時下半場提速）。觸發 R6 細盤急跌水警號：HKJC 最新 HIL 2.5 大由 1.61 升回 1.65 仍跌穿 1.68 紅線（細 2.5 企高 2.17→2.10），去水隱含大 2.5 機率達 56.0%（對應市場隱含總入球 λ≈2.93 球）；按修正後模型 λ=0.85/1.85（總 2.70）算原 2.5/3.0 細@1.92 雖尚有 +5.8% EV，但按市場隱含 λ=2.93 則跌至 -4.5%。疊加富咸剛 0-4 慘敗白禮頓、季均 xG/90=1.42 正回歸風險及阿仙奴近 7 場英超全開雙方入球（BTTS），決定嚴守 R6 警號執行「投降 Cash Out」（按 K 欄扣減 20% 記 -0.2 單位）；若賽前採「等 T-45m 首發才出手」未落注者，一律放棄落注（No Bet）。",
+      "reasoning_display": "【根據預測模型】FB1041｜HIL 2.5/3.0細@1.92（賽前記者會階段，建議分注法或等T-45m官方首發確認）。穩定根據預測模型根據預測模型預期入球總數=0.95/1.64(總2.59)，細盤期望值+10.9%；按勝率模型分差校準(預期入球總數=0.85/1.75)仍維持期望值+10.4%，嚴格基準(預期入球總數=0.75/1.65)達+19.8%。阿仙奴作客場均僅失0.88球，上輪1-1賽和水晶宮；富咸近10輪僅入0.8球且波比 Oscar Bobb 等傷缺。R6備註：富咸季均預期入球/90=1.42略高於實際1.00，需留意正回歸風險及臨場細盤升水/大盤跌穿1.68警號。另讓球富咸+1.25@1.75因未達+1.5深盤且勝率模型落後249分(R1)不作正式推介。 ⚠️⚠️⚠️【臨場首發覆核｜2026-12-31 03:19 HKT｜投降 Cash Out】官方 11 人已公佈：富咸 (4-2-3-1) Leno; Tete, Affengruber, Bassey, Robinson; Castagne, Berge, Charles, Cairney, Iwobi; Muniz（羅賓遜與查理斯停賽復出，波比 Oscar Bobb 續傷缺）；阿仙奴 (4-2-3-1) Raya; Timber, Saliba, Gabriel, Hincapié; Rice, Guimarães; Madueke, Ødegaard, Tzolis; Havertz（沙卡 Saka 續缺，R8 鐵三角未齊出；但古馬雷斯、馬杜亞基、添巴及軒卡比全部回歸正選，後備席有約基利斯 Gyökeres 及伊薩 Eze 隨時下半場提速）。觸發 R6 細盤急跌水警號：HKJC 最新 HIL 2.5 大由 1.61 升回 1.65 仍跌穿 1.68 紅線（細 2.5 企高 2.17→2.10），去水隱含大 2.5 機率達 56.0%（對應市場隱含總入球 預期入球總數≈2.93 球）；按修正後根據預測模型 預期入球總數=0.85/1.85（總 2.70）算原 2.5/3.0 細@1.92 雖尚有 +5.8% 期望值，但按市場隱含 預期入球總數=2.93 則跌至 -4.5%。疊加富咸剛 0-4 慘敗白禮頓、季均 預期入球/90=1.42 正回歸風險及阿仙奴近 7 場英超全開雙方入球（BTTS），決定嚴守 R6 警號執行「投降 Cash Out」（按 K 欄扣減 20% 記 -0.2 單位）；若賽前採「等 T-45m 首發才出手」未落注者，一律放棄落注（No Bet）。",
+      "settlement_note": "【臨場避險投降 Cash Out】開賽前觸發 R6 警號（HKJC HIL 2.5 大 1.61→1.65 跌穿 1.68 紅線、細 2.17→2.10）及富咸剛 0-4 大敗＋阿仙奴古馬雷斯／馬杜亞基復出＋後備席約基利斯／伊薩變速風險，按 v2.3.9 規則扣減 20% 注碼（-0.2 單位）提早止蝕離場，待完場後補錄實際比分作避險檢討。",
+      "updated_at": "2026-12-31 03:19 HKT",
       "model": "Gemini"
     }
   ],
@@ -7677,7 +7677,7 @@
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 73 of 87 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 74 of 88 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
@@ -8574,11 +8574,13 @@
       "changes": [
         "leading tag '【初盤正式推介｜R4封頂3★】' -> 【根據預測模型】",
         "λ=... -> 預期入球總數=...",
+        "λ -> 預期入球總數",
         "'Elo' -> '勝率模型'",
         "'泊松' -> '根據預測模型'",
         "'70/30' -> '根據預測模型'",
         "'xG' -> '預期入球'",
-        "'EV' -> '期望值'"
+        "'EV' -> '期望值'",
+        "bare 模型 -> 根據預測模型"
       ]
     }
   ]
