@@ -3,9 +3,9 @@
   "title": "Polymarket",
   "source": "Google Sheets tracker: Polymarket 足球推介追蹤資料庫 (Polymarket Betting Tracker)",
   "source_spreadsheet_id": "1ltKtdutd5CQa6rOISUM7ogYFAKM9TFewG--NyQsE-gA",
-  "last_updated": "2026-12-28 08:29 HKT",
-  "date_range": "2026-12-11 to 2026-12-28",
-  "month": "2026-12",
+  "last_updated": "2027-01-01 17:15 HKT",
+  "date_range": "2026-12-11 to 2027-01-02",
+  "month": "2027-01",
   "months": [
     {
       "month": "2026-12",
@@ -367,21 +367,113 @@
           "polymarket_url": ""
         }
       ]
+    },
+    {
+      "month": "2027-01",
+      "stats": {
+        "total_bets": 1,
+        "settled": 0,
+        "pending": 1,
+        "wins": 0,
+        "pushes": 0,
+        "losses": 0,
+        "hit_rate_pct": null,
+        "total_stake_units": 1.0,
+        "settled_stake_units": 0,
+        "pending_stake_units": 1.0,
+        "net_profit_units": 0,
+        "roi_all_pct": 0.0,
+        "roi_settled_pct": null,
+        "by_confidence": {
+          "4_star": {
+            "bets": 0,
+            "settled": 0,
+            "wins": 0,
+            "hit_rate_pct": null,
+            "stake_units": 0,
+            "settled_stake_units": 0,
+            "net_profit_units": 0,
+            "roi_settled_pct": null
+          },
+          "3_star": {
+            "bets": 1,
+            "settled": 0,
+            "wins": 0,
+            "hit_rate_pct": null,
+            "stake_units": 1.0,
+            "settled_stake_units": 0,
+            "net_profit_units": 0,
+            "roi_settled_pct": null
+          }
+        },
+        "by_league": {
+          "EPL": {
+            "bets": 1,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0.0
+          }
+        },
+        "daily": [
+          {
+            "date": "2027-01-02",
+            "bets": 1,
+            "settled": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0,
+            "cumulative_profit_units": 0.0
+          }
+        ]
+      },
+      "bets": [
+        {
+          "id": "2027-01-02-75",
+          "sheet_row": 75,
+          "date": "2027-01-02",
+          "kickoff_hkt": "20:30",
+          "league": "EPL",
+          "league_group": "EPL",
+          "home": "白禮頓",
+          "away": "曼聯",
+          "fixture": "白禮頓 vs 曼聯",
+          "pick": "白禮頓 主勝 (Moneyline)",
+          "market": "asian_handicap",
+          "handicap": "-0.5",
+          "handicap_raw": "-0.5",
+          "odds": 1.79,
+          "implied_probability_pct": 56.0,
+          "assessed_probability_pct": 61.84,
+          "confidence": "3★",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": null,
+          "result": null,
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "【賽前大名單階段｜Polymarket半盤｜2027-01-01 17:15 HKT】Elo 1898(+65主場) vs 1829（Elo主勝56.8%）；E0_2627.csv（180場，截至30/12/2026）白禮頓主場場均失0.38球/ATS 75%，曼聯作客失2.11球/ATS 22%且作客5連敗；70/30 DC泊松λ=2.97/1.32（主勝70.4%、2.5大80.1%）；五模型平均61.84%（Squawka 68.0%、OddAlerts 59.0%、莊家去水55.0%），對比PM 56¢(1.79倍)具+10.4% EV（限價單53¢-55¢掛單EV更高達+12.4%至+16.7%）。成交量$14.1K USD(流動性$367.4K)遠超$5K門檻。傷停：曼聯缺安德列·山度士（Andrey Santos，停賽）、馬菲斯·古亞（Matheus Cunha）、卡路士·巴利巴（Carlos Baleba）、班捷文·錫斯高（Benjamin Šeško）、美臣·蒙特（Mason Mount）、文路爾·烏加特（Manuel Ugarte）、馬菲斯·迪歷特（Matthijs de Ligt）、蘭尼·約羅（Leny Yoro），利辛度·馬天尼斯（Lisandro Martínez）存疑；白禮頓缺李維士·鄧克（Lewis Dunk）等，三笘薰（Kaoru Mitoma）復操。R1-R8檢核通過，建議開賽前45分鐘覆核官方首發。",
+          "reasoning_display": "【根據預測模型】勝率模型 1898(+65主場) vs 1829（勝率模型主勝56.8%）；E0_2627.csv（180場，截至30/12/2026）白禮頓主場場均失0.38球/讓球往績 75%，曼聯作客失2.11球/讓球往績 22%且作客5連敗；根據預測模型 DC根據預測模型預期入球總數=2.97/1.32（主勝70.4%、2.5大80.1%）；五根據預測模型平均61.84%（Squawka 68.0%、OddAlerts 59.0%、莊家去水55.0%），對比PM 56¢(1.79倍)具+10.4% 期望值（限價單53¢-55¢掛單期望值更高達+12.4%至+16.7%）。成交量$14.1K USD(流動性$367.4K)遠超$5K門檻。傷停：曼聯缺安德列·山度士（Andrey Santos，停賽）、馬菲斯·古亞（Matheus Cunha）、卡路士·巴利巴（Carlos Baleba）、班捷文·錫斯高（Benjamin Šeško）、美臣·蒙特（Mason Mount）、文路爾·烏加特（Manuel Ugarte）、馬菲斯·迪歷特（Matthijs de Ligt）、蘭尼·約羅（Leny Yoro），利辛度·馬天尼斯（Lisandro Martínez）存疑；白禮頓缺李維士·鄧克（Lewis Dunk）等，三笘薰（Kaoru Mitoma）復操。R1-R8檢核通過，建議開賽前45分鐘覆核官方首發。",
+          "settlement_note": null,
+          "updated_at": "2027-01-01 17:15 HKT",
+          "model": "Gemini",
+          "polymarket_url": ""
+        }
+      ]
     }
   ],
   "stats": {
-    "total_bets": 8,
+    "total_bets": 9,
     "settled": 8,
-    "pending": 0,
+    "pending": 1,
     "wins": 3,
     "pushes": 0,
     "losses": 5,
     "hit_rate_pct": 37.5,
-    "total_stake_units": 7.5,
+    "total_stake_units": 8.5,
     "settled_stake_units": 7.5,
-    "pending_stake_units": 0,
+    "pending_stake_units": 1.0,
     "net_profit_units": -2.86,
-    "roi_all_pct": -38.13,
+    "roi_all_pct": -33.65,
     "roi_settled_pct": -38.13,
     "by_confidence": {
       "4_star": {
@@ -395,11 +487,11 @@
         "roi_settled_pct": null
       },
       "3_star": {
-        "bets": 5,
+        "bets": 6,
         "settled": 5,
         "wins": 2,
         "hit_rate_pct": 40.0,
-        "stake_units": 5.0,
+        "stake_units": 6.0,
         "settled_stake_units": 5.0,
         "net_profit_units": -1.32,
         "roi_settled_pct": -26.4
@@ -435,10 +527,10 @@
         "net_profit_units": -0.78
       },
       "EPL": {
-        "bets": 1,
+        "bets": 2,
         "settled": 1,
         "wins": 0,
-        "stake_units": 0.5,
+        "stake_units": 1.5,
         "net_profit_units": -0.5
       }
     },
@@ -473,6 +565,14 @@
         "settled": 1,
         "stake_units": 0.5,
         "net_profit_units": -0.5,
+        "cumulative_profit_units": -2.86
+      },
+      {
+        "date": "2027-01-02",
+        "bets": 1,
+        "settled": 0,
+        "stake_units": 1.0,
+        "net_profit_units": 0,
         "cumulative_profit_units": -2.86
       }
     ]
@@ -725,6 +825,37 @@
       "updated_at": "2026-12-28 08:29 HKT",
       "model": "Gemini",
       "polymarket_url": ""
+    },
+    {
+      "id": "2027-01-02-75",
+      "sheet_row": 75,
+      "date": "2027-01-02",
+      "kickoff_hkt": "20:30",
+      "league": "EPL",
+      "league_group": "EPL",
+      "home": "白禮頓",
+      "away": "曼聯",
+      "fixture": "白禮頓 vs 曼聯",
+      "pick": "白禮頓 主勝 (Moneyline)",
+      "market": "asian_handicap",
+      "handicap": "-0.5",
+      "handicap_raw": "-0.5",
+      "odds": 1.79,
+      "implied_probability_pct": 56.0,
+      "assessed_probability_pct": 61.84,
+      "confidence": "3★",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": null,
+      "result": null,
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "【賽前大名單階段｜Polymarket半盤｜2027-01-01 17:15 HKT】Elo 1898(+65主場) vs 1829（Elo主勝56.8%）；E0_2627.csv（180場，截至30/12/2026）白禮頓主場場均失0.38球/ATS 75%，曼聯作客失2.11球/ATS 22%且作客5連敗；70/30 DC泊松λ=2.97/1.32（主勝70.4%、2.5大80.1%）；五模型平均61.84%（Squawka 68.0%、OddAlerts 59.0%、莊家去水55.0%），對比PM 56¢(1.79倍)具+10.4% EV（限價單53¢-55¢掛單EV更高達+12.4%至+16.7%）。成交量$14.1K USD(流動性$367.4K)遠超$5K門檻。傷停：曼聯缺安德列·山度士（Andrey Santos，停賽）、馬菲斯·古亞（Matheus Cunha）、卡路士·巴利巴（Carlos Baleba）、班捷文·錫斯高（Benjamin Šeško）、美臣·蒙特（Mason Mount）、文路爾·烏加特（Manuel Ugarte）、馬菲斯·迪歷特（Matthijs de Ligt）、蘭尼·約羅（Leny Yoro），利辛度·馬天尼斯（Lisandro Martínez）存疑；白禮頓缺李維士·鄧克（Lewis Dunk）等，三笘薰（Kaoru Mitoma）復操。R1-R8檢核通過，建議開賽前45分鐘覆核官方首發。",
+      "reasoning_display": "【根據預測模型】勝率模型 1898(+65主場) vs 1829（勝率模型主勝56.8%）；E0_2627.csv（180場，截至30/12/2026）白禮頓主場場均失0.38球/讓球往績 75%，曼聯作客失2.11球/讓球往績 22%且作客5連敗；根據預測模型 DC根據預測模型預期入球總數=2.97/1.32（主勝70.4%、2.5大80.1%）；五根據預測模型平均61.84%（Squawka 68.0%、OddAlerts 59.0%、莊家去水55.0%），對比PM 56¢(1.79倍)具+10.4% 期望值（限價單53¢-55¢掛單期望值更高達+12.4%至+16.7%）。成交量$14.1K USD(流動性$367.4K)遠超$5K門檻。傷停：曼聯缺安德列·山度士（Andrey Santos，停賽）、馬菲斯·古亞（Matheus Cunha）、卡路士·巴利巴（Carlos Baleba）、班捷文·錫斯高（Benjamin Šeško）、美臣·蒙特（Mason Mount）、文路爾·烏加特（Manuel Ugarte）、馬菲斯·迪歷特（Matthijs de Ligt）、蘭尼·約羅（Leny Yoro），利辛度·馬天尼斯（Lisandro Martínez）存疑；白禮頓缺李維士·鄧克（Lewis Dunk）等，三笘薰（Kaoru Mitoma）復操。R1-R8檢核通過，建議開賽前45分鐘覆核官方首發。",
+      "settlement_note": null,
+      "updated_at": "2027-01-01 17:15 HKT",
+      "model": "Gemini",
+      "polymarket_url": ""
     }
   ],
   "data_quality_notes": [
@@ -824,6 +955,20 @@
         "'70/30泊松' -> '根據預測模型'",
         "'xG' -> '預期入球'",
         "'EV' -> '期望值'"
+      ]
+    },
+    {
+      "id": "2027-01-02-75",
+      "fixture": "白禮頓 vs 曼聯",
+      "changes": [
+        "leading tag '【賽前大名單階段｜Polymarket半盤｜2027-01-01 17:15 HKT】' -> 【根據預測模型】",
+        "λ=... -> 預期入球總數=... (comma kept)",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'70/30' -> '根據預測模型'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'",
+        "bare 模型 -> 根據預測模型"
       ]
     }
   ],
