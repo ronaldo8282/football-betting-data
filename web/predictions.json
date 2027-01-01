@@ -3,8 +3,8 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2026-12-31 18:55 HKT",
-  "date_range": "2026-11-17 to 2027-01-02",
+  "last_updated": "2027-01-01 18:24 HKT",
+  "date_range": "2026-11-17 to 2027-01-03",
   "month": "2027-01",
   "months": [
     {
@@ -3185,16 +3185,16 @@
     {
       "month": "2027-01",
       "stats": {
-        "total_bets": 1,
+        "total_bets": 3,
         "settled": 0,
-        "pending": 1,
+        "pending": 3,
         "wins": 0,
         "pushes": 0,
         "losses": 0,
         "hit_rate_pct": null,
-        "total_stake_units": 1.0,
+        "total_stake_units": 3.0,
         "settled_stake_units": 0,
-        "pending_stake_units": 1.0,
+        "pending_stake_units": 3.0,
         "net_profit_units": 0,
         "roi_all_pct": 0.0,
         "roi_settled_pct": null,
@@ -3210,11 +3210,11 @@
             "roi_settled_pct": null
           },
           "3_star": {
-            "bets": 1,
+            "bets": 3,
             "settled": 0,
             "wins": 0,
             "hit_rate_pct": null,
-            "stake_units": 1.0,
+            "stake_units": 3.0,
             "settled_stake_units": 0,
             "net_profit_units": 0,
             "roi_settled_pct": null
@@ -3227,11 +3227,33 @@
             "wins": 0,
             "stake_units": 1.0,
             "net_profit_units": 0.0
+          },
+          "英超 EPL (FB1123)": {
+            "bets": 1,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0.0
+          },
+          "法甲 FFL (FB1098)": {
+            "bets": 1,
+            "settled": 0,
+            "wins": 0,
+            "stake_units": 1.0,
+            "net_profit_units": 0.0
           }
         },
         "daily": [
           {
             "date": "2027-01-02",
+            "bets": 2,
+            "settled": 0,
+            "stake_units": 2.0,
+            "net_profit_units": 0,
+            "cumulative_profit_units": 0.0
+          },
+          {
+            "date": "2027-01-03",
             "bets": 1,
             "settled": 0,
             "stake_units": 1.0,
@@ -3270,23 +3292,83 @@
           "settlement_note": null,
           "updated_at": "2026-12-31 18:55 HKT",
           "model": "Gemini"
+        },
+        {
+          "id": "2027-01-02-291",
+          "sheet_row": 291,
+          "date": "2027-01-02",
+          "kickoff_hkt": "20:30",
+          "league": "英超 EPL (FB1123)",
+          "league_group": "英超 EPL (FB1123)",
+          "home": "白禮頓",
+          "away": "曼聯",
+          "fixture": "白禮頓 vs 曼聯",
+          "pick": "白禮頓",
+          "market": "asian_handicap",
+          "handicap": "-0.5/-1.0",
+          "handicap_raw": "-0.5/-1.0",
+          "odds": 2.05,
+          "implied_probability_pct": 45.9,
+          "assessed_probability_pct": 55.8,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": null,
+          "result": null,
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "[賽前大名單/預計首發｜v2.3.16] 白禮頓主場8戰場均失僅0.38球(ATS 11-0-7)，曼聯作客9戰場均失2.11球(ATS 6-0-12)；曼聯烏加迪/曼治缺陣，迪歷特/約羅/根夏/錫斯高成疑。泊松λH=2.33/λA=1.29(GD+1.04) vs Elo(+65)1963 vs 1829(GD+0.64)，R5不適用(-0.75盤)。EV +12.8%。建議分注或等官方首發覆核。",
+          "reasoning_display": "[賽前大名單/預計首發｜v2.3.16] 白禮頓主場8戰場均失僅0.38球(讓球往績 11-0-7)，曼聯作客9戰場均失2.11球(讓球往績 6-0-12)；曼聯烏加迪/曼治缺陣，迪歷特/約羅/根夏/錫斯高成疑。根據預測模型預期入球總數H=2.33/預期入球總數A=1.29(GD+1.04) vs 勝率模型(+65)1963 vs 1829(GD+0.64)，R5不適用(-0.75盤)。期望值 +12.8%。建議分注或等官方首發覆核。",
+          "settlement_note": null,
+          "updated_at": "2027-01-01 18:24 HKT",
+          "model": "Gemini"
+        },
+        {
+          "id": "2027-01-03-292",
+          "sheet_row": 292,
+          "date": "2027-01-03",
+          "kickoff_hkt": "04:00",
+          "league": "法甲 FFL (FB1098)",
+          "league_group": "法甲 FFL (FB1098)",
+          "home": "摩納哥",
+          "away": "尼斯",
+          "fixture": "摩納哥 vs 尼斯",
+          "pick": "摩納哥",
+          "market": "asian_handicap",
+          "handicap": "-0.5/-1.0",
+          "handicap_raw": "-0.5/-1.0",
+          "odds": 2.02,
+          "implied_probability_pct": 46.6,
+          "assessed_probability_pct": 56.8,
+          "confidence": "3星",
+          "confidence_stars": 3,
+          "stake_units": 1.0,
+          "score": null,
+          "result": null,
+          "profit_units": null,
+          "status": "pending",
+          "reasoning": "[賽前大名單/預計首發｜v2.3.16] 摩納哥近6場主場不敗、主場場均失1.00球(近3場主場xGA<1.0)；尼斯近7場作客輸5場、近6場作客4場xG<1.0，後防邦比圖/文迪/艾巴格爾缺陣。泊松λH=1.96/λA=0.90(GD+1.06) vs Elo(+65)1863 vs 1695(GD+0.80)，R5不適用(-0.75盤)。EV +13.0%。留意F1 CSV截至2026-12-13，賽前45分鐘覆核官方首發。",
+          "reasoning_display": "[賽前大名單/預計首發｜v2.3.16] 摩納哥近6場主場不敗、主場場均失1.00球(近3場主場預期入球A<1.0)；尼斯近7場作客輸5場、近6場作客4場預期入球<1.0，後防邦比圖/文迪/艾巴格爾缺陣。根據預測模型預期入球總數H=1.96/預期入球總數A=0.90(GD+1.06) vs 勝率模型(+65)1863 vs 1695(GD+0.80)，R5不適用(-0.75盤)。期望值 +13.0%。留意F1 CSV截至2026-12-13，賽前45分鐘覆核官方首發。",
+          "settlement_note": null,
+          "updated_at": "2027-01-01 18:24 HKT",
+          "model": "Gemini"
         }
       ]
     }
   ],
   "stats": {
-    "total_bets": 89,
+    "total_bets": 91,
     "settled": 88,
-    "pending": 1,
+    "pending": 3,
     "wins": 43,
     "pushes": 2,
     "losses": 39,
     "hit_rate_pct": 48.86,
-    "total_stake_units": 95.0,
+    "total_stake_units": 97.0,
     "settled_stake_units": 94.0,
-    "pending_stake_units": 1.0,
+    "pending_stake_units": 3.0,
     "net_profit_units": 3.0225,
-    "roi_all_pct": 3.18,
+    "roi_all_pct": 3.12,
     "roi_settled_pct": 3.22,
     "by_confidence": {
       "4_star": {
@@ -3300,11 +3382,11 @@
         "roi_settled_pct": 30.11
       },
       "3_star": {
-        "bets": 75,
+        "bets": 77,
         "settled": 74,
         "wins": 34,
         "hit_rate_pct": 45.95,
-        "stake_units": 74.0,
+        "stake_units": 76.0,
         "settled_stake_units": 73.0,
         "net_profit_units": -3.3,
         "roi_settled_pct": -4.52
@@ -3478,6 +3560,20 @@
         "wins": 2,
         "stake_units": 4.0,
         "net_profit_units": 1.245
+      },
+      "英超 EPL (FB1123)": {
+        "bets": 1,
+        "settled": 0,
+        "wins": 0,
+        "stake_units": 1.0,
+        "net_profit_units": 0.0
+      },
+      "法甲 FFL (FB1098)": {
+        "bets": 1,
+        "settled": 0,
+        "wins": 0,
+        "stake_units": 1.0,
+        "net_profit_units": 0.0
       }
     },
     "daily": [
@@ -3723,6 +3819,14 @@
       },
       {
         "date": "2027-01-02",
+        "bets": 2,
+        "settled": 0,
+        "stake_units": 2.0,
+        "net_profit_units": 0,
+        "cumulative_profit_units": 3.0225
+      },
+      {
+        "date": "2027-01-03",
         "bets": 1,
         "settled": 0,
         "stake_units": 1.0,
@@ -6401,6 +6505,66 @@
       "settlement_note": null,
       "updated_at": "2026-12-31 18:55 HKT",
       "model": "Gemini"
+    },
+    {
+      "id": "2027-01-02-291",
+      "sheet_row": 291,
+      "date": "2027-01-02",
+      "kickoff_hkt": "20:30",
+      "league": "英超 EPL (FB1123)",
+      "league_group": "英超 EPL (FB1123)",
+      "home": "白禮頓",
+      "away": "曼聯",
+      "fixture": "白禮頓 vs 曼聯",
+      "pick": "白禮頓",
+      "market": "asian_handicap",
+      "handicap": "-0.5/-1.0",
+      "handicap_raw": "-0.5/-1.0",
+      "odds": 2.05,
+      "implied_probability_pct": 45.9,
+      "assessed_probability_pct": 55.8,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": null,
+      "result": null,
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "[賽前大名單/預計首發｜v2.3.16] 白禮頓主場8戰場均失僅0.38球(ATS 11-0-7)，曼聯作客9戰場均失2.11球(ATS 6-0-12)；曼聯烏加迪/曼治缺陣，迪歷特/約羅/根夏/錫斯高成疑。泊松λH=2.33/λA=1.29(GD+1.04) vs Elo(+65)1963 vs 1829(GD+0.64)，R5不適用(-0.75盤)。EV +12.8%。建議分注或等官方首發覆核。",
+      "reasoning_display": "[賽前大名單/預計首發｜v2.3.16] 白禮頓主場8戰場均失僅0.38球(讓球往績 11-0-7)，曼聯作客9戰場均失2.11球(讓球往績 6-0-12)；曼聯烏加迪/曼治缺陣，迪歷特/約羅/根夏/錫斯高成疑。根據預測模型預期入球總數H=2.33/預期入球總數A=1.29(GD+1.04) vs 勝率模型(+65)1963 vs 1829(GD+0.64)，R5不適用(-0.75盤)。期望值 +12.8%。建議分注或等官方首發覆核。",
+      "settlement_note": null,
+      "updated_at": "2027-01-01 18:24 HKT",
+      "model": "Gemini"
+    },
+    {
+      "id": "2027-01-03-292",
+      "sheet_row": 292,
+      "date": "2027-01-03",
+      "kickoff_hkt": "04:00",
+      "league": "法甲 FFL (FB1098)",
+      "league_group": "法甲 FFL (FB1098)",
+      "home": "摩納哥",
+      "away": "尼斯",
+      "fixture": "摩納哥 vs 尼斯",
+      "pick": "摩納哥",
+      "market": "asian_handicap",
+      "handicap": "-0.5/-1.0",
+      "handicap_raw": "-0.5/-1.0",
+      "odds": 2.02,
+      "implied_probability_pct": 46.6,
+      "assessed_probability_pct": 56.8,
+      "confidence": "3星",
+      "confidence_stars": 3,
+      "stake_units": 1.0,
+      "score": null,
+      "result": null,
+      "profit_units": null,
+      "status": "pending",
+      "reasoning": "[賽前大名單/預計首發｜v2.3.16] 摩納哥近6場主場不敗、主場場均失1.00球(近3場主場xGA<1.0)；尼斯近7場作客輸5場、近6場作客4場xG<1.0，後防邦比圖/文迪/艾巴格爾缺陣。泊松λH=1.96/λA=0.90(GD+1.06) vs Elo(+65)1863 vs 1695(GD+0.80)，R5不適用(-0.75盤)。EV +13.0%。留意F1 CSV截至2026-12-13，賽前45分鐘覆核官方首發。",
+      "reasoning_display": "[賽前大名單/預計首發｜v2.3.16] 摩納哥近6場主場不敗、主場場均失1.00球(近3場主場預期入球A<1.0)；尼斯近7場作客輸5場、近6場作客4場預期入球<1.0，後防邦比圖/文迪/艾巴格爾缺陣。根據預測模型預期入球總數H=1.96/預期入球總數A=0.90(GD+1.06) vs 勝率模型(+65)1863 vs 1695(GD+0.80)，R5不適用(-0.75盤)。期望值 +13.0%。留意F1 CSV截至2026-12-13，賽前45分鐘覆核官方首發。",
+      "settlement_note": null,
+      "updated_at": "2027-01-01 18:24 HKT",
+      "model": "Gemini"
     }
   ],
   "excluded_watch_only": [
@@ -7803,6 +7967,125 @@
       "league": "英超 EPL",
       "sheet_row": 289,
       "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-02",
+      "fixture": "卡利亞里 vs 熱拿亞",
+      "league": "意甲 ISA (FB1105)",
+      "sheet_row": 293,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-02",
+      "fixture": "華歷簡奴 vs 馬德里體育會",
+      "league": "西甲 SFL (FB1113)",
+      "sheet_row": 294,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-02",
+      "fixture": "費倫天拿 vs 拉素",
+      "league": "意甲 ISA (FB1106)",
+      "sheet_row": 295,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-02",
+      "fixture": "拖連奴 vs 威尼斯",
+      "league": "意甲 ISA (FB1110)",
+      "sheet_row": 296,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-02",
+      "fixture": "利物浦 vs 高雲地利",
+      "league": "英超 EPL (FB1122)",
+      "sheet_row": 297,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-02",
+      "fixture": "阿仙奴 vs 葉士域治",
+      "league": "英超 EPL (FB1142)",
+      "sheet_row": 298,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-02",
+      "fixture": "賓福特 vs 水晶宮",
+      "league": "英超 EPL (FB1141)",
+      "sheet_row": 299,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-02",
+      "fixture": "諾定咸森林 vs 富咸",
+      "league": "英超 EPL (FB1144)",
+      "sheet_row": 300,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-02",
+      "fixture": "新特蘭 vs 侯城",
+      "league": "英超 EPL (FB1124)",
+      "sheet_row": 301,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-02",
+      "fixture": "利雲特 vs 華倫西亞",
+      "league": "西甲 SFL (FB1116)",
+      "sheet_row": 302,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-03",
+      "fixture": "比斯特 vs 馬賽",
+      "league": "法甲 FFL (FB1100)",
+      "sheet_row": 303,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-03",
+      "fixture": "羅馬 vs 費辛隆尼",
+      "league": "意甲 ISA (FB1109)",
+      "sheet_row": 304,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-03",
+      "fixture": "般尼茅夫 vs 阿士東維拉",
+      "league": "英超 EPL (FB1125)",
+      "sheet_row": 305,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-03",
+      "fixture": "皇家蘇斯達 vs 奧沙辛拿",
+      "league": "西甲 SFL (FB1115)",
+      "sheet_row": 306,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-03",
+      "fixture": "蒙沙 vs AC米蘭",
+      "league": "意甲 ISA (FB1104)",
+      "sheet_row": 307,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-03",
+      "fixture": "愛斯賓奴 vs 巴塞隆拿",
+      "league": "西甲 SFL (FB1117)",
+      "sheet_row": 308,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-03",
+      "fixture": "特魯瓦 vs 雷恩",
+      "league": "法甲 FFL (FB1097)",
+      "sheet_row": 309,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
@@ -8726,6 +9009,28 @@
         "'EV' -> '期望值'",
         "'ATS' -> '讓球往績'",
         "bare 模型 -> 根據預測模型"
+      ]
+    },
+    {
+      "id": "2027-01-02-291",
+      "fixture": "白禮頓 vs 曼聯",
+      "changes": [
+        "λ -> 預期入球總數",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'EV' -> '期望值'",
+        "'ATS' -> '讓球往績'"
+      ]
+    },
+    {
+      "id": "2027-01-03-292",
+      "fixture": "摩納哥 vs 尼斯",
+      "changes": [
+        "λ -> 預期入球總數",
+        "'Elo' -> '勝率模型'",
+        "'泊松' -> '根據預測模型'",
+        "'xG' -> '預期入球'",
+        "'EV' -> '期望值'"
       ]
     }
   ]
