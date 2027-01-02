@@ -3,7 +3,7 @@
   "title": "Match Prediction",
   "source": "Google Sheets tracker: 足球投注追蹤資料庫 (Football Betting Tracker)",
   "source_spreadsheet_id": "1AZ97sWjCTJcFssnRZVnFC8xHOwns7MXs0GfzNoOaz94",
-  "last_updated": "2027-01-02 02:53 HKT",
+  "last_updated": "2027-01-02 18:11 HKT",
   "date_range": "2026-11-17 to 2027-01-03",
   "month": "2027-01",
   "months": [
@@ -3186,18 +3186,18 @@
       "month": "2027-01",
       "stats": {
         "total_bets": 3,
-        "settled": 0,
-        "pending": 3,
-        "wins": 0,
+        "settled": 1,
+        "pending": 2,
+        "wins": 1,
         "pushes": 0,
         "losses": 0,
-        "hit_rate_pct": null,
+        "hit_rate_pct": 100.0,
         "total_stake_units": 3.0,
-        "settled_stake_units": 0,
-        "pending_stake_units": 3.0,
-        "net_profit_units": 0,
-        "roi_all_pct": 0.0,
-        "roi_settled_pct": null,
+        "settled_stake_units": 1.0,
+        "pending_stake_units": 2.0,
+        "net_profit_units": 1.07,
+        "roi_all_pct": 35.67,
+        "roi_settled_pct": 107.0,
         "by_confidence": {
           "4_star": {
             "bets": 0,
@@ -3211,22 +3211,22 @@
           },
           "3_star": {
             "bets": 3,
-            "settled": 0,
-            "wins": 0,
-            "hit_rate_pct": null,
+            "settled": 1,
+            "wins": 1,
+            "hit_rate_pct": 100.0,
             "stake_units": 3.0,
-            "settled_stake_units": 0,
-            "net_profit_units": 0,
-            "roi_settled_pct": null
+            "settled_stake_units": 1.0,
+            "net_profit_units": 1.07,
+            "roi_settled_pct": 107.0
           }
         },
         "by_league": {
           "英超 EPL": {
             "bets": 1,
-            "settled": 0,
-            "wins": 0,
+            "settled": 1,
+            "wins": 1,
             "stake_units": 1.0,
-            "net_profit_units": 0.0
+            "net_profit_units": 1.07
           },
           "英超 EPL (FB1123)": {
             "bets": 1,
@@ -3247,10 +3247,10 @@
           {
             "date": "2027-01-02",
             "bets": 2,
-            "settled": 0,
+            "settled": 1,
             "stake_units": 2.0,
-            "net_profit_units": 0,
-            "cumulative_profit_units": 0.0
+            "net_profit_units": 1.07,
+            "cumulative_profit_units": 1.07
           },
           {
             "date": "2027-01-03",
@@ -3258,7 +3258,7 @@
             "settled": 0,
             "stake_units": 1.0,
             "net_profit_units": 0,
-            "cumulative_profit_units": 0.0
+            "cumulative_profit_units": 1.07
           }
         ]
       },
@@ -3283,14 +3283,14 @@
           "confidence": "3星",
           "confidence_stars": 3,
           "stake_units": 1.0,
-          "score": null,
-          "result": null,
-          "profit_units": null,
-          "status": "pending",
+          "score": "3-1",
+          "result": "贏",
+          "profit_units": 1.07,
+          "status": "settled",
           "reasoning": "【初盤正式推介｜R3煞車封頂3★】FB1063｜HDC -0.5/-1.0 列斯聯@2.07（賽前記者會階段，建議分注法：0.5u初盤鎖盤 + 0.5u等T-45m官方首發確認）。E0_2627(截至27/12)：列斯聯主場GF/GA 1.88/0.50、HxG/HxGA 1.99/0.81、ATS 8W-1HW-3P-1HL-4L；愛華頓作客GF/GA 0.78/1.67、AxG/AxGA 1.26/1.87。ClubElo(28/12)：列斯聯1830(+65主場=1895) vs 愛華頓1798(調整差+97≈+0.46球)；穩定泊松λ=2.10/0.66(Δ=+1.43, raw EV+33.2%觸發R3煞車不升4★)，保守模型λ=1.70/0.90(勝率56.3%, EV+3.05%)，Elo錨定1.60/0.95(EV-4.41%)。未觸犯R5(盤口-0.75且主場失球0.50≤1.2)。疑陣：奥卡科(Noah Okafor)待體測、基亞利殊(Jack Grealish)料復出；HIL 2.5/2.25雙邊均無正EV(No Bet)。\n💲💲💲【臨場首發覆核 2027-01-02 02:53 HKT】維持持有/補注至1.0u（3★）。官方XI(101greatgoals)：列斯聯 Trafford; Bogle, Justin, Elvedi, Muharemovic, Gudmundsson; Ampadu, Tanaka, Longstaff; Okafor, Calvert-Lewin（後備: Zetterer, Bard, Bijol, Rodon, Gruev, Stach, James, Wilson, Nmecha）；奧卡科通過體測正選、田中碧主場正選32場不敗(近2季英超主場勝率85% vs 21%)，後備席火力充沛。愛華頓 Pickford; O'Brien, Tarkowski, Branthwaite, Mykolenko; Garner, Armstrong, Dewsbury-Hall, Rohl, Alcaraz; Johnson（後備: Travers, King, Maitland-Niles, Keane, Grealish, Barry, George, Dibling, Graham）；基亞利殊及首席射手巴利雙雙先列後備，改由班倫莊臣客串前鋒，正選鋒線威脅下降。參考賠率：初盤2.07→HKJC快照(31/12)2.01→外圍臨場(01/01)1.97(方向有利、鎖定CLV)。修正λ=1.82/0.78(Δ+1.04)，-0.5/-1.0全贏36.4%/贏半25.7%/全輸37.9%，EV@2.07=+14.81%、@2.01=+11.85%、@1.97=+9.88%。通過R1–R8(R5不適用於-0.75盤，主場失球0.50≤1.2；HIL 2.5無正EV)。",
           "reasoning_display": "【根據預測模型】FB1063｜HDC -0.5/-1.0 列斯聯@2.07（賽前記者會階段，建議分注法：0.5u初盤鎖盤 + 0.5u等T-45m官方首發確認）。E0_2627(截至27/12)：列斯聯主場GF/GA 1.88/0.50、主場預期入球/主場預期入球A 1.99/0.81、讓球往績 8W-1HW-3P-1HL-4L；愛華頓作客GF/GA 0.78/1.67、A預期入球/A預期入球A 1.26/1.87。球會評分(28/12)：列斯聯1830(+65主場=1895) vs 愛華頓1798(調整差+97≈+0.46球)；穩定根據預測模型預期入球總數=2.10/0.66(Δ=+1.43, raw 期望值+33.2%觸發R3煞車不升4★)，保守根據預測模型預期入球總數=1.70/0.90(勝率56.3%, 期望值+3.05%)，勝率模型錨定1.60/0.95(期望值-4.41%)。未觸犯R5(盤口-0.75且主場失球0.50≤1.2)。疑陣：奥卡科(Noah Okafor)待體測、基亞利殊(Jack Grealish)料復出；HIL 2.5/2.25雙邊均無正期望值(No Bet)。\n💲💲💲【臨場首發覆核 2027-01-02 02:53 HKT】維持持有/補注至1.0u（3★）。官方XI(101greatgoals)：列斯聯 Trafford; Bogle, Justin, Elvedi, Muharemovic, Gudmundsson; Ampadu, Tanaka, Longstaff; Okafor, Calvert-Lewin（後備: Zetterer, Bard, Bijol, Rodon, Gruev, Stach, James, Wilson, Nmecha）；奧卡科通過體測正選、田中碧主場正選32場不敗(近2季英超主場勝率85% vs 21%)，後備席火力充沛。愛華頓 Pickford; O'Brien, Tarkowski, Branthwaite, Mykolenko; Garner, Armstrong, Dewsbury-Hall, Rohl, Alcaraz; Johnson（後備: Travers, King, Maitland-Niles, Keane, Grealish, Barry, George, Dibling, Graham）；基亞利殊及首席射手巴利雙雙先列後備，改由班倫莊臣客串前鋒，正選鋒線威脅下降。參考賠率：初盤2.07→HKJC快照(31/12)2.01→外圍臨場(01/01)1.97(方向有利、鎖定CLV)。修正預期入球總數=1.82/0.78(Δ+1.04)，-0.5/-1.0全贏36.4%/贏半25.7%/全輸37.9%，期望值@2.07=+14.81%、@2.01=+11.85%、@1.97=+9.88%。通過R1–R8(R5不適用於-0.75盤，主場失球0.50≤1.2；HIL 2.5無正期望值)。",
-          "settlement_note": null,
-          "updated_at": "2027-01-02 02:53 HKT",
+          "settlement_note": "【模型準＋中】HT 3-0／FT 3-1（列斯聯 -0.5/-1.0 全贏 +1.07u）。入球：9' 奧卡福（Noah Okafor）1-0、24' 朗斯達夫（Sean Longstaff）2-0、45' 卡維特利雲（Dominic Calvert-Lewin）3-0、80' 卡路士艾卡拉斯（Carlos Alcaraz）3-1。紅黃牌：列斯聯 1黃0紅、愛華頓 3黃0紅。賽後數據：Sofascore xG 2.41-0.75（半場 1.72-0.18，半場中目標 5-0；黃金機會 2/5 vs 0）；Sky Sports xG 2.17-0.70；FootyStats xG 1.77-0.83、射門(中目標) 14(6)-8(2)、控球 55%-45%、角球 9-1。收盤線參考：2.07（初盤）→ 2.01（HKJC 31/12 快照）→ 1.97（外圍臨場 01/01），鎖定正向 CLV。來源：https://www.sofascore.com/news/leeds-united-3-1-everton-three-first-half-goals-do-the-job-at-elland-road | https://www.skysports.com/football/leeds-vs-everton/stats/4698429843558961232",
+          "updated_at": "2027-01-02 18:11 HKT",
           "model": "Gemini"
         },
         {
@@ -3358,18 +3358,18 @@
   ],
   "stats": {
     "total_bets": 91,
-    "settled": 88,
-    "pending": 3,
-    "wins": 43,
+    "settled": 89,
+    "pending": 2,
+    "wins": 44,
     "pushes": 2,
     "losses": 39,
-    "hit_rate_pct": 48.86,
+    "hit_rate_pct": 49.44,
     "total_stake_units": 97.0,
-    "settled_stake_units": 94.0,
-    "pending_stake_units": 3.0,
-    "net_profit_units": 3.0225,
-    "roi_all_pct": 3.12,
-    "roi_settled_pct": 3.22,
+    "settled_stake_units": 95.0,
+    "pending_stake_units": 2.0,
+    "net_profit_units": 4.0925,
+    "roi_all_pct": 4.22,
+    "roi_settled_pct": 4.31,
     "by_confidence": {
       "4_star": {
         "bets": 14,
@@ -3383,13 +3383,13 @@
       },
       "3_star": {
         "bets": 77,
-        "settled": 74,
-        "wins": 34,
-        "hit_rate_pct": 45.95,
+        "settled": 75,
+        "wins": 35,
+        "hit_rate_pct": 46.67,
         "stake_units": 76.0,
-        "settled_stake_units": 73.0,
-        "net_profit_units": -3.3,
-        "roi_settled_pct": -4.52
+        "settled_stake_units": 74.0,
+        "net_profit_units": -2.23,
+        "roi_settled_pct": -3.01
       }
     },
     "by_league": {
@@ -3556,10 +3556,10 @@
       },
       "英超 EPL": {
         "bets": 4,
-        "settled": 3,
-        "wins": 2,
+        "settled": 4,
+        "wins": 3,
         "stake_units": 4.0,
-        "net_profit_units": 1.245
+        "net_profit_units": 2.315
       },
       "英超 EPL (FB1123)": {
         "bets": 1,
@@ -3820,10 +3820,10 @@
       {
         "date": "2027-01-02",
         "bets": 2,
-        "settled": 0,
+        "settled": 1,
         "stake_units": 2.0,
-        "net_profit_units": 0,
-        "cumulative_profit_units": 3.0225
+        "net_profit_units": 1.07,
+        "cumulative_profit_units": 4.0925
       },
       {
         "date": "2027-01-03",
@@ -3831,7 +3831,7 @@
         "settled": 0,
         "stake_units": 1.0,
         "net_profit_units": 0,
-        "cumulative_profit_units": 3.0225
+        "cumulative_profit_units": 4.0925
       }
     ]
   },
@@ -6496,14 +6496,14 @@
       "confidence": "3星",
       "confidence_stars": 3,
       "stake_units": 1.0,
-      "score": null,
-      "result": null,
-      "profit_units": null,
-      "status": "pending",
+      "score": "3-1",
+      "result": "贏",
+      "profit_units": 1.07,
+      "status": "settled",
       "reasoning": "【初盤正式推介｜R3煞車封頂3★】FB1063｜HDC -0.5/-1.0 列斯聯@2.07（賽前記者會階段，建議分注法：0.5u初盤鎖盤 + 0.5u等T-45m官方首發確認）。E0_2627(截至27/12)：列斯聯主場GF/GA 1.88/0.50、HxG/HxGA 1.99/0.81、ATS 8W-1HW-3P-1HL-4L；愛華頓作客GF/GA 0.78/1.67、AxG/AxGA 1.26/1.87。ClubElo(28/12)：列斯聯1830(+65主場=1895) vs 愛華頓1798(調整差+97≈+0.46球)；穩定泊松λ=2.10/0.66(Δ=+1.43, raw EV+33.2%觸發R3煞車不升4★)，保守模型λ=1.70/0.90(勝率56.3%, EV+3.05%)，Elo錨定1.60/0.95(EV-4.41%)。未觸犯R5(盤口-0.75且主場失球0.50≤1.2)。疑陣：奥卡科(Noah Okafor)待體測、基亞利殊(Jack Grealish)料復出；HIL 2.5/2.25雙邊均無正EV(No Bet)。\n💲💲💲【臨場首發覆核 2027-01-02 02:53 HKT】維持持有/補注至1.0u（3★）。官方XI(101greatgoals)：列斯聯 Trafford; Bogle, Justin, Elvedi, Muharemovic, Gudmundsson; Ampadu, Tanaka, Longstaff; Okafor, Calvert-Lewin（後備: Zetterer, Bard, Bijol, Rodon, Gruev, Stach, James, Wilson, Nmecha）；奧卡科通過體測正選、田中碧主場正選32場不敗(近2季英超主場勝率85% vs 21%)，後備席火力充沛。愛華頓 Pickford; O'Brien, Tarkowski, Branthwaite, Mykolenko; Garner, Armstrong, Dewsbury-Hall, Rohl, Alcaraz; Johnson（後備: Travers, King, Maitland-Niles, Keane, Grealish, Barry, George, Dibling, Graham）；基亞利殊及首席射手巴利雙雙先列後備，改由班倫莊臣客串前鋒，正選鋒線威脅下降。參考賠率：初盤2.07→HKJC快照(31/12)2.01→外圍臨場(01/01)1.97(方向有利、鎖定CLV)。修正λ=1.82/0.78(Δ+1.04)，-0.5/-1.0全贏36.4%/贏半25.7%/全輸37.9%，EV@2.07=+14.81%、@2.01=+11.85%、@1.97=+9.88%。通過R1–R8(R5不適用於-0.75盤，主場失球0.50≤1.2；HIL 2.5無正EV)。",
       "reasoning_display": "【根據預測模型】FB1063｜HDC -0.5/-1.0 列斯聯@2.07（賽前記者會階段，建議分注法：0.5u初盤鎖盤 + 0.5u等T-45m官方首發確認）。E0_2627(截至27/12)：列斯聯主場GF/GA 1.88/0.50、主場預期入球/主場預期入球A 1.99/0.81、讓球往績 8W-1HW-3P-1HL-4L；愛華頓作客GF/GA 0.78/1.67、A預期入球/A預期入球A 1.26/1.87。球會評分(28/12)：列斯聯1830(+65主場=1895) vs 愛華頓1798(調整差+97≈+0.46球)；穩定根據預測模型預期入球總數=2.10/0.66(Δ=+1.43, raw 期望值+33.2%觸發R3煞車不升4★)，保守根據預測模型預期入球總數=1.70/0.90(勝率56.3%, 期望值+3.05%)，勝率模型錨定1.60/0.95(期望值-4.41%)。未觸犯R5(盤口-0.75且主場失球0.50≤1.2)。疑陣：奥卡科(Noah Okafor)待體測、基亞利殊(Jack Grealish)料復出；HIL 2.5/2.25雙邊均無正期望值(No Bet)。\n💲💲💲【臨場首發覆核 2027-01-02 02:53 HKT】維持持有/補注至1.0u（3★）。官方XI(101greatgoals)：列斯聯 Trafford; Bogle, Justin, Elvedi, Muharemovic, Gudmundsson; Ampadu, Tanaka, Longstaff; Okafor, Calvert-Lewin（後備: Zetterer, Bard, Bijol, Rodon, Gruev, Stach, James, Wilson, Nmecha）；奧卡科通過體測正選、田中碧主場正選32場不敗(近2季英超主場勝率85% vs 21%)，後備席火力充沛。愛華頓 Pickford; O'Brien, Tarkowski, Branthwaite, Mykolenko; Garner, Armstrong, Dewsbury-Hall, Rohl, Alcaraz; Johnson（後備: Travers, King, Maitland-Niles, Keane, Grealish, Barry, George, Dibling, Graham）；基亞利殊及首席射手巴利雙雙先列後備，改由班倫莊臣客串前鋒，正選鋒線威脅下降。參考賠率：初盤2.07→HKJC快照(31/12)2.01→外圍臨場(01/01)1.97(方向有利、鎖定CLV)。修正預期入球總數=1.82/0.78(Δ+1.04)，-0.5/-1.0全贏36.4%/贏半25.7%/全輸37.9%，期望值@2.07=+14.81%、@2.01=+11.85%、@1.97=+9.88%。通過R1–R8(R5不適用於-0.75盤，主場失球0.50≤1.2；HIL 2.5無正期望值)。",
-      "settlement_note": null,
-      "updated_at": "2027-01-02 02:53 HKT",
+      "settlement_note": "【模型準＋中】HT 3-0／FT 3-1（列斯聯 -0.5/-1.0 全贏 +1.07u）。入球：9' 奧卡福（Noah Okafor）1-0、24' 朗斯達夫（Sean Longstaff）2-0、45' 卡維特利雲（Dominic Calvert-Lewin）3-0、80' 卡路士艾卡拉斯（Carlos Alcaraz）3-1。紅黃牌：列斯聯 1黃0紅、愛華頓 3黃0紅。賽後數據：Sofascore xG 2.41-0.75（半場 1.72-0.18，半場中目標 5-0；黃金機會 2/5 vs 0）；Sky Sports xG 2.17-0.70；FootyStats xG 1.77-0.83、射門(中目標) 14(6)-8(2)、控球 55%-45%、角球 9-1。收盤線參考：2.07（初盤）→ 2.01（HKJC 31/12 快照）→ 1.97（外圍臨場 01/01），鎖定正向 CLV。來源：https://www.sofascore.com/news/leeds-united-3-1-everton-three-first-half-goals-do-the-job-at-elland-road | https://www.skysports.com/football/leeds-vs-everton/stats/4698429843558961232",
+      "updated_at": "2027-01-02 18:11 HKT",
       "model": "Gemini"
     },
     {
@@ -8086,10 +8086,45 @@
       "league": "法甲 FFL (FB1097)",
       "sheet_row": 309,
       "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-04",
+      "fixture": "曼城 vs 熱刺",
+      "league": "英超 EPL (FB1064)",
+      "sheet_row": 310,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-03",
+      "fixture": "勒芒 vs 里昂",
+      "league": "法甲 FFL (FB1103)",
+      "sheet_row": 311,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-04",
+      "fixture": "巴黎FC vs 勒阿弗爾",
+      "league": "法甲 FFL (FB1102)",
+      "sheet_row": 312,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-04",
+      "fixture": "里爾 vs 斯特拉斯堡",
+      "league": "法甲 FFL (FB1101)",
+      "sheet_row": 313,
+      "status": "觀望不計"
+    },
+    {
+      "date": "2027-01-04",
+      "fixture": "朗斯 vs 巴黎聖日耳門",
+      "league": "法甲 FFL (FB1099)",
+      "sheet_row": 314,
+      "status": "觀望不計"
     }
   ],
   "data_quality_notes": [
-    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 74 of 88 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
+    "Settled rows' `reasoning` is mostly a post-match summary, not the original pre-match reason: the tracker overwrote it at settlement before column S 賽果結算備註 was added (2026-11-22). 75 of 89 settled rows now carry a settlement note in column S; the pre-match reasoning in column P is never overwritten.",
     "reasoning_display is derived from reasoning by the documented rules in scripts/sync_predictions.py (every method/tool reference -> the exact phrase '根據預測模型', no 泊松/Poisson/xG/HxG/EV/ATS/λ/70/30 terms; '馬會' removed; ClubElo/Club Elo -> 球會評分; Elo勝率, Elo 1X2, and leftover Elo -> 勝率模型, with the 1X2 market code dropped). reasoning keeps the tracker verbatim."
   ],
   "display_sanitisation_log": [
